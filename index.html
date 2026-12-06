@@ -3,1418 +3,992 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AgriTrack — Terminal Colza & Oléagineux</title>
-  <script src="https://unpkg.com/lightweight-charts@4.2.0/dist/lightweight-charts.standalone.production.js"></script>
+  <title>AGRI DESK — Terminal Euronext & Oléagineux</title>
+  <script src="https://unpkg.com/lightweight-charts@4.2.1/dist/lightweight-charts.standalone.production.js"></script>
   <style>
     :root {
-      --bg: #080b11;
-      --panel: #0f141f;
-      --panel-2: #151c2b;
-      --border: #1f293d;
+      --bg: #080c14;
+      --panel: #0f1623;
+      --panel-2: #141d2e;
+      --border: rgba(148, 163, 184, 0.14);
       --text: #e2e8f0;
-      --muted: #7c8ba1;
-      --accent: #eab308;
-      --accent-dim: rgba(234, 179, 8, 0.14);
-      --green: #22c55e;
-      --green-dim: rgba(34, 197, 94, 0.14);
-      --red: #ef4444;
-      --red-dim: rgba(239, 68, 68, 0.14);
-      --blue: #38bdf8;
-      --amber: #f59e0b;
+      --muted: #8b9bb4;
+      --accent: #38bdf8;
+      --up: #22c55e;
+      --down: #ef4444;
+      --warn: #f59e0b;
+      --purple: #a78bfa;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
+
     body {
-      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       font-size: 13px;
       line-height: 1.4;
       min-height: 100vh;
+      display: flex;
+      flex-direction: column;
     }
 
-    /* Top Command Bar */
+    .num { font-variant-numeric: tabular-nums; }
+    .up { color: var(--up); }
+    .down { color: var(--down); }
+    .flat { color: var(--muted); }
+
+    /* TOP BAR */
     header {
-      position: sticky;
-      top: 0;
-      z-index: 40;
-      background: rgba(8, 11, 17, 0.95);
-      backdrop-filter: blur(10px);
+      background: var(--panel);
       border-bottom: 1px solid var(--border);
-    }
-    .top-bar {
-      max-width: 1520px;
-      margin: 0 auto;
-      padding: 9px 16px;
+      padding: 10px 16px;
       display: flex;
-      flex-wrap: wrap;
       align-items: center;
-      justify-content: space-between;
-      gap: 10px;
+      gap: 16px;
+      flex-wrap: wrap;
     }
+
     .brand {
       display: flex;
       align-items: center;
-      gap: 9px;
+      gap: 8px;
       font-weight: 700;
-      letter-spacing: 0.4px;
+      letter-spacing: 0.06em;
+      font-size: 13px;
+      color: #fff;
+      white-space: nowrap;
     }
+
     .brand-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--accent);
-      box-shadow: 0 0 8px var(--accent);
+      width: 8px; height: 8px; border-radius: 50%;
+      background: var(--up);
+      box-shadow: 0 0 8px var(--up);
     }
-    .nav-tabs {
+    .brand-dot.closed { background: var(--warn); box-shadow: none; }
+
+    .ticker-strip {
       display: flex;
+      gap: 12px;
+      flex: 1;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .ticker-strip::-webkit-scrollbar { display: none; }
+
+    .tick-pill {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 4px 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: border-color 0.15s;
+    }
+    .tick-pill:hover { border-color: var(--accent); }
+    .tick-name { color: var(--muted); font-size: 11px; font-weight: 600; }
+    .tick-val { font-weight: 700; color: #fff; }
+    .tick-chg { font-size: 11px; font-weight: 600; }
+
+    .meta-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 11px;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .btn-ghost {
+      background: var(--panel-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 5px 10px;
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-ghost:hover { border-color: var(--accent); color: #fff; }
+
+    /* MAIN 3-COLUMN LAYOUT */
+    main {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 300px 1fr 340px;
+      gap: 12px;
+      padding: 12px;
+      max-width: 1920px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .col {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .card {
       background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .card-head {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .card-title {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* TABS */
+    .tabs {
+      display: flex;
+      gap: 4px;
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.015);
+    }
+
+    .tab-btn {
+      flex: 1;
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--muted);
+      padding: 5px 6px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .tab-btn:hover { color: #fff; }
+    .tab-btn.active {
+      background: var(--panel-2);
+      border-color: var(--border);
+      color: var(--accent);
+    }
+
+    /* WATCHLIST */
+    .watchlist {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .wl-row {
+      display: grid;
+      grid-template-columns: 1fr auto auto;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 12px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.07);
+      cursor: pointer;
+      transition: background 0.12s;
+    }
+    .wl-row:last-child { border-bottom: none; }
+    .wl-row:hover { background: rgba(56, 189, 248, 0.06); }
+    .wl-row.active {
+      background: rgba(56, 189, 248, 0.12);
+      border-left: 3px solid var(--accent);
+      padding-left: 9px;
+    }
+
+    .wl-name { font-weight: 600; color: #f8fafc; font-size: 12.5px; }
+    .wl-sub { font-size: 10.5px; color: var(--muted); }
+    .wl-price { font-weight: 700; text-align: right; color: #fff; }
+    .wl-chg {
+      font-size: 11px;
+      font-weight: 600;
+      min-width: 56px;
+      text-align: right;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+    .wl-chg.up { background: rgba(34, 197, 94, 0.12); }
+    .wl-chg.down { background: rgba(239, 68, 68, 0.12); }
+
+    /* SPREADS & ARB */
+    .spread-list { padding: 8px 10px; display: flex; flex-direction: column; gap: 8px; }
+    .spread-item {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .spread-pair { font-weight: 600; color: #f8fafc; font-size: 12px; }
+    .spread-meta { display: flex; align-items: center; gap: 6px; margin-top: 3px; }
+    .spread-val { text-align: right; }
+    .spread-num { font-weight: 700; font-size: 13.5px; color: #fff; }
+    .spread-struct { font-size: 10px; color: var(--muted); }
+
+    .badge {
+      display: inline-block;
+      font-size: 9.5px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .badge-front { background: rgba(56, 189, 248, 0.15); color: #38bdf8; }
+    .badge-old-new { background: rgba(245, 158, 11, 0.16); color: #fbbf24; }
+    .badge-carry { background: rgba(148, 163, 184, 0.14); color: #cbd5e1; }
+    .badge-arb { background: rgba(167, 139, 250, 0.18); color: #c4b5fd; }
+
+    /* MAIN CHART */
+    .chart-header {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .asset-headline { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .asset-title { font-size: 17px; font-weight: 700; color: #fff; }
+    .asset-price { font-size: 20px; font-weight: 800; color: #fff; }
+    .asset-unit { font-size: 11px; color: var(--muted); }
+
+    .chart-controls { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .tf-group {
+      display: flex;
+      background: var(--panel-2);
       border: 1px solid var(--border);
       border-radius: 6px;
       padding: 2px;
       gap: 2px;
     }
-    .nav-tab {
+    .tf-btn {
       background: transparent;
       border: none;
       color: var(--muted);
-      padding: 5px 11px;
-      border-radius: 4px;
-      font-size: 12px;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    .nav-tab.active {
-      background: var(--accent);
-      color: #080b11;
-    }
-    .top-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-    .chip-btn {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      color: var(--text);
-      padding: 4px 9px;
-      border-radius: 5px;
-      font-size: 12px;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    .chip-btn:hover { border-color: var(--accent); }
-
-    /* Live Ticker Strip */
-    .ticker-strip {
-      background: var(--panel);
-      border-bottom: 1px solid var(--border);
-      padding: 6px 16px;
-      overflow-x: auto;
-    }
-    .ticker-inner {
-      max-width: 1520px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      gap: 18px;
-      white-space: nowrap;
-      font-variant-numeric: tabular-nums;
-      font-size: 12px;
-    }
-    .ticker-item {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .ticker-name { color: var(--muted); font-weight: 600; }
-    .ticker-val { font-weight: 700; }
-
-    /* Badges */
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      padding: 1px 6px;
-      border-radius: 4px;
       font-size: 11px;
       font-weight: 600;
-    }
-    .badge-open { background: var(--green-dim); color: var(--green); }
-    .badge-closed { background: rgba(124, 139, 161, 0.14); color: var(--muted); }
-    .badge-holiday { background: rgba(245, 158, 11, 0.16); color: var(--amber); }
-    .badge-crit { background: var(--red-dim); color: var(--red); }
-    .pos { color: var(--green); }
-    .neg { color: var(--red); }
-
-    /* Main Container */
-    main {
-      max-width: 1520px;
-      margin: 0 auto;
-      padding: 14px 16px 40px;
-    }
-    .tab-section { display: none; }
-    .tab-section.active { display: block; }
-
-    /* Terminal Grid */
-    .terminal-grid {
-      display: grid;
-      grid-template-columns: 1.55fr 1fr;
-      gap: 14px;
-      margin-bottom: 14px;
-    }
-    @media (max-width: 1100px) {
-      .terminal-grid { grid-template-columns: 1fr; }
-    }
-    .grid-2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-      margin-bottom: 14px;
-    }
-    @media (max-width: 960px) {
-      .grid-2 { grid-template-columns: 1fr; }
-    }
-
-    .panel {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 12px 14px;
-      margin-bottom: 14px;
-    }
-    .terminal-grid .panel, .grid-2 .panel { margin-bottom: 0; }
-
-    .panel-head {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 10px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid var(--border);
-    }
-    .panel-title {
-      font-size: 13px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.4px;
-    }
-    .panel-sub {
-      font-size: 11px;
-      color: var(--muted);
-    }
-
-    /* Chart Toolbar & Container */
-    .chart-toolbar {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 8px;
-    }
-    .tool-group {
-      display: flex;
-      align-items: center;
-      gap: 4px;
-      flex-wrap: wrap;
-    }
-    .t-btn {
-      background: var(--panel-2);
-      border: 1px solid var(--border);
-      color: var(--muted);
-      padding: 3px 8px;
-      border-radius: 4px;
-      font-size: 11px;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    .t-btn.active {
-      border-color: var(--accent);
-      color: var(--accent);
-      background: var(--accent-dim);
-    }
-    select.t-select {
-      background: var(--panel-2);
-      border: 1px solid var(--border);
-      color: var(--text);
       padding: 4px 8px;
       border-radius: 4px;
-      font-size: 12px;
-      font-weight: 600;
+      cursor: pointer;
     }
-    .ohlc-legend {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      font-size: 11px;
-      font-variant-numeric: tabular-nums;
-      color: var(--muted);
-      margin-bottom: 6px;
-      min-height: 18px;
-    }
-    .ohlc-legend span strong { color: var(--text); }
-    .tv-chart {
-      width: 100%;
+    .tf-btn:hover { color: #fff; }
+    .tf-btn.active { background: var(--accent); color: #080c14; }
+
+    #main-chart-wrap {
+      position: relative;
       height: 390px;
-      position: relative;
-    }
-    .tv-chart-sm {
       width: 100%;
-      height: 220px;
-      position: relative;
+    }
+    #main-chart { width: 100%; height: 100%; }
+
+    .chart-empty {
+      position: absolute;
+      inset: 0;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px;
+      color: var(--muted);
+      background: rgba(8, 12, 20, 0.72);
+      font-size: 12.5px;
     }
 
-    /* Tables */
-    .table-wrap { overflow-x: auto; }
-    table {
+    /* BOTTOM CENTER GRID (Forward Curve + Rhine) */
+    .sub-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 12px;
+    }
+
+    .curve-table {
       width: 100%;
       border-collapse: collapse;
       font-size: 12px;
-      font-variant-numeric: tabular-nums;
     }
-    th {
+    .curve-table th {
       text-align: left;
-      color: var(--muted);
-      font-weight: 600;
-      font-size: 11px;
+      padding: 7px 10px;
+      font-size: 10px;
       text-transform: uppercase;
-      padding: 6px 8px;
+      color: var(--muted);
       border-bottom: 1px solid var(--border);
     }
-    td {
-      padding: 7px 8px;
-      border-bottom: 1px solid rgba(31, 41, 61, 0.6);
+    .curve-table td {
+      padding: 7px 10px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.06);
     }
-    tr.clickable { cursor: pointer; }
-    tr.clickable:hover td { background: var(--panel-2); }
-    tr.selected td { background: var(--accent-dim); }
-    td.num, th.num { text-align: right; }
+    .curve-table th.right, .curve-table td.right { text-align: right; }
 
-    /* Arbitrage / Desk Metrics */
-    .arb-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 10px;
-      margin-bottom: 14px;
-    }
-    .arb-card {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 11px 13px;
-    }
-    .arb-title {
-      font-size: 11px;
-      text-transform: uppercase;
-      color: var(--muted);
-      display: flex;
-      justify-content: space-between;
-      margin-bottom: 4px;
-    }
-    .arb-val {
-      font-size: 18px;
-      font-weight: 700;
-      font-variant-numeric: tabular-nums;
-    }
-    .arb-meta {
-      font-size: 11px;
-      color: var(--muted);
-      margin-top: 3px;
-    }
-
-    /* Macro Strip Cards */
-    .macro-strip {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
-      gap: 8px;
-      margin-bottom: 12px;
-    }
-    .m-card {
-      background: var(--panel-2);
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      padding: 9px 10px;
-      cursor: pointer;
-    }
-    .m-card.active {
-      border-color: var(--accent);
-      background: var(--accent-dim);
-    }
-
-    /* Rhine */
-    .rhine-row {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 10px;
-      margin-bottom: 12px;
-    }
-    .r-box {
-      background: var(--panel-2);
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      padding: 10px 12px;
-    }
-    .bar-bg {
+    .rhine-list { padding: 10px 12px; display: flex; flex-direction: column; gap: 10px; }
+    .rhine-row { display: flex; flex-direction: column; gap: 4px; }
+    .rhine-top { display: flex; justify-content: space-between; align-items: baseline; }
+    .rhine-name { font-weight: 600; color: #f8fafc; font-size: 12px; }
+    .rhine-val { font-weight: 700; font-size: 13px; }
+    .rhine-bar-bg {
       height: 6px;
-      background: var(--bg);
+      background: var(--panel-2);
       border-radius: 99px;
       overflow: hidden;
-      margin: 7px 0 4px;
     }
-    .bar-fill { height: 100%; border-radius: 99px; }
+    .rhine-bar { height: 100%; border-radius: 99px; }
+    .rhine-ok { background: var(--up); color: var(--up); }
+    .rhine-low { background: var(--warn); color: var(--warn); }
+    .rhine-crit { background: var(--down); color: var(--down); }
+
+    /* NEWS FEED */
+    .news-card-col { height: calc(100vh - 88px); position: sticky; top: 12px; }
+    .news-filters {
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .news-search {
+      width: 100%;
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 6px 9px;
+      color: var(--text);
+      font-size: 12px;
+      outline: none;
+    }
+    .news-search:focus { border-color: var(--accent); }
+
+    .pill-row { display: flex; flex-wrap: wrap; gap: 4px; }
+    .pill-btn {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 700;
+      padding: 3px 7px;
+      border-radius: 99px;
+      cursor: pointer;
+    }
+    .pill-btn.active { background: var(--accent); color: #080c14; border-color: var(--accent); }
+
+    .news-list {
+      overflow-y: auto;
+      flex: 1;
+      padding: 6px 10px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .news-item {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 10px;
+      transition: border-color 0.15s, transform 0.1s;
+    }
+    .news-item:hover { border-color: var(--accent); transform: translateY(-1px); }
+
+    .news-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 10.5px;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .news-source { font-weight: 600; color: #cbd5e1; }
+    .news-title { font-size: 12.2px; font-weight: 600; color: #f8fafc; line-height: 1.35; }
+    .news-tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+
+    .ntag {
+      font-size: 9px; font-weight: 700; padding: 2px 5px; border-radius: 4px;
+      background: rgba(148, 163, 184, 0.14); color: #cbd5e1;
+    }
+    .ntag-colza { background: rgba(250, 204, 21, 0.16); color: #facc15; }
+    .ntag-céréales { background: rgba(56, 189, 248, 0.16); color: #38bdf8; }
+    .ntag-biodiesel { background: rgba(34, 197, 94, 0.16); color: #4ade80; }
+    .ntag-logistique { background: rgba(249, 115, 22, 0.16); color: #fb923c; }
+    .ntag-macro { background: rgba(167, 139, 250, 0.16); color: #c4b5fd; }
+
+    footer {
+      text-align: center;
+      padding: 8px 16px;
+      font-size: 10.5px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: var(--panel);
+    }
+
+    @media (max-width: 1280px) {
+      main { grid-template-columns: 270px 1fr; }
+      .news-card-col { grid-column: 1 / -1; height: 480px; position: static; }
+    }
+    @media (max-width: 860px) {
+      main { grid-template-columns: 1fr; }
+      .sub-grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
-  <header>
-    <div class="top-bar">
-      <div class="brand">
-        <div class="brand-dot"></div>
-        <span>AGRITRACK</span>
-        <span id="ecoBadge" class="badge badge-closed">—</span>
-      </div>
 
-      <div class="nav-tabs">
-        <button class="nav-tab active" data-tab="colza">Terminal Colza (ECO)</button>
-        <button class="nav-tab" data-tab="complex">Complexe & Arbitrages</button>
-        <button class="nav-tab" data-tab="fundamentals">Fondamentaux & Logistique</button>
-        <button class="nav-tab" data-tab="intel">Veille IA & Biodiesel</button>
-      </div>
+<header>
+  <div class="brand">
+    <span id="market-dot" class="brand-dot"></span>
+    <span>AGRI DESK</span>
+  </div>
+  <div id="ticker-strip" class="ticker-strip"></div>
+  <div class="meta-right">
+    <span id="last-update">Chargement...</span>
+    <button id="refresh-btn" class="btn-ghost">Actualiser</button>
+  </div>
+</header>
 
-      <div class="top-actions">
-        <span id="syncLabel" style="font-size:11px;color:var(--muted);">—</span>
-        <button class="chip-btn" id="unitBtn">€/t</button>
-        <button class="chip-btn" id="refreshBtn">↻ Sync</button>
+<main>
+  <!-- COLONNE GAUCHE : WATCHLIST UNIFIÉE + SPREADS -->
+  <section class="col">
+    <div class="card">
+      <div class="card-head">
+        <span class="card-title">Marchés</span>
+        <span id="session-badge" class="badge badge-front">—</span>
+      </div>
+      <div class="tabs">
+        <button class="tab-btn active" data-wl-group="euronext">Euronext</button>
+        <button class="tab-btn" data-wl-group="cbot">CBOT & Huiles</button>
+        <button class="tab-btn" data-wl-group="energy_fx">Énergie & FX</button>
+      </div>
+      <div id="watchlist" class="watchlist"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <span id="spreads-title" class="card-title">Spreads — Colza MATIF</span>
+      </div>
+      <div id="spread-list" class="spread-list"></div>
+    </div>
+  </section>
+
+  <!-- COLONNE CENTRALE : GRAND GRAPHIQUE + FORWARD CURVE + RHIN -->
+  <section class="col">
+    <div class="card">
+      <div class="chart-header">
+        <div class="asset-headline">
+          <span id="chart-title" class="asset-title">—</span>
+          <span id="chart-price" class="asset-price num">—</span>
+          <span id="chart-chg" class="tick-chg num">—</span>
+          <span id="chart-unit" class="asset-unit"></span>
+        </div>
+        <div class="chart-controls">
+          <div class="tf-group">
+            <button class="tf-btn" data-tf="15m">15m</button>
+            <button class="tf-btn" data-tf="1M">1M</button>
+            <button class="tf-btn" data-tf="3M">3M</button>
+            <button class="tf-btn active" data-tf="6M">6M</button>
+            <button class="tf-btn" data-tf="1A">1A</button>
+            <button class="tf-btn" data-tf="2A">2A</button>
+          </div>
+          <div class="tf-group">
+            <button class="tf-btn active" data-ctype="candles">Bougies</button>
+            <button class="tf-btn" data-ctype="area">Courbe</button>
+          </div>
+        </div>
+      </div>
+      <div id="main-chart-wrap">
+        <div id="main-chart"></div>
+        <div id="chart-empty" class="chart-empty">
+          Historique en cours de constitution pour cet actif sur cette unité de temps.
+        </div>
       </div>
     </div>
-    <div class="ticker-strip">
-      <div class="ticker-inner" id="tickerStrip">Chargement des flux…</div>
+
+    <div class="sub-grid">
+      <div class="card">
+        <div class="card-head">
+          <span id="curve-title" class="card-title">Courbe des Échéances — Colza</span>
+        </div>
+        <div style="overflow-x:auto;">
+          <table class="curve-table">
+            <thead>
+              <tr>
+                <th>Échéance</th>
+                <th>Code</th>
+                <th class="right">Dernier</th>
+                <th class="right">Var.</th>
+              </tr>
+            </thead>
+            <tbody id="curve-body"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <span class="card-title">Rhin — Niveaux WSV Live</span>
+          <span class="badge badge-carry">24/7</span>
+        </div>
+        <div id="rhine-list" class="rhine-list"></div>
+      </div>
     </div>
-  </header>
+  </section>
 
-  <main>
-    <!-- VUE 1 : TERMINAL COLZA (MATIF ECO) -->
-    <section id="tab-colza" class="tab-section active">
-      <div class="terminal-grid">
-        <!-- Graphique principal TradingView -->
-        <div class="panel">
-          <div class="chart-toolbar">
-            <div class="tool-group">
-              <select id="colzaSeriesSelect" class="t-select"></select>
-              <button class="t-btn active" data-ctype="candlestick">Bougies</button>
-              <button class="t-btn" data-ctype="line">Courbe</button>
-              <button class="t-btn" data-ctype="area">Aire</button>
-            </div>
-            <div class="tool-group">
-              <button class="t-btn" data-ctf="15m">15m</button>
-              <button class="t-btn" data-ctf="1H">1H</button>
-              <button class="t-btn active" data-ctf="1D">1D</button>
-              <button class="t-btn active" id="toggleVolColza">Vol</button>
-              <button class="t-btn active" id="toggleMaColza">MM20/50</button>
-            </div>
-          </div>
-          <div class="ohlc-legend" id="colzaOhlcLegend">Survole le graphique pour inspecter O / H / L / C / Vol</div>
-          <div id="colzaTvChart" class="tv-chart"></div>
-        </div>
-
-        <!-- Colonne droite : Échéances + Spreads + Courbe -->
-        <div style="display:flex;flex-direction:column;gap:14px;">
-          <div class="panel">
-            <div class="panel-head">
-              <div>
-                <div class="panel-title">Échéances Colza Euronext (ECO)</div>
-                <div class="panel-sub">Clic sur une ligne = charger le graphique</div>
-              </div>
-            </div>
-            <div class="table-wrap">
-              <table>
-                <thead>
-                  <tr>
-                    <th>Contrat</th>
-                    <th>Éch.</th>
-                    <th class="num">Dernier</th>
-                    <th class="num">Var.</th>
-                    <th class="num">Vol</th>
-                    <th class="num">OI</th>
-                  </tr>
-                </thead>
-                <tbody id="ecoTableBody"></tbody>
-              </table>
-            </div>
-          </div>
-
-          <div class="panel">
-            <div class="panel-head">
-              <div>
-                <div class="panel-title">Spreads Calendaire & Inter-campagnes</div>
-                <div class="panel-sub">Écart en <span class="u-lbl">€/t</span> (clic = graphique)</div>
-              </div>
-            </div>
-            <div class="table-wrap">
-              <table>
-                <thead>
-                  <tr>
-                    <th>Spread</th>
-                    <th>Segment</th>
-                    <th class="num">Écart</th>
-                    <th>Structure</th>
-                  </tr>
-                </thead>
-                <tbody id="spreadTableBody"></tbody>
-              </table>
-            </div>
-          </div>
+  <!-- COLONNE DROITE : FIL D'ACTU LIVE -->
+  <section class="col">
+    <div class="card news-card-col">
+      <div class="card-head">
+        <span class="card-title">Fil d'Actu Agri & Biodiesel</span>
+        <span id="news-count" class="wl-sub num">0</span>
+      </div>
+      <div class="news-filters">
+        <input id="news-search" class="news-search" type="search" placeholder="Filtrer (ex: Kaub, USDA, HVO, canola)..." />
+        <div class="pill-row">
+          <button class="pill-btn active" data-news-tag="TOUT">TOUT</button>
+          <button class="pill-btn" data-news-tag="COLZA">COLZA</button>
+          <button class="pill-btn" data-news-tag="CÉRÉALES">CÉRÉALES</button>
+          <button class="pill-btn" data-news-tag="BIODIESEL">BIODIESEL</button>
+          <button class="pill-btn" data-news-tag="LOGISTIQUE">LOGISTIQUE</button>
+          <button class="pill-btn" data-news-tag="MACRO">MACRO</button>
         </div>
       </div>
+      <div id="news-list" class="news-list"></div>
+    </div>
+  </section>
+</main>
 
-      <!-- Courbe des échéances pleine largeur -->
-      <div class="panel">
-        <div class="panel-head">
+<footer>
+  Données : Euronext, Yahoo Finance, Pegelonline WSV, Flux RSS publics · Graphiques : TradingView Lightweight Charts
+</footer>
+
+<script>
+  const state = {
+    market: null,
+    news: [],
+    activeGroup: "euronext",
+    activeAssetId: "COM",
+    activeEuronextId: "COM",
+    activeTf: "6M",
+    chartType: "candles",
+    newsTag: "TOUT",
+    newsQuery: "",
+  };
+
+  let chart = null;
+  let activeSeries = null;
+
+  function fmtNum(v, decimals = 2) {
+    if (v === null || v === undefined || Number.isNaN(v)) return "—";
+    return Number(v).toLocaleString("fr-FR", {
+      minimumFractionDigits: decimals,
+      maximumFractionDigits: decimals,
+    });
+  }
+
+  function decimalsFor(asset) {
+    if (!asset) return 2;
+    return asset.unit === "FX" ? 4 : 2;
+  }
+
+  function signClass(v) {
+    if (v > 0) return "up";
+    if (v < 0) return "down";
+    return "flat";
+  }
+
+  function fmtSigned(v, suffix = "") {
+    if (v === null || v === undefined || Number.isNaN(v)) return "—";
+    const s = v > 0 ? "+" : "";
+    return `${s}${fmtNum(v, 2)}${suffix}`;
+  }
+
+  function timeAgo(iso) {
+    const mins = Math.max(1, Math.floor((Date.now() - new Date(iso).getTime()) / 60000));
+    if (mins < 60) return `il y a ${mins} min`;
+    const hrs = Math.floor(mins / 60);
+    if (hrs < 24) return `il y a ${hrs} h`;
+    return `il y a ${Math.floor(hrs / 24)} j`;
+  }
+
+  function initChart() {
+    const container = document.getElementById("main-chart");
+    chart = LightweightCharts.createChart(container, {
+      layout: {
+        background: { type: "solid", color: "#0f1623" },
+        textColor: "#8b9bb4",
+        attributionLogo: false,
+        fontFamily: "Inter, -apple-system, BlinkMacSystemFont, sans-serif",
+      },
+      grid: {
+        vertLines: { color: "rgba(148, 163, 184, 0.07)" },
+        horzLines: { color: "rgba(148, 163, 184, 0.07)" },
+      },
+      crosshair: {
+        mode: LightweightCharts.CrosshairMode.Normal,
+      },
+      rightPriceScale: {
+        borderColor: "rgba(148, 163, 184, 0.16)",
+      },
+      timeScale: {
+        borderColor: "rgba(148, 163, 184, 0.16)",
+        timeVisible: true,
+        secondsVisible: false,
+      },
+    });
+
+    new ResizeObserver(() => {
+      chart.applyOptions({
+        width: container.clientWidth,
+        height: container.clientHeight,
+      });
+    }).observe(container);
+  }
+
+  function renderTopBar() {
+    const m = state.market;
+    if (!m) return;
+
+    const dot = document.getElementById("market-dot");
+    const sess = document.getElementById("session-badge");
+    dot.classList.toggle("closed", !m.meta.euronext_open);
+    sess.textContent = m.meta.euronext_open ? "Euronext Ouvert" : "Hors Séance";
+    sess.className = `badge ${m.meta.euronext_open ? "badge-front" : "badge-carry"}`;
+    document.getElementById("last-update").textContent = `MAJ : ${m.meta.updated_paris || "—"}`;
+
+    const stripIds = ["COM", "EBM", "EMA", "EURUSD", "BRENT"];
+    const pills = stripIds
+      .map(id => m.assets[id])
+      .filter(Boolean)
+      .map(a => `
+        <div class="tick-pill" data-pick="${a.id}">
+          <span class="tick-name">${a.id}</span>
+          <span class="tick-val num">${fmtNum(a.last, decimalsFor(a))}</span>
+          <span class="tick-chg num ${signClass(a.change_pct)}">${fmtSigned(a.change_pct, "%")}</span>
+        </div>
+      `);
+
+    const kaub = (m.rhine || []).find(r => r.station === "Kaub");
+    if (kaub) {
+      pills.push(`
+        <div class="tick-pill">
+          <span class="tick-name">RHIN KAUB</span>
+          <span class="tick-val num">${fmtNum(kaub.value_cm, 0)} cm</span>
+        </div>
+      `);
+    }
+
+    const strip = document.getElementById("ticker-strip");
+    strip.innerHTML = pills.join("");
+    strip.querySelectorAll("[data-pick]").forEach(el => {
+      el.addEventListener("click", () => selectAsset(el.dataset.pick));
+    });
+  }
+
+  function renderWatchlist() {
+    const m = state.market;
+    if (!m) return;
+
+    const list = Object.values(m.assets).filter(a => a.group === state.activeGroup);
+    const el = document.getElementById("watchlist");
+    el.innerHTML = list.map(a => `
+      <div class="wl-row ${a.id === state.activeAssetId ? "active" : ""}" data-asset="${a.id}">
+        <div>
+          <div class="wl-name">${a.name}</div>
+          <div class="wl-sub">${a.ticker} · ${a.unit}</div>
+        </div>
+        <div class="wl-price num">${fmtNum(a.last, decimalsFor(a))}</div>
+        <div class="wl-chg num ${signClass(a.change_pct)}">${fmtSigned(a.change_pct, "%")}</div>
+      </div>
+    `).join("");
+
+    el.querySelectorAll("[data-asset]").forEach(row => {
+      row.addEventListener("click", () => selectAsset(row.dataset.asset));
+    });
+  }
+
+  function renderSpreadsAndCurve() {
+    const m = state.market;
+    if (!m) return;
+    const eu = m.euronext[state.activeEuronextId] || m.euronext["COM"];
+    if (!eu) return;
+
+    // Spreads dynamiques (sans doublon) + Arbitrage Colza/Canola
+    document.getElementById("spreads-title").textContent = `Spreads — ${eu.short}`;
+    const items = (eu.spreads || []).map(sp => `
+      <div class="spread-item">
+        <div>
+          <div class="spread-pair">${sp.pair}</div>
+          <div class="spread-meta">
+            <span class="badge badge-${sp.badge}">${sp.role}</span>
+            <span class="spread-struct">${sp.structure}</span>
+          </div>
+        </div>
+        <div class="spread-val">
+          <div class="spread-num num ${signClass(sp.value)}">${fmtSigned(sp.value, " €/t")}</div>
+          <div class="wl-sub num ${signClass(sp.change)}">Δ ${fmtSigned(sp.change)}</div>
+        </div>
+      </div>
+    `);
+
+    const arb = m.arbitrages?.colza_canola;
+    if (arb) {
+      items.push(`
+        <div class="spread-item">
           <div>
-            <div class="panel-title">Structure par terme (Forward Curve ECO)</div>
-            <div class="panel-sub">Comparaison des campagnes cotées · Report / Déport</div>
-          </div>
-        </div>
-        <div id="forwardTvChart" class="tv-chart-sm"></div>
-      </div>
-    </section>
-
-    <!-- VUE 2 : COMPLEXE OLÉAGINEUX, ÉNERGIE & ARBITRAGES -->
-    <section id="tab-complex" class="tab-section">
-      <div class="arb-grid" id="arbGrid"></div>
-
-      <div class="panel">
-        <div class="panel-head">
-          <div>
-            <div class="panel-title">Complexe Oléagineux, Énergie & Change</div>
-            <div class="panel-sub">Calendriers boursiers indépendants · Historique 2 ans OHLCV + Intraday 15m</div>
-          </div>
-          <div class="tool-group">
-            <button class="t-btn active" data-mmode="single">Actif seul (OHLCV)</button>
-            <button class="t-btn" data-mmode="base100">Comparatif Base 100</button>
-          </div>
-        </div>
-
-        <div class="macro-strip" id="macroStrip"></div>
-
-        <div class="chart-toolbar" id="macroSingleTools">
-          <div class="tool-group">
-            <button class="t-btn active" data-mtype="candlestick">Bougies</button>
-            <button class="t-btn" data-mtype="line">Courbe</button>
-            <button class="t-btn" data-mtype="area">Aire</button>
-          </div>
-          <div class="tool-group">
-            <button class="t-btn" data-mtf="15m">15m</button>
-            <button class="t-btn active" data-mtf="1D">1D</button>
-            <button class="t-btn" data-mtf="1W">1W</button>
-            <button class="t-btn active" id="toggleVolMacro">Vol</button>
-            <button class="t-btn active" id="toggleMaMacro">MM20/50</button>
-          </div>
-        </div>
-        <div class="ohlc-legend" id="macroOhlcLegend"></div>
-        <div id="macroTvChart" class="tv-chart"></div>
-      </div>
-    </section>
-
-    <!-- VUE 3 : FONDAMENTAUX, FLUX UE & LOGISTIQUE FLUVIALE -->
-    <section id="tab-fundamentals" class="tab-section">
-      <div class="panel">
-        <div class="panel-head">
-          <div>
-            <div class="panel-title">Logistique Fluviale — Axe Rhin (WSV Pegelonline 24/7)</div>
-            <div class="panel-sub">Cotes en cm · Estimation taux de chargement barges à Kaub · Historique 31 jours</div>
-          </div>
-        </div>
-        <div class="rhine-row" id="rhineCards"></div>
-        <div id="rhineTvChart" class="tv-chart-sm"></div>
-      </div>
-
-      <div class="grid-2">
-        <div class="panel">
-          <div class="panel-head">
-            <div>
-              <div class="panel-title">Flux Douaniers UE — Oléagineux (Commission Européenne)</div>
-              <div class="panel-sub">Imports cumulés par campagne (tonnes)</div>
+            <div class="spread-pair">${arb.pair}</div>
+            <div class="spread-meta">
+              <span class="badge badge-arb">${arb.role}</span>
+              <span class="spread-struct">Canola ≈ ${fmtNum(arb.canola_eur_t)} €/t</span>
             </div>
           </div>
-          <div class="table-wrap" id="euTradeBox"></div>
-        </div>
-
-        <div class="panel">
-          <div class="panel-head">
-            <div>
-              <div class="panel-title">Positionnement des Fonds (CoT Euronext & CFTC)</div>
-              <div class="panel-sub">Positions nettes Investment Funds vs Commercials · Open Interest</div>
-            </div>
-          </div>
-          <div id="cotSummaryBox"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- VUE 4 : VEILLE IA & BIODIESEL -->
-    <section id="tab-intel" class="tab-section">
-      <div class="grid-2">
-        <div class="panel">
-          <div class="panel-head">
-            <div>
-              <div class="panel-title">Synthèse Hebdo & Fil IA (Gemini)</div>
-              <div class="panel-sub">Tri automatique par culture · Impact Haussier / Baissier</div>
-            </div>
-          </div>
-          <div style="color:var(--muted);">
-            Prêt pour le branchement du script <code>scripts/collect_intel.py</code> avec ta clé <code>GEMINI_API_KEY</code>.
+          <div class="spread-val">
+            <div class="spread-num num ${signClass(arb.value)}">${fmtSigned(arb.value, " €/t")}</div>
+            <div class="wl-sub">MATIF − ICE</div>
           </div>
         </div>
-        <div class="panel">
-          <div class="panel-head">
-            <div>
-              <div class="panel-title">Veille Réglementaire Biodiesel (EMAG / HVO / UCO)</div>
-              <div class="panel-sub">EUR-Lex (RED III, Antidumping, EUDR) · Légifrance (TIRUERT) · USDA/EPA (45Z)</div>
-            </div>
+      `);
+    }
+
+    document.getElementById("spread-list").innerHTML = items.length
+      ? items.join("")
+      : `<div class="wl-sub" style="padding:8px;">Aucun spread disponible hors séance initiale.</div>`;
+
+    // Courbe des échéances
+    document.getElementById("curve-title").textContent = `Courbe des Échéances — ${eu.short}`;
+    const body = document.getElementById("curve-body");
+    body.innerHTML = (eu.contracts || []).map(c => `
+      <tr>
+        <td style="font-weight:600;color:#fff;">${c.label}</td>
+        <td class="wl-sub">${c.code}</td>
+        <td class="right num" style="font-weight:700;color:#fff;">${fmtNum(c.last)} €</td>
+        <td class="right num ${signClass(c.change_pct)}">${fmtSigned(c.change_pct, "%")}</td>
+      </tr>
+    `).join("") || `<tr><td colspan="4" class="wl-sub">En attente d'ouverture Euronext.</td></tr>`;
+  }
+
+  function renderRhine() {
+    const rhine = state.market?.rhine || [];
+    const el = document.getElementById("rhine-list");
+    el.innerHTML = rhine.map(r => {
+      const pct = Math.min(100, Math.max(8, Math.round((r.value_cm / (r.low_threshold * 2.2)) * 100)));
+      const cls = `rhine-${r.status}`;
+      const label = r.status === "crit" ? "Critique" : r.status === "low" ? "Vigilance" : "Normal";
+      return `
+        <div class="rhine-row">
+          <div class="rhine-top">
+            <span class="rhine-name">${r.station}</span>
+            <span class="rhine-val num ${cls}" style="background:none;">
+              ${fmtNum(r.value_cm, 0)} cm <span class="wl-sub">(${label})</span>
+            </span>
           </div>
-          <div style="color:var(--muted);">
-            Prêt pour l'ingestion automatique des flux officiels européens et américains.
+          <div class="rhine-bar-bg">
+            <div class="rhine-bar ${cls}" style="width:${pct}%"></div>
           </div>
         </div>
-      </div>
-    </section>
-  </main>
-
-  <script>
-    const MONTH_FR = { 1:"Jan",2:"Fév",3:"Mar",4:"Avr",5:"Mai",6:"Juin",7:"Juil",8:"Août",9:"Sep",10:"Oct",11:"Nov",12:"Déc" };
-    const CODE_MONTH = { F:1,G:2,H:3,J:4,K:5,M:6,N:7,Q:8,U:9,V:10,X:11,Z:12 };
-
-    const state = {
-      divisor: 1,
-      data: null,
-      colza15m: [],
-      colzaDaily: [],
-      spreads15m: [],
-      colzaTarget: "ECOG2027", // contrat ou "SPREAD:..."
-      colzaType: "candlestick",
-      colzaTf: "1D",
-      colzaVol: true,
-      colzaMa: true,
-      macroSymbol: "ZS=F",
-      macroMode: "single",
-      macroType: "candlestick",
-      macroTf: "1D",
-      macroVol: true,
-      macroMa: true,
-      tv: {}
-    };
-
-    function decodeLabel(code, fallback) {
-      const m = /^ECO([FGHJKMNQUVXZ])(\d{2,4})$/.exec(code || "");
-      if (m) {
-        const yr = m[2].length === 4 ? m[2] : "20" + m[2];
-        return `${MONTH_FR[CODE_MONTH[m[1]]]} ${yr}`;
-      }
-      return fallback || code;
-    }
-
-    function fmt(val, dec = 2) {
-      if (val === null || val === undefined || isNaN(val)) return "—";
-      return (val / state.divisor).toFixed(dec);
-    }
-
-    function uStr() { return state.divisor === 1 ? "€/t" : "€/q"; }
-
-    function parseCSV(text) {
-      const lines = text.trim().split(/\r?\n/);
-      if (lines.length < 2) return [];
-      const headers = lines[0].split(",");
-      return lines.slice(1).map(l => {
-        const vals = l.split(",");
-        const o = {};
-        headers.forEach((h, i) => { o[h.trim()] = (vals[i] || "").trim(); });
-        return o;
-      });
-    }
-
-    function dedupeBars(bars) {
-      const map = new Map();
-      for (const b of bars) {
-        if (b && b.time !== undefined && b.close !== undefined && !isNaN(b.close)) {
-          map.set(b.time, b);
-        }
-      }
-      const arr = Array.from(map.values());
-      arr.sort((a, b) => (typeof a.time === "string" ? a.time.localeCompare(b.time) : a.time - b.time));
-      return arr;
-    }
-
-    function calcSMA(bars, period) {
-      const out = [];
-      for (let i = period - 1; i < bars.length; i++) {
-        let sum = 0;
-        for (let j = 0; j < period; j++) sum += bars[i - j].close;
-        out.push({ time: bars[i].time, value: +(sum / period).toFixed(4) });
-      }
-      return out;
-    }
-
-    function aggregateToWeekly(dailyBars) {
-      const weeks = new Map();
-      for (const b of dailyBars) {
-        const dt = new Date(b.time + "T00:00:00Z");
-        const day = dt.getUTCDay() || 7;
-        dt.setUTCDate(dt.getUTCDate() - day + 1);
-        const wk = dt.toISOString().slice(0, 10);
-        if (!weeks.has(wk)) {
-          weeks.set(wk, { time: wk, open: b.open, high: b.high, low: b.low, close: b.close, volume: b.volume || 0 });
-        } else {
-          const w = weeks.get(wk);
-          w.high = Math.max(w.high, b.high);
-          w.low = Math.min(w.low, b.low);
-          w.close = b.close;
-          w.volume += b.volume || 0;
-        }
-      }
-      return dedupeBars(Array.from(weeks.values()));
-    }
-
-    function normalizeData(raw) {
-      const maturities = (raw.colza_maturities || []).map(m => ({
-        ...m,
-        maturity_label: decodeLabel(m.contract_code, m.maturity_label),
-        open_eur_t: m.open_eur_t ?? m.price_eur_t,
-        high_eur_t: m.high_eur_t ?? m.price_eur_t,
-        low_eur_t: m.low_eur_t ?? m.price_eur_t
-      }));
-
-      const spreads = [];
-      if (maturities.length >= 2) {
-        spreads.push({
-          spread_name: `${maturities[0].maturity_label} / ${maturities[1].maturity_label}`,
-          spread_type: "Front / N+1",
-          leg1: maturities[0].contract_code,
-          leg2: maturities[1].contract_code,
-          value_eur_t: +(maturities[0].price_eur_t - maturities[1].price_eur_t).toFixed(2)
-        });
-        const mayIdx = maturities.findIndex(m => m.maturity_label.startsWith("Mai"));
-        if (mayIdx !== -1 && mayIdx + 1 < maturities.length) {
-          spreads.push({
-            spread_name: `${maturities[mayIdx].maturity_label} / ${maturities[mayIdx + 1].maturity_label}`,
-            spread_type: "Ancienne / Nouvelle",
-            leg1: maturities[mayIdx].contract_code,
-            leg2: maturities[mayIdx + 1].contract_code,
-            value_eur_t: +(maturities[mayIdx].price_eur_t - maturities[mayIdx + 1].price_eur_t).toFixed(2)
-          });
-        }
-        for (let i = 0; i < maturities.length - 1; i++) {
-          spreads.push({
-            spread_name: `${maturities[i].maturity_label} / ${maturities[i + 1].maturity_label}`,
-            spread_type: "Courbe",
-            leg1: maturities[i].contract_code,
-            leg2: maturities[i + 1].contract_code,
-            value_eur_t: +(maturities[i].price_eur_t - maturities[i + 1].price_eur_t).toFixed(2)
-          });
-        }
-      }
-
-      let rhine = raw.rhine_stations || [];
-      if (!rhine.length && raw.rhine_kaub) {
-        rhine = [{
-          id: "KAUB", name: "Kaub", sector: "Goulot stratégique",
-          level_cm: raw.rhine_kaub.level_cm, warn_cm: 120, crit_cm: 80,
-          status: raw.rhine_kaub.status || "Basses eaux",
-          barge_load_pct: 45,
-          history_31d: raw.rhine_kaub.history_14d || []
-        }];
-      }
-
-      return { ...raw, colza_maturities: maturities, spreads, rhine_stations: rhine };
-    }
-
-    async function loadAll() {
-      const bust = `?t=${Date.now()}`;
-      try {
-        const res = await fetch(`./data/latest.json${bust}`);
-        if (!res.ok) throw new Error("latest.json introuvable");
-        state.data = normalizeData(await res.json());
-        if (state.data.colza_maturities.length && !state.colzaTarget) {
-          state.colzaTarget = state.data.colza_maturities[0].contract_code;
-        }
-      } catch (e) {
-        document.getElementById("syncLabel").textContent = "Erreur chargement latest.json";
-        return;
-      }
-
-      try {
-        const r1 = await fetch(`./data/history_colza_15m.csv${bust}`);
-        if (r1.ok) state.colza15m = parseCSV(await r1.text());
-      } catch (_) {}
-
-      try {
-        const r2 = await fetch(`./data/history_colza_daily.csv${bust}`);
-        if (r2.ok) state.colzaDaily = parseCSV(await r2.text());
-      } catch (_) {}
-
-      try {
-        const r3 = await fetch(`./data/history_spreads_15m.csv${bust}`);
-        if (r3.ok) state.spreads15m = parseCSV(await r3.text());
-      } catch (_) {}
-
-      renderAll();
-    }
-
-    function createTvInstance(containerId, extraOpts = {}) {
-      const el = document.getElementById(containerId);
-      el.innerHTML = "";
-      const chart = LightweightCharts.createChart(el, {
-        width: el.clientWidth,
-        height: el.clientHeight,
-        layout: {
-          background: { type: "solid", color: "#0f141f" },
-          textColor: "#7c8ba1",
-          fontSize: 11
-        },
-        grid: {
-          vertLines: { color: "rgba(31, 41, 61, 0.45)" },
-          horzLines: { color: "rgba(31, 41, 61, 0.45)" }
-        },
-        crosshair: { mode: LightweightCharts.CrosshairMode.Normal },
-        rightPriceScale: { borderColor: "#1f293d" },
-        timeScale: { borderColor: "#1f293d", timeVisible: true, secondsVisible: false },
-        ...extraOpts
-      });
-      new ResizeObserver(() => {
-        if (el.clientWidth > 0) chart.applyOptions({ width: el.clientWidth });
-      }).observe(el);
-      return chart;
-    }
-
-    function renderAll() {
-      const d = state.data;
-      if (!d) return;
-
-      document.querySelectorAll(".u-lbl").forEach(el => { el.textContent = uStr(); });
-
-      const mkt = d.colza_market || { status: "CLOSED", label: "Fermé" };
-      const ecoBadge = document.getElementById("ecoBadge");
-      ecoBadge.textContent = `ECO · ${mkt.label}`;
-      ecoBadge.className = "badge " + (mkt.status === "OPEN" ? "badge-open" : mkt.status === "HOLIDAY" ? "badge-holiday" : "badge-closed");
-
-      if (d.updated_at_utc) {
-        document.getElementById("syncLabel").textContent = `Sync ${new Date(d.updated_at_utc).toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" })}`;
-      }
-
-      renderTicker();
-      populateColzaSelect();
-      renderEcoTables();
-      renderColzaMainChart();
-      renderForwardChart();
-      renderArbitrages();
-      renderMacroStrip();
-      renderMacroMainChart();
-      renderFundamentals();
-    }
-
-    function renderTicker() {
-      const d = state.data;
-      const items = [];
-      const front = d.colza_maturities[0];
-      if (front) {
-        const cls = front.change_pct >= 0 ? "pos" : "neg";
-        items.push(`<div class="ticker-item"><span class="ticker-name">COLZA ${front.maturity_label.toUpperCase()}</span><span class="ticker-val">${fmt(front.price_eur_t)} ${uStr()}</span><span class="${cls}">${front.change_pct >= 0 ? "+" : ""}${front.change_pct}%</span></div>`);
-      }
-      const spCrop = d.spreads.find(s => s.spread_type === "Ancienne / Nouvelle");
-      if (spCrop) {
-        const cls = spCrop.value_eur_t >= 0 ? "pos" : "neg";
-        items.push(`<div class="ticker-item"><span class="ticker-name">SPREAD ${spCrop.spread_name.toUpperCase()}</span><span class="ticker-val ${cls}">${spCrop.value_eur_t >= 0 ? "+" : ""}${fmt(spCrop.value_eur_t)} ${uStr()}</span></div>`);
-      }
-      for (const sym of ["ZS=F", "ZL=F", "RS=F", "BZ=F", "EURUSD=X"]) {
-        const m = (d.macro || {})[sym];
-        if (!m) continue;
-        const cls = m.change_pct >= 0 ? "pos" : "neg";
-        const chgTxt = m.market_status === "HOLIDAY" ? "FÉRIÉ" : `${m.change_pct >= 0 ? "+" : ""}${m.change_pct}%`;
-        items.push(`<div class="ticker-item"><span class="ticker-name">${m.name.toUpperCase()}</span><span class="ticker-val">${m.price}</span><span class="${m.market_status === "HOLIDAY" ? "" : cls}">${chgTxt}</span></div>`);
-      }
-      const kaub = d.rhine_stations.find(s => s.id === "KAUB");
-      if (kaub) {
-        items.push(`<div class="ticker-item"><span class="ticker-name">RHIN KAUB</span><span class="ticker-val">${kaub.level_cm} cm</span></div>`);
-      }
-      document.getElementById("tickerStrip").innerHTML = items.join("");
-    }
-
-    function populateColzaSelect() {
-      const sel = document.getElementById("colzaSeriesSelect");
-      const opts = [];
-      opts.push(`<optgroup label="Contrats Colza MATIF (ECO)">`);
-      for (const m of state.data.colza_maturities) {
-        opts.push(`<option value="${m.contract_code}" ${state.colzaTarget === m.contract_code ? "selected" : ""}>${m.contract_code} — ${m.maturity_label} (${fmt(m.price_eur_t)} ${uStr()})</option>`);
-      }
-      opts.push(`</optgroup><optgroup label="Spreads Calendaire">`);
-      for (const s of state.data.spreads) {
-        const valKey = `SPREAD:${s.leg1}:${s.leg2}`;
-        opts.push(`<option value="${valKey}" ${state.colzaTarget === valKey ? "selected" : ""}>Spread ${s.spread_name} (${s.value_eur_t >= 0 ? "+" : ""}${fmt(s.value_eur_t)} ${uStr()})</option>`);
-      }
-      opts.push(`</optgroup>`);
-      sel.innerHTML = opts.join("");
-    }
-
-    function getColzaBars() {
-      const div = state.divisor;
-      const isSpread = state.colzaTarget.startsWith("SPREAD:");
-
-      if (isSpread) {
-        const [, l1, l2] = state.colzaTarget.split(":");
-        const m1 = state.data.colza_maturities.find(m => m.contract_code === l1);
-        const m2 = state.data.colza_maturities.find(m => m.contract_code === l2);
-        const curDiff = m1 && m2 ? (m1.price_eur_t - m2.price_eur_t) / div : 0;
-
-        // Historique 15m si disponible
-        const rows = state.spreads15m.filter(r => r.leg1 === l1 && r.leg2 === l2);
-        if (rows.length >= 2) {
-          return dedupeBars(rows.map(r => {
-            const v = +(parseFloat(r.value_eur_t) / div).toFixed(2);
-            return { time: Math.floor(Date.parse(r.timestamp_utc) / 1000), open: v, high: v, low: v, close: v, volume: 0 };
-          }));
-        }
-        const today = (state.data.updated_at_utc || new Date().toISOString()).slice(0, 10);
-        return [{ time: today, open: +curDiff.toFixed(2), high: +curDiff.toFixed(2), low: +curDiff.toFixed(2), close: +curDiff.toFixed(2), volume: 0 }];
-      }
-
-      const code = state.colzaTarget;
-      const snap = state.data.colza_maturities.find(m => m.contract_code === code);
-
-      if (state.colzaTf === "15m" || state.colzaTf === "1H") {
-        const rows = state.colza15m.filter(r => r.contract_code === code);
-        if (rows.length >= 2) {
-          const step = state.colzaTf === "1H" ? 3600 : 900;
-          const buckets = new Map();
-          for (const r of rows) {
-            const ts = Math.floor(Date.parse(r.timestamp_utc) / 1000);
-            const bTime = Math.floor(ts / step) * step;
-            const c = parseFloat(r.price_eur_t) / div;
-            const o = parseFloat(r.open_eur_t || r.price_eur_t) / div;
-            const h = parseFloat(r.high_eur_t || r.price_eur_t) / div;
-            const l = parseFloat(r.low_eur_t || r.price_eur_t) / div;
-            const v = parseInt(r.volume || "0", 10);
-            if (!buckets.has(bTime)) {
-              buckets.set(bTime, { time: bTime, open: +o.toFixed(2), high: +h.toFixed(2), low: +l.toFixed(2), close: +c.toFixed(2), volume: v });
-            } else {
-              const b = buckets.get(bTime);
-              b.high = Math.max(b.high, +h.toFixed(2));
-              b.low = Math.min(b.low, +l.toFixed(2));
-              b.close = +c.toFixed(2);
-              b.volume = v;
-            }
-          }
-          return dedupeBars(Array.from(buckets.values()));
-        }
-      }
-
-      // Daily bars from history_colza_daily.csv + latest snapshot
-      const dRows = state.colzaDaily.filter(r => r.contract_code === code).map(r => ({
-        time: r.date,
-        open: +(parseFloat(r.open_eur_t) / div).toFixed(2),
-        high: +(parseFloat(r.high_eur_t) / div).toFixed(2),
-        low: +(parseFloat(r.low_eur_t) / div).toFixed(2),
-        close: +(parseFloat(r.close_eur_t) / div).toFixed(2),
-        volume: parseInt(r.volume || "0", 10)
-      }));
-
-      if (snap) {
-        const today = (state.data.updated_at_utc || new Date().toISOString()).slice(0, 10);
-        dRows.push({
-          time: today,
-          open: +(snap.open_eur_t / div).toFixed(2),
-          high: +(snap.high_eur_t / div).toFixed(2),
-          low: +(snap.low_eur_t / div).toFixed(2),
-          close: +(snap.price_eur_t / div).toFixed(2),
-          volume: snap.volume || 0
-        });
-      }
-      return dedupeBars(dRows);
-    }
-
-    function renderColzaMainChart() {
-      const chart = createTvInstance("colzaTvChart");
-      const bars = getColzaBars();
-      if (!bars.length) return;
-
-      let mainSeries;
-      if (state.colzaType === "candlestick") {
-        mainSeries = chart.addCandlestickSeries({
-          upColor: "#22c55e", downColor: "#ef4444",
-          borderVisible: false, wickUpColor: "#22c55e", wickDownColor: "#ef4444"
-        });
-        mainSeries.setData(bars);
-      } else if (state.colzaType === "area") {
-        mainSeries = chart.addAreaSeries({
-          lineColor: "#eab308", topColor: "rgba(234,179,8,0.28)", bottomColor: "rgba(234,179,8,0.0)", lineWidth: 2
-        });
-        mainSeries.setData(bars.map(b => ({ time: b.time, value: b.close })));
-      } else {
-        mainSeries = chart.addLineSeries({ color: "#eab308", lineWidth: 2 });
-        mainSeries.setData(bars.map(b => ({ time: b.time, value: b.close })));
-      }
-
-      if (state.colzaVol) {
-        const volSeries = chart.addHistogramSeries({ priceFormat: { type: "volume" }, priceScaleId: "" });
-        volSeries.priceScale().applyOptions({ scaleMargins: { top: 0.82, bottom: 0 } });
-        volSeries.setData(bars.map(b => ({
-          time: b.time,
-          value: b.volume || 0,
-          color: b.close >= b.open ? "rgba(34,197,94,0.35)" : "rgba(239,68,68,0.35)"
-        })));
-      }
-
-      if (state.colzaMa && bars.length >= 20) {
-        const ma20 = chart.addLineSeries({ color: "#38bdf8", lineWidth: 1.5 });
-        ma20.setData(calcSMA(bars, 20));
-        if (bars.length >= 50) {
-          const ma50 = chart.addLineSeries({ color: "#a855f7", lineWidth: 1.5 });
-          ma50.setData(calcSMA(bars, 50));
-        }
-      }
-
-      const legendEl = document.getElementById("colzaOhlcLegend");
-      const updateLegend = (b) => {
-        if (!b) return;
-        legendEl.innerHTML = `
-          <span>O: <strong>${b.open}</strong></span>
-          <span>H: <strong>${b.high}</strong></span>
-          <span>L: <strong>${b.low}</strong></span>
-          <span>C: <strong>${b.close} ${uStr()}</strong></span>
-          <span>Vol: <strong>${(b.volume || 0).toLocaleString("fr-FR")}</strong></span>
-          <span style="margin-left:auto;">${bars.length} barres enregistrées</span>
-        `;
-      };
-      updateLegend(bars[bars.length - 1]);
-
-      chart.subscribeCrosshairMove(param => {
-        if (!param.time) return;
-        const found = bars.find(x => x.time === param.time);
-        if (found) updateLegend(found);
-      });
-
-      chart.timeScale().fitContent();
-    }
-
-    function renderEcoTables() {
-      const tbody = document.getElementById("ecoTableBody");
-      tbody.innerHTML = state.data.colza_maturities.map(m => {
-        const cls = m.change_pct > 0 ? "pos" : m.change_pct < 0 ? "neg" : "";
-        const sel = state.colzaTarget === m.contract_code ? "selected" : "";
-        return `
-          <tr class="clickable ${sel}" data-target="${m.contract_code}">
-            <td><strong>${m.contract_code}</strong></td>
-            <td>${m.maturity_label}</td>
-            <td class="num"><strong>${fmt(m.price_eur_t)}</strong></td>
-            <td class="num ${cls}">${m.change_pct >= 0 ? "+" : ""}${m.change_pct.toFixed(2)}%</td>
-            <td class="num">${m.volume.toLocaleString("fr-FR")}</td>
-            <td class="num">${m.open_interest.toLocaleString("fr-FR")}</td>
-          </tr>
-        `;
-      }).join("");
-
-      const sbody = document.getElementById("spreadTableBody");
-      sbody.innerHTML = state.data.spreads.map(s => {
-        const cls = s.value_eur_t > 0 ? "pos" : s.value_eur_t < 0 ? "neg" : "";
-        const struct = s.value_eur_t > 0 ? "Déport" : s.value_eur_t < 0 ? "Report" : "Flat";
-        const key = `SPREAD:${s.leg1}:${s.leg2}`;
-        const sel = state.colzaTarget === key ? "selected" : "";
-        return `
-          <tr class="clickable ${sel}" data-target="${key}">
-            <td><strong>${s.spread_name}</strong></td>
-            <td style="color:var(--muted)">${s.spread_type}</td>
-            <td class="num ${cls}"><strong>${s.value_eur_t >= 0 ? "+" : ""}${fmt(s.value_eur_t)}</strong></td>
-            <td>${struct}</td>
-          </tr>
-        `;
-      }).join("");
-
-      document.querySelectorAll("#ecoTableBody tr, #spreadTableBody tr").forEach(tr => {
-        tr.addEventListener("click", () => {
-          state.colzaTarget = tr.dataset.target;
-          populateColzaSelect();
-          renderEcoTables();
-          renderColzaMainChart();
-        });
-      });
-    }
-
-    function renderForwardChart() {
-      const chart = createTvInstance("forwardTvChart", {
-        localization: {
-          timeFormatter: idx => {
-            const m = state.data.colza_maturities[idx];
-            return m ? `${m.maturity_label} (${m.contract_code})` : "";
-          }
-        },
-        timeScale: {
-          tickMarkFormatter: idx => {
-            const m = state.data.colza_maturities[idx];
-            return m ? m.maturity_label : "";
-          }
-        }
-      });
-      const series = chart.addAreaSeries({
-        lineColor: "#eab308", topColor: "rgba(234,179,8,0.22)", bottomColor: "rgba(234,179,8,0.02)", lineWidth: 2.5
-      });
-      const pts = state.data.colza_maturities.map((m, idx) => ({
-        time: idx,
-        value: +(m.price_eur_t / state.divisor).toFixed(2)
-      }));
-      series.setData(pts);
-      chart.timeScale().fitContent();
-    }
-
-    function renderArbitrages() {
-      const d = state.data;
-      const m = d.macro || {};
-      const frontEco = d.colza_maturities[0];
-      const zs = m["ZS=F"], zl = m["ZL=F"], zm = m["ZM=F"], ho = m["HO=F"], fx = m["EURUSD=X"];
-
-      const cards = [];
-      // 1. Spread Colza MATIF vs Soja CBOT en €/t (1 bu soja = 27.2155 kg -> 36.7437 bu/t)
-      if (frontEco && zs && fx) {
-        const sojaEurT = ((zs.price / 100) * 36.7437) / fx.price;
-        const spreadColzaSoja = frontEco.price_eur_t - sojaEurT;
-        cards.push({
-          title: "Prime Colza MATIF / Soja CBOT",
-          badge: "Parité €/t",
-          val: `${spreadColzaSoja >= 0 ? "+" : ""}${fmt(spreadColzaSoja)} ${uStr()}`,
-          meta: `Soja CBOT équiv. ${fmt(sojaEurT)} ${uStr()} (FX ${fx.price})`
-        });
-      }
-      // 2. CBOT Board Crush Margin ($/bu)
-      if (zs && zl && zm) {
-        const crush = ((zl.price / 100) * 11 + zm.price * 0.022) - (zs.price / 100);
-        cards.push({
-          title: "CBOT Board Crush Margin",
-          badge: "Trituration US",
-          val: `${crush >= 0 ? "+" : ""}${crush.toFixed(2)} $/bu`,
-          meta: `ZL ${zl.price} c/lb · ZM ${zm.price} $/st · ZS ${zs.price} c/bu`
-        });
-      }
-      // 3. Huile de soja vs Gasoil (Biodiesel spread en $/t)
-      if (zl && ho) {
-        const zlUsdT = (zl.price / 100) * 2204.62;
-        const hoUsdT = ho.price * 315; // ~315 gal/t ULSD
-        const bogoLike = zlUsdT - hoUsdT;
-        cards.push({
-          title: "Spread Huile Soja / Gasoil",
-          badge: "Économie Biodiesel",
-          val: `${bogoLike >= 0 ? "+" : ""}${bogoLike.toFixed(0)} $/t`,
-          meta: `Huile ${zlUsdT.toFixed(0)} $/t vs ULSD ${hoUsdT.toFixed(0)} $/t`
-        });
-      }
-
-      document.getElementById("arbGrid").innerHTML = cards.map(c => `
-        <div class="arb-card">
-          <div class="arb-title"><span>${c.title}</span><span>${c.badge}</span></div>
-          <div class="arb-val">${c.val}</div>
-          <div class="arb-meta">${c.meta}</div>
-        </div>
-      `).join("");
-    }
-
-    function renderMacroStrip() {
-      const mObj = state.data.macro || {};
-      const strip = document.getElementById("macroStrip");
-      strip.innerHTML = Object.keys(mObj).map(sym => {
-        const item = mObj[sym];
-        const st = item.market_status || "CLOSED";
-        const bCls = st === "OPEN" ? "badge-open" : st === "HOLIDAY" ? "badge-holiday" : "badge-closed";
-        const cCls = item.change_pct >= 0 ? "pos" : "neg";
-        const active = state.macroMode === "single" && state.macroSymbol === sym ? "active" : "";
-        return `
-          <div class="m-card ${active}" data-sym="${sym}">
-            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:3px;">
-              <strong style="font-size:12px;">${item.name}</strong>
-              <span class="badge ${bCls}">${item.market_label || st}</span>
-            </div>
-            <div style="font-size:15px;font-weight:700;font-variant-numeric:tabular-nums;">${item.price} <span style="font-size:10px;color:var(--muted)">${item.unit}</span></div>
-            <div style="font-size:11px;display:flex;justify-content:space-between;margin-top:2px;">
-              <span class="${st === "HOLIDAY" ? "" : cCls}">${st === "HOLIDAY" ? "Férié" : `${item.change_pct >= 0 ? "+" : ""}${item.change_pct}%`}</span>
-              <span style="color:var(--muted)">${item.last_trading_date || ""}</span>
-            </div>
-          </div>
-        `;
-      }).join("");
-
-      strip.querySelectorAll(".m-card").forEach(card => {
-        card.addEventListener("click", () => {
-          state.macroMode = "single";
-          state.macroSymbol = card.dataset.sym;
-          document.querySelectorAll("[data-mmode]").forEach(b => b.classList.toggle("active", b.dataset.mmode === "single"));
-          document.getElementById("macroSingleTools").style.display = "flex";
-          renderMacroStrip();
-          renderMacroMainChart();
-        });
-      });
-    }
-
-    function renderMacroMainChart() {
-      const chart = createTvInstance("macroTvChart");
-      const mObj = state.data.macro || {};
-      const legendEl = document.getElementById("macroOhlcLegend");
-
-      if (state.macroMode === "base100") {
-        legendEl.innerHTML = "<span>Comparatif normalisé <strong>Base 100</strong> sur les 60 dernières séances réelles</span>";
-        const palette = ["#eab308", "#22c55e", "#38bdf8", "#ef4444", "#a855f7", "#f97316"];
-        const keys = ["ZS=F", "ZL=F", "RS=F", "BZ=F", "EURUSD=X"].filter(k => mObj[k]);
-
-        keys.forEach((sym, idx) => {
-          const item = mObj[sym];
-          const rawHist = (item.history_daily || item.history || []).slice(-60);
-          if (!rawHist.length) return;
-          const base = rawHist[0].close;
-          const s = chart.addLineSeries({ color: palette[idx % palette.length], lineWidth: 2, title: item.name });
-          s.setData(dedupeBars(rawHist.map(h => ({
-            time: h.time || h.date,
-            close: +((h.close / base) * 100).toFixed(2),
-            value: +((h.close / base) * 100).toFixed(2)
-          }))));
-        });
-        chart.timeScale().fitContent();
-        return;
-      }
-
-      const item = mObj[state.macroSymbol];
-      if (!item) return;
-
-      let bars = [];
-      if (state.macroTf === "15m" && item.history_intraday && item.history_intraday.length) {
-        bars = dedupeBars(item.history_intraday);
-      } else {
-        const daily = dedupeBars((item.history_daily || item.history || []).map(h => ({
-          time: h.time || h.date,
-          open: h.open ?? h.close,
-          high: h.high ?? h.close,
-          low: h.low ?? h.close,
-          close: h.close,
-          volume: h.volume || 0
-        })));
-        bars = state.macroTf === "1W" ? aggregateToWeekly(daily) : daily;
-      }
-
-      if (!bars.length) return;
-
-      if (state.macroType === "candlestick") {
-        const s = chart.addCandlestickSeries({
-          upColor: "#22c55e", downColor: "#ef4444",
-          borderVisible: false, wickUpColor: "#22c55e", wickDownColor: "#ef4444"
-        });
-        s.setData(bars);
-      } else if (state.macroType === "area") {
-        const s = chart.addAreaSeries({
-          lineColor: "#38bdf8", topColor: "rgba(56,189,248,0.25)", bottomColor: "rgba(56,189,248,0.0)", lineWidth: 2
-        });
-        s.setData(bars.map(b => ({ time: b.time, value: b.close })));
-      } else {
-        const s = chart.addLineSeries({ color: "#38bdf8", lineWidth: 2 });
-        s.setData(bars.map(b => ({ time: b.time, value: b.close })));
-      }
-
-      if (state.macroVol) {
-        const v = chart.addHistogramSeries({ priceFormat: { type: "volume" }, priceScaleId: "" });
-        v.priceScale().applyOptions({ scaleMargins: { top: 0.82, bottom: 0 } });
-        v.setData(bars.map(b => ({
-          time: b.time,
-          value: b.volume || 0,
-          color: b.close >= b.open ? "rgba(34,197,94,0.35)" : "rgba(239,68,68,0.35)"
-        })));
-      }
-
-      if (state.macroMa && bars.length >= 20) {
-        const ma20 = chart.addLineSeries({ color: "#eab308", lineWidth: 1.5 });
-        ma20.setData(calcSMA(bars, 20));
-        if (bars.length >= 50) {
-          const ma50 = chart.addLineSeries({ color: "#a855f7", lineWidth: 1.5 });
-          ma50.setData(calcSMA(bars, 50));
-        }
-      }
-
-      const updateLeg = (b) => {
-        if (!b) return;
-        legendEl.innerHTML = `
-          <span><strong>${item.name}</strong></span>
-          <span>O: <strong>${b.open}</strong></span>
-          <span>H: <strong>${b.high}</strong></span>
-          <span>L: <strong>${b.low}</strong></span>
-          <span>C: <strong>${b.close} ${item.unit}</strong></span>
-          <span>Vol: <strong>${(b.volume || 0).toLocaleString("fr-FR")}</strong></span>
-        `;
-      };
-      updateLeg(bars[bars.length - 1]);
-      chart.subscribeCrosshairMove(p => {
-        if (!p.time) return;
-        const f = bars.find(x => x.time === p.time);
-        if (f) updateLeg(f);
-      });
-
-      chart.timeScale().fitContent();
-    }
-
-    function renderFundamentals() {
-      const d = state.data;
-      const stations = d.rhine_stations || [];
-
-      document.getElementById("rhineCards").innerHTML = stations.map(st => {
-        const isCrit = st.level_cm < st.crit_cm;
-        const isWarn = st.level_cm < st.warn_cm;
-        const color = isCrit ? "#ef4444" : isWarn ? "#f59e0b" : "#22c55e";
-        const bCls = isCrit ? "badge-crit" : isWarn ? "badge-holiday" : "badge-open";
-        const pct = Math.min(100, Math.max(8, Math.round((st.level_cm / (st.warn_cm * 1.7)) * 100)));
-        const loadTxt = st.barge_load_pct !== undefined ? ` · Capacité barge ~${st.barge_load_pct}%` : "";
-        return `
-          <div class="r-box">
-            <div style="display:flex;justify-content:space-between;align-items:center;">
-              <strong>${st.name}</strong>
-              <span class="badge ${bCls}">${st.status}</span>
-            </div>
-            <div style="font-size:11px;color:var(--muted);margin-bottom:5px;">${st.sector}${loadTxt}</div>
-            <div style="font-size:18px;font-weight:700;">${st.level_cm} <span style="font-size:11px;color:var(--muted)">cm</span></div>
-            <div class="bar-bg"><div class="bar-fill" style="width:${pct}%;background:${color};"></div></div>
-            <div style="display:flex;justify-content:space-between;font-size:11px;color:var(--muted);">
-              <span>Crit. &lt;${st.crit_cm}</span>
-              <span>Alerte &lt;${st.warn_cm}</span>
-            </div>
-          </div>
-        `;
-      }).join("");
-
-      const rChart = createTvInstance("rhineTvChart");
-      const palette = ["#38bdf8", "#a855f7", "#eab308", "#22c55e"];
-      stations.forEach((st, idx) => {
-        const hArr = st.history_31d || st.history_14d || [];
-        if (!hArr.length) return;
-        const s = rChart.addLineSeries({ color: palette[idx % palette.length], lineWidth: 2, title: st.name });
-        s.setData(dedupeBars(hArr.map(p => ({
-          time: Math.floor(Date.parse(p.timestamp) / 1000),
-          close: p.value_cm,
-          value: p.value_cm
-        }))));
-      });
-      rChart.timeScale().fitContent();
-
-      // Flux UE
-      const eu = d.eu_trade || [];
-      const euBox = document.getElementById("euTradeBox");
-      if (eu.length) {
-        euBox.innerHTML = `<table><thead><tr><th>Produit</th><th>Campagne</th><th class="num">Tonnes</th></tr></thead><tbody>` +
-          eu.map(r => `<tr><td>${r.product}</td><td>${r.campaign}</td><td class="num">${Number(r.tonnes).toLocaleString("fr-FR")}</td></tr>`).join("") +
-          `</tbody></table>`;
-      } else {
-        euBox.innerHTML = `<div style="color:var(--muted)">Les flux douaniers UE se synchroniseront au prochain passage du collecteur.</div>`;
-      }
-
-      // Open Interest agrégé ECO comme aperçu CoT en attendant le rapport hebdo
-      const totalOi = d.colza_maturities.reduce((acc, m) => acc + (m.open_interest || 0), 0);
-      const totalVol = d.colza_maturities.reduce((acc, m) => acc + (m.volume || 0), 0);
-      document.getElementById("cotSummaryBox").innerHTML = `
-        <div style="display:flex;gap:16px;margin-bottom:10px;">
-          <div><div style="font-size:11px;color:var(--muted)">OPEN INTEREST TOTAL ECO</div><div style="font-size:18px;font-weight:700;">${totalOi.toLocaleString("fr-FR")} lots</div></div>
-          <div><div style="font-size:11px;color:var(--muted)">VOLUME SÉANCE TOTAL</div><div style="font-size:18px;font-weight:700;">${totalVol.toLocaleString("fr-FR")} lots</div></div>
-        </div>
-        <div style="font-size:12px;color:var(--muted)">Répartition par échéance active : ${d.colza_maturities.slice(0, 4).map(m => `<strong>${m.maturity_label}</strong> (${m.open_interest.toLocaleString("fr-FR")})`).join(" · ")}</div>
       `;
+    }).join("") || `<div class="wl-sub">Aucune mesure WSV disponible.</div>`;
+  }
+
+  function filterByTimeframe(bars, tf) {
+    if (!bars || !bars.length) return [];
+    if (tf === "15m" || tf === "2A") return bars;
+    const daysMap = { "1M": 31, "3M": 92, "6M": 185, "1A": 366 };
+    const cutoff = new Date();
+    cutoff.setDate(cutoff.getDate() - (daysMap[tf] || 185));
+    const cutoffStr = cutoff.toISOString().slice(0, 10);
+    return bars.filter(b => b.time >= cutoffStr);
+  }
+
+  function renderChart() {
+    const asset = state.market?.assets?.[state.activeAssetId];
+    if (!asset) return;
+
+    const dec = decimalsFor(asset);
+    document.getElementById("chart-title").textContent = asset.name;
+    document.getElementById("chart-price").textContent = fmtNum(asset.last, dec);
+    const chgEl = document.getElementById("chart-chg");
+    chgEl.textContent = `${fmtSigned(asset.change)} (${fmtSigned(asset.change_pct, "%")})`;
+    chgEl.className = `tick-chg num ${signClass(asset.change_pct)}`;
+    document.getElementById("chart-unit").textContent = `${asset.ticker} · ${asset.unit}`;
+
+    const isIntra = state.activeTf === "15m";
+    const raw = isIntra ? (asset.history_15m || []) : filterByTimeframe(asset.history_daily || [], state.activeTf);
+    const emptyEl = document.getElementById("chart-empty");
+
+    if (activeSeries) {
+      chart.removeSeries(activeSeries);
+      activeSeries = null;
     }
 
-    // Event Listeners
-    document.querySelectorAll(".nav-tab").forEach(t => {
-      t.addEventListener("click", () => {
-        document.querySelectorAll(".nav-tab").forEach(x => x.classList.remove("active"));
-        document.querySelectorAll(".tab-section").forEach(x => x.classList.remove("active"));
-        t.classList.add("active");
-        document.getElementById(`tab-${t.dataset.tab}`).classList.add("active");
+    if (!raw.length) {
+      emptyEl.style.display = "flex";
+      return;
+    }
+    emptyEl.style.display = "none";
+
+    chart.applyOptions({
+      timeScale: { timeVisible: isIntra, secondsVisible: false },
+    });
+
+    if (state.chartType === "candles" && !isIntra) {
+      activeSeries = chart.addCandlestickSeries({
+        upColor: "#22c55e",
+        downColor: "#ef4444",
+        borderUpColor: "#22c55e",
+        borderDownColor: "#ef4444",
+        wickUpColor: "#22c55e",
+        wickDownColor: "#ef4444",
       });
-    });
-
-    document.getElementById("unitBtn").addEventListener("click", () => {
-      state.divisor = state.divisor === 1 ? 10 : 1;
-      document.getElementById("unitBtn").textContent = uStr();
-      renderAll();
-    });
-
-    document.getElementById("refreshBtn").addEventListener("click", loadAll);
-
-    document.getElementById("colzaSeriesSelect").addEventListener("change", e => {
-      state.colzaTarget = e.target.value;
-      renderEcoTables();
-      renderColzaMainChart();
-    });
-
-    document.querySelectorAll("[data-ctype]").forEach(b => {
-      b.addEventListener("click", () => {
-        state.colzaType = b.dataset.ctype;
-        document.querySelectorAll("[data-ctype]").forEach(x => x.classList.remove("active"));
-        b.classList.add("active");
-        renderColzaMainChart();
+      activeSeries.setData(raw);
+    } else {
+      activeSeries = chart.addAreaSeries({
+        lineColor: "#38bdf8",
+        topColor: "rgba(56, 189, 248, 0.28)",
+        bottomColor: "rgba(56, 189, 248, 0.0)",
+        lineWidth: 2,
       });
+      activeSeries.setData(raw.map(b => ({ time: b.time, value: b.close })));
+    }
+
+    chart.timeScale().fitContent();
+  }
+
+  function renderNews() {
+    const q = state.newsQuery.trim().toLowerCase();
+    const filtered = state.news.filter(item => {
+      const okTag = state.newsTag === "TOUT" || (item.tags || []).includes(state.newsTag);
+      const okQ = !q || item.title.toLowerCase().includes(q) || item.source.toLowerCase().includes(q);
+      return okTag && okQ;
     });
 
-    document.querySelectorAll("[data-ctf]").forEach(b => {
-      b.addEventListener("click", () => {
-        state.colzaTf = b.dataset.ctf;
-        document.querySelectorAll("[data-ctf]").forEach(x => x.classList.remove("active"));
-        b.classList.add("active");
-        renderColzaMainChart();
-      });
+    document.getElementById("news-count").textContent = `${filtered.length} actus`;
+    document.getElementById("news-list").innerHTML = filtered.slice(0, 40).map(item => `
+      <a class="news-item" href="${item.url}" target="_blank" rel="noopener noreferrer">
+        <div class="news-meta">
+          <span class="news-source">${item.source}</span>
+          <span>${timeAgo(item.published_at)}</span>
+        </div>
+        <div class="news-title">${item.title}</div>
+        <div class="news-tags">
+          ${(item.tags || []).map(t => `<span class="ntag ntag-${t.toLowerCase()}">${t}</span>`).join("")}
+        </div>
+      </a>
+    `).join("") || `<div class="wl-sub" style="padding:12px;">Aucun article pour ce filtre.</div>`;
+  }
+
+  function selectAsset(id) {
+    const asset = state.market?.assets?.[id];
+    if (!asset) return;
+    state.activeAssetId = id;
+    state.activeGroup = asset.group;
+    if (asset.group === "euronext") {
+      state.activeEuronextId = id;
+    }
+
+    document.querySelectorAll("[data-wl-group]").forEach(b => {
+      b.classList.toggle("active", b.dataset.wlGroup === state.activeGroup);
     });
 
-    document.getElementById("toggleVolColza").addEventListener("click", e => {
-      state.colzaVol = !state.colzaVol;
-      e.target.classList.toggle("active", state.colzaVol);
-      renderColzaMainChart();
-    });
+    renderWatchlist();
+    renderSpreadsAndCurve();
+    renderChart();
+  }
 
-    document.getElementById("toggleMaColza").addEventListener("click", e => {
-      state.colzaMa = !state.colzaMa;
-      e.target.classList.toggle("active", state.colzaMa);
-      renderColzaMainChart();
-    });
+  async function loadAll() {
+    const bust = `?t=${Date.now()}`;
+    try {
+      const [mRes, nRes] = await Promise.all([
+        fetch(`./data/latest.json${bust}`),
+        fetch(`./data/news.json${bust}`).catch(() => null),
+      ]);
+      if (mRes.ok) {
+        state.market = await mRes.json();
+        // Si COM n'a pas encore d'historique 2y (première exécution), affiche RS ou BRENT au démarrage si besoin
+        if (!state.market.assets[state.activeAssetId]) {
+          state.activeAssetId = "COM";
+        }
+        renderTopBar();
+        renderWatchlist();
+        renderSpreadsAndCurve();
+        renderRhine();
+        renderChart();
+      }
+      if (nRes && nRes.ok) {
+        const nData = await nRes.json();
+        state.news = nData.items || [];
+        renderNews();
+      }
+    } catch (err) {
+      console.error("Load error:", err);
+    }
+  }
 
-    document.querySelectorAll("[data-mmode]").forEach(b => {
-      b.addEventListener("click", () => {
-        state.macroMode = b.dataset.mmode;
-        document.querySelectorAll("[data-mmode]").forEach(x => x.classList.remove("active"));
-        b.classList.add("active");
-        document.getElementById("macroSingleTools").style.display = state.macroMode === "single" ? "flex" : "none";
-        renderMacroStrip();
-        renderMacroMainChart();
-      });
+  // Événements UI
+  document.querySelectorAll("[data-wl-group]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      state.activeGroup = btn.dataset.wlGroup;
+      document.querySelectorAll("[data-wl-group]").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderWatchlist();
     });
+  });
 
-    document.querySelectorAll("[data-mtype]").forEach(b => {
-      b.addEventListener("click", () => {
-        state.macroType = b.dataset.mtype;
-        document.querySelectorAll("[data-mtype]").forEach(x => x.classList.remove("active"));
-        b.classList.add("active");
-        renderMacroMainChart();
-      });
+  document.querySelectorAll("[data-tf]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      state.activeTf = btn.dataset.tf;
+      document.querySelectorAll("[data-tf]").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderChart();
     });
+  });
 
-    document.querySelectorAll("[data-mtf]").forEach(b => {
-      b.addEventListener("click", () => {
-        state.macroTf = b.dataset.mtf;
-        document.querySelectorAll("[data-mtf]").forEach(x => x.classList.remove("active"));
-        b.classList.add("active");
-        renderMacroMainChart();
-      });
+  document.querySelectorAll("[data-ctype]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      state.chartType = btn.dataset.ctype;
+      document.querySelectorAll("[data-ctype]").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderChart();
     });
+  });
 
-    document.getElementById("toggleVolMacro").addEventListener("click", e => {
-      state.macroVol = !state.macroVol;
-      e.target.classList.toggle("active", state.macroVol);
-      renderMacroMainChart();
+  document.querySelectorAll("[data-news-tag]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      state.newsTag = btn.dataset.newsTag;
+      document.querySelectorAll("[data-news-tag]").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderNews();
     });
+  });
 
-    document.getElementById("toggleMaMacro").addEventListener("click", e => {
-      state.macroMa = !state.macroMa;
-      e.target.classList.toggle("active", state.macroMa);
-      renderMacroMainChart();
-    });
+  document.getElementById("news-search").addEventListener("input", e => {
+    state.newsQuery = e.target.value;
+    renderNews();
+  });
 
-    loadAll();
-  </script>
+  document.getElementById("refresh-btn").addEventListener("click", loadAll);
+
+  initChart();
+  loadAll();
+  setInterval(loadAll, 5 * 60 * 1000);
+</script>
 </body>
 </html>
