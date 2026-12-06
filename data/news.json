@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T23:15:00.556171+00:00",
+  "updated_at": "2026-12-06T23:58:09.376289+00:00",
   "count": 60,
   "items": [
     {
@@ -191,17 +191,6 @@
       ]
     },
     {
-      "id": "50f27c94941d",
-      "title": "Prix du maïs en Europe, 4 déc. 2026 : EUR 0.15/kg FCA",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRE1MbUwwODRfV3VrSWU1aHdkT0xJTElhdjh6VWI3ejdhc2pta0VUVW1XMGJyYndSbEhiMWdWU1B1cUp0T3dTTjlXNk5tUDc5dVMtdGNYeHhKSmZ2LXVzWEZIOHR6YzRBall0MF9rRmFINjlGR0p3azRiUGpWaXUtS19tS0o0dnJQUkZZbTM0ZU5pcXNWQmptSmVsSGlRV3dDVFRteThLMFRGTF9LekVIMTRfbVp0OWFHcElpWTNLdm5IaHdOMXNZbkx2Q3F3MXlvTUhTeERKZmdtUU9WT1Fma0dHRmlnWms?oc=5",
-      "published_at": "2026-12-04T07:50:40+00:00",
-      "ts": 1796370640,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "dda7c4490b95",
       "title": "Marché des oléagineux du 3 décembre 2026 : Une séance en baisse pour le soja sur le Cbot et le colza sur Euronext",
       "source": "Réussir",
@@ -212,6 +201,17 @@
         "COLZA",
         "CÉRÉALES",
         "MACRO"
+      ]
+    },
+    {
+      "id": "7f15fbf11f5b",
+      "title": "ICE canola futures drop ahead of Canada crop report By Investing.com",
+      "source": "Investing.com Australia",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN0V0ZzZxUkkyeVVBYXlqRTBudW1wc0tubkExUUdpZV9aS0RlU0lhLUJuWlpWaUQ4ZVp1OTAySjdTMHNLNHlwVmdOUTJzNXZYU2xOWFFOLUxSQ080T2gwazN6VkFuOWhrYjVvazRIZHdMZ0d0dnlYcEI1U2VSSGR1b3VCQmhwQjVWYUd3SkREV3BqQjVHMzJhYm44d2VCaG5iRDF0TDY2RWdhLTNSaWk5ZzNB?oc=5",
+      "published_at": "2026-12-03T21:21:59+00:00",
+      "ts": 1796332919,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -371,14 +371,14 @@
       ]
     },
     {
-      "id": "5bf7f391f564",
-      "title": "ICE canola futures fall as vegoils and crude oil weaken",
-      "source": "Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN0dkNl9wVTctdG9TM3l0WjZEanNsNWF4THlhSVM5UnY1aWNsMWEtVmxSQTJHbURSbndwczlibWhETDVVYkQxeXMweDFSWkVJNHVsd1Q1NGxRX1ZPTHhBQkFaTGRaVVY1Tkh0SWZfd1hYVzg2NkNFbnA2Y01XM1BjS1pIa1paX2g1UFBuRXZwNFJmY3JWQ20xSmFyU0J0NlRRbFk0VHNlcmhPUjdBR0lTd0FYLTBYY0E?oc=5",
+      "id": "5dde1448c1f1",
+      "title": "\"C'est la pire récolte du siècle\", les producteurs de maïs enregistrent une baisse de production de 50 %",
+      "source": "France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPNjhSMnlLOEFEbFlzNEF3Wnlid2hzUmJCT2U5RFlGRkQtZHJzYjcxUUZ6ckcyeGV6UVpoVFVfWi1IVmpOOWJoS1NGUnNVeVBoSVQ0Z2lSVEFCMWhFX1pKMk5EbXpWa0p3QVk4UXNyTVlvUGw1X2RGZ3pFN2JiT3h6ZEZPbi1yT0diM29ob252MzlWV0xkZWFfYXJWcHpnbW9LclRwR21tMW0xaDZWcTlzOWxhNzd6SHMzT0NVcXhXbDFjRDBpNVhCUmdibVFOc0N4MUpUSzRxLXpWS3hPaWhkMDRwRmpQUlprNmtGRmFleGR0V0hmT2xDODE5cnd3WG52YXVfTDdhTTBwb0N5RTZn?oc=5",
       "published_at": "2026-11-18T08:00:00+00:00",
       "ts": 1794988800,
       "tags": [
-        "COLZA"
+        "CÉRÉALES"
       ]
     },
     {
