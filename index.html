@@ -1,1 +1,1131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgriTrack — Terminal Colza & Oléagineux</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --panel: #131926;
+      --panel-2: #192233;
+      --border: #253047;
+      --text: #e6edf7;
+      --muted: #8b9bb4;
+      --accent: #eab308;
+      --accent-soft: rgba(234, 179, 8, 0.14);
+      --green: #22c55e;
+      --green-soft: rgba(34, 197, 94, 0.14);
+      --red: #ef4444;
+      --red-soft: rgba(239, 68, 68, 0.14);
+      --blue: #38bdf8;
+      --amber: #f59e0b;
+    }
 
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+      min-height: 100vh;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(11, 15, 23, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 20px;
+    }
+    .header-inner {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 10px var(--accent);
+    }
+    .brand h1 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+    .brand span {
+      font-size: 0.78rem;
+      color: var(--muted);
+      background: var(--panel);
+      border: 1px solid var(--border);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .nav-tabs {
+      display: flex;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 3px;
+      gap: 3px;
+    }
+    .nav-tab {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+    .nav-tab.active {
+      background: var(--accent);
+      color: #0b0f17;
+    }
+    .unit-toggle, .btn-refresh {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 6px 11px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .unit-toggle:hover, .btn-refresh:hover {
+      border-color: var(--accent);
+    }
+
+    /* Layout */
+    main {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 18px 20px 48px;
+    }
+    .tab-section { display: none; }
+    .tab-section.active { display: block; }
+
+    .status-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 16px;
+      padding: 8px 14px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 600;
+    }
+    .badge-open { background: var(--green-soft); color: var(--green); }
+    .badge-closed { background: rgba(139, 155, 180, 0.15); color: var(--muted); }
+    .badge-holiday { background: rgba(245, 158, 11, 0.18); color: var(--amber); }
+    .badge-warn { background: rgba(245, 158, 11, 0.18); color: var(--amber); }
+    .badge-crit { background: var(--red-soft); color: var(--red); }
+
+    /* KPI Strip */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .kpi-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+    .kpi-label {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--muted);
+      margin-bottom: 6px;
+      display: flex;
+      justify-content: space-between;
+    }
+    .kpi-value {
+      font-size: 1.45rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+    .kpi-sub {
+      font-size: 0.8rem;
+      margin-top: 4px;
+      color: var(--muted);
+    }
+    .pos { color: var(--green); }
+    .neg { color: var(--red); }
+
+    /* Grid cards */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+    @media (max-width: 980px) {
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 18px;
+    }
+    .card-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .card-title {
+      font-size: 0.98rem;
+      font-weight: 700;
+    }
+    .card-subtitle {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    /* Table */
+    .table-wrap { overflow-x: auto; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+      font-variant-numeric: tabular-nums;
+    }
+    th {
+      text-align: left;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    td {
+      padding: 9px 10px;
+      border-bottom: 1px solid rgba(37, 48, 71, 0.55);
+    }
+    tr:hover td { background: var(--panel-2); }
+    tr.selected-row td { background: var(--accent-soft); }
+    td.num, th.num { text-align: right; }
+
+    /* Pills & selectors */
+    .pill-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .pill {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .pill.active {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .chart-box {
+      position: relative;
+      height: 280px;
+      width: 100%;
+    }
+    .chart-box-sm {
+      position: relative;
+      height: 220px;
+      width: 100%;
+    }
+
+    /* Macro cards */
+    .macro-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .macro-card {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+    .macro-card.active {
+      border-color: var(--accent);
+      box-shadow: inset 0 0 0 1px var(--accent);
+    }
+    .macro-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .macro-price {
+      font-size: 1.15rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Rhine cards */
+    .rhine-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+    .rhine-card {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .gauge-bar {
+      height: 8px;
+      background: #0b0f17;
+      border-radius: 999px;
+      overflow: hidden;
+      margin: 10px 0 6px;
+    }
+    .gauge-fill {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 0.3s;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-dot"></div>
+        <h1>AgriTrack</h1>
+        <span>Colza MATIF · Complexe Huiles</span>
+      </div>
+      <div class="controls">
+        <div class="nav-tabs">
+          <button class="nav-tab active" data-tab="market">Marché & Spreads</button>
+          <button class="nav-tab" data-tab="rhine">Logistique Rhin</button>
+          <button class="nav-tab" data-tab="ai">Veille IA & CoT</button>
+        </div>
+        <button class="unit-toggle" id="unitBtn" title="Basculer €/t et €/q">Unité : €/t</button>
+        <button class="btn-refresh" id="refreshBtn">↻ Actualiser</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="status-bar">
+      <div>
+        Colza Euronext : <span id="ecoStatusBadge" class="badge badge-closed">Chargement…</span>
+      </div>
+      <div id="lastUpdateText">Dernière synchro : —</div>
+    </div>
+
+    <!-- ONGLET 1 : MARCHÉ & SPREADS -->
+    <section id="tab-market" class="tab-section active">
+      <div class="kpi-grid" id="kpiGrid"></div>
+
+      <div class="grid-2">
+        <!-- Tableau toutes échéances Colza -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Toutes les échéances Colza (Euronext ECO)</div>
+              <div class="card-subtitle">Clique sur une échéance pour afficher son historique 15 min</div>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Contrat</th>
+                  <th>Échéance</th>
+                  <th class="num">Cours</th>
+                  <th class="num">Var.</th>
+                  <th class="num">Volume</th>
+                  <th class="num">Open Int.</th>
+                </tr>
+              </thead>
+              <tbody id="maturitiesBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Courbe des échéances & Historique 15m -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title" id="colzaChartTitle">Courbe des échéances (Forward Curve)</div>
+              <div class="card-subtitle" id="colzaChartSub">Structure du marché sur toutes les campagnes cotées</div>
+            </div>
+            <div class="pill-group">
+              <button class="pill active" data-colza-view="curve">Courbe échéances</button>
+              <button class="pill" data-colza-view="history">Historique 15m</button>
+            </div>
+          </div>
+          <div class="chart-box">
+            <canvas id="colzaChart"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Module Spreads -->
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <div class="card-title">Spreads Calendaire & Inter-campagnes</div>
+            <div class="card-subtitle">Report (-) / Déport (+) · Tension court terme et transition ancienne / nouvelle récolte</div>
+          </div>
+          <div class="pill-group" id="spreadPills"></div>
+        </div>
+        <div class="grid-2" style="margin-bottom:0;">
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Spread</th>
+                  <th>Type</th>
+                  <th class="num">Écart</th>
+                  <th>Structure</th>
+                </tr>
+              </thead>
+              <tbody id="spreadsBody"></tbody>
+            </table>
+          </div>
+          <div class="chart-box-sm">
+            <canvas id="spreadChart"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Complexe Oléagineux, Énergie & Change -->
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <div class="card-title">Complexe Oléagineux, Énergie & Change</div>
+            <div class="card-subtitle">Gestion calendaire automatique (les jours fériés US/UE sont sautés sans faux cours)</div>
+          </div>
+          <div class="pill-group">
+            <button class="pill active" data-macro-mode="single">Vue actif sélectionné</button>
+            <button class="pill" data-macro-mode="base100">Comparatif Base 100</button>
+            <button class="pill active" data-macro-days="30">1M</button>
+            <button class="pill" data-macro-days="60">3M</button>
+          </div>
+        </div>
+        <div class="macro-grid" id="macroCards"></div>
+        <div class="chart-box">
+          <canvas id="macroChart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- ONGLET 2 : LOGISTIQUE RHIN -->
+    <section id="tab-rhine" class="tab-section">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <div class="card-title">Niveaux d'eau du Rhin — 4 stations stratégiques (Open Data WSV)</div>
+            <div class="card-subtitle">Relevés continus 24h/24 et 7j/7 · Impact direct sur le chargement des barges colza/huiles/tourteaux</div>
+          </div>
+        </div>
+        <div class="rhine-grid" id="rhineCards"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <div class="card-title">Évolution sur 14 jours</div>
+            <div class="card-subtitle">Comparaison des cotes (cm) par station</div>
+          </div>
+        </div>
+        <div class="chart-box">
+          <canvas id="rhineChart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- ONGLET 3 : VEILLE IA, COT & BIODIESEL -->
+    <section id="tab-ai" class="tab-section">
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Fil d'actualité IA & Topo Hebdo (Gemini)</div>
+              <div class="card-subtitle">Filtrage automatique par culture et synthèse hebdomadaire</div>
+            </div>
+          </div>
+          <div id="aiNewsContainer" style="color: var(--muted); font-size: 0.9rem;">
+            Module prêt à être branché sur ta clé <code>GEMINI_API_KEY</code> : tri automatique des actualités Colza / Oléagineux et génération du topo hebdo.
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Positionnement des Fonds (CoT) & Veille Biodiesel</div>
+              <div class="card-subtitle">Euronext CoT · EUR-Lex (RED III / Antidumping) · Légifrance (TIRUERT)</div>
+            </div>
+          </div>
+          <div id="cotBiodieselContainer" style="color: var(--muted); font-size: 0.9rem;">
+            Prêt pour l'ajout du collecteur CoT Euronext/CFTC et de la veille réglementaire Biodiesel (EMAG / HVO / UCO).
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const MONTH_FR = {
+      1: "Jan", 2: "Fév", 3: "Mar", 4: "Avr", 5: "Mai", 6: "Juin",
+      7: "Juil", 8: "Août", 9: "Sep", 10: "Oct", 11: "Nov", 12: "Déc"
+    };
+    const CODE_MONTH = {
+      F: 1, G: 2, H: 3, J: 4, K: 5, M: 6,
+      N: 7, Q: 8, U: 9, V: 10, X: 11, Z: 12
+    };
+
+    const state = {
+      unitDivisor: 1, // 1 = €/t, 10 = €/q
+      data: null,
+      colzaCsv: [],
+      spreadsCsv: [],
+      selectedContract: null,
+      colzaView: "curve",
+      selectedSpread: null,
+      selectedMacro: "ZS=F",
+      macroMode: "single",
+      macroDays: 30,
+      charts: {}
+    };
+
+    function decodeContractLabel(code, fallback) {
+      const m = /^ECO([FGHJKMNQUVXZ])(\d{2,4})$/.exec(code || "");
+      if (m) {
+        const yr = m[2].length === 4 ? m[2] : "20" + m[2];
+        return `${MONTH_FR[CODE_MONTH[m[1]]]} ${yr}`;
+      }
+      return fallback || code;
+    }
+
+    function fmtPrice(valEurT, decimals = 2) {
+      if (valEurT === null || valEurT === undefined || isNaN(valEurT)) return "—";
+      return (valEurT / state.unitDivisor).toFixed(decimals);
+    }
+
+    function unitLabel() {
+      return state.unitDivisor === 1 ? "€/t" : "€/q";
+    }
+
+    function parseSimpleCSV(text) {
+      const lines = text.trim().split(/\r?\n/);
+      if (lines.length < 2) return [];
+      const headers = lines[0].split(",");
+      return lines.slice(1).map(line => {
+        const vals = line.split(",");
+        const obj = {};
+        headers.forEach((h, i) => { obj[h.trim()] = (vals[i] || "").trim(); });
+        return obj;
+      });
+    }
+
+    function normalizeData(raw) {
+      const maturities = (raw.colza_maturities || []).map(m => ({
+        ...m,
+        maturity_label: decodeContractLabel(m.contract_code, m.maturity_label)
+      }));
+
+      // Recalcul propre des spreads avec les vrais libellés décodés
+      const spreads = [];
+      if (maturities.length >= 2) {
+        spreads.push({
+          spread_name: `${maturities[0].maturity_label} / ${maturities[1].maturity_label}`,
+          spread_type: "Rapprochée vs Suivante",
+          leg1: maturities[0].contract_code,
+          leg2: maturities[1].contract_code,
+          value_eur_t: +(maturities[0].price_eur_t - maturities[1].price_eur_t).toFixed(2)
+        });
+        const mayIdx = maturities.findIndex(m => m.maturity_label.startsWith("Mai"));
+        if (mayIdx !== -1 && mayIdx + 1 < maturities.length) {
+          spreads.push({
+            spread_name: `${maturities[mayIdx].maturity_label} / ${maturities[mayIdx + 1].maturity_label}`,
+            spread_type: "Ancienne vs Nouvelle récolte",
+            leg1: maturities[mayIdx].contract_code,
+            leg2: maturities[mayIdx + 1].contract_code,
+            value_eur_t: +(maturities[mayIdx].price_eur_t - maturities[mayIdx + 1].price_eur_t).toFixed(2)
+          });
+        }
+        for (let i = 0; i < maturities.length - 1; i++) {
+          spreads.push({
+            spread_name: `${maturities[i].maturity_label} / ${maturities[i + 1].maturity_label}`,
+            spread_type: "Courbe consécutive",
+            leg1: maturities[i].contract_code,
+            leg2: maturities[i + 1].contract_code,
+            value_eur_t: +(maturities[i].price_eur_t - maturities[i + 1].price_eur_t).toFixed(2)
+          });
+        }
+      }
+
+      // Compatibilité rhine_stations ou ancien rhine_kaub
+      let rhine = raw.rhine_stations || [];
+      if (!rhine.length && raw.rhine_kaub) {
+        rhine = [{
+          id: "KAUB",
+          name: raw.rhine_kaub.station || "Kaub",
+          sector: "Goulot stratégique",
+          level_cm: raw.rhine_kaub.level_cm,
+          warn_cm: 120,
+          crit_cm: 80,
+          status: raw.rhine_kaub.status || "Normal",
+          timestamp: raw.rhine_kaub.timestamp,
+          history_14d: raw.rhine_kaub.history_14d || []
+        }];
+      }
+
+      return { ...raw, colza_maturities: maturities, spreads, rhine_stations: rhine };
+    }
+
+    async function loadAllData() {
+      const bust = `?t=${Date.now()}`;
+      try {
+        const res = await fetch(`./data/latest.json${bust}`);
+        if (!res.ok) throw new Error("latest.json introuvable");
+        const raw = await res.json();
+        state.data = normalizeData(raw);
+
+        if (!state.selectedContract && state.data.colza_maturities.length) {
+          state.selectedContract = state.data.colza_maturities[0].contract_code;
+        }
+        if (!state.selectedSpread && state.data.spreads.length) {
+          state.selectedSpread = state.data.spreads[0].spread_name;
+        }
+      } catch (e) {
+        console.error(e);
+        document.getElementById("lastUpdateText").textContent =
+          "Erreur de chargement de data/latest.json (vérifie GitHub Pages)";
+        return;
+      }
+
+      // Chargement optionnel des historiques CSV (s'ils existent déjà)
+      try {
+        const cRes = await fetch(`./data/history_colza_15m.csv${bust}`);
+        if (cRes.ok) state.colzaCsv = parseSimpleCSV(await cRes.text());
+      } catch (_) {}
+
+      try {
+        const sRes = await fetch(`./data/history_spreads_15m.csv${bust}`);
+        if (sRes.ok) state.spreadsCsv = parseSimpleCSV(await sRes.text());
+      } catch (_) {}
+
+      renderAll();
+    }
+
+    function renderAll() {
+      const d = state.data;
+      if (!d) return;
+
+      // Barre de statut
+      const mkt = d.colza_market || { status: "CLOSED", label: "Marché fermé" };
+      const badge = document.getElementById("ecoStatusBadge");
+      badge.textContent = mkt.label || mkt.status;
+      badge.className = "badge " + (
+        mkt.status === "OPEN" ? "badge-open" :
+        mkt.status === "HOLIDAY" ? "badge-holiday" : "badge-closed"
+      );
+
+      if (d.updated_at_utc) {
+        const dt = new Date(d.updated_at_utc);
+        document.getElementById("lastUpdateText").textContent =
+          `Dernière synchro : ${dt.toLocaleString("fr-FR")}`;
+      }
+
+      renderKPIs();
+      renderMaturitiesTable();
+      renderColzaChart();
+      renderSpreads();
+      renderMacro();
+      renderRhine();
+    }
+
+    function renderKPIs() {
+      const d = state.data;
+      const front = d.colza_maturities[0];
+      const spFront = d.spreads.find(s => s.spread_type === "Rapprochée vs Suivante");
+      const spCrop = d.spreads.find(s => s.spread_type === "Ancienne vs Nouvelle récolte");
+      const kaub = d.rhine_stations.find(s => s.id === "KAUB") || d.rhine_stations[0];
+
+      const kpis = [];
+      if (front) {
+        const cls = front.change_pct >= 0 ? "pos" : "neg";
+        const sign = front.change_pct >= 0 ? "+" : "";
+        kpis.push({
+          label: `Colza Rapprochée (${front.maturity_label})`,
+          badge: front.contract_code,
+          value: `${fmtPrice(front.price_eur_t)} ${unitLabel()}`,
+          sub: `<span class="${cls}">${sign}${front.change_pct}% (${sign}${fmtPrice(front.change_abs)} ${unitLabel()})</span> · OI ${front.open_interest.toLocaleString("fr-FR")}`
+        });
+      }
+      if (spFront) {
+        const cls = spFront.value_eur_t >= 0 ? "pos" : "neg";
+        const sign = spFront.value_eur_t >= 0 ? "+" : "";
+        kpis.push({
+          label: "Spread Rapprochée / N+1",
+          badge: spFront.spread_name,
+          value: `<span class="${cls}">${sign}${fmtPrice(spFront.value_eur_t)} ${unitLabel()}</span>`,
+          sub: spFront.value_eur_t >= 0 ? "Déport (tension court terme)" : "Report (coût de stockage rémunéré)"
+        });
+      }
+      if (spCrop) {
+        const cls = spCrop.value_eur_t >= 0 ? "pos" : "neg";
+        const sign = spCrop.value_eur_t >= 0 ? "+" : "";
+        kpis.push({
+          label: "Ancienne / Nouvelle Récolte",
+          badge: spCrop.spread_name,
+          value: `<span class="${cls}">${sign}${fmtPrice(spCrop.value_eur_t)} ${unitLabel()}</span>`,
+          sub: "Prime de soudure avant récolte"
+        });
+      }
+      if (kaub) {
+        const cls = kaub.level_cm < kaub.crit_cm ? "neg" : kaub.level_cm < kaub.warn_cm ? "badge-warn" : "pos";
+        kpis.push({
+          label: `Rhin · ${kaub.name}`,
+          badge: `Seuil alerte ${kaub.warn_cm} cm`,
+          value: `${kaub.level_cm} cm`,
+          sub: `<span class="${cls}">${kaub.status}</span>`
+        });
+      }
+
+      document.getElementById("kpiGrid").innerHTML = kpis.map(k => `
+        <div class="kpi-card">
+          <div class="kpi-label"><span>${k.label}</span><span>${k.badge}</span></div>
+          <div class="kpi-value">${k.value}</div>
+          <div class="kpi-sub">${k.sub}</div>
+        </div>
+      `).join("");
+    }
+
+    function renderMaturitiesTable() {
+      const tbody = document.getElementById("maturitiesBody");
+      tbody.innerHTML = state.data.colza_maturities.map(m => {
+        const cls = m.change_pct > 0 ? "pos" : m.change_pct < 0 ? "neg" : "";
+        const sign = m.change_pct > 0 ? "+" : "";
+        const selected = m.contract_code === state.selectedContract ? "selected-row" : "";
+        return `
+          <tr class="${selected}" style="cursor:pointer" data-code="${m.contract_code}">
+            <td><strong>${m.contract_code}</strong></td>
+            <td>${m.maturity_label}</td>
+            <td class="num"><strong>${fmtPrice(m.price_eur_t)} ${unitLabel()}</strong></td>
+            <td class="num ${cls}">${sign}${m.change_pct.toFixed(2)}%</td>
+            <td class="num">${m.volume.toLocaleString("fr-FR")}</td>
+            <td class="num">${m.open_interest.toLocaleString("fr-FR")}</td>
+          </tr>
+        `;
+      }).join("");
+
+      tbody.querySelectorAll("tr").forEach(tr => {
+        tr.addEventListener("click", () => {
+          state.selectedContract = tr.dataset.code;
+          state.colzaView = "history";
+          document.querySelectorAll("[data-colza-view]").forEach(b => {
+            b.classList.toggle("active", b.dataset.colzaView === "history");
+          });
+          renderMaturitiesTable();
+          renderColzaChart();
+        });
+      });
+    }
+
+    function renderColzaChart() {
+      const ctx = document.getElementById("colzaChart");
+      if (state.charts.colza) state.charts.colza.destroy();
+
+      const maturities = state.data.colza_maturities;
+      const titleEl = document.getElementById("colzaChartTitle");
+      const subEl = document.getElementById("colzaChartSub");
+
+      if (state.colzaView === "curve") {
+        titleEl.textContent = "Courbe des échéances Colza (Forward Curve)";
+        subEl.textContent = `Structure des prix en ${unitLabel()} sur toutes les échéances cotées`;
+        state.charts.colza = new Chart(ctx, {
+          type: "line",
+          data: {
+            labels: maturities.map(m => m.maturity_label),
+            datasets: [{
+              label: `Colza (${unitLabel()})`,
+              data: maturities.map(m => +(m.price_eur_t / state.unitDivisor).toFixed(2)),
+              borderColor: "#eab308",
+              backgroundColor: "rgba(234, 179, 8, 0.15)",
+              borderWidth: 2.5,
+              pointRadius: 5,
+              pointBackgroundColor: "#eab308",
+              fill: true,
+              tension: 0.25
+            }]
+          },
+          options: baseChartOptions(unitLabel())
+        });
+      } else {
+        const code = state.selectedContract || (maturities[0] && maturities[0].contract_code);
+        const label = decodeContractLabel(code, code);
+        titleEl.textContent = `Historique 15 min — ${label} (${code})`;
+
+        const rows = state.colzaCsv.filter(r => r.contract_code === code);
+        if (rows.length >= 2) {
+          subEl.textContent = `${rows.length} relevés enregistrés toutes les 15 min pendant la séance`;
+          state.charts.colza = new Chart(ctx, {
+            type: "line",
+            data: {
+              labels: rows.map(r => new Date(r.timestamp_utc).toLocaleString("fr-FR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" })),
+              datasets: [{
+                label: `${label} (${unitLabel()})`,
+                data: rows.map(r => +(parseFloat(r.price_eur_t) / state.unitDivisor).toFixed(2)),
+                borderColor: "#38bdf8",
+                backgroundColor: "rgba(56, 189, 248, 0.12)",
+                borderWidth: 2,
+                pointRadius: 2,
+                fill: true,
+                tension: 0.15
+              }]
+            },
+            options: baseChartOptions(unitLabel())
+          });
+        } else {
+          subEl.textContent = "En attente de l'ouverture Euronext (10h45) : l'historique 15 min s'accumulera ici automatiquement.";
+          const current = maturities.find(m => m.contract_code === code);
+          state.charts.colza = new Chart(ctx, {
+            type: "bar",
+            data: {
+              labels: [current ? `${label} (Dernière clôture)` : code],
+              datasets: [{
+                label: `Cours (${unitLabel()})`,
+                data: current ? [+(current.price_eur_t / state.unitDivisor).toFixed(2)] : [0],
+                backgroundColor: "rgba(234, 179, 8, 0.5)",
+                borderColor: "#eab308",
+                borderWidth: 1,
+                barThickness: 48
+              }]
+            },
+            options: baseChartOptions(unitLabel())
+          });
+        }
+      }
+    }
+
+    function renderSpreads() {
+      const spreads = state.data.spreads;
+      const tbody = document.getElementById("spreadsBody");
+
+      tbody.innerHTML = spreads.map(s => {
+        const cls = s.value_eur_t > 0 ? "pos" : s.value_eur_t < 0 ? "neg" : "";
+        const sign = s.value_eur_t > 0 ? "+" : "";
+        const struct = s.value_eur_t > 0 ? "Déport (inverse)" : s.value_eur_t < 0 ? "Report (carry)" : "Flat";
+        const active = s.spread_name === state.selectedSpread ? "selected-row" : "";
+        return `
+          <tr class="${active}" style="cursor:pointer" data-spread="${s.spread_name}">
+            <td><strong>${s.spread_name}</strong></td>
+            <td style="color:var(--muted)">${s.spread_type}</td>
+            <td class="num ${cls}"><strong>${sign}${fmtPrice(s.value_eur_t)} ${unitLabel()}</strong></td>
+            <td>${struct}</td>
+          </tr>
+        `;
+      }).join("");
+
+      tbody.querySelectorAll("tr").forEach(tr => {
+        tr.addEventListener("click", () => {
+          state.selectedSpread = tr.dataset.spread;
+          renderSpreads();
+        });
+      });
+
+      const ctx = document.getElementById("spreadChart");
+      if (state.charts.spread) state.charts.spread.destroy();
+
+      const consecutive = spreads.filter(s => s.spread_type === "Courbe consécutive");
+      state.charts.spread = new Chart(ctx, {
+        type: "bar",
+        data: {
+          labels: consecutive.map(s => s.spread_name),
+          datasets: [{
+            label: `Spread (${unitLabel()})`,
+            data: consecutive.map(s => +(s.value_eur_t / state.unitDivisor).toFixed(2)),
+            backgroundColor: consecutive.map(s => s.value_eur_t >= 0 ? "rgba(34, 197, 94, 0.65)" : "rgba(239, 68, 68, 0.65)"),
+            borderRadius: 5
+          }]
+        },
+        options: baseChartOptions(unitLabel())
+      });
+    }
+
+    function renderMacro() {
+      const macroObj = state.data.macro || {};
+      const keys = Object.keys(macroObj);
+      const cardsEl = document.getElementById("macroCards");
+
+      cardsEl.innerHTML = keys.map(sym => {
+        const item = macroObj[sym];
+        const status = item.market_status || "CLOSED";
+        const isHoliday = status === "HOLIDAY";
+        const badgeCls = status === "OPEN" ? "badge-open" : isHoliday ? "badge-holiday" : "badge-closed";
+        const chgCls = item.change_pct >= 0 ? "pos" : "neg";
+        const sign = item.change_pct >= 0 ? "+" : "";
+        const active = sym === state.selectedMacro ? "active" : "";
+
+        return `
+          <div class="macro-card ${active}" data-sym="${sym}">
+            <div class="macro-top">
+              <strong>${item.name}</strong>
+              <span class="badge ${badgeCls}">${item.market_label || status}</span>
+            </div>
+            <div class="macro-price">${item.price} <span style="font-size:0.75rem;color:var(--muted)">${item.unit}</span></div>
+            <div style="font-size:0.78rem;margin-top:4px;display:flex;justify-content:space-between;">
+              <span class="${isHoliday ? "" : chgCls}">${isHoliday ? "Férié (pas de var.)" : `${sign}${item.change_pct}%`}</span>
+              <span style="color:var(--muted)">${item.last_trading_date || ""}</span>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      cardsEl.querySelectorAll(".macro-card").forEach(c => {
+        c.addEventListener("click", () => {
+          state.selectedMacro = c.dataset.sym;
+          renderMacro();
+        });
+      });
+
+      const ctx = document.getElementById("macroChart");
+      if (state.charts.macro) state.charts.macro.destroy();
+
+      if (state.macroMode === "single") {
+        const item = macroObj[state.selectedMacro] || macroObj[keys[0]];
+        if (!item) return;
+        const hist = (item.history || []).slice(-state.macroDays);
+        state.charts.macro = new Chart(ctx, {
+          type: "line",
+          data: {
+            labels: hist.map(h => h.date),
+            datasets: [{
+              label: `${item.name} (${item.unit})`,
+              data: hist.map(h => h.close),
+              borderColor: "#38bdf8",
+              backgroundColor: "rgba(56, 189, 248, 0.12)",
+              borderWidth: 2,
+              pointRadius: 2,
+              fill: true,
+              tension: 0.2
+            }]
+          },
+          options: baseChartOptions(item.unit)
+        });
+      } else {
+        // Comparatif Base 100 sur dates réelles uniquement
+        const palette = ["#eab308", "#22c55e", "#ef4444", "#38bdf8", "#a855f7", "#f97316"];
+        const ref = macroObj["ZS=F"] || macroObj[keys[0]];
+        const dates = (ref ? ref.history : []).slice(-state.macroDays).map(h => h.date);
+
+        const datasets = keys.map((sym, idx) => {
+          const item = macroObj[sym];
+          const map = Object.fromEntries((item.history || []).map(h => [h.date, h.close]));
+          const firstVal = dates.map(d => map[d]).find(v => v !== undefined);
+          return {
+            label: item.name,
+            data: dates.map(d => (map[d] !== undefined && firstVal) ? +((map[d] / firstVal) * 100).toFixed(2) : null),
+            borderColor: palette[idx % palette.length],
+            borderWidth: 2,
+            pointRadius: 0,
+            spanGaps: false,
+            tension: 0.2
+          };
+        });
+
+        state.charts.macro = new Chart(ctx, {
+          type: "line",
+          data: { labels: dates, datasets },
+          options: baseChartOptions("Base 100")
+        });
+      }
+    }
+
+    function renderRhine() {
+      const stations = state.data.rhine_stations || [];
+      const cardsEl = document.getElementById("rhineCards");
+
+      cardsEl.innerHTML = stations.map(st => {
+        const isCrit = st.level_cm < st.crit_cm;
+        const isWarn = st.level_cm < st.warn_cm;
+        const color = isCrit ? "#ef4444" : isWarn ? "#f59e0b" : "#22c55e";
+        const badgeCls = isCrit ? "badge-crit" : isWarn ? "badge-warn" : "badge-open";
+        const pct = Math.min(100, Math.max(10, Math.round((st.level_cm / (st.warn_cm * 1.8)) * 100)));
+
+        return `
+          <div class="rhine-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+              <strong>${st.name}</strong>
+              <span class="badge ${badgeCls}">${st.status}</span>
+            </div>
+            <div style="font-size:0.76rem;color:var(--muted);margin-bottom:8px;">${st.sector}</div>
+            <div style="font-size:1.6rem;font-weight:700;">${st.level_cm} <span style="font-size:0.85rem;color:var(--muted)">cm</span></div>
+            <div class="gauge-bar"><div class="gauge-fill" style="width:${pct}%;background:${color};"></div></div>
+            <div style="display:flex;justify-content:space-between;font-size:0.75rem;color:var(--muted);">
+              <span>Critique : &lt; ${st.crit_cm} cm</span>
+              <span>Alerte : &lt; ${st.warn_cm} cm</span>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      const ctx = document.getElementById("rhineChart");
+      if (state.charts.rhine) state.charts.rhine.destroy();
+      if (!stations.length) return;
+
+      const palette = ["#38bdf8", "#a855f7", "#eab308", "#22c55e"];
+      const labels = (stations[0].history_14d || []).map(p =>
+        new Date(p.timestamp).toLocaleDateString("fr-FR", { day: "2-digit", month: "2-digit", hour: "2-digit" })
+      );
+
+      state.charts.rhine = new Chart(ctx, {
+        type: "line",
+        data: {
+          labels,
+          datasets: stations.map((st, idx) => ({
+            label: `${st.name} (cm)`,
+            data: (st.history_14d || []).map(p => p.value_cm),
+            borderColor: palette[idx % palette.length],
+            borderWidth: 2,
+            pointRadius: 1.5,
+            tension: 0.25
+          }))
+        },
+        options: baseChartOptions("cm")
+      });
+    }
+
+    function baseChartOptions(unitStr) {
+      return {
+        responsive: true,
+        maintainAspectRatio: false,
+        interaction: { mode: "index", intersect: false },
+        plugins: {
+          legend: { labels: { color: "#8b9bb4", boxWidth: 12, font: { size: 11 } } },
+          tooltip: {
+            backgroundColor: "#131926",
+            borderColor: "#253047",
+            borderWidth: 1,
+            titleColor: "#e6edf7",
+            bodyColor: "#e6edf7"
+          }
+        },
+        scales: {
+          x: {
+            ticks: { color: "#8b9bb4", maxTicksLimit: 10, font: { size: 11 } },
+            grid: { color: "rgba(37, 48, 71, 0.35)" }
+          },
+          y: {
+            ticks: {
+              color: "#8b9bb4",
+              font: { size: 11 },
+              callback: v => `${v} ${unitStr}`
+            },
+            grid: { color: "rgba(37, 48, 71, 0.35)" }
+          }
+        }
+      };
+    }
+
+    // Interactions UI
+    document.querySelectorAll(".nav-tab").forEach(tab => {
+      tab.addEventListener("click", () => {
+        document.querySelectorAll(".nav-tab").forEach(t => t.classList.remove("active"));
+        document.querySelectorAll(".tab-section").forEach(s => s.classList.remove("active"));
+        tab.classList.add("active");
+        document.getElementById(`tab-${tab.dataset.tab}`).classList.add("active");
+      });
+    });
+
+    document.getElementById("unitBtn").addEventListener("click", () => {
+      state.unitDivisor = state.unitDivisor === 1 ? 10 : 1;
+      document.getElementById("unitBtn").textContent = `Unité : ${unitLabel()}`;
+      renderAll();
+    });
+
+    document.getElementById("refreshBtn").addEventListener("click", loadAllData);
+
+    document.querySelectorAll("[data-colza-view]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.colzaView = btn.dataset.colzaView;
+        document.querySelectorAll("[data-colza-view]").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderColzaChart();
+      });
+    });
+
+    document.querySelectorAll("[data-macro-mode]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.macroMode = btn.dataset.macroMode;
+        document.querySelectorAll("[data-macro-mode]").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderMacro();
+      });
+    });
+
+    document.querySelectorAll("[data-macro-days]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.macroDays = parseInt(btn.dataset.macroDays, 10);
+        document.querySelectorAll("[data-macro-days]").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderMacro();
+      });
+    });
+
+    loadAllData();
+  </script>
+</body>
+</html>
