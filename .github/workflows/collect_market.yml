@@ -1,32 +1,50 @@
-name: Collecte Marchés & Rhin (15 min)
+name: Update Agri Desk Data
 
 on:
-  workflow_dispatch:
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+    inputs:
+      force_2y:
+        description: "Forcer le rechargement de l'historique 2 ans (1 ou 0)"
+        required: false
+        default: "0"
+
+permissions:
+  contents: write
 
 jobs:
   collect:
     runs-on: ubuntu-latest
     steps:
-      - name: Récupérer le dépôt
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Installer Python
+      - name: Setup Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: "3.11"
+          cache: "pip"
 
-      - name: Installer les dépendances
-        run: pip install requests yfinance pandas pandas-market-calendars
+      - name: Install dependencies
+        run: pip install -r requirements.txt
 
-      - name: Exécuter la collecte intelligente
+      - name: Collect Market & Rhine Data
+        env:
+          FORCE_2Y: ${{ github.event.inputs.force_2y || '0' }}
         run: python scripts/collect_market.py
 
-      - name: Sauvegarder les données dans GitHub
+      - name: Collect Agri & Biodiesel News
+        run: python scripts/collect_news.py
+
+      - name: Commit & Push Data
         run: |
-          git config user.name "AgriTrack Bot"
-          git config user.email "bot@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/
-          git diff --staged --quiet || git commit -m "chore(data): mise à jour données [skip ci]"
-          git push
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(data): update market, rhine & news"
+            git push
+          else
+            echo "No changes to commit."
+          fi
