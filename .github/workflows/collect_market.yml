@@ -3,8 +3,7 @@ name: Collecte Marchés & Rhin (15 min)
 on:
   workflow_dispatch:
   schedule:
-    # Toutes les 15 minutes du lundi au vendredi pendant la séance MATIF
-    - cron: '*/15 9-18 * * 1-5'
+    - cron: '*/15 * * * *'
 
 jobs:
   collect:
@@ -19,9 +18,9 @@ jobs:
           python-version: '3.11'
 
       - name: Installer les dépendances
-        run: pip install requests yfinance beautifulsoup4
+        run: pip install requests yfinance pandas pandas-market-calendars
 
-      - name: Exécuter la collecte
+      - name: Exécuter la collecte intelligente
         run: python scripts/collect_market.py
 
       - name: Sauvegarder les données dans GitHub
@@ -29,5 +28,5 @@ jobs:
           git config user.name "AgriTrack Bot"
           git config user.email "bot@users.noreply.github.com"
           git add data/
-          git diff --staged --quiet || git commit -m "chore(data): mise à jour marchés [skip ci]"
+          git diff --staged --quiet || git commit -m "chore(data): mise à jour données [skip ci]"
           git push
