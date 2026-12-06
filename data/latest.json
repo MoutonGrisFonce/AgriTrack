@@ -1,6 +1,193 @@
 {
-  "colza_maturities": [],
-  "spreads": [],
+  "colza_market": {
+    "status": "WEEKEND",
+    "label": "Week-end",
+    "should_fetch": false
+  },
+  "colza_maturities": [
+    {
+      "contract_code": "ECOG2027",
+      "maturity_label": "Août 1970",
+      "expiration_date": "1970-08-23",
+      "price_eur_t": 529.0,
+      "change_pct": -0.94,
+      "change_abs": -5.0,
+      "volume": 25711,
+      "open_interest": 106103,
+      "source": "Euronext / TradingView (différé 15m)"
+    },
+    {
+      "contract_code": "ECOK2027",
+      "maturity_label": "Août 1970",
+      "expiration_date": "1970-08-23",
+      "price_eur_t": 538.25,
+      "change_pct": -0.28,
+      "change_abs": -1.5,
+      "volume": 17235,
+      "open_interest": 47242,
+      "source": "Euronext / TradingView (différé 15m)"
+    },
+    {
+      "contract_code": "ECOQ2027",
+      "maturity_label": "Août 1970",
+      "expiration_date": "1970-08-23",
+      "price_eur_t": 515.5,
+      "change_pct": -0.29,
+      "change_abs": -1.5,
+      "volume": 5264,
+      "open_interest": 20604,
+      "source": "Euronext / TradingView (différé 15m)"
+    },
+    {
+      "contract_code": "ECOX2027",
+      "maturity_label": "Août 1970",
+      "expiration_date": "1970-08-23",
+      "price_eur_t": 520.75,
+      "change_pct": -0.24,
+      "change_abs": -1.25,
+      "volume": 574,
+      "open_interest": 4288,
+      "source": "Euronext / TradingView (différé 15m)"
+    },
+    {
+      "contract_code": "ECOG2028",
+      "maturity_label": "Août 1970",
+      "expiration_date": "1970-08-23",
+      "price_eur_t": 521.5,
+      "change_pct": -0.29,
+      "change_abs": -1.5,
+      "volume": 15,
+      "open_interest": 760,
+      "source": "Euronext / TradingView (différé 15m)"
+    },
+    {
+      "contract_code": "ECOK2028",
+      "maturity_label": "Août 1970",
+      "expiration_date": "1970-08-23",
+      "price_eur_t": 521.0,
+      "change_pct": -0.29,
+      "change_abs": -1.5,
+      "volume": 0,
+      "open_interest": 110,
+      "source": "Euronext / TradingView (différé 15m)"
+    },
+    {
+      "contract_code": "ECOQ2028",
+      "maturity_label": "Août 1970",
+      "expiration_date": "1970-08-23",
+      "price_eur_t": 476.0,
+      "change_pct": 0.21,
+      "change_abs": 1.0,
+      "volume": 0,
+      "open_interest": 0,
+      "source": "Euronext / TradingView (différé 15m)"
+    },
+    {
+      "contract_code": "ECOX2028",
+      "maturity_label": "Août 1970",
+      "expiration_date": "1970-08-23",
+      "price_eur_t": 473.0,
+      "change_pct": -1.05,
+      "change_abs": -5.0,
+      "volume": 0,
+      "open_interest": 0,
+      "source": "Euronext / TradingView (différé 15m)"
+    },
+    {
+      "contract_code": "ECOG2029",
+      "maturity_label": "Août 1970",
+      "expiration_date": "1970-08-23",
+      "price_eur_t": 477.0,
+      "change_pct": -1.04,
+      "change_abs": -5.0,
+      "volume": 0,
+      "open_interest": 0,
+      "source": "Euronext / TradingView (différé 15m)"
+    },
+    {
+      "contract_code": "ECOK2029",
+      "maturity_label": "Août 1970",
+      "expiration_date": "1970-08-23",
+      "price_eur_t": 477.0,
+      "change_pct": -1.04,
+      "change_abs": -5.0,
+      "volume": 0,
+      "open_interest": 0,
+      "source": "Euronext / TradingView (différé 15m)"
+    }
+  ],
+  "spreads": [
+    {
+      "spread_name": "Août 1970 / Août 1970",
+      "spread_type": "Rapprochée vs Suivante",
+      "leg1": "ECOG2027",
+      "leg2": "ECOK2027",
+      "value_eur_t": -9.25
+    },
+    {
+      "spread_name": "Août 1970 / Août 1970",
+      "spread_type": "Courbe consécutive",
+      "leg1": "ECOG2027",
+      "leg2": "ECOK2027",
+      "value_eur_t": -9.25
+    },
+    {
+      "spread_name": "Août 1970 / Août 1970",
+      "spread_type": "Courbe consécutive",
+      "leg1": "ECOK2027",
+      "leg2": "ECOQ2027",
+      "value_eur_t": 22.75
+    },
+    {
+      "spread_name": "Août 1970 / Août 1970",
+      "spread_type": "Courbe consécutive",
+      "leg1": "ECOQ2027",
+      "leg2": "ECOX2027",
+      "value_eur_t": -5.25
+    },
+    {
+      "spread_name": "Août 1970 / Août 1970",
+      "spread_type": "Courbe consécutive",
+      "leg1": "ECOX2027",
+      "leg2": "ECOG2028",
+      "value_eur_t": -0.75
+    },
+    {
+      "spread_name": "Août 1970 / Août 1970",
+      "spread_type": "Courbe consécutive",
+      "leg1": "ECOG2028",
+      "leg2": "ECOK2028",
+      "value_eur_t": 0.5
+    },
+    {
+      "spread_name": "Août 1970 / Août 1970",
+      "spread_type": "Courbe consécutive",
+      "leg1": "ECOK2028",
+      "leg2": "ECOQ2028",
+      "value_eur_t": 45.0
+    },
+    {
+      "spread_name": "Août 1970 / Août 1970",
+      "spread_type": "Courbe consécutive",
+      "leg1": "ECOQ2028",
+      "leg2": "ECOX2028",
+      "value_eur_t": 3.0
+    },
+    {
+      "spread_name": "Août 1970 / Août 1970",
+      "spread_type": "Courbe consécutive",
+      "leg1": "ECOX2028",
+      "leg2": "ECOG2029",
+      "value_eur_t": -4.0
+    },
+    {
+      "spread_name": "Août 1970 / Août 1970",
+      "spread_type": "Courbe consécutive",
+      "leg1": "ECOG2029",
+      "leg2": "ECOK2029",
+      "value_eur_t": 0.0
+    }
+  ],
   "macro": {
     "ZS=F": {
       "symbol": "ZS=F",
@@ -249,7 +436,9 @@
           "date": "2026-12-04",
           "close": 1258.0
         }
-      ]
+      ],
+      "market_status": "WEEKEND",
+      "market_label": "Week-end"
     },
     "ZL=F": {
       "symbol": "ZL=F",
@@ -498,256 +687,9 @@
           "date": "2026-12-04",
           "close": 59.38
         }
-      ]
-    },
-    "BZ=F": {
-      "symbol": "BZ=F",
-      "name": "Pétrole Brent",
-      "unit": "USD/bbl",
-      "price": 91.63,
-      "change_pct": -1.41,
-      "history": [
-        {
-          "date": "2026-09-11",
-          "close": 104.61
-        },
-        {
-          "date": "2026-09-14",
-          "close": 105.68
-        },
-        {
-          "date": "2026-09-15",
-          "close": 108.75
-        },
-        {
-          "date": "2026-09-16",
-          "close": 105.83
-        },
-        {
-          "date": "2026-09-17",
-          "close": 104.82
-        },
-        {
-          "date": "2026-09-18",
-          "close": 103.87
-        },
-        {
-          "date": "2026-09-21",
-          "close": 100.34
-        },
-        {
-          "date": "2026-09-22",
-          "close": 99.25
-        },
-        {
-          "date": "2026-09-23",
-          "close": 103.08
-        },
-        {
-          "date": "2026-09-24",
-          "close": 106.6
-        },
-        {
-          "date": "2026-09-25",
-          "close": 104.32
-        },
-        {
-          "date": "2026-09-28",
-          "close": 105.28
-        },
-        {
-          "date": "2026-09-29",
-          "close": 102.59
-        },
-        {
-          "date": "2026-09-30",
-          "close": 103.53
-        },
-        {
-          "date": "2026-10-01",
-          "close": 102.31
-        },
-        {
-          "date": "2026-10-02",
-          "close": 102.25
-        },
-        {
-          "date": "2026-10-05",
-          "close": 100.32
-        },
-        {
-          "date": "2026-10-06",
-          "close": 100.58
-        },
-        {
-          "date": "2026-10-07",
-          "close": 100.2
-        },
-        {
-          "date": "2026-10-08",
-          "close": 104.28
-        },
-        {
-          "date": "2026-10-09",
-          "close": 104.72
-        },
-        {
-          "date": "2026-10-12",
-          "close": 106.65
-        },
-        {
-          "date": "2026-10-13",
-          "close": 105.69
-        },
-        {
-          "date": "2026-10-14",
-          "close": 106.06
-        },
-        {
-          "date": "2026-10-15",
-          "close": 105.92
-        },
-        {
-          "date": "2026-10-16",
-          "close": 109.86
-        },
-        {
-          "date": "2026-10-19",
-          "close": 109.55
-        },
-        {
-          "date": "2026-10-20",
-          "close": 108.79
-        },
-        {
-          "date": "2026-10-21",
-          "close": 108.82
-        },
-        {
-          "date": "2026-10-22",
-          "close": 113.17
-        },
-        {
-          "date": "2026-10-23",
-          "close": 116.72
-        },
-        {
-          "date": "2026-10-26",
-          "close": 115.81
-        },
-        {
-          "date": "2026-10-27",
-          "close": 113.88
-        },
-        {
-          "date": "2026-10-28",
-          "close": 115.32
-        },
-        {
-          "date": "2026-10-29",
-          "close": 114.88
-        },
-        {
-          "date": "2026-10-30",
-          "close": 117.64
-        },
-        {
-          "date": "2026-11-02",
-          "close": 104.77
-        },
-        {
-          "date": "2026-11-03",
-          "close": 103.6
-        },
-        {
-          "date": "2026-11-04",
-          "close": 94.62
-        },
-        {
-          "date": "2026-11-05",
-          "close": 98.29
-        },
-        {
-          "date": "2026-11-06",
-          "close": 98.32
-        },
-        {
-          "date": "2026-11-09",
-          "close": 92.57
-        },
-        {
-          "date": "2026-11-10",
-          "close": 91.49
-        },
-        {
-          "date": "2026-11-11",
-          "close": 92.76
-        },
-        {
-          "date": "2026-11-12",
-          "close": 95.82
-        },
-        {
-          "date": "2026-11-13",
-          "close": 95.84
-        },
-        {
-          "date": "2026-11-16",
-          "close": 92.44
-        },
-        {
-          "date": "2026-11-17",
-          "close": 93.14
-        },
-        {
-          "date": "2026-11-18",
-          "close": 91.95
-        },
-        {
-          "date": "2026-11-19",
-          "close": 91.98
-        },
-        {
-          "date": "2026-11-20",
-          "close": 92.57
-        },
-        {
-          "date": "2026-11-23",
-          "close": 89.37
-        },
-        {
-          "date": "2026-11-24",
-          "close": 91.4
-        },
-        {
-          "date": "2026-11-25",
-          "close": 94.61
-        },
-        {
-          "date": "2026-11-27",
-          "close": 95.44
-        },
-        {
-          "date": "2026-11-30",
-          "close": 95.66
-        },
-        {
-          "date": "2026-12-01",
-          "close": 94.79
-        },
-        {
-          "date": "2026-12-02",
-          "close": 95.33
-        },
-        {
-          "date": "2026-12-03",
-          "close": 92.94
-        },
-        {
-          "date": "2026-12-04",
-          "close": 91.63
-        }
-      ]
+      ],
+      "market_status": "WEEKEND",
+      "market_label": "Week-end"
     },
     "ZC=F": {
       "symbol": "ZC=F",
@@ -996,7 +938,9 @@
           "date": "2026-12-04",
           "close": 460.25
         }
-      ]
+      ],
+      "market_status": "WEEKEND",
+      "market_label": "Week-end"
     },
     "ZW=F": {
       "symbol": "ZW=F",
@@ -1245,7 +1189,260 @@
           "date": "2026-12-04",
           "close": 584.5
         }
-      ]
+      ],
+      "market_status": "WEEKEND",
+      "market_label": "Week-end"
+    },
+    "BZ=F": {
+      "symbol": "BZ=F",
+      "name": "Pétrole Brent",
+      "unit": "USD/bbl",
+      "price": 91.63,
+      "change_pct": -1.41,
+      "history": [
+        {
+          "date": "2026-09-11",
+          "close": 104.61
+        },
+        {
+          "date": "2026-09-14",
+          "close": 105.68
+        },
+        {
+          "date": "2026-09-15",
+          "close": 108.75
+        },
+        {
+          "date": "2026-09-16",
+          "close": 105.83
+        },
+        {
+          "date": "2026-09-17",
+          "close": 104.82
+        },
+        {
+          "date": "2026-09-18",
+          "close": 103.87
+        },
+        {
+          "date": "2026-09-21",
+          "close": 100.34
+        },
+        {
+          "date": "2026-09-22",
+          "close": 99.25
+        },
+        {
+          "date": "2026-09-23",
+          "close": 103.08
+        },
+        {
+          "date": "2026-09-24",
+          "close": 106.6
+        },
+        {
+          "date": "2026-09-25",
+          "close": 104.32
+        },
+        {
+          "date": "2026-09-28",
+          "close": 105.28
+        },
+        {
+          "date": "2026-09-29",
+          "close": 102.59
+        },
+        {
+          "date": "2026-09-30",
+          "close": 103.53
+        },
+        {
+          "date": "2026-10-01",
+          "close": 102.31
+        },
+        {
+          "date": "2026-10-02",
+          "close": 102.25
+        },
+        {
+          "date": "2026-10-05",
+          "close": 100.32
+        },
+        {
+          "date": "2026-10-06",
+          "close": 100.58
+        },
+        {
+          "date": "2026-10-07",
+          "close": 100.2
+        },
+        {
+          "date": "2026-10-08",
+          "close": 104.28
+        },
+        {
+          "date": "2026-10-09",
+          "close": 104.72
+        },
+        {
+          "date": "2026-10-12",
+          "close": 106.65
+        },
+        {
+          "date": "2026-10-13",
+          "close": 105.69
+        },
+        {
+          "date": "2026-10-14",
+          "close": 106.06
+        },
+        {
+          "date": "2026-10-15",
+          "close": 105.92
+        },
+        {
+          "date": "2026-10-16",
+          "close": 109.86
+        },
+        {
+          "date": "2026-10-19",
+          "close": 109.55
+        },
+        {
+          "date": "2026-10-20",
+          "close": 108.79
+        },
+        {
+          "date": "2026-10-21",
+          "close": 108.82
+        },
+        {
+          "date": "2026-10-22",
+          "close": 113.17
+        },
+        {
+          "date": "2026-10-23",
+          "close": 116.72
+        },
+        {
+          "date": "2026-10-26",
+          "close": 115.81
+        },
+        {
+          "date": "2026-10-27",
+          "close": 113.88
+        },
+        {
+          "date": "2026-10-28",
+          "close": 115.32
+        },
+        {
+          "date": "2026-10-29",
+          "close": 114.88
+        },
+        {
+          "date": "2026-10-30",
+          "close": 117.64
+        },
+        {
+          "date": "2026-11-02",
+          "close": 104.77
+        },
+        {
+          "date": "2026-11-03",
+          "close": 103.6
+        },
+        {
+          "date": "2026-11-04",
+          "close": 94.62
+        },
+        {
+          "date": "2026-11-05",
+          "close": 98.29
+        },
+        {
+          "date": "2026-11-06",
+          "close": 98.32
+        },
+        {
+          "date": "2026-11-09",
+          "close": 92.57
+        },
+        {
+          "date": "2026-11-10",
+          "close": 91.49
+        },
+        {
+          "date": "2026-11-11",
+          "close": 92.76
+        },
+        {
+          "date": "2026-11-12",
+          "close": 95.82
+        },
+        {
+          "date": "2026-11-13",
+          "close": 95.84
+        },
+        {
+          "date": "2026-11-16",
+          "close": 92.44
+        },
+        {
+          "date": "2026-11-17",
+          "close": 93.14
+        },
+        {
+          "date": "2026-11-18",
+          "close": 91.95
+        },
+        {
+          "date": "2026-11-19",
+          "close": 91.98
+        },
+        {
+          "date": "2026-11-20",
+          "close": 92.57
+        },
+        {
+          "date": "2026-11-23",
+          "close": 89.37
+        },
+        {
+          "date": "2026-11-24",
+          "close": 91.4
+        },
+        {
+          "date": "2026-11-25",
+          "close": 94.61
+        },
+        {
+          "date": "2026-11-27",
+          "close": 95.44
+        },
+        {
+          "date": "2026-11-30",
+          "close": 95.66
+        },
+        {
+          "date": "2026-12-01",
+          "close": 94.79
+        },
+        {
+          "date": "2026-12-02",
+          "close": 95.33
+        },
+        {
+          "date": "2026-12-03",
+          "close": 92.94
+        },
+        {
+          "date": "2026-12-04",
+          "close": 91.63
+        }
+      ],
+      "market_status": "WEEKEND",
+      "market_label": "Week-end"
     },
     "EURUSD=X": {
       "symbol": "EURUSD=X",
@@ -1494,241 +1691,723 @@
           "date": "2026-12-04",
           "close": 1.0813
         }
-      ]
+      ],
+      "market_status": "WEEKEND",
+      "market_label": "Week-end"
     }
   },
-  "rhine_kaub": {
-    "station": "Kaub (Rhin)",
-    "level_cm": 86.0,
-    "timestamp": "2026-12-06T16:15:00+01:00",
-    "status": "Bas (surcharges fret)",
-    "history_14d": [
-      {
-        "timestamp": "2026-11-22T16:30:00+01:00",
-        "value_cm": 219.0
-      },
-      {
-        "timestamp": "2026-11-22T22:30:00+01:00",
-        "value_cm": 222.0
-      },
-      {
-        "timestamp": "2026-11-23T04:30:00+01:00",
-        "value_cm": 224.0
-      },
-      {
-        "timestamp": "2026-11-23T10:30:00+01:00",
-        "value_cm": 223.0
-      },
-      {
-        "timestamp": "2026-11-23T16:30:00+01:00",
-        "value_cm": 222.0
-      },
-      {
-        "timestamp": "2026-11-23T22:30:00+01:00",
-        "value_cm": 222.0
-      },
-      {
-        "timestamp": "2026-11-24T04:30:00+01:00",
-        "value_cm": 223.0
-      },
-      {
-        "timestamp": "2026-11-24T10:30:00+01:00",
-        "value_cm": 222.0
-      },
-      {
-        "timestamp": "2026-11-24T16:30:00+01:00",
-        "value_cm": 222.0
-      },
-      {
-        "timestamp": "2026-11-24T22:30:00+01:00",
-        "value_cm": 227.0
-      },
-      {
-        "timestamp": "2026-11-25T04:30:00+01:00",
-        "value_cm": 232.0
-      },
-      {
-        "timestamp": "2026-11-25T10:30:00+01:00",
-        "value_cm": 237.0
-      },
-      {
-        "timestamp": "2026-11-25T16:30:00+01:00",
-        "value_cm": 240.0
-      },
-      {
-        "timestamp": "2026-11-25T22:30:00+01:00",
-        "value_cm": 237.0
-      },
-      {
-        "timestamp": "2026-11-26T04:30:00+01:00",
-        "value_cm": 236.0
-      },
-      {
-        "timestamp": "2026-11-26T10:30:00+01:00",
-        "value_cm": 229.0
-      },
-      {
-        "timestamp": "2026-11-26T16:30:00+01:00",
-        "value_cm": 225.0
-      },
-      {
-        "timestamp": "2026-11-26T22:30:00+01:00",
-        "value_cm": 219.0
-      },
-      {
-        "timestamp": "2026-11-27T04:30:00+01:00",
-        "value_cm": 207.0
-      },
-      {
-        "timestamp": "2026-11-27T10:30:00+01:00",
-        "value_cm": 196.0
-      },
-      {
-        "timestamp": "2026-11-27T16:30:00+01:00",
-        "value_cm": 192.0
-      },
-      {
-        "timestamp": "2026-11-27T22:30:00+01:00",
-        "value_cm": 186.0
-      },
-      {
-        "timestamp": "2026-11-28T04:30:00+01:00",
-        "value_cm": 182.0
-      },
-      {
-        "timestamp": "2026-11-28T10:30:00+01:00",
-        "value_cm": 180.0
-      },
-      {
-        "timestamp": "2026-11-28T16:30:00+01:00",
-        "value_cm": 174.0
-      },
-      {
-        "timestamp": "2026-11-28T22:30:00+01:00",
-        "value_cm": 169.0
-      },
-      {
-        "timestamp": "2026-11-29T04:30:00+01:00",
-        "value_cm": 164.0
-      },
-      {
-        "timestamp": "2026-11-29T10:30:00+01:00",
-        "value_cm": 160.0
-      },
-      {
-        "timestamp": "2026-11-29T16:30:00+01:00",
-        "value_cm": 155.0
-      },
-      {
-        "timestamp": "2026-11-29T22:30:00+01:00",
-        "value_cm": 151.0
-      },
-      {
-        "timestamp": "2026-11-30T04:30:00+01:00",
-        "value_cm": 146.0
-      },
-      {
-        "timestamp": "2026-11-30T10:30:00+01:00",
-        "value_cm": 143.0
-      },
-      {
-        "timestamp": "2026-11-30T16:30:00+01:00",
-        "value_cm": 139.0
-      },
-      {
-        "timestamp": "2026-11-30T22:30:00+01:00",
-        "value_cm": 135.0
-      },
-      {
-        "timestamp": "2026-12-01T04:30:00+01:00",
-        "value_cm": 129.0
-      },
-      {
-        "timestamp": "2026-12-01T10:30:00+01:00",
-        "value_cm": 124.0
-      },
-      {
-        "timestamp": "2026-12-01T16:30:00+01:00",
-        "value_cm": 121.0
-      },
-      {
-        "timestamp": "2026-12-01T22:30:00+01:00",
-        "value_cm": 121.0
-      },
-      {
-        "timestamp": "2026-12-02T04:30:00+01:00",
-        "value_cm": 118.0
-      },
-      {
-        "timestamp": "2026-12-02T10:30:00+01:00",
-        "value_cm": 114.0
-      },
-      {
-        "timestamp": "2026-12-02T16:30:00+01:00",
-        "value_cm": 112.0
-      },
-      {
-        "timestamp": "2026-12-02T22:30:00+01:00",
-        "value_cm": 114.0
-      },
-      {
-        "timestamp": "2026-12-03T04:30:00+01:00",
-        "value_cm": 113.0
-      },
-      {
-        "timestamp": "2026-12-03T10:30:00+01:00",
-        "value_cm": 109.0
-      },
-      {
-        "timestamp": "2026-12-03T16:30:00+01:00",
-        "value_cm": 105.0
-      },
-      {
-        "timestamp": "2026-12-03T22:30:00+01:00",
-        "value_cm": 107.0
-      },
-      {
-        "timestamp": "2026-12-04T04:30:00+01:00",
-        "value_cm": 107.0
-      },
-      {
-        "timestamp": "2026-12-04T10:30:00+01:00",
-        "value_cm": 104.0
-      },
-      {
-        "timestamp": "2026-12-04T16:30:00+01:00",
-        "value_cm": 99.0
-      },
-      {
-        "timestamp": "2026-12-04T22:30:00+01:00",
-        "value_cm": 98.0
-      },
-      {
-        "timestamp": "2026-12-05T04:30:00+01:00",
-        "value_cm": 99.0
-      },
-      {
-        "timestamp": "2026-12-05T10:30:00+01:00",
-        "value_cm": 97.0
-      },
-      {
-        "timestamp": "2026-12-05T16:30:00+01:00",
-        "value_cm": 96.0
-      },
-      {
-        "timestamp": "2026-12-05T22:30:00+01:00",
-        "value_cm": 92.0
-      },
-      {
-        "timestamp": "2026-12-06T04:30:00+01:00",
-        "value_cm": 91.0
-      },
-      {
-        "timestamp": "2026-12-06T10:30:00+01:00",
-        "value_cm": 88.0
-      }
-    ],
-    "source": "PEGELONLINE (WSV)"
-  },
-  "updated_at_utc": "2026-12-06T15:21:50Z"
+  "rhine_stations": [
+    {
+      "id": "DUISBURG-RUHRORT",
+      "name": "Duisburg-Ruhrort",
+      "sector": "Bas-Rhin",
+      "level_cm": 250.0,
+      "warn_cm": 220,
+      "crit_cm": 180,
+      "status": "Normal",
+      "timestamp": "2026-12-06T16:45:00+01:00",
+      "history_14d": [
+        {
+          "timestamp": "2026-11-22T17:00:00+01:00",
+          "value_cm": 451.0
+        },
+        {
+          "timestamp": "2026-11-22T23:00:00+01:00",
+          "value_cm": 458.0
+        },
+        {
+          "timestamp": "2026-11-23T05:00:00+01:00",
+          "value_cm": 464.0
+        },
+        {
+          "timestamp": "2026-11-23T11:00:00+01:00",
+          "value_cm": 466.0
+        },
+        {
+          "timestamp": "2026-11-23T17:00:00+01:00",
+          "value_cm": 465.0
+        },
+        {
+          "timestamp": "2026-11-23T23:00:00+01:00",
+          "value_cm": 460.0
+        },
+        {
+          "timestamp": "2026-11-24T05:00:00+01:00",
+          "value_cm": 453.0
+        },
+        {
+          "timestamp": "2026-11-24T11:00:00+01:00",
+          "value_cm": 446.0
+        },
+        {
+          "timestamp": "2026-11-24T17:00:00+01:00",
+          "value_cm": 442.0
+        },
+        {
+          "timestamp": "2026-11-24T23:00:00+01:00",
+          "value_cm": 437.0
+        },
+        {
+          "timestamp": "2026-11-25T05:00:00+01:00",
+          "value_cm": 433.0
+        },
+        {
+          "timestamp": "2026-11-25T11:00:00+01:00",
+          "value_cm": 427.0
+        },
+        {
+          "timestamp": "2026-11-25T17:00:00+01:00",
+          "value_cm": 422.0
+        },
+        {
+          "timestamp": "2026-11-25T23:00:00+01:00",
+          "value_cm": 421.0
+        },
+        {
+          "timestamp": "2026-11-26T05:00:00+01:00",
+          "value_cm": 418.0
+        },
+        {
+          "timestamp": "2026-11-26T11:00:00+01:00",
+          "value_cm": 418.0
+        },
+        {
+          "timestamp": "2026-11-26T17:00:00+01:00",
+          "value_cm": 417.0
+        },
+        {
+          "timestamp": "2026-11-26T23:00:00+01:00",
+          "value_cm": 418.0
+        },
+        {
+          "timestamp": "2026-11-27T05:00:00+01:00",
+          "value_cm": 416.0
+        },
+        {
+          "timestamp": "2026-11-27T11:00:00+01:00",
+          "value_cm": 411.0
+        },
+        {
+          "timestamp": "2026-11-27T17:00:00+01:00",
+          "value_cm": 404.0
+        },
+        {
+          "timestamp": "2026-11-27T23:00:00+01:00",
+          "value_cm": 400.0
+        },
+        {
+          "timestamp": "2026-11-28T05:00:00+01:00",
+          "value_cm": 394.0
+        },
+        {
+          "timestamp": "2026-11-28T11:00:00+01:00",
+          "value_cm": 389.0
+        },
+        {
+          "timestamp": "2026-11-28T17:00:00+01:00",
+          "value_cm": 379.0
+        },
+        {
+          "timestamp": "2026-11-28T23:00:00+01:00",
+          "value_cm": 370.0
+        },
+        {
+          "timestamp": "2026-11-29T05:00:00+01:00",
+          "value_cm": 361.0
+        },
+        {
+          "timestamp": "2026-11-29T11:00:00+01:00",
+          "value_cm": 355.0
+        },
+        {
+          "timestamp": "2026-11-29T17:00:00+01:00",
+          "value_cm": 348.0
+        },
+        {
+          "timestamp": "2026-11-29T23:00:00+01:00",
+          "value_cm": 345.0
+        },
+        {
+          "timestamp": "2026-11-30T05:00:00+01:00",
+          "value_cm": 340.0
+        },
+        {
+          "timestamp": "2026-11-30T11:00:00+01:00",
+          "value_cm": 334.0
+        },
+        {
+          "timestamp": "2026-11-30T17:00:00+01:00",
+          "value_cm": 331.0
+        },
+        {
+          "timestamp": "2026-11-30T23:00:00+01:00",
+          "value_cm": 323.0
+        },
+        {
+          "timestamp": "2026-12-01T05:00:00+01:00",
+          "value_cm": 319.0
+        },
+        {
+          "timestamp": "2026-12-01T11:00:00+01:00",
+          "value_cm": 314.0
+        },
+        {
+          "timestamp": "2026-12-01T17:00:00+01:00",
+          "value_cm": 308.0
+        },
+        {
+          "timestamp": "2026-12-01T23:00:00+01:00",
+          "value_cm": 303.0
+        },
+        {
+          "timestamp": "2026-12-02T05:00:00+01:00",
+          "value_cm": 299.0
+        },
+        {
+          "timestamp": "2026-12-02T11:00:00+01:00",
+          "value_cm": 294.0
+        },
+        {
+          "timestamp": "2026-12-02T17:00:00+01:00",
+          "value_cm": 288.0
+        },
+        {
+          "timestamp": "2026-12-02T23:00:00+01:00",
+          "value_cm": 285.0
+        },
+        {
+          "timestamp": "2026-12-03T05:00:00+01:00",
+          "value_cm": 282.0
+        },
+        {
+          "timestamp": "2026-12-03T11:00:00+01:00",
+          "value_cm": 279.0
+        },
+        {
+          "timestamp": "2026-12-03T17:00:00+01:00",
+          "value_cm": 273.0
+        },
+        {
+          "timestamp": "2026-12-03T23:00:00+01:00",
+          "value_cm": 271.0
+        },
+        {
+          "timestamp": "2026-12-04T05:00:00+01:00",
+          "value_cm": 269.0
+        },
+        {
+          "timestamp": "2026-12-04T11:00:00+01:00",
+          "value_cm": 267.0
+        },
+        {
+          "timestamp": "2026-12-04T17:00:00+01:00",
+          "value_cm": 266.0
+        },
+        {
+          "timestamp": "2026-12-04T23:00:00+01:00",
+          "value_cm": 267.0
+        },
+        {
+          "timestamp": "2026-12-05T05:00:00+01:00",
+          "value_cm": 264.0
+        },
+        {
+          "timestamp": "2026-12-05T11:00:00+01:00",
+          "value_cm": 262.0
+        },
+        {
+          "timestamp": "2026-12-05T17:00:00+01:00",
+          "value_cm": 259.0
+        },
+        {
+          "timestamp": "2026-12-05T23:00:00+01:00",
+          "value_cm": 257.0
+        },
+        {
+          "timestamp": "2026-12-06T05:00:00+01:00",
+          "value_cm": 255.0
+        },
+        {
+          "timestamp": "2026-12-06T11:00:00+01:00",
+          "value_cm": 252.0
+        }
+      ],
+      "source": "PEGELONLINE (WSV)"
+    },
+    {
+      "id": "KAUB",
+      "name": "Kaub",
+      "sector": "Goulot stratégique",
+      "level_cm": 86.0,
+      "warn_cm": 120,
+      "crit_cm": 80,
+      "status": "Bas (surcharges fret)",
+      "timestamp": "2026-12-06T16:45:00+01:00",
+      "history_14d": [
+        {
+          "timestamp": "2026-11-22T17:00:00+01:00",
+          "value_cm": 220.0
+        },
+        {
+          "timestamp": "2026-11-22T23:00:00+01:00",
+          "value_cm": 222.0
+        },
+        {
+          "timestamp": "2026-11-23T05:00:00+01:00",
+          "value_cm": 223.0
+        },
+        {
+          "timestamp": "2026-11-23T11:00:00+01:00",
+          "value_cm": 225.0
+        },
+        {
+          "timestamp": "2026-11-23T17:00:00+01:00",
+          "value_cm": 222.0
+        },
+        {
+          "timestamp": "2026-11-23T23:00:00+01:00",
+          "value_cm": 222.0
+        },
+        {
+          "timestamp": "2026-11-24T05:00:00+01:00",
+          "value_cm": 222.0
+        },
+        {
+          "timestamp": "2026-11-24T11:00:00+01:00",
+          "value_cm": 221.0
+        },
+        {
+          "timestamp": "2026-11-24T17:00:00+01:00",
+          "value_cm": 222.0
+        },
+        {
+          "timestamp": "2026-11-24T23:00:00+01:00",
+          "value_cm": 228.0
+        },
+        {
+          "timestamp": "2026-11-25T05:00:00+01:00",
+          "value_cm": 233.0
+        },
+        {
+          "timestamp": "2026-11-25T11:00:00+01:00",
+          "value_cm": 238.0
+        },
+        {
+          "timestamp": "2026-11-25T17:00:00+01:00",
+          "value_cm": 241.0
+        },
+        {
+          "timestamp": "2026-11-25T23:00:00+01:00",
+          "value_cm": 237.0
+        },
+        {
+          "timestamp": "2026-11-26T05:00:00+01:00",
+          "value_cm": 235.0
+        },
+        {
+          "timestamp": "2026-11-26T11:00:00+01:00",
+          "value_cm": 228.0
+        },
+        {
+          "timestamp": "2026-11-26T17:00:00+01:00",
+          "value_cm": 224.0
+        },
+        {
+          "timestamp": "2026-11-26T23:00:00+01:00",
+          "value_cm": 218.0
+        },
+        {
+          "timestamp": "2026-11-27T05:00:00+01:00",
+          "value_cm": 204.0
+        },
+        {
+          "timestamp": "2026-11-27T11:00:00+01:00",
+          "value_cm": 196.0
+        },
+        {
+          "timestamp": "2026-11-27T17:00:00+01:00",
+          "value_cm": 191.0
+        },
+        {
+          "timestamp": "2026-11-27T23:00:00+01:00",
+          "value_cm": 187.0
+        },
+        {
+          "timestamp": "2026-11-28T05:00:00+01:00",
+          "value_cm": 182.0
+        },
+        {
+          "timestamp": "2026-11-28T11:00:00+01:00",
+          "value_cm": 178.0
+        },
+        {
+          "timestamp": "2026-11-28T17:00:00+01:00",
+          "value_cm": 174.0
+        },
+        {
+          "timestamp": "2026-11-28T23:00:00+01:00",
+          "value_cm": 169.0
+        },
+        {
+          "timestamp": "2026-11-29T05:00:00+01:00",
+          "value_cm": 163.0
+        },
+        {
+          "timestamp": "2026-11-29T11:00:00+01:00",
+          "value_cm": 159.0
+        },
+        {
+          "timestamp": "2026-11-29T17:00:00+01:00",
+          "value_cm": 155.0
+        },
+        {
+          "timestamp": "2026-11-29T23:00:00+01:00",
+          "value_cm": 150.0
+        },
+        {
+          "timestamp": "2026-11-30T05:00:00+01:00",
+          "value_cm": 146.0
+        },
+        {
+          "timestamp": "2026-11-30T11:00:00+01:00",
+          "value_cm": 143.0
+        },
+        {
+          "timestamp": "2026-11-30T17:00:00+01:00",
+          "value_cm": 139.0
+        },
+        {
+          "timestamp": "2026-11-30T23:00:00+01:00",
+          "value_cm": 135.0
+        },
+        {
+          "timestamp": "2026-12-01T05:00:00+01:00",
+          "value_cm": 129.0
+        },
+        {
+          "timestamp": "2026-12-01T11:00:00+01:00",
+          "value_cm": 125.0
+        },
+        {
+          "timestamp": "2026-12-01T17:00:00+01:00",
+          "value_cm": 119.0
+        },
+        {
+          "timestamp": "2026-12-01T23:00:00+01:00",
+          "value_cm": 122.0
+        },
+        {
+          "timestamp": "2026-12-02T05:00:00+01:00",
+          "value_cm": 119.0
+        },
+        {
+          "timestamp": "2026-12-02T11:00:00+01:00",
+          "value_cm": 115.0
+        },
+        {
+          "timestamp": "2026-12-02T17:00:00+01:00",
+          "value_cm": 113.0
+        },
+        {
+          "timestamp": "2026-12-02T23:00:00+01:00",
+          "value_cm": 114.0
+        },
+        {
+          "timestamp": "2026-12-03T05:00:00+01:00",
+          "value_cm": 112.0
+        },
+        {
+          "timestamp": "2026-12-03T11:00:00+01:00",
+          "value_cm": 108.0
+        },
+        {
+          "timestamp": "2026-12-03T17:00:00+01:00",
+          "value_cm": 106.0
+        },
+        {
+          "timestamp": "2026-12-03T23:00:00+01:00",
+          "value_cm": 106.0
+        },
+        {
+          "timestamp": "2026-12-04T05:00:00+01:00",
+          "value_cm": 107.0
+        },
+        {
+          "timestamp": "2026-12-04T11:00:00+01:00",
+          "value_cm": 105.0
+        },
+        {
+          "timestamp": "2026-12-04T17:00:00+01:00",
+          "value_cm": 98.0
+        },
+        {
+          "timestamp": "2026-12-04T23:00:00+01:00",
+          "value_cm": 98.0
+        },
+        {
+          "timestamp": "2026-12-05T05:00:00+01:00",
+          "value_cm": 99.0
+        },
+        {
+          "timestamp": "2026-12-05T11:00:00+01:00",
+          "value_cm": 97.0
+        },
+        {
+          "timestamp": "2026-12-05T17:00:00+01:00",
+          "value_cm": 94.0
+        },
+        {
+          "timestamp": "2026-12-05T23:00:00+01:00",
+          "value_cm": 92.0
+        },
+        {
+          "timestamp": "2026-12-06T05:00:00+01:00",
+          "value_cm": 92.0
+        },
+        {
+          "timestamp": "2026-12-06T11:00:00+01:00",
+          "value_cm": 88.0
+        }
+      ],
+      "source": "PEGELONLINE (WSV)"
+    },
+    {
+      "id": "MAXAU",
+      "name": "Maxau (Karlsruhe)",
+      "sector": "Haut-Rhin / Alsace",
+      "level_cm": 375.0,
+      "warn_cm": 370,
+      "crit_cm": 330,
+      "status": "Normal",
+      "timestamp": "2026-12-06T16:45:00+01:00",
+      "history_14d": [
+        {
+          "timestamp": "2026-11-22T17:00:00+01:00",
+          "value_cm": 514.0
+        },
+        {
+          "timestamp": "2026-11-22T23:00:00+01:00",
+          "value_cm": 510.0
+        },
+        {
+          "timestamp": "2026-11-23T05:00:00+01:00",
+          "value_cm": 514.0
+        },
+        {
+          "timestamp": "2026-11-23T11:00:00+01:00",
+          "value_cm": 534.0
+        },
+        {
+          "timestamp": "2026-11-23T17:00:00+01:00",
+          "value_cm": 550.0
+        },
+        {
+          "timestamp": "2026-11-23T23:00:00+01:00",
+          "value_cm": 556.0
+        },
+        {
+          "timestamp": "2026-11-24T05:00:00+01:00",
+          "value_cm": 565.0
+        },
+        {
+          "timestamp": "2026-11-24T11:00:00+01:00",
+          "value_cm": 566.0
+        },
+        {
+          "timestamp": "2026-11-24T17:00:00+01:00",
+          "value_cm": 565.0
+        },
+        {
+          "timestamp": "2026-11-24T23:00:00+01:00",
+          "value_cm": 553.0
+        },
+        {
+          "timestamp": "2026-11-25T05:00:00+01:00",
+          "value_cm": 540.0
+        },
+        {
+          "timestamp": "2026-11-25T11:00:00+01:00",
+          "value_cm": 529.0
+        },
+        {
+          "timestamp": "2026-11-25T17:00:00+01:00",
+          "value_cm": 513.0
+        },
+        {
+          "timestamp": "2026-11-25T23:00:00+01:00",
+          "value_cm": 499.0
+        },
+        {
+          "timestamp": "2026-11-26T05:00:00+01:00",
+          "value_cm": 501.0
+        },
+        {
+          "timestamp": "2026-11-26T11:00:00+01:00",
+          "value_cm": 492.0
+        },
+        {
+          "timestamp": "2026-11-26T17:00:00+01:00",
+          "value_cm": 489.0
+        },
+        {
+          "timestamp": "2026-11-26T23:00:00+01:00",
+          "value_cm": 489.0
+        },
+        {
+          "timestamp": "2026-11-27T05:00:00+01:00",
+          "value_cm": 492.0
+        },
+        {
+          "timestamp": "2026-11-27T11:00:00+01:00",
+          "value_cm": 481.0
+        },
+        {
+          "timestamp": "2026-11-27T17:00:00+01:00",
+          "value_cm": 468.0
+        },
+        {
+          "timestamp": "2026-11-27T23:00:00+01:00",
+          "value_cm": 466.0
+        },
+        {
+          "timestamp": "2026-11-28T05:00:00+01:00",
+          "value_cm": 461.0
+        },
+        {
+          "timestamp": "2026-11-28T11:00:00+01:00",
+          "value_cm": 459.0
+        },
+        {
+          "timestamp": "2026-11-28T17:00:00+01:00",
+          "value_cm": 453.0
+        },
+        {
+          "timestamp": "2026-11-28T23:00:00+01:00",
+          "value_cm": 446.0
+        },
+        {
+          "timestamp": "2026-11-29T05:00:00+01:00",
+          "value_cm": 436.0
+        },
+        {
+          "timestamp": "2026-11-29T11:00:00+01:00",
+          "value_cm": 425.0
+        },
+        {
+          "timestamp": "2026-11-29T17:00:00+01:00",
+          "value_cm": 427.0
+        },
+        {
+          "timestamp": "2026-11-29T23:00:00+01:00",
+          "value_cm": 426.0
+        },
+        {
+          "timestamp": "2026-11-30T05:00:00+01:00",
+          "value_cm": 422.0
+        },
+        {
+          "timestamp": "2026-11-30T11:00:00+01:00",
+          "value_cm": 412.0
+        },
+        {
+          "timestamp": "2026-11-30T17:00:00+01:00",
+          "value_cm": 418.0
+        },
+        {
+          "timestamp": "2026-11-30T23:00:00+01:00",
+          "value_cm": 419.0
+        },
+        {
+          "timestamp": "2026-12-01T05:00:00+01:00",
+          "value_cm": 420.0
+        },
+        {
+          "timestamp": "2026-12-01T11:00:00+01:00",
+          "value_cm": 413.0
+        },
+        {
+          "timestamp": "2026-12-01T17:00:00+01:00",
+          "value_cm": 412.0
+        },
+        {
+          "timestamp": "2026-12-01T23:00:00+01:00",
+          "value_cm": 407.0
+        },
+        {
+          "timestamp": "2026-12-02T05:00:00+01:00",
+          "value_cm": 413.0
+        },
+        {
+          "timestamp": "2026-12-02T11:00:00+01:00",
+          "value_cm": 409.0
+        },
+        {
+          "timestamp": "2026-12-02T17:00:00+01:00",
+          "value_cm": 401.0
+        },
+        {
+          "timestamp": "2026-12-02T23:00:00+01:00",
+          "value_cm": 402.0
+        },
+        {
+          "timestamp": "2026-12-03T05:00:00+01:00",
+          "value_cm": 398.0
+        },
+        {
+          "timestamp": "2026-12-03T11:00:00+01:00",
+          "value_cm": 393.0
+        },
+        {
+          "timestamp": "2026-12-03T17:00:00+01:00",
+          "value_cm": 395.0
+        },
+        {
+          "timestamp": "2026-12-03T23:00:00+01:00",
+          "value_cm": 399.0
+        },
+        {
+          "timestamp": "2026-12-04T05:00:00+01:00",
+          "value_cm": 393.0
+        },
+        {
+          "timestamp": "2026-12-04T11:00:00+01:00",
+          "value_cm": 386.0
+        },
+        {
+          "timestamp": "2026-12-04T17:00:00+01:00",
+          "value_cm": 384.0
+        },
+        {
+          "timestamp": "2026-12-04T23:00:00+01:00",
+          "value_cm": 389.0
+        },
+        {
+          "timestamp": "2026-12-05T05:00:00+01:00",
+          "value_cm": 398.0
+        },
+        {
+          "timestamp": "2026-12-05T11:00:00+01:00",
+          "value_cm": 399.0
+        },
+        {
+          "timestamp": "2026-12-05T17:00:00+01:00",
+          "value_cm": 390.0
+        },
+        {
+          "timestamp": "2026-12-05T23:00:00+01:00",
+          "value_cm": 383.0
+        },
+        {
+          "timestamp": "2026-12-06T05:00:00+01:00",
+          "value_cm": 381.0
+        },
+        {
+          "timestamp": "2026-12-06T11:00:00+01:00",
+          "value_cm": 381.0
+        }
+      ],
+      "source": "PEGELONLINE (WSV)"
+    }
+  ],
+  "updated_at_utc": "2026-12-06T15:55:12Z"
 }
