@@ -147,11 +147,7 @@ def fetch_colza_euronext() -> list[dict]:
                 continue
 
             exp_ts = d[7]
-            label = format_maturity_label(code, exp_ts)
-            exp_date = (
-                datetime.fromtimestamp(exp_ts, tz=timezone.utc).strftime("%Y-%m-%d")
-                if exp_ts else ""
-            )
+            label, exp_date = format_maturity_label(code, exp_ts)
             maturities.append({
                 "contract_code": code,
                 "maturity_label": label,
