@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at": "2026-12-06T19:06:22.519130+00:00",
-    "updated_paris": "06/12/2026 20:06 CET",
+    "updated_at": "2026-12-06T19:59:55.131242+00:00",
+    "updated_paris": "06/12/2026 20:59 CET",
     "euronext_open": false,
     "global_open": false,
     "daily_2y_date": "2026-12-06"
@@ -47806,23 +47806,23 @@
       "low_threshold": 400,
       "crit_threshold": 350,
       "status": "low",
-      "timestamp": "2026-12-06T20:00:00+01:00"
+      "timestamp": "2026-12-06T20:45:00+01:00"
     },
     {
       "station": "Kaub",
-      "value_cm": 86.0,
+      "value_cm": 85.0,
       "low_threshold": 120,
       "crit_threshold": 78,
       "status": "low",
-      "timestamp": "2026-12-06T20:00:00+01:00"
+      "timestamp": "2026-12-06T20:45:00+01:00"
     },
     {
       "station": "Köln",
-      "value_cm": 155.0,
+      "value_cm": 156.0,
       "low_threshold": 160,
       "crit_threshold": 100,
       "status": "low",
-      "timestamp": "2026-12-06T20:00:00+01:00"
+      "timestamp": "2026-12-06T20:45:00+01:00"
     },
     {
       "station": "Duisburg-Ruhrort",
@@ -47830,7 +47830,7 @@
       "low_threshold": 250,
       "crit_threshold": 190,
       "status": "low",
-      "timestamp": "2026-12-06T20:00:00+01:00"
+      "timestamp": "2026-12-06T20:45:00+01:00"
     }
   ]
 }
