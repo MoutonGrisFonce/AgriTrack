@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at": "2026-12-06T22:28:24.712051+00:00",
-    "updated_paris": "06/12/2026 23:28 CET",
+    "updated_at": "2026-12-06T23:14:49.727213+00:00",
+    "updated_paris": "07/12/2026 00:14 CET",
     "euronext_open": false,
     "global_open": true,
     "daily_2y_date": "2026-12-06"
@@ -29950,13 +29950,6 @@
       ],
       "history_15m": [
         {
-          "time": 1796177700,
-          "open": 92.23,
-          "high": 92.37,
-          "low": 92.23,
-          "close": 92.31
-        },
-        {
           "time": 1796178600,
           "open": 92.37,
           "high": 92.47,
@@ -31697,6 +31690,13 @@
           "open": 91.47,
           "high": 91.63,
           "low": 91.42,
+          "close": 91.63
+        },
+        {
+          "time": 1796598000,
+          "open": 91.63,
+          "high": 91.63,
+          "low": 91.63,
           "close": 91.63
         }
       ]
@@ -35229,13 +35229,6 @@
       ],
       "history_15m": [
         {
-          "time": 1796187600,
-          "open": 3.764,
-          "high": 3.7669,
-          "low": 3.764,
-          "close": 3.7669
-        },
-        {
           "time": 1796188500,
           "open": 3.7662,
           "high": 3.7764,
@@ -36976,6 +36969,13 @@
           "open": 3.4568,
           "high": 3.46,
           "low": 3.4542,
+          "close": 3.46
+        },
+        {
+          "time": 1796598000,
+          "open": 3.46,
+          "high": 3.46,
+          "low": 3.46,
           "close": 3.46
         }
       ]
@@ -47802,11 +47802,11 @@
   "rhine": [
     {
       "station": "Maxau",
-      "value_cm": 375.0,
+      "value_cm": 372.0,
       "low_threshold": 400,
       "crit_threshold": 350,
       "status": "low",
-      "timestamp": "2026-12-06T23:15:00+01:00"
+      "timestamp": "2026-12-07T00:00:00+01:00"
     },
     {
       "station": "Kaub",
@@ -47814,7 +47814,7 @@
       "low_threshold": 120,
       "crit_threshold": 78,
       "status": "low",
-      "timestamp": "2026-12-06T23:15:00+01:00"
+      "timestamp": "2026-12-07T00:00:00+01:00"
     },
     {
       "station": "Köln",
@@ -47822,7 +47822,7 @@
       "low_threshold": 160,
       "crit_threshold": 100,
       "status": "low",
-      "timestamp": "2026-12-06T23:15:00+01:00"
+      "timestamp": "2026-12-07T00:00:00+01:00"
     },
     {
       "station": "Duisburg-Ruhrort",
@@ -47830,7 +47830,7 @@
       "low_threshold": 250,
       "crit_threshold": 190,
       "status": "low",
-      "timestamp": "2026-12-06T23:15:00+01:00"
+      "timestamp": "2026-12-07T00:00:00+01:00"
     }
   ]
 }
