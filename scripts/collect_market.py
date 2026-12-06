@@ -86,16 +86,24 @@ def get_market_status(cal_candidates: list[str], tz_name: str, is_fx: bool = Fal
 # ==============================================================================
 
 
-def format_maturity_label(contract_code: str, exp_ts: int | None) -> str:
-    if exp_ts:
-        dt = datetime.fromtimestamp(exp_ts, tz=timezone.utc)
-        return f"{MONTH_FR[dt.month]} {dt.year}"
+def format_maturity_label(contract_code: str, exp_val: int | None) -> tuple[str, str]:
+    """Décode proprement le mois/année depuis le code contrat (ex: ECOK2027 -> Mai 2027)."""
+    label = contract_code
     m = re.search(r"ECO([FGHJKMNQUVXZ])(\d{2,4})", contract_code)
     if m:
         month_num = CODE_TO_MONTH.get(m.group(1), 1)
         yr = m.group(2) if len(m.group(2)) == 4 else f"20{m.group(2)}"
-        return f"{MONTH_FR[month_num]} {yr}"
-    return contract_code
+        label = f"{MONTH_FR[month_num]} {yr}"
+
+    exp_date = ""
+    if exp_val:
+        s = str(exp_val)
+        if len(s) == 8 and s.isdigit():
+            exp_date = f"{s[:4]}-{s[4:6]}-{s[6:8]}"
+        elif exp_val > 100_000_000:
+            exp_date = datetime.fromtimestamp(exp_val, tz=timezone.utc).strftime("%Y-%m-%d")
+
+    return label, exp_date
 
 
 def fetch_colza_euronext() -> list[dict]:
