@@ -11,10 +11,20 @@ def ensure_data_dir():
 
 
 # ==============================================================================
-# COUCHE STOCKAGE ISOLÉE
-# Pour migrer vers Supabase plus tard, il suffira uniquement de modifier
-# les fonctions append_csv_rows() et save_latest_snapshot() ci-dessous.
+# COUCHE STOCKAGE ISOLÉE (prête pour migration Supabase)
 # ==============================================================================
+
+
+def load_latest_snapshot() -> dict:
+    """Charge le dernier instantané pour préserver les actifs fermés ou fériés."""
+    filepath = os.path.join(DATA_DIR, "latest.json")
+    if not os.path.isfile(filepath):
+        return {}
+    try:
+        with open(filepath, mode="r", encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return {}
 
 
 def append_csv_rows(filename: str, fieldnames: list[str], rows: list[dict]):
