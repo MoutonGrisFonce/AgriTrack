@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T12:07:57.001160+00:00",
+  "updated_at": "2026-12-07T13:28:17.472649+00:00",
   "count": 60,
   "items": [
     {
@@ -529,29 +529,6 @@
       ]
     },
     {
-      "id": "3bce1809a2fd",
-      "title": "Three industry leaders shortlisted for Fleet Europe Hall of Fame 2026",
-      "source": "Global Fleet",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa3FLbFBIODlrNGxLcktlcElvTlhpLTJyRWdxY0Z4TDh4N0xoeGxaZmx4aS04WXBYSWlpcnlrNmVJTktjTnE4emxaald1cTJTQVZ3eDhIWHc5LXlFSWlkbmNzdS1NV0JtR2NSc1N1REM3SUdXTVZWZTM4WlU2cnJ3SHAtZzRPY21HS3JyZG1mVGhnc05teUhxMzg4S0RuV19XS3ljUENvUEZSZ2FnQzFzV0FfRmc2LUtjd09V?oc=5",
-      "published_at": "2026-09-24T07:00:00+00:00",
-      "ts": 1790233200,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
-      "id": "dc72939aa11c",
-      "title": "USDA cuts Black Sea wheat export forecasts as shipping disruptions deepen",
-      "source": "Miller Magazine",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbm11MklBb1RnTmdxWWtpMjRTa29JWkpxZmhIZkNnZGNzczJmeHE5MFpLZGJNaktqUWNOd0htWDhYLWx0akRVYUhaQWVBSjVWTFFLdnFkQXMwUXJxSDBlRXFmRjYydmt6dWNmTXpYVXBxUDNzTjJpenlFRXFzMTNOSzJQX3BzY3hQbXFkeC0yckxCNmYxQ25wYU9ieUxFV1R4ck5tMWpyWkVLZW1INDNz?oc=5",
-      "published_at": "2026-09-15T11:44:12+00:00",
-      "ts": 1789472652,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
       "id": "7adb3d2e113b",
       "title": "Grains End Lower Post-WASDE: Is the Rally Over?",
       "source": "AgWeb",
@@ -671,6 +648,29 @@
       "ts": 1787036400,
       "tags": [
         "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "f5c959f7845e",
+      "title": "Canola Futures Price Chart — ICEUS:RS1!",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTGVFRW9uRFZCcy1PR2IwTUZxdUJ2NlBxM3Jmb1NFQlhza0xNZk1ocFRHcWVDOGtnTmp2MmJWRlJ4T25SZnZyeU1iUUpJcTNEYnRwMHZub3VOOUU?oc=5",
+      "published_at": "2026-08-17T07:00:00+00:00",
+      "ts": 1786950000,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "31541ad98682",
+      "title": "Rapeseed/Colza Futures Price Chart — EURONEXT:ECO1!",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yZXNoMGhxbG9ZaE43dFU4bEZPbW41NUdIRlp5MTYteXFnb2t4bXJ5aTRoNGRVTTdEMU1iLVdGdlFqbl9CN3o2WFljRlpoMWVmVkJZbzBYV3FESFFFUWZTOQ?oc=5",
+      "published_at": "2026-08-17T07:00:00+00:00",
+      "ts": 1786950000,
+      "tags": [
+        "COLZA",
+        "CÉRÉALES"
       ]
     }
   ]
