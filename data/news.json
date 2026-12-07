@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T22:32:48.471661+00:00",
+  "updated_at": "2026-12-07T23:37:01.242633+00:00",
   "count": 60,
   "items": [
     {
@@ -213,12 +213,12 @@
       ]
     },
     {
-      "id": "093677989d19",
-      "title": "Canola futures weaker Monday morning - Manitoba Co-operator",
-      "source": "Manitoba Co-operator",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRFN4TFVQNV9HQWJsQ0poS1EtRGFjQ1RLYVI5N2FzaEFzc0ZESERiYlNRTTVLRjg0NGIzSE01WExDYkd6ZFNsUUN6dnVsckF2UDZvOEs0R1ptUllYVHBXNnFod3lVOWFNSFVkTndnbmlSb1VIT0Y3Q2NCQWxJTnFscVNha1FGbzNkUF9QbWlaZ20?oc=5",
-      "published_at": "2026-12-07T14:03:24+00:00",
-      "ts": 1796652204,
+      "id": "72bcc525b40c",
+      "title": "Canola futures weaker Monday morning",
+      "source": "Farmtario",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeFc3OWFEQWl4WjlGaFltUy16M1pLTEhWY3JMdWs0ejJDd21YbFpxZlJRMTZsRngzYjRVNnlrSEd4SVNMeFIzOWl5c1AzTUJHaURKaDJvSDNOdzdWSEtvMFEwX2ZpZkd6cW9URmMxSF9ZYTd4YkFxOUZiYkgzUnFYTQ?oc=5",
+      "published_at": "2026-12-07T14:12:51+00:00",
+      "ts": 1796652771,
       "tags": [
         "COLZA"
       ]
@@ -255,6 +255,28 @@
       "ts": 1796627487,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "a10fad7265c7",
+      "title": "Le blé Euronext recule face à une offre mondiale révisée à la hausse - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRVBzRmZXVmRfSHNWNk5WdFNLZHhGa0tBakdnLUxMRkNhZ1Jub2V0QnVwRzVkek1IVFl5V0tRNTl4YWY2M2paVWtacjl1MEx2T1VGcW9NelVrekZ2LTljWEwwbGpGc3ZwRnFUbVBsbXdvTE1CZHhGSDVsaXhkbF9zU3ZwZWxjajBtbkREVUpIZTRwY2J1UlpvUkh6Q01aaW_SAaQBQVVfeXFMT3Zkc0NWbVJpVVNmTFF6dmpQT3F3UnlKLTEyNFN5a0FfbU93YTZyc2xQSHBtdGlYM1JfNFlGNzM1X0J1RFRTZVkyVmNPVXN6SXdwQ1FMU2h5S0E5TXVyVWJPS2pZeUlqWG1fd0R3b2NoUW9MV0hWLXdWQ0RKVXZsOF9OY3puRU1mbndwYzFmdUZtOC1kLWF4Qm0yNmJIdGVLRXJ1SEM?oc=5",
+      "published_at": "2026-12-06T23:34:58+00:00",
+      "ts": 1796600098,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "ba3def261c74",
+      "title": "Indonesia-Malaysia Encourage Europe to Recognize ISPO and MSPO Palm Oil Certifications",
+      "source": "VOI.ID",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE81VGRrWEc0aVl4MU40akd2bURWRmw1MGNfZ3M5T2trZ0VyZFFSaTlvUkMzOTN5ckhlWVRvLTduVHNXT0lhNVdB?oc=5",
+      "published_at": "2026-12-04T19:53:36+00:00",
+      "ts": 1796414016,
+      "tags": [
+        "BIODIESEL"
       ]
     },
     {
@@ -516,18 +538,6 @@
       ]
     },
     {
-      "id": "edeb028be320",
-      "title": "Les prix du maïs américain décrochent après le rapport USDA - Terre-net",
-      "source": "Terre-net",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQlIxTTN2MWwyZHI0UDBiMjlrQ1ViUERmWGQydlU0OFBsd3RISGpiT2gxMk95RGxuelVrNVFlLXJ0dDZ6NHBsSW5lMGZONEFuWUg4YkdTTjhnWjFYV3p5amE4Rm5Va1hRNDJDMDkxS0VDOXoxdFdjSGNTYUVrczBNUGhLTm8xZFVsOEZxNHp3YkFWZm1aQVZ5X2xQX3pLcDZwdW1Say1UaHBYRzBRSkgyTTVBUjZtVTRsRnpWMlZfMkM5UdIBxwFBVV95cUxObFFiMjNjeWd3a0JsZHEtRG4xaWlEQUpqeUJEWEVWRTlVeURNY2hyZXhtVWtoM0dQbGdtSmIxTHNYSUFnYkZBMHBsaWxZckN3dDdNX01QN25aUXhwLWViYlA2MnFfUk5tRmcxMDhIelVRUjJIQWNDQ1RVSXpoYmM4Yjg3SGxwdktwQ1h4YzZnZG01alJndVczcXRmNzNHUXAwbnlld2NuREtORHQ5LUh4RjhuemRNQ3ZTY05UeGdzejBKQUt5aFJN?oc=5",
-      "published_at": "2026-10-10T07:00:00+00:00",
-      "ts": 1791615600,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
       "id": "7e1914f2cbfe",
       "title": "Grain Markets Mixed as Traders Await USDA Stocks Report",
       "source": "Farms.com",
@@ -536,17 +546,6 @@
       "ts": 1790578800,
       "tags": [
         "MACRO"
-      ]
-    },
-    {
-      "id": "3bce1809a2fd",
-      "title": "Three industry leaders shortlisted for Fleet Europe Hall of Fame 2026",
-      "source": "Global Fleet",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa3FLbFBIODlrNGxLcktlcElvTlhpLTJyRWdxY0Z4TDh4N0xoeGxaZmx4aS04WXBYSWlpcnlrNmVJTktjTnE4emxaald1cTJTQVZ3eDhIWHc5LXlFSWlkbmNzdS1NV0JtR2NSc1N1REM3SUdXTVZWZTM4WlU2cnJ3SHAtZzRPY21HS3JyZG1mVGhnc05teUhxMzg4S0RuV19XS3ljUENvUEZSZ2FnQzFzV0FfRmc2LUtjd09V?oc=5",
-      "published_at": "2026-09-24T07:00:00+00:00",
-      "ts": 1790233200,
-      "tags": [
-        "BIODIESEL"
       ]
     },
     {
