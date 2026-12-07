@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T23:58:09.376289+00:00",
+  "updated_at": "2026-12-07T00:52:16.575847+00:00",
   "count": 60,
   "items": [
     {
@@ -18,17 +18,6 @@
       "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published_at": "2026-12-05T08:00:00+00:00",
-      "ts": 1796457600,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "e43437ed79bc",
-      "title": "VIRIDIEN Cours Action VIRI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15WlZRN0ZxanJKSXNxYmE2WlgzcGRVNGhublZBWjhxS2YwT19NSzh1aWYwYWdTWlltRkdiZ3VjRlhvMDlmRFRDTndhY0ctc3U5U2JV?oc=5",
       "published_at": "2026-12-05T08:00:00+00:00",
       "ts": 1796457600,
       "tags": [
@@ -56,6 +45,28 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
+      ]
+    },
+    {
+      "id": "c97a1e0d09f2",
+      "title": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
+      "published_at": "2026-12-04T17:20:56+00:00",
+      "ts": 1796404856,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "f4317cc3a34c",
+      "title": "STELLANTIS Cours Action STLAP, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NR0Rfci13d0ZjSVNlQXVlSU5WdG9HZTJmNTRzZ1BhWXhiQzlKa1diY25Ebi1KS0ZiN0NLWENYOTRFOUtLRjVvWmRsdk1NUS0zblRQeg?oc=5",
+      "published_at": "2026-12-04T17:20:42+00:00",
+      "ts": 1796404842,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -180,12 +191,12 @@
       ]
     },
     {
-      "id": "f4317cc3a34c",
-      "title": "STELLANTIS Cours Action STLAP, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NR0Rfci13d0ZjSVNlQXVlSU5WdG9HZTJmNTRzZ1BhWXhiQzlKa1diY25Ebi1KS0ZiN0NLWENYOTRFOUtLRjVvWmRsdk1NUS0zblRQeg?oc=5",
-      "published_at": "2026-12-04T08:00:00+00:00",
-      "ts": 1796371200,
+      "id": "50f27c94941d",
+      "title": "Prix du maïs en Europe, 4 déc. 2026 : EUR 0.15/kg FCA",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRE1MbUwwODRfV3VrSWU1aHdkT0xJTElhdjh6VWI3ejdhc2pta0VUVW1XMGJyYndSbEhiMWdWU1B1cUp0T3dTTjlXNk5tUDc5dVMtdGNYeHhKSmZ2LXVzWEZIOHR6YzRBall0MF9rRmFINjlGR0p3azRiUGpWaXUtS19tS0o0dnJQUkZZbTM0ZU5pcXNWQmptSmVsSGlRV3dDVFRteThLMFRGTF9LekVIMTRfbVp0OWFHcElpWTNLdm5IaHdOMXNZbkx2Q3F3MXlvTUhTeERKZmdtUU9WT1Fma0dHRmlnWms?oc=5",
+      "published_at": "2026-12-04T07:50:40+00:00",
+      "ts": 1796370640,
       "tags": [
         "CÉRÉALES"
       ]
@@ -204,23 +215,23 @@
       ]
     },
     {
-      "id": "7f15fbf11f5b",
-      "title": "ICE canola futures drop ahead of Canada crop report By Investing.com",
-      "source": "Investing.com Australia",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN0V0ZzZxUkkyeVVBYXlqRTBudW1wc0tubkExUUdpZV9aS0RlU0lhLUJuWlpWaUQ4ZVp1OTAySjdTMHNLNHlwVmdOUTJzNXZYU2xOWFFOLUxSQ080T2gwazN6VkFuOWhrYjVvazRIZHdMZ0d0dnlYcEI1U2VSSGR1b3VCQmhwQjVWYUd3SkREV3BqQjVHMzJhYm44d2VCaG5iRDF0TDY2RWdhLTNSaWk5ZzNB?oc=5",
-      "published_at": "2026-12-03T21:21:59+00:00",
-      "ts": 1796332919,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "d2d012de0ae3",
       "title": "ICE canola futures drop ahead of Canada crop report",
       "source": "Investing.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUFlyaDhpN21vOUcydXNkSS1ybFEwd1Y4T1poRUNBbVAxd3RNaHRzMnhLZ3BKZjFJYjlwUzB4TWFzRXhPRmhVcTF4N2xaUl8zMU5UUUhIbVFmaXdzNWxxYXBCRUhNX2tBRElYV2NyV3pvdW5vRjVheU5icV9zRV9UbEJ6RFZWdnpMYXluLXR4OUtrZVRMQnhPby0yZjdwNWRZd1B4RHdIUjloZ05Jd2ZjWmtB?oc=5",
       "published_at": "2026-12-03T20:08:08+00:00",
       "ts": 1796328488,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "21c8f2180635",
+      "title": "ICE Midday: Canola pulling back - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNVpvTmRKQnRmTVVHM19GLXJxQlI2UDIwUGVQc1h3MGU1REFVbzdMcUZob2l3bk1adzVwSzFpd1dUSkFuSjJHZ3o3VHhUNjVVZG5iRUo1LTFCNUU4T1BkRmltSTg5dXdZNk9aekhRSmpfWXBBbC1jYzdzaUZseGhaSFViaU05Zw?oc=5",
+      "published_at": "2026-12-03T16:15:43+00:00",
+      "ts": 1796314543,
       "tags": [
         "COLZA"
       ]
@@ -243,6 +254,17 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM2VIckNBdkVOSmZPdnpidVpDTUV1bjZNeEhNSWhXeDdoRFpkRy03S25jS1ZhZTB1ZU1yelRrOUVBV1hUMmFRVlBINElvR0o2bTVSeWhrR0N6NGcwU1B1dmcwVlBFVGNJTzJGWElIUVI1dWNzU3BDR25PNFFrRHNaUDVfcXV5VnNBa0c3Z0tRQ2xlTU9TNHpfUlgyR041S2J3d3Nodk9QZ0s4emt2cDVxeFI5ZlFMYXhyZnc?oc=5",
       "published_at": "2026-12-03T08:33:48+00:00",
       "ts": 1796286828,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "4ce837ccf360",
+      "title": "Prix des céréales - Repli des cours du blé et du maïs sur les marchés à terme en récolte 2023 mais hausse en récolte 2024",
+      "source": "reussir.fr",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMjlNWFo4ZGRLV0dqdmNfcEI5cWNXZ1phb01qdkpocks0R1Vmc1NqZmhDeVk3dE1mQndFR2g0R1RhbTgzSTE5QThBcE9pYm4xNlFpOGwza3VwUGEzZjlPNUtMOGI1aWV0NlNLVnRRNEJ3N1llYW5PUUs0elZJWXU1MWpNLVN0YnlqbWdQNkZQS1Z5QjlhQm1rUzhadHhtTGNmZTl6Rlg2eDc2M0RTaFkzWE92ai1WV1ZRLUtuRVdR?oc=5",
+      "published_at": "2026-12-03T08:00:00+00:00",
+      "ts": 1796284800,
       "tags": [
         "CÉRÉALES"
       ]
@@ -371,25 +393,14 @@
       ]
     },
     {
-      "id": "5dde1448c1f1",
-      "title": "\"C'est la pire récolte du siècle\", les producteurs de maïs enregistrent une baisse de production de 50 %",
-      "source": "France 3 Régions",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPNjhSMnlLOEFEbFlzNEF3Wnlid2hzUmJCT2U5RFlGRkQtZHJzYjcxUUZ6ckcyeGV6UVpoVFVfWi1IVmpOOWJoS1NGUnNVeVBoSVQ0Z2lSVEFCMWhFX1pKMk5EbXpWa0p3QVk4UXNyTVlvUGw1X2RGZ3pFN2JiT3h6ZEZPbi1yT0diM29ob252MzlWV0xkZWFfYXJWcHpnbW9LclRwR21tMW0xaDZWcTlzOWxhNzd6SHMzT0NVcXhXbDFjRDBpNVhCUmdibVFOc0N4MUpUSzRxLXpWS3hPaWhkMDRwRmpQUlprNmtGRmFleGR0V0hmT2xDODE5cnd3WG52YXVfTDdhTTBwb0N5RTZn?oc=5",
+      "id": "5bf7f391f564",
+      "title": "ICE canola futures fall as vegoils and crude oil weaken",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN0dkNl9wVTctdG9TM3l0WjZEanNsNWF4THlhSVM5UnY1aWNsMWEtVmxSQTJHbURSbndwczlibWhETDVVYkQxeXMweDFSWkVJNHVsd1Q1NGxRX1ZPTHhBQkFaTGRaVVY1Tkh0SWZfd1hYVzg2NkNFbnA2Y01XM1BjS1pIa1paX2g1UFBuRXZwNFJmY3JWQ20xSmFyU0J0NlRRbFk0VHNlcmhPUjdBR0lTd0FYLTBYY0E?oc=5",
       "published_at": "2026-11-18T08:00:00+00:00",
       "ts": 1794988800,
       "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "0a3c6b1abecf",
-      "title": "Strasbourg. Les producteurs de maïs se réunissent après une récolte catastrophique",
-      "source": "L'Alsace",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNXzRLRlp0Y0lYZnVFSkZMR2NJSEJ6bnZsd1FKVnBWd2IyS3Y3TE01MzFWU3RqVkFwLWZFTFktd1lzUVpuM1huQnY3WXQ0Y1BjdXJ3S2dSSEFKRjg1T21uMHd3LWs4anFXejFJQTE0TmlieFZwSDcxakdXRTY3eUIxYkllS1YyX05WSzV1UlkycUh2OUgtcDgwNERXXzZReWhDRjR1OW45VmJTemlGVzd4NXJHUWRrcjdKSkhV?oc=5",
-      "published_at": "2026-11-17T08:00:00+00:00",
-      "ts": 1794902400,
-      "tags": [
-        "CÉRÉALES"
+        "COLZA"
       ]
     },
     {
@@ -505,17 +516,6 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
-      ]
-    },
-    {
-      "id": "954cd0b92655",
-      "title": "Final Canola Harvest Estimates",
-      "source": "Pullman Radio",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByWExvQ0tuYzc2SmZNdE83Qm5oaGFIMWk2Zzg4Xzc0WDVGd0t0VFJSblpTX1d6bEhfRUMtcWtZdmtlaGxyUWZjZll4TGtRZTg4eDJhdWZVX081Q1dLeEdQR2JIMzRudkU?oc=5",
-      "published_at": "2026-10-09T07:00:00+00:00",
-      "ts": 1791529200,
-      "tags": [
-        "COLZA"
       ]
     },
     {
