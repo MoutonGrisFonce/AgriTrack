@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-07T00:52:16.575847+00:00",
+  "updated_at": "2026-12-07T02:10:15.494579+00:00",
   "count": 60,
   "items": [
     {
-      "id": "c67decbd075e",
-      "title": "NASDQ24372SPLOPENS (A58FS) - Cours Turbo | DE000FE3JK34 - Cotation EURONEXT ACCESS PARIS",
+      "id": "b8cfb4cd486a",
+      "title": "NASDQ27400C 0327B (BLK3B) - Cours Warrant | NLBNPFR2P4G2 - Cotation EURONEXT ACCESS PARIS",
       "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc0RBOGNPQWptVTloSUlhbGxQSFVsRl83NnZCa3B5b2E3UFQ4THFlTUtPejZIN0diUGhqR19ZTUZMRDcxb25LbTItRzR5bGlRNDBlWFUzdkR5VmJEVEg5WjJpSlpZUnBqNWg4R3lsQldrNnRYZUFxeTFkQmtQMjJZVWhVVlE0SGdEYm5TR1A5VFBoR1RrYWRZQklCcmtkaG9wbUVlR292WjlpQmViZ1JWUFJSOA?oc=5",
-      "published_at": "2026-12-06T16:18:48+00:00",
-      "ts": 1796573928,
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM09IbGN4bWlEX2M3R29hNWNBOV9zYUdnX2ljdVhfTG1VUGs4WHpwYWxQQzRhcnYyLVIyT1hQdUxEOHlHTUx1eHA4Y1VLS09ZZjRKQnY2R0pVZHJEaFRyMHlMU0Q5RHAzSWk0YjNDQjRZMGpfVHMxT0RIVHZSVExUT2h0bVowMWZXdnhadkFfX2VaV28yTlk3UXdsQVBxLUI2b3g5N3NlNmE3NHZrcWVQSFBR?oc=5",
+      "published_at": "2026-12-07T01:17:38+00:00",
+      "ts": 1796606258,
       "tags": [
         "CÉRÉALES"
       ]
@@ -33,6 +33,17 @@
       "ts": 1796418376,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "ba3def261c74",
+      "title": "Indonesia-Malaysia Encourage Europe to Recognize ISPO and MSPO Palm Oil Certifications",
+      "source": "VOI.ID",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE81VGRrWEc0aVl4MU40akd2bURWRmw1MGNfZ3M5T2trZ0VyZFFSaTlvUkMzOTN5ckhlWVRvLTduVHNXT0lhNVdB?oc=5",
+      "published_at": "2026-12-04T19:53:36+00:00",
+      "ts": 1796414016,
+      "tags": [
+        "BIODIESEL"
       ]
     },
     {
@@ -226,17 +237,6 @@
       ]
     },
     {
-      "id": "21c8f2180635",
-      "title": "ICE Midday: Canola pulling back - Manitoba Co-operator",
-      "source": "Manitoba Co-operator",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNVpvTmRKQnRmTVVHM19GLXJxQlI2UDIwUGVQc1h3MGU1REFVbzdMcUZob2l3bk1adzVwSzFpd1dUSkFuSjJHZ3o3VHhUNjVVZG5iRUo1LTFCNUU4T1BkRmltSTg5dXdZNk9aekhRSmpfWXBBbC1jYzdzaUZseGhaSFViaU05Zw?oc=5",
-      "published_at": "2026-12-03T16:15:43+00:00",
-      "ts": 1796314543,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "e1760d67e4f7",
       "title": "Le blé Euronext peine à retrouver sa dynamique positive - Terre-net",
       "source": "Terre-net",
@@ -254,17 +254,6 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM2VIckNBdkVOSmZPdnpidVpDTUV1bjZNeEhNSWhXeDdoRFpkRy03S25jS1ZhZTB1ZU1yelRrOUVBV1hUMmFRVlBINElvR0o2bTVSeWhrR0N6NGcwU1B1dmcwVlBFVGNJTzJGWElIUVI1dWNzU3BDR25PNFFrRHNaUDVfcXV5VnNBa0c3Z0tRQ2xlTU9TNHpfUlgyR041S2J3d3Nodk9QZ0s4emt2cDVxeFI5ZlFMYXhyZnc?oc=5",
       "published_at": "2026-12-03T08:33:48+00:00",
       "ts": 1796286828,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "4ce837ccf360",
-      "title": "Prix des céréales - Repli des cours du blé et du maïs sur les marchés à terme en récolte 2023 mais hausse en récolte 2024",
-      "source": "reussir.fr",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMjlNWFo4ZGRLV0dqdmNfcEI5cWNXZ1phb01qdkpocks0R1Vmc1NqZmhDeVk3dE1mQndFR2g0R1RhbTgzSTE5QThBcE9pYm4xNlFpOGwza3VwUGEzZjlPNUtMOGI1aWV0NlNLVnRRNEJ3N1llYW5PUUs0elZJWXU1MWpNLVN0YnlqbWdQNkZQS1Z5QjlhQm1rUzhadHhtTGNmZTl6Rlg2eDc2M0RTaFkzWE92ai1WV1ZRLUtuRVdR?oc=5",
-      "published_at": "2026-12-03T08:00:00+00:00",
-      "ts": 1796284800,
       "tags": [
         "CÉRÉALES"
       ]
@@ -393,6 +382,17 @@
       ]
     },
     {
+      "id": "4856d553b1e6",
+      "title": "Canola futures retreating early Wednesday",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSVB4M2VTU3Y1TjdWSE5oTDZhMjBvNUZPTlRIc0dKTkVQbWM0bUxXOVhaaHN0YURaR2dDZkVBbmdvb0lydHpHOG1hdE1Ud3VsLVkwTldTRURGb2RRTF9RdmdodU9xSno0c0NValdUckljMXAtZHlOR1dkS2phUDZvaXNDdWF6b1Fk?oc=5",
+      "published_at": "2026-11-18T14:33:11+00:00",
+      "ts": 1795012391,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "5bf7f391f564",
       "title": "ICE canola futures fall as vegoils and crude oil weaken",
       "source": "Investing.com",
@@ -401,6 +401,17 @@
       "ts": 1794988800,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "0a3c6b1abecf",
+      "title": "Strasbourg. Les producteurs de maïs se réunissent après une récolte catastrophique",
+      "source": "L'Alsace",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNXzRLRlp0Y0lYZnVFSkZMR2NJSEJ6bnZsd1FKVnBWd2IyS3Y3TE01MzFWU3RqVkFwLWZFTFktd1lzUVpuM1huQnY3WXQ0Y1BjdXJ3S2dSSEFKRjg1T21uMHd3LWs4anFXejFJQTE0TmlieFZwSDcxakdXRTY3eUIxYkllS1YyX05WSzV1UlkycUh2OUgtcDgwNERXXzZReWhDRjR1OW45VmJTemlGVzd4NXJHUWRrcjdKSkhV?oc=5",
+      "published_at": "2026-11-17T08:00:00+00:00",
+      "ts": 1794902400,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -459,6 +470,17 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
+      ]
+    },
+    {
+      "id": "24d94a443e24",
+      "title": "Canola market feeling harvest pressure",
+      "source": "AgUpdate",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORHNOMzlXcWNtYkUydDlMME5rXzk4Q1d6bk15OUNQWHB5RE5LeUV0VHJLbUZBYkxaaFRiVmdKS1A1cTBzSjU1azZ6bTBlMWE0c2pjZXRwSUpqNFlLWHlTOEdRTHNlOTFIMWJZaW85aVZhajYzaHNJZV95VXpTb0RQQXRtaTBXU1VHbnZCUXBrdEp3aHMwMjZuc3A1cVdNX0FzbmlJ?oc=5",
+      "published_at": "2026-11-10T08:00:00+00:00",
+      "ts": 1794297600,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -527,17 +549,6 @@
       "ts": 1790578800,
       "tags": [
         "MACRO"
-      ]
-    },
-    {
-      "id": "3bce1809a2fd",
-      "title": "Three industry leaders shortlisted for Fleet Europe Hall of Fame 2026",
-      "source": "Global Fleet",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa3FLbFBIODlrNGxLcktlcElvTlhpLTJyRWdxY0Z4TDh4N0xoeGxaZmx4aS04WXBYSWlpcnlrNmVJTktjTnE4emxaald1cTJTQVZ3eDhIWHc5LXlFSWlkbmNzdS1NV0JtR2NSc1N1REM3SUdXTVZWZTM4WlU2cnJ3SHAtZzRPY21HS3JyZG1mVGhnc05teUhxMzg4S0RuV19XS3ljUENvUEZSZ2FnQzFzV0FfRmc2LUtjd09V?oc=5",
-      "published_at": "2026-09-24T07:00:00+00:00",
-      "ts": 1790233200,
-      "tags": [
-        "BIODIESEL"
       ]
     },
     {
@@ -656,17 +667,6 @@
       "title": "Canola Futures Price Chart — ICEUS:RS1!",
       "source": "TradingView",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTGVFRW9uRFZCcy1PR2IwTUZxdUJ2NlBxM3Jmb1NFQlhza0xNZk1ocFRHcWVDOGtnTmp2MmJWRlJ4T25SZnZyeU1iUUpJcTNEYnRwMHZub3VOOUU?oc=5",
-      "published_at": "2026-08-17T07:00:00+00:00",
-      "ts": 1786950000,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "5a38b24d437b",
-      "title": "Canadian farmers fight heavy disease threat as harvest approaches",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTnZXRzAtcHZPNE5pZDlKOENWWXNWem43ZzZnMlFxTlpDUGxSZDZpZENGa1hzMkFkc2lBWjk1dkgzVUJGdVJYcjVYWGRxZFhDVmZpSHpZSFpnRUYxanZGNjNBSjVYMjlKNUw5OFdFcmZHTi1ONVV1Q1BZU3RSeWNfMVBnQlJGVlIyckJKaHFRZ1M1WnNSQkxwVmpqcHU4U191LVplVF9yU25sczNrMW9JQ0NESUF2OExsRGhB?oc=5",
       "published_at": "2026-08-17T07:00:00+00:00",
       "ts": 1786950000,
       "tags": [
