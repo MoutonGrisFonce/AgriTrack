@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-07T18:55:10.671804+00:00",
+  "updated_at": "2026-12-07T20:26:34.550983+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "e1b4d887ebe9",
+      "title": "Veolia Environnement (100) Cal",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNc015NW5jT3pqTDdGWm91RjVHRkx5V0tyM2tSM3hCajB2Wnl6TmxPc0dydTAyd2plSkRkcU9QUlJoRnEzeWIzSm5qT2RLNTRMTXUzNlRRbkl0T2hCN3lVNERnU29OU1NzdmNCcjIzMWFIOEtUVi12VWZFdlUzOXdyQi1YMFlHT01kRlB0UjMwQ3pCR2ozaS1WUWNBa21GdUJlQjk4N2NtRUxNUDJqVWpqSzB6dzd1YWxaTXNfMV9EanY4Mnh5N0o5YnZORjZhNDFmZXQyaHE3OA?oc=5",
+      "published_at": "2026-12-07T20:13:48+00:00",
+      "ts": 1796674428,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "8ff239c17592",
+      "title": "Tubize-Fin - Stock Option Jan",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcFBxUm1WbHNYOVhWSGphSTlxSTRSOFRwTzV1bU1ILXIyUk5BS1p0Tm43bGpYQ1ZsWkFoYVFENnB3bHpHVHRESEFuODNERGpHc2ZneXVmR0ViaDZCdDdiTllmVUFLVFVHU3pwajdGQW05XzFWWE5fQzQyaEtfLTNIVnAzRmZxUExYRm02QkZ4bjJMQ2NMUGZTdjAzcUhFTS1EWnpwUzdrcjBlMUZzcWhrTkJtMHFiMmp3ZlBVeExVZ21pUW1vM2hzTTJNZGFfWFU?oc=5",
+      "published_at": "2026-12-07T20:13:39+00:00",
+      "ts": 1796674419,
+      "tags": [
+        "COLZA"
+      ]
+    },
     {
       "id": "a6c7600274c1",
       "title": "BNP Paribas (100) Diagonal Cal",
@@ -14,17 +36,6 @@
       ]
     },
     {
-      "id": "e4cb58966d74",
-      "title": "Lotus Bakeries - Mini Stock Op (LOTMF2713700) - Cours Option | BEEX00887543 - Cotation EURONEXT BRUSSELS - DERIVATIVES",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUFR5UTdmeFlRZG1jM0UtQk1XeDlrMFo3d3VEUFF1R0ZBSEp0Qi1lWGE3UXlEbTRHY0VrU01ZR3dHbWR0RU1LaVNRNjNPalRESWloNENETnZGNUE1bTgyWklTUV9oSHVxdkZxem95T3h0VHNDR0ppM2tldzc3dHZfc2dKdXpoM2pCeElHTkpfS09INnBkSzhDZFBUS3JVM1RKVnlFNVQ3alJnVldaalpKcmxuaHg4bVZNTDBPdG9qdGZIYTRHVXJvNXlWTUtZMGhTNkhXTQ?oc=5",
-      "published_at": "2026-12-07T18:52:31+00:00",
-      "ts": 1796669551,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "11ed3cb9545d",
       "title": "Rapeseed Prices Canada, 7 Dec 2026: Sharp ICE Canola Drop",
       "source": "CMB News",
@@ -33,17 +44,6 @@
       "ts": 1796667116,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "9cdb77222ec3",
-      "title": "NVDA 168.2SPSOPENB (EKF5B) - Cours Turbo | FRBNPP12GA00 - Cotation EURONEXT ACCESS PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1BoZXdsVjBtcGdVT0Fma2E0LTJBbEFoMlBKVzZmeTdFUklacmdFSWx1SUNmOW55anpTNzRCNF85Y3BzTjhrbDdjYUxRSDd4R3I3T05Yc3RaSzhPZllhVUFTU0hKWEpZTlZGWTdTeXkzaVY1TWtCT1ZvZk1xSFVWdDFpdmpRQ0p5M2NwYW9HamlEQjdDVllUWkRYR2pka1l2blYzTEdleHhMR0JLWGwtVHNxVQ?oc=5",
-      "published_at": "2026-12-07T16:31:45+00:00",
-      "ts": 1796661105,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -69,12 +69,34 @@
       ]
     },
     {
+      "id": "5a096ebcbedb",
+      "title": "SOITC91.96SPLOPENB (EE2WB) - Cours Turbo | FRBNPP12EGK4 - Cotation EURONEXT ACCESS PARIS",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmFkcktCYnotQktLM3VxNkppdHVoUnJKaWc4ZFlwZE9hUi12Y21PeUp2YWVmOExmcFYwX1pNWXMyVk5YVWxITmhMbDNQTG9qOGVqX1U2UXVzSXRYMWprSkhvZTRYZUxaUjNEMm5fYjdwT0lFeXJzU1lzWDNadDhnVko3NFUzZmN6dXJXcnpvSFgwbXljdzU4eHNSMXpXRHgzV2lfMU1lUzE5MWxrdHVGNE5jOA?oc=5",
+      "published_at": "2026-12-07T16:31:43+00:00",
+      "ts": 1796661103,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "aadbdfc8e3e2",
       "title": "NASDQ28136TPIOPENB (E9F2B) - Cours Turbo | FRBNPP12D1D6 - Cotation EURONEXT ACCESS PARIS",
       "source": "Bourse Direct",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN2syT241ZUlGMHlKY0dndkRNUGlheXlKY0hEMjVYWlYyMFI2RnEyUEoxbzk4NVcxam5telg3aEdTS0xNQnlUSTh1MmZQbEwwRV9xZGJ3OGItNUtLQ2t4QTRNWEczaEpmS0NEUXFGdGNxWnYwdDBxa2hQQ0lKWHhWbDA5a1NJSFRfLWNPUFF5RUMyZ1hSYUVBZkJPZEVwQU5iVFBrY3l3R0RlOW1RMGVURlkwMA?oc=5",
       "published_at": "2026-12-07T16:31:43+00:00",
       "ts": 1796661103,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "383e8af1e003",
+      "title": "DJIND51251TCIOPENB (EGN9B) - Cours Turbo | FRBNPP12F783 - Cotation EURONEXT ACCESS PARIS",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS1VlWk5GV3UyZ1hxYlhmZFo5LTNhS3Z4MDF1Zi13UEYxOVNaNEZWNmN0SjBhZ3gtWU1uOEk2T2R5eTZoZ254ODUxdWhZRGdPNEJWM2hZcFZvQW1BaDRZeHRLVDc3TUl1RlNkMVFkaTBWWXY2ZUhzb3hCLU5qLThiTndvWFdQTHkzRnNNMldCRjJ5RjhlV1JsRkdWNU14d2twVDFWTERMbTZ2VGUzTWhmZXRfNA?oc=5",
+      "published_at": "2026-12-07T16:31:42+00:00",
+      "ts": 1796661102,
       "tags": [
         "CÉRÉALES"
       ]
@@ -102,34 +124,12 @@
       ]
     },
     {
-      "id": "755fee83c0c7",
-      "title": "DASAU 22TL 0327B (ENF7B) - Cours Turbo | FRBNPP12H4X4 - Cotation EURONEXT ACCESS PARIS",
+      "id": "22105214c422",
+      "title": "NASDQ28200TS 0127B (ELM1B) - Cours Turbo | FRBNPP12GM48 - Cotation EURONEXT ACCESS PARIS",
       "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalk5eEVCVzRsTW9qOWRoamF5RWVKb0xVM0lIU1Y0MVhXRkY5Y2w4MnRleTQ5bjZjRmZNZHRKdEdlbGdaVUpXc240VWh6dlNkUmp6WHVRYWxHOUJPeE9YYlFIcDJWOGprZm90RHZ5SHEyM25IX3dKTnU3b2tEUF9sT0lOVTJyM09VTHpaN0VHMWxqMy1YUXNUaW5pTnZwcTBTTnhoMjRxbzRPNkdhQUdLRg?oc=5",
-      "published_at": "2026-12-07T16:31:40+00:00",
-      "ts": 1796661100,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "f67c9dba70b8",
-      "title": "AVGO 320.6TPIOPENB (EFB9B) - Cours Turbo | FRBNPP12ETM3 - Cotation EURONEXT ACCESS PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV2VQU3NnNXo2UFd1LXVzaUNaZ1k1M25UNUU0VVFqMHBzOWZZSzkta2MzNUNVSVAyVTFaZTJMWXRZckhVdUk4QkNxbE9KQTNuY1pHT1p6V2ozd3FQbk9DbGgyQzZrQUN4MjVXbDJLWDR6N0Q5X3VQalZRQ2lwajZhMTRSVmhEMnc2ZzVWZEF3YmcwYUp3TFJNZ3RHNHhBazlwRHRWZ1ZjZUJBRGxEVGF4bDBJcw?oc=5",
-      "published_at": "2026-12-07T16:31:38+00:00",
-      "ts": 1796661098,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "8adb322485cc",
-      "title": "JCIUN140.2TPIOPENB (EFF9B) - Cours Turbo | FRBNPP12EUQ2 - Cotation EURONEXT ACCESS PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUVJGS21uMk9WNWREeTNqZ2xzN0g0aEFfNjEwdFVaVVFTUHJEYVI2TjZfYVVac3E5cElfTERVMjBOYk9vUjB3NjdhYzlaOXdpVnNUY0p4WG56MXRyUlpITUEtLXFXUnptczBWaUJ5OURSdUxUclI3bG5HS2pmc1NZSmNwZDFtbmZ1aTkwX0hOTm1sNTM3Q2J4RUh2SW1yWldnWDNNZkc0UW92MjFwS2hIeW1tNA?oc=5",
-      "published_at": "2026-12-07T16:31:34+00:00",
-      "ts": 1796661094,
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWFp2OGpiNkdGUXpaNW5yTFFEOUoxWlU4Ym1kMUplZlZmZy1acHBpd2E1NGRuVFZaYVBmNE9mUFExak1iUXNEMlNZVXFZQk1ra21FNHhRR0g2R0xsaFhsSnlfbGozczhKWHdZRVlBQkt3R29xUU9lU29seWxPOEwyS0E0ekZiQVVPcUxHYkdHMHRhek9FWmtnUnQ4NmJkRmhseVlBbXh3ZDZPbEZHY1gwVzZVTQ?oc=5",
+      "published_at": "2026-12-07T16:31:35+00:00",
+      "ts": 1796661095,
       "tags": [
         "CÉRÉALES"
       ]
@@ -146,23 +146,12 @@
       ]
     },
     {
-      "id": "9a14341972c8",
-      "title": "AEHR 52.85SPLOPENB (EDQ9B) - Cours Turbo | FRBNPP12ED82 - Cotation EURONEXT ACCESS PARIS",
+      "id": "56941db82948",
+      "title": "SILVE53.46TPIOPENH (O3VVH) - Cours Turbo | NLGS0002MYQ9 - Cotation EURONEXT ACCESS PARIS",
       "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUxtMXZBX0ItQTdfb3c0ME1LRVJtWnZRWGlQVXRGX012WTAtZWNuc1dianZsRjBwaGk5dWE5ai14QXNqRWF4NlR1T1FZekR0ajR1UzQ3cWJfU0hDbnlxTU9GOGdxU1ZmNnZBSklGWUxVT2NMeHhLektIWC1TSm10NGhlSDFhNjh1N243WV9KV0l5V1Fhd3NnSDY2ZmlZOUF5MUlvMXZSdjZzRjFLOEZ4eUg1QQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMWdWR1lFNUJZUE00TkFSNkJBTTNhVHFfVU5TWWJiNU9POFpRRG1ER1ZEMTFlMHpQX0QwYmRwSzBvR1VEdi1jQ3UxNjVJZlhGT3hwZDNweFZGX2NuR09ZUTlNVWpqT1AzZC1zTENjeFduX0xnREtrUDVxb3p4bERCNDl2VzRpQVZxWElRXzNCakZ5TVhaUzJFM0ptNDNHVmJoUnh5STdGNXluUDRGYTJpb3Rucw?oc=5",
       "published_at": "2026-12-07T16:31:31+00:00",
       "ts": 1796661091,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "05877e26d150",
-      "title": "AEHR 52.89TCIOPENB (EF7XB) - Cours Turbo | FRBNPP12ESE2 - Cotation EURONEXT ACCESS PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMWhZV3J4UEcxMDdRbkpfU2liRGZmTmRzbENLT0laVENzVFNvWVh1d3RXMDRoUV96X05ub2hONVNyLUpqWi04a2RlYzhKRXJiSEViblFQQ0xjcXdBU25samw4UV9reVZDNGYzeDJhRXBoWG82YmdPS3lCd09WWDg5WHM0eUtiaWdZR1FyOEhXdWZueFI1cTRSS3JCZ0s5ZGFwZ2VsS2VwNnFTdGRFdjJPbGUybw?oc=5",
-      "published_at": "2026-12-07T16:31:19+00:00",
-      "ts": 1796661079,
       "tags": [
         "CÉRÉALES"
       ]
@@ -201,12 +190,12 @@
       ]
     },
     {
-      "id": "72bcc525b40c",
-      "title": "Canola futures weaker Monday morning",
-      "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ1hOWVBIRE05QVFUTmgwNGl1Q2htc3EyLWJQaXZvb3ZWcjNXbzVQdUppRWE2VlhaSjZkbmhqVVg2eUJGdlM3UjczVGJfRWcxVzk4WUFKcXBnVHJaVndlbmZTZUtjS1dDc1lyNWRqWXVVZjRfTGttb0U3T0lpbk1yTXhtSDNHVlVkVmtSQkI5QQ?oc=5",
-      "published_at": "2026-12-07T14:26:24+00:00",
-      "ts": 1796653584,
+      "id": "093677989d19",
+      "title": "Canola futures weaker Monday morning - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRFN4TFVQNV9HQWJsQ0poS1EtRGFjQ1RLYVI5N2FzaEFzc0ZESERiYlNRTTVLRjg0NGIzSE01WExDYkd6ZFNsUUN6dnVsckF2UDZvOEs0R1ptUllYVHBXNnFod3lVOWFNSFVkTndnbmlSb1VIT0Y3Q2NCQWxJTnFscVNha1FGbzNkUF9QbWlaZ20?oc=5",
+      "published_at": "2026-12-07T14:13:22+00:00",
+      "ts": 1796652802,
       "tags": [
         "COLZA"
       ]
@@ -220,6 +209,18 @@
       "ts": 1796650938,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "2945be237aeb",
+      "title": "Le colza subi de nouvelles pertes sur Euronext - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRXVZaWxWN2ZTc19nQWJWdzc2NktaTUJMeU14WWRVS28wX3dXN2VUNW83dlFYQUkzdkx3RkIxLUVHVm95dXNDTW1EVndpTVE2ak13dDdENFo2S2lSaVV3Ymt4Z254U1ExYnBnakNMalplcUJ0SlhqRk9wd3lmNU9uSU43ZUdOUHJyaFhpa2E2NGd2Qk1KQmxtLUlR0gGfAUFVX3lxTFBBTTc5OWRIeGd5UGVBY3ExSnl3WXpENWRlTE45c1l4aGNRV2lPU0FXY0JCVHZOODJWLWs2RTQwUzFCUVktVzhvQU1HYlp2bkRMLTRqeFI5M2VNb3RRZ2djTFZNNW5LdW9mZnNxS1NPQmJoR014blQ4eUIzSnEyUlBkeFhOMDVwd083Zi1aWV90aGFOSDE4d05udUc5bjNrNA?oc=5",
+      "published_at": "2026-12-07T13:00:00+00:00",
+      "ts": 1796648400,
+      "tags": [
+        "COLZA",
+        "CÉRÉALES"
       ]
     },
     {
@@ -492,6 +493,17 @@
       ]
     },
     {
+      "id": "3ca9f399ba01",
+      "title": "Grain Markets Under Pressure: Todd Hubbs on Wheat Baselines, Black Sea Headwinds, and South American Weather Watch",
+      "source": "Oklahoma Farm Report",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcUZqMlRVMG9zQU94M0t2NU5lSHJhTDR5Q0ltZVBWWlQ3NHU2ZmdLcjVQb3dueW9tdUtmSWo3WmJQZENzNHJWbUxZcVF3LUNxLUdpME8zV0lOdEYzUEVQcmlzRGZuSW1MRUwtcWxqcnFjNDh0UnE2Z2dsVkJRakdCR1NCaEo3M0c4dEJodzgtWHRDSTFranZDZ00yU1R0RmxsdEd1SXpoWGVHTWZzNDZsZU5aT3ZfWFI2U2Q1VGtXeGhnaXJmejUtQnF5V2cyX08tUjRtRXNGNnQ2OEZmYWpnNml1dTBCMktKaUFxMTBwTQ?oc=5",
+      "published_at": "2026-10-30T07:00:00+00:00",
+      "ts": 1793343600,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "884ee48440f8",
       "title": "Les prix du maïs européen portés par la récolte catastrophique - Terre-net",
       "source": "Terre-net",
@@ -514,17 +526,6 @@
       ]
     },
     {
-      "id": "7e1914f2cbfe",
-      "title": "Grain Markets Mixed as Traders Await USDA Stocks Report",
-      "source": "Farms.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSHpROVJPQnhNVFh0VnFUeXZ6MGNsaVRXQi1ENmFfdF8yZjltQnZkczM5VUVEYnNEcTQ4TTVTWXBTSlRQck5UdDBCMGVCUEdSbXhOZzB1WFVYMlo0NkVoMzFJdXQxbUtiaFgzQ2RpRGd4dHFUUEVIZE1LNXdpV2xXS0RPTGZuLS1WWmk3ZDlxSEtld2dBSEFKNHl6Mkx1dmUxeWNyb2Jn?oc=5",
-      "published_at": "2026-09-28T07:00:00+00:00",
-      "ts": 1790578800,
-      "tags": [
-        "MACRO"
-      ]
-    },
-    {
       "id": "3bce1809a2fd",
       "title": "Three industry leaders shortlisted for Fleet Europe Hall of Fame 2026",
       "source": "Global Fleet",
@@ -533,18 +534,6 @@
       "ts": 1790233200,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "dc72939aa11c",
-      "title": "USDA cuts Black Sea wheat export forecasts as shipping disruptions deepen",
-      "source": "Miller Magazine",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbm11MklBb1RnTmdxWWtpMjRTa29JWkpxZmhIZkNnZGNzczJmeHE5MFpLZGJNaktqUWNOd0htWDhYLWx0akRVYUhaQWVBSjVWTFFLdnFkQXMwUXJxSDBlRXFmRjYydmt6dWNmTXpYVXBxUDNzTjJpenlFRXFzMTNOSzJQX3BzY3hQbXFkeC0yckxCNmYxQ25wYU9ieUxFV1R4ck5tMWpyWkVLZW1INDNz?oc=5",
-      "published_at": "2026-09-15T11:44:12+00:00",
-      "ts": 1789472652,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
       ]
     },
     {
@@ -667,6 +656,17 @@
       "ts": 1787036400,
       "tags": [
         "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "f5c959f7845e",
+      "title": "Canola Futures Price Chart — ICEUS:RS1!",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTGVFRW9uRFZCcy1PR2IwTUZxdUJ2NlBxM3Jmb1NFQlhza0xNZk1ocFRHcWVDOGtnTmp2MmJWRlJ4T25SZnZyeU1iUUpJcTNEYnRwMHZub3VOOUU?oc=5",
+      "published_at": "2026-08-17T07:00:00+00:00",
+      "ts": 1786950000,
+      "tags": [
+        "COLZA"
       ]
     }
   ]
