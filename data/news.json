@@ -1,16 +1,17 @@
 {
-  "updated_at": "2026-12-07T21:29:10.183969+00:00",
+  "updated_at": "2026-12-07T22:32:48.471661+00:00",
   "count": 60,
   "items": [
     {
-      "id": "69125db0a40b",
-      "title": "ICE Closing Review: Canola falls back",
-      "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMzlIUjVEWDdvdkRhQllIVG5adWRzSHdZU3psU2dCQzJZQnoxcXB2TXRVdXhYQmVxWmd1NkdaRzFZQnRpTEN2NXFpSEZZaG9YOGxGamNCYy04aUFaenVTOTY4V0tDNlhmT3pDWXFWeU1jTklYOWt4ajRDdGRfeEU4NFBEZVJMbjZQR1FTT3hjYw?oc=5",
-      "published_at": "2026-12-07T20:18:28+00:00",
-      "ts": 1796674708,
+      "id": "c1fcf4f4b381",
+      "title": "Statistics Canada reports lower wheat, canola production in 2026",
+      "source": "MooseJawToday.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNajRJdGdHQTNDcUxscmZzdFg5OW9qSGJ5NXU3Nmx1aDFfdHdiME1FRl9COWd2YjNDdWxkR0R0TVJuWGQtRTlodWdZZWtxZnI0RmdMeVZDNWZGUGhlM1ZKZk82M1JsN0tTNWQzZVRPTC1SM0ViUEcxel8ydW1ITzZTQWN5ejVkeU5oSmxXYVplc0hHd3JzM1BDMjAxbVJSQWhzQ0ZNd1FacDRicFdNQXZKMkhoN0VzaFBrY29v?oc=5",
+      "published_at": "2026-12-07T22:12:06+00:00",
+      "ts": 1796681526,
       "tags": [
-        "COLZA"
+        "COLZA",
+        "CÉRÉALES"
       ]
     },
     {
@@ -33,6 +34,17 @@
       "ts": 1796674419,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "69125db0a40b",
+      "title": "ICE Closing Review: Canola falls back",
+      "source": "Country Guide",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNS2tTakwzOVFKdlBXLUw4RjR4b0tnSkgzU1JDZVBFbERLYy1Sc3RPdndIcXpBSzY5VU5TX2NoQnNud3YwUzIxSFVhYVNLelhsMndpSTBENEZpUFZpMnhMNzlTVWxVTmF2ZDJhU2dTaVFaSkRRLUJWLVdLX0tybTNBYUl3a25aQ0FHdFE?oc=5",
+      "published_at": "2026-12-07T20:04:19+00:00",
+      "ts": 1796673859,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -183,8 +195,8 @@
       "title": "ICE Canola Midday: Prices falling hard",
       "source": "Grainews",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQTUyMmxhZjMzSjBsSHRPRVhPbGtBa01PYXRhbmIzMEFOLVd5dHZQRjRZeEtxeDBYdXQ0dXNocTN2NWtWalVtRnNNRTlxZ1BxZlBVT3NOcXVJVG00Rm1zOTJOSzhTRUI2aWhfQjNLY3pmNmlfa3U2dFZSN3FYTEw0N0x2UjI?oc=5",
-      "published_at": "2026-12-07T15:59:47+00:00",
-      "ts": 1796659187,
+      "published_at": "2026-12-07T15:45:51+00:00",
+      "ts": 1796658351,
       "tags": [
         "COLZA"
       ]
@@ -286,17 +298,6 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOUt2c0h4bXU4cVBpNm5OMFdMR0xqTm5PaTQwZVZ1ME1XM2VoQXFZY3pmX2cyekRiMlZlbWJla0hXZ1k4ZERZbkVNdVMyaFVPeG1FZlJvZU8zT2c4WUJMUEVIaUwtdUFfT2lxRko4b0IzOTc0YmRwZUN1bWZ0bjZEb3JJNUtjZw?oc=5",
       "published_at": "2026-12-03T18:24:12+00:00",
       "ts": 1796322252,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "857d298687ac",
-      "title": "ICE Midday: Canola pulling back",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtOGsyRlVBWFJERGgxS0Y5enkwVHFMRXNmc05jSXZITFdqVlV3RHA1NXU5OFpPV2ZuNWtvbmtPcElCT1RiUkhob0l0aS0yd3lFX1JwYTVOQUZmanlDWV9lSENKNFBJWW52V1VuX0pHNnRhd3BLMERlMXV3?oc=5",
-      "published_at": "2026-12-03T16:11:05+00:00",
-      "ts": 1796314265,
       "tags": [
         "COLZA"
       ]
