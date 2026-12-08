@@ -1,7 +1,30 @@
 {
-  "updated_at": "2026-12-08T21:32:20.327858+00:00",
+  "updated_at": "2026-12-08T22:37:55.713410+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "14319646d067",
+      "title": "S&P 500 Evening Wrap 08-12-2026: Canola Up, Wheat Down, What Next?",
+      "source": "Kalkine Media",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdnprOUVoS2h5enFMWDRDSUF6bk1acjZoQ1AxQU9FZHVXLUpRcVdzVDYzUWpOZ3NDeFNIOWNJQVl2V09XSjlURngxRHBacTI4Z282NXlHYmNsS1RDN0E4SUdidDhTMl8wd2hrem1ETVdtWHJWVE85b25FU3NiUkN4SElUZ0x2dDBxVExUN0I2bmNIRDdWRkd3QVBfQWtMakIwd0NfZ2plemRxdzg?oc=5",
+      "published_at": "2026-12-08T21:57:00+00:00",
+      "ts": 1796767020,
+      "tags": [
+        "COLZA",
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "0108c1f65b56",
+      "title": "ICE Closing Review: Canola bounces back",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ3FuRmZneERmTFRvZGV4WUtyMW1WZVExNnBnNWhUOF9TbUpqNTVpeWkzWVdRa3VVT3NzcHlaeS1fUEZpR0J3Snp5QUhWMjNqdWZYV05tSld1UVUzNmd4UUpQWkhleDRUc3o4em9NczEtMWplWDZTdUVPamN6ZUVidWE0dTQ?oc=5",
+      "published_at": "2026-12-08T20:03:13+00:00",
+      "ts": 1796760193,
+      "tags": [
+        "COLZA"
+      ]
+    },
     {
       "id": "d86c0e35dfaa",
       "title": "DAX 29500TS 0327S (716FS) - Cours Turbo | DE000FG95HG3 - Cotation EURONEXT ACCESS PARIS",
@@ -47,17 +70,6 @@
       ]
     },
     {
-      "id": "facfd04c91ab",
-      "title": "CAC40 8567TPIOPENS (J527S) - Cours Turbo | DE000FG3HAG2 - Cotation EURONEXT ACCESS PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ3duRmtTWXlORnhtUGdkeXVLc2Rxd0VtcXdMQklmUkdxNVVzTnJRVHNlM0pEVEFWQUtER1BVTjhqM0JlNUFIdHdkRnNaTktpMEpaMmw0U19nand1cGp3YVJwaWFlUzdObUJXRW1NaVpCeHJKcFplNFBiV0RlQXBVLUgzcmRpWjJYLVNJQ0lDOFZnTGRtVG1CSlVWTXZOMUM4RVh0S29VbzJNVzRFX0hORV9INA?oc=5",
-      "published_at": "2026-12-08T19:31:49+00:00",
-      "ts": 1796758309,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "ac05f0163c36",
       "title": "RTX 167.9TCIOPENS (M74DS) - Cours Turbo | DE000FD1XQG2 - Cotation EURONEXT ACCESS PARIS",
       "source": "Bourse Direct",
@@ -91,17 +103,6 @@
       ]
     },
     {
-      "id": "5bfae0f2932c",
-      "title": "ICE Canola Midday: A turnaround Tuesday",
-      "source": "Country Guide",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNN0g1X3V5aU9NekRjUUk2Z0I4RUVsazVWOUZucmNjeHByYm52UTNjWWp6OEttV1ZBbXBLZlR6R1V0MzRGczhORTQ4d1hidDdsLV9kX2JkUVZlUG5kbWxrQTZidnZtcEdYckFYakJHYmc2dzRiZjVWeXFYYXpVZzRNZ3NWZHczUzlmYnc?oc=5",
-      "published_at": "2026-12-08T16:05:35+00:00",
-      "ts": 1796745935,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "ec82163120ae",
       "title": "ICE Canola Futures Correcting Higher",
       "source": "marketscreener.com",
@@ -117,19 +118,8 @@
       "title": "Canola futures correcting higher Tuesday morning",
       "source": "The Western Producer",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkxZMGhDWk9KeVJTbWtiOVJUdGo1Z2ZxYWZGYXlXVHlwRm1Da2QyQ2xNajZSeklCNFl1NTZvWU1YV18ySU8yT0RHcnFBRGxJamJPVGFKMnV5cUI2c3F1S09KanpUd1VfWmJqYVJXem4tLW9JR3JWd0RIY29hN0dYQVdTejZCMjJlRkFzZVdYcnRJZw?oc=5",
-      "published_at": "2026-12-08T14:39:16+00:00",
-      "ts": 1796740756,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "0960cf1a28e9",
-      "title": "ICE Canadian Canola Board Margin Index Close — Dec. 7",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcjYwZ3dXMXNEOWloS09fQWg2d3R3RlpMeVBYYmpscldZd3RNQ2tXQkVoQlBYZEFuRTVyNnhDZlRmYWR3eUJPX0lySTFja2IwdWN6c1BzSjJtT0U1c1JJeDhuMTh4TnAyUE81TkNOdENYRFZsN2JfYV92WWVpMnkwUHVmdzFZSlMzMFp6VXpSM1JWMnky?oc=5",
-      "published_at": "2026-12-08T14:06:16+00:00",
-      "ts": 1796738776,
+      "published_at": "2026-12-08T14:39:21+00:00",
+      "ts": 1796740761,
       "tags": [
         "COLZA"
       ]
@@ -202,17 +192,6 @@
       ]
     },
     {
-      "id": "7279e85bf504",
-      "title": "Rapeseed prices reacted strangely to a sharp decrease in the harvest forecast in Canada",
-      "source": "електронна зернова біржа України",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd0RJeU53Ni1UYm5ZSXNGazFwdTRVT2YtdVJXaVg2WjZkVDRNS2dlVjVZZ1J5dmtvQTNLSGFpb2pCa3ctakNvMnA0Y3Z4NU1yUVlRd0dadi1hQzN4MUs3eUtXcDhySWMtSHVjSWZ5Y3FNN0pzREFrbTcxRDJxSFc0ZFNYTkJSLTJWVTFVR09PU292Si1PLU1HYWR6S1pPS3hsM29tbVIzcGV0SzNYeHh0T3RMTXdnd1IwbkN2SFQ2TS1yV09XTmt3UQ?oc=5",
-      "published_at": "2026-12-08T08:37:31+00:00",
-      "ts": 1796719051,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "cdb16f27c8d1",
       "title": "Marché des oléagineux du 7 décembre 2026 – Le soja cède encore du terrain sur le Cbot alors que le colza déprime sur Euronext",
       "source": "Réussir",
@@ -223,6 +202,17 @@
         "COLZA",
         "CÉRÉALES",
         "MACRO"
+      ]
+    },
+    {
+      "id": "4f7ee0235a4e",
+      "title": "ORANG13.36TCIOPENS (U87JS) - Cours Turbo | DE000FD2CK67 - Cotation EURONEXT ACCESS PARIS",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSW5tYnJKS3Y2ZF9jQUxlLVhYNklsdXozTnFOSEVFdzJpeXFnMlp3UHVYWFhsb1VSdldmWlNyZkpjUG5HLWpTT3lIT1F2TnVwMGtKNWg4NGlra2ljVWc3cFJPVXJNeXhoRUkzQmxsOHRlUW5ON2NnTlFuQmZ6d2J5a0lCNWhHTDF4UzNJZDYzQWpPODJHcm9rQ0R0bVNGTThkZ254S2c1dmktam9wOVdKSDZNRQ?oc=5",
+      "published_at": "2026-12-08T07:59:03+00:00",
+      "ts": 1796716743,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -248,6 +238,17 @@
       ]
     },
     {
+      "id": "11ed3cb9545d",
+      "title": "Rapeseed Prices Canada, 7 Dec 2026: Sharp ICE Canola Drop",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUWo3T1ZwbEVtRjBkczN3TVFObVZvZGV6Y1NIelRHcThRRW5TLTFNRFl4d192V2g1RlpUMTg5YkpYNHpLYjVLUzFVYm5SQlJ5bGI1MW5DUE8tazhiVUNRaE9wdzdzT0pUZFBLSUs4cUNoOU9yQTBFbmR0cVYtS203VnhBNFByb0VqZUpTeW1oNDU?oc=5",
+      "published_at": "2026-12-07T18:11:56+00:00",
+      "ts": 1796667116,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "08e923f069e7",
       "title": "Canola Crush Growth Signals Stronger Domestic Processing Demand - RFD-TV",
       "source": "RFD-TV",
@@ -259,12 +260,12 @@
       ]
     },
     {
-      "id": "fe825b1630cf",
-      "title": "ICE Canola Midday: Prices falling hard",
-      "source": "Grainews",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQTUyMmxhZjMzSjBsSHRPRVhPbGtBa01PYXRhbmIzMEFOLVd5dHZQRjRZeEtxeDBYdXQ0dXNocTN2NWtWalVtRnNNRTlxZ1BxZlBVT3NOcXVJVG00Rm1zOTJOSzhTRUI2aWhfQjNLY3pmNmlfa3U2dFZSN3FYTEw0N0x2UjI?oc=5",
-      "published_at": "2026-12-07T15:44:40+00:00",
-      "ts": 1796658280,
+      "id": "093677989d19",
+      "title": "Canola futures weaker Monday morning - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRFN4TFVQNV9HQWJsQ0poS1EtRGFjQ1RLYVI5N2FzaEFzc0ZESERiYlNRTTVLRjg0NGIzSE01WExDYkd6ZFNsUUN6dnVsckF2UDZvOEs0R1ptUllYVHBXNnFod3lVOWFNSFVkTndnbmlSb1VIT0Y3Q2NCQWxJTnFscVNha1FGbzNkUF9QbWlaZ20?oc=5",
+      "published_at": "2026-12-07T14:27:19+00:00",
+      "ts": 1796653639,
       "tags": [
         "COLZA"
       ]
