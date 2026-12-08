@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T15:30:01.081090+00:00",
+  "updated_at": "2026-12-08T16:37:43.507395+00:00",
   "count": 60,
   "items": [
     {
@@ -14,12 +14,12 @@
       ]
     },
     {
-      "id": "0960cf1a28e9",
-      "title": "ICE Canadian Canola Board Margin Index Close — Dec. 7",
+      "id": "54b2b5d2668e",
+      "title": "Canola futures correcting higher Tuesday morning",
       "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcjYwZ3dXMXNEOWloS09fQWg2d3R3RlpMeVBYYmpscldZd3RNQ2tXQkVoQlBYZEFuRTVyNnhDZlRmYWR3eUJPX0lySTFja2IwdWN6c1BzSjJtT0U1c1JJeDhuMTh4TnAyUE81TkNOdENYRFZsN2JfYV92WWVpMnkwUHVmdzFZSlMzMFp6VXpSM1JWMnky?oc=5",
-      "published_at": "2026-12-08T14:06:14+00:00",
-      "ts": 1796738774,
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkxZMGhDWk9KeVJTbWtiOVJUdGo1Z2ZxYWZGYXlXVHlwRm1Da2QyQ2xNajZSeklCNFl1NTZvWU1YV18ySU8yT0RHcnFBRGxJamJPVGFKMnV5cUI2c3F1S09KanpUd1VfWmJqYVJXem4tLW9JR3JWd0RIY29hN0dYQVdTejZCMjJlRkFzZVdYcnRJZw?oc=5",
+      "published_at": "2026-12-08T14:39:16+00:00",
+      "ts": 1796740756,
       "tags": [
         "COLZA"
       ]
@@ -45,6 +45,28 @@
       "tags": [
         "COLZA",
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "c07a92d8d57e",
+      "title": "ICE Canadian Canola Board Margin Index Close — Dec. 7 - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNF9QZ2hQblRNUW9GQ1dHLU54Z3NLNG5WS0hWTUtkN2xxazFkR0lLQ2l5RkRZWVY2NXJLcl9keG5BSXAyMXFpLU9BMGRJWTVQQklBWkNCMTJCMkVRZ3VXbVExTFNRR2Z4NGpBWEhZNHdCWTNSOGQzbWF2cU5xNFYtS1NBRWN6RE9qejFsMWoxNXdVcGZGb1NCaVlabVQ4MWEx?oc=5",
+      "published_at": "2026-12-08T13:17:05+00:00",
+      "ts": 1796735825,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "8a4ff0aa60ed",
+      "title": "Les prix des oléagineux bio atteignent des sommets",
+      "source": "Réussir",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONzYxSmx3aXpxUDhMQlRyWjZCRmVubTJocFc2eFNFN1Y0c01yczJaeHZWV09kMzZEeWxaaXRnX0Z6R05zQlJfaDR0NkFvUURYdFQ0Q19qQzU5b1Y2YVJuVkFtMFZlUGVDUFBFeWxubUdqT2NpdXh6alprTFZiX3JnMWdtTkYtZWY2a0E?oc=5",
+      "published_at": "2026-12-08T13:01:00+00:00",
+      "ts": 1796734860,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -160,6 +182,17 @@
       ]
     },
     {
+      "id": "fa0564aafe7b",
+      "title": "ASMLH 1072TCIOPENS (X91WS) - Cours Turbo | DE000FD6PU66 - Cotation EURONEXT ACCESS PARIS",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNzVHNEMtSWxlYVdmTWhuTGJublNZeHR6STVfZTN4NHRFc01teDllSWVXaDdQbm1HNmRuTnAwZG5tdGZOajU2c1U4VFREbXBJMkctRk5wRHU4X0JkMXZVd3hTSVNfRjVTaU9zMGlDLUFWcGVUQWNYc081cWdPNDh1Ri1ZLUh6NVZGaUF5bE9RZGdBZUtncjU5Rl8yR0NuWHR4WDJWbHV6OWhGX25hQkRYNWI2VQ?oc=5",
+      "published_at": "2026-12-08T07:59:00+00:00",
+      "ts": 1796716740,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "f6e869ae3a8b",
       "title": "GTTPA109.3SPLOPENS (G131S) - Cours Turbo | DE000SU24QS3 - Cotation EURONEXT ACCESS PARIS",
       "source": "Bourse Direct",
@@ -171,34 +204,12 @@
       ]
     },
     {
-      "id": "c7392bb0a9e1",
-      "title": "BOUYG39.46TCIOPENS (M33RS) - Cours Turbo | DE000FD2P7E5 - Cotation EURONEXT ACCESS PARIS",
+      "id": "980a2ecb954c",
+      "title": "CAC40 7409TCIOPENS (431MS) - Cours Turbo | DE000FE2QTH5 - Cotation EURONEXT ACCESS PARIS",
       "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOczByNVg3VXFvN3RFU0VFNUNvVEprN0lvS1VIeUJ5ai0wSGllb2lCRzVwYkZWMFdFZ1ZJYXVtQzN5RUw2MGNHX0xBc0lsUWJRMVN0TDM1elZ1dWRBZTZ4Yl9IUmRRd0lYRUhOVkNrMWtMWVhab3FfR1RZLVJ0RHBGeG5KRzVGVUgzdXlyTnI1akhyMUZIbG1JZVRqQXEtdThQRzhMV1k4QkEzeTVBUk4zNE10dw?oc=5",
-      "published_at": "2026-12-08T07:58:57+00:00",
-      "ts": 1796716737,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "eeda9e6119ce",
-      "title": "CEG 129.7TCIOPENS (839AS) - Cours Turbo | DE000SU0VLR0 - Cotation EURONEXT ACCESS PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT3JKMTF4UUVzaEpyVGludEdQbHowVDFHeDlQQ19hQllxTkdrTkdKTkg3RUV2VVotMThOalg1SVpKVnp6WkVXSlVTWXNLb01RTWs0N2JQYU5pZThGaDZ1T3JmaFBCYzRjeXhaaEVyc25TTFlMRll3N0VXNkJqZzJWQnptZFlRd3FlX2JhVXNMYXZMS25nWW44QVpLS0szNUlXMVpNdHpkZng0YjYwMnFldHZB?oc=5",
-      "published_at": "2026-12-08T07:58:45+00:00",
-      "ts": 1796716725,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "09bb6d9aece1",
-      "title": "BOLLO 2.8TCIOPENS (1U49S) - Cours Turbo | DE000SB34F77 - Cotation EURONEXT ACCESS PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRW9sWVBXWlRwWW9iVFY3ZHIyNllTel9hMW9mb2xReXBOcmIxb0ZqM05qV3A4Sy15MEtOeHlTTmcwZHhWSkJQeDl1THpaQUV0bl85VWNDNUp5cmc3anMzZFB2M1dyWXFtOHhlaERXbXZ6SVRLRXV5X2hIbDg3M1pfaEtfX1Q2Umx3dDhIc3gzU1c4R3lhOUtlOGhEV21UMG9BU042TXI3SktGajNSX2JXN0pR?oc=5",
-      "published_at": "2026-12-08T07:58:13+00:00",
-      "ts": 1796716693,
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUlQ3Q1lqVnRsQ2oxbGdjRmNKZFVRTTMxUXNxU2lzeDUwY05yZjlpcWR1WXpiNkIxeFlmOHRPRHZ4LTJaaFpxbWhLaWw5cy1uZ1F2NXV6TEdSbDRyWWtuTGVUWWdxVWFxMUZNOE1FdlNZdlhuc29UelpBREY3N2E0RzhyMHpfQUpFRDFMVzlNX0JoQW0yQ1Q3Y2k4T2J1eWRYTmwwaWhBTi1ONHo0Ymh5SVh5VQ?oc=5",
+      "published_at": "2026-12-08T07:58:54+00:00",
+      "ts": 1796716734,
       "tags": [
         "CÉRÉALES"
       ]
@@ -254,17 +265,6 @@
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQTUyMmxhZjMzSjBsSHRPRVhPbGtBa01PYXRhbmIzMEFOLVd5dHZQRjRZeEtxeDBYdXQ0dXNocTN2NWtWalVtRnNNRTlxZ1BxZlBVT3NOcXVJVG00Rm1zOTJOSzhTRUI2aWhfQjNLY3pmNmlfa3U2dFZSN3FYTEw0N0x2UjI?oc=5",
       "published_at": "2026-12-07T15:44:40+00:00",
       "ts": 1796658280,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "093677989d19",
-      "title": "Canola futures weaker Monday morning - Manitoba Co-operator",
-      "source": "Manitoba Co-operator",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRFN4TFVQNV9HQWJsQ0poS1EtRGFjQ1RLYVI5N2FzaEFzc0ZESERiYlNRTTVLRjg0NGIzSE01WExDYkd6ZFNsUUN6dnVsckF2UDZvOEs0R1ptUllYVHBXNnFod3lVOWFNSFVkTndnbmlSb1VIT0Y3Q2NCQWxJTnFscVNha1FGbzNkUF9QbWlaZ20?oc=5",
-      "published_at": "2026-12-07T14:27:19+00:00",
-      "ts": 1796653639,
       "tags": [
         "COLZA"
       ]
