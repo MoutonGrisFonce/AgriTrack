@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T22:37:55.713410+00:00",
+  "updated_at": "2026-12-08T23:40:08.411082+00:00",
   "count": 60,
   "items": [
     {
@@ -15,12 +15,12 @@
       ]
     },
     {
-      "id": "0108c1f65b56",
-      "title": "ICE Closing Review: Canola bounces back",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ3FuRmZneERmTFRvZGV4WUtyMW1WZVExNnBnNWhUOF9TbUpqNTVpeWkzWVdRa3VVT3NzcHlaeS1fUEZpR0J3Snp5QUhWMjNqdWZYV05tSld1UVUzNmd4UUpQWkhleDRUc3o4em9NczEtMWplWDZTdUVPamN6ZUVidWE0dTQ?oc=5",
-      "published_at": "2026-12-08T20:03:13+00:00",
-      "ts": 1796760193,
+      "id": "4c2b0ca37f22",
+      "title": "ICE Closing Review: Canola bounces back - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWlQzdHRWTnhvOXQyOXFYNHVZZFV6bHFiMjB3d2xzVjlKTFFUQmxsUXJVY3llVzBTcVVyUmNUSjdMRHQwVThWbzJCM1JwOTJZVzZsQ3VhOTh3TExJOGpqNmxZT2RZTEo1Mko5OGp2a3duNm9qY1dFbldyVVpYZTlYSDFnYUZ6NHhXdmdTV054bGg?oc=5",
+      "published_at": "2026-12-08T20:03:31+00:00",
+      "ts": 1796760211,
       "tags": [
         "COLZA"
       ]
@@ -81,6 +81,17 @@
       ]
     },
     {
+      "id": "9ecfed3c3259",
+      "title": "ORACL 103.SPSOPENS (60R9S) - Cours Certificat | DE000FH1U1G8 - Cotation EURONEXT ACCESS PARIS",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRWxBejhMT2ljVHhRbEt2ZWg3cXBkZ1V3T0tqQ3ZGa2EyZFFNcmhrT0FMODkyRVZJTF82NGVOU3lLRFF5R3RqeVV6NXlWZExaUkswYW5teVQzTlRsbC00U0h2ZkoxQnV0Q3h6MVZqMFhXNzlxam5JVTQzWFc1a005TnU0MldTbTl0c3RSZWV4ZGxHV1RQMTVBUFFMTVd1MHFTTjRoUEJnUEc3V3BFS2tkWk1vdw?oc=5",
+      "published_at": "2026-12-08T17:53:22+00:00",
+      "ts": 1796752402,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "c51f9381ff59",
       "title": "BERKS x5 LEV B (5CWYB) - Cours Certificat | FRBNPP10FYF8 - Cotation EURONEXT ACCESS PARIS",
       "source": "Bourse Direct",
@@ -103,6 +114,17 @@
       ]
     },
     {
+      "id": "5bfae0f2932c",
+      "title": "ICE Canola Midday: A turnaround Tuesday",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZHpxOVhTeDMxY0NNUkpldkF5Ul9oczNCamZ4ZXZqMGxqRWx5c3NYSjIwd2hnQzRWSVpqa3NSdzJVUTFUWTVNanh4R2RWZ0tsTmc2aF9RZmR3dkZQSk9peXFfSkVHQks1RGJXTklSV0otdEVpeUpVQVloRzJoR0taNFhOejU?oc=5",
+      "published_at": "2026-12-08T16:31:13+00:00",
+      "ts": 1796747473,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "ec82163120ae",
       "title": "ICE Canola Futures Correcting Higher",
       "source": "marketscreener.com",
@@ -116,10 +138,21 @@
     {
       "id": "54b2b5d2668e",
       "title": "Canola futures correcting higher Tuesday morning",
+      "source": "Farmtario",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc2tnUVJMaUJZU0F4MzRRWnd2LW5pQ1NycEJ0M3g0SlNERXh2STQ0QldPRlNfTllqVWVxaW5zQlBzajRhSDFlTjQ4WmZ5UnNqaHNhUkdSc3BZOWJrM0pHZUhkcjFmTUw0OHFDcVB6dEIwVUV3blFiay13aTFud3RSSm1fMU40T3FNQ0xZVEJn?oc=5",
+      "published_at": "2026-12-08T14:22:47+00:00",
+      "ts": 1796739767,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "0960cf1a28e9",
+      "title": "ICE Canadian Canola Board Margin Index Close — Dec. 7",
       "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkxZMGhDWk9KeVJTbWtiOVJUdGo1Z2ZxYWZGYXlXVHlwRm1Da2QyQ2xNajZSeklCNFl1NTZvWU1YV18ySU8yT0RHcnFBRGxJamJPVGFKMnV5cUI2c3F1S09KanpUd1VfWmJqYVJXem4tLW9JR3JWd0RIY29hN0dYQVdTejZCMjJlRkFzZVdYcnRJZw?oc=5",
-      "published_at": "2026-12-08T14:39:21+00:00",
-      "ts": 1796740761,
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcjYwZ3dXMXNEOWloS09fQWg2d3R3RlpMeVBYYmpscldZd3RNQ2tXQkVoQlBYZEFuRTVyNnhDZlRmYWR3eUJPX0lySTFja2IwdWN6c1BzSjJtT0U1c1JJeDhuMTh4TnAyUE81TkNOdENYRFZsN2JfYV92WWVpMnkwUHVmdzFZSlMzMFp6VXpSM1JWMnky?oc=5",
+      "published_at": "2026-12-08T14:06:16+00:00",
+      "ts": 1796738776,
       "tags": [
         "COLZA"
       ]
@@ -205,47 +238,25 @@
       ]
     },
     {
-      "id": "4f7ee0235a4e",
-      "title": "ORANG13.36TCIOPENS (U87JS) - Cours Turbo | DE000FD2CK67 - Cotation EURONEXT ACCESS PARIS",
+      "id": "ab85cfb05be7",
+      "title": "NASDQ15656TCIOPENS (236JS) - Cours Turbo | DE000SQ79V19 - Cotation EURONEXT ACCESS PARIS",
       "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSW5tYnJKS3Y2ZF9jQUxlLVhYNklsdXozTnFOSEVFdzJpeXFnMlp3UHVYWFhsb1VSdldmWlNyZkpjUG5HLWpTT3lIT1F2TnVwMGtKNWg4NGlra2ljVWc3cFJPVXJNeXhoRUkzQmxsOHRlUW5ON2NnTlFuQmZ6d2J5a0lCNWhHTDF4UzNJZDYzQWpPODJHcm9rQ0R0bVNGTThkZ254S2c1dmktam9wOVdKSDZNRQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0w0QUtfQjR2Qjg0SjI4MWdkTEZnMmc0ZHhvc3VkU3B5SmJCaXdyZHowZ3gtUFRKYlpPTkVieDBUWTg5TEwtUlg4cTJqeDRxb2o2aGdDRXlkbHk4YWUzOHJpUFRaWmdZTUNqV1p3R19wX3loTkRzZVVGSlUxdW1fTWJKR3BVcDFNZUtRankxX2MzY3FoQWxMUTB5WGY2UHdFQUNEWFFhT3dIU1pTcG91R1RzWQ?oc=5",
+      "published_at": "2026-12-08T08:00:55+00:00",
+      "ts": 1796716855,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "afda904bcc22",
+      "title": "ESILO117.6TCIOPENS (95K9S) - Cours Turbo | DE000FE3FMJ7 - Cotation EURONEXT ACCESS PARIS",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM1BhdkFUbDFFQm1NT1ZlVU1wM184ZWZKdnBuaFhGaUhHRnVrN2R3ZS04dHZYd0U0RlY5T2RMYVZnQUU2TWVZVW9MSnUyVE0yN0Q1UWlMdFVGeXNGbDlSazlzcVR2Z1ZOWF9IVk01U21yc2NTeGoxdUdmZ1RGS1JkN09TYzFpZk9Dc054OVQyd1p4RHozUlljbVRIRjVXVTV2RFFSajItb1FmY0ROOVFYZ08zMA?oc=5",
       "published_at": "2026-12-08T07:59:03+00:00",
       "ts": 1796716743,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "b27d7e917e95",
-      "title": "NASDQ11021SPLOPENS (1G65Z) - Cours Turbo | DE000CJ5DV23 - Cotation EURONEXT ACCESS PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmJJZWFxcktBaXpIQlc2NjhCUTh1R0pEYlhiMW05OVNuZGFKUmNRUmNJUnNiYjktQldzNktfVlpmOVhaX1ZWTGxQNGNqcUdnbUxRUlhtd1ZTMmxzV2lZLTF2Wl96Zy1aaFE3dnBkd2w2Zl8wbDA1bmo4Q0c4XzhCdEJuRklYRTVoaUo3dkpJVXR3Y19zY0JlRlNIQi1oYWVaWk50MlF5WGY2NUFPQjA1X2ppaw?oc=5",
-      "published_at": "2026-12-08T07:59:01+00:00",
-      "ts": 1796716741,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "89095a76e889",
-      "title": "VUGRP94.96TCIOPENS (7446S) - Cours Turbo | DE000FD90QX7 - Cotation EURONEXT ACCESS PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZjFqUGtBZTRRem9ON1ppYzhCU09xdEN1clJtek11NGZFV2FxSUxBa1Q1cWxEQkFJYVpzamlGSzZycjNSa3dHVXFjQ1NiMUxDWmZ3aVdScGhoN1FvNmtza2sxMGFhbHRieENTcWd1RXFFMzB5X3NBUlpnNi1BOXJpUXNfYTd6dnVVaVFDZGdsX0FTWUVmcWo3T1ZBaWdDcjU3X2JqczFxMy1NYUExdERwRTAyQQ?oc=5",
-      "published_at": "2026-12-08T07:58:54+00:00",
-      "ts": 1796716734,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "11ed3cb9545d",
-      "title": "Rapeseed Prices Canada, 7 Dec 2026: Sharp ICE Canola Drop",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUWo3T1ZwbEVtRjBkczN3TVFObVZvZGV6Y1NIelRHcThRRW5TLTFNRFl4d192V2g1RlpUMTg5YkpYNHpLYjVLUzFVYm5SQlJ5bGI1MW5DUE8tazhiVUNRaE9wdzdzT0pUZFBLSUs4cUNoOU9yQTBFbmR0cVYtS203VnhBNFByb0VqZUpTeW1oNDU?oc=5",
-      "published_at": "2026-12-07T18:11:56+00:00",
-      "ts": 1796667116,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -255,17 +266,6 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ0JMb0ljbGVtblRXbDBUYXhHWGVsRkd1bEhzeXI3ZVdHZ2ZZQVU2ckgwbnRMWXRrUGoybFV6MGgxbHFoZnkybURjQnNlZ3pRVnNnLVRNRnM3VTRGM0NhVGo5dElYNFgwaVBkblJla19BdFRCRzIzOEg0eXlRMGoxbE5pT2ZPYUlzVEhIUWVR?oc=5",
       "published_at": "2026-12-07T17:19:19+00:00",
       "ts": 1796663959,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "093677989d19",
-      "title": "Canola futures weaker Monday morning - Manitoba Co-operator",
-      "source": "Manitoba Co-operator",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRFN4TFVQNV9HQWJsQ0poS1EtRGFjQ1RLYVI5N2FzaEFzc0ZESERiYlNRTTVLRjg0NGIzSE01WExDYkd6ZFNsUUN6dnVsckF2UDZvOEs0R1ptUllYVHBXNnFod3lVOWFNSFVkTndnbmlSb1VIT0Y3Q2NCQWxJTnFscVNha1FGbzNkUF9QbWlaZ20?oc=5",
-      "published_at": "2026-12-07T14:27:19+00:00",
-      "ts": 1796653639,
       "tags": [
         "COLZA"
       ]
