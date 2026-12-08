@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T02:00:42.796325+00:00",
+  "updated_at": "2026-12-08T03:04:40.762071+00:00",
   "count": 60,
   "items": [
     {
@@ -26,17 +26,6 @@
       ]
     },
     {
-      "id": "69125db0a40b",
-      "title": "ICE Closing Review: Canola falls back",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYzFvaHdhZXE4MkNMTFdCbnMxTEVYd3laZ3FYMnZ5S3Q2Mk9nYWFBSFNpelRWeGpqSUxsVmU5R3ZHdDctbllzbW4wR3lDNkw3QUlwMnNucmRnNTFYZVFDeTJ5b0tYci0zQkk3TDRkbFctWm9ubVBRVHc2YXZwTUVrVjk3Zng?oc=5",
-      "published_at": "2026-12-07T20:26:33+00:00",
-      "ts": 1796675193,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "47fcfab8cca2",
       "title": "Capital B - Stock Option Jan 2 (BG1M278) - Cours Option | FREX04279540 - Cotation EURONEXT PARIS MONEP",
       "source": "Bourse Direct",
@@ -45,6 +34,28 @@
       "ts": 1796674419,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "69125db0a40b",
+      "title": "ICE Closing Review: Canola falls back",
+      "source": "Country Guide",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNS2tTakwzOVFKdlBXLUw4RjR4b0tnSkgzU1JDZVBFbERLYy1Sc3RPdndIcXpBSzY5VU5TX2NoQnNud3YwUzIxSFVhYVNLelhsMndpSTBENEZpUFZpMnhMNzlTVWxVTmF2ZDJhU2dTaVFaSkRRLUJWLVdLX0tybTNBYUl3a25aQ0FHdFE?oc=5",
+      "published_at": "2026-12-07T20:04:19+00:00",
+      "ts": 1796673859,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "a6c7600274c1",
+      "title": "BNP Paribas (100) Diagonal Cal",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc2dNQzViMEZ0Z0xsSWFuTzNUcG9YbmpQNEZGTVdOd3p6dFpGWGlrc0pWTjBWYjRCbm1LQ2I4SmNqSXd6SVFuaWJWNFJ5d3dOc3NhSmZITTRpV3BDTmdldVFoaTJ5SF8yblg5NGxTREI1NGVTcjNKNm1DYnl2bS15bUdOSDRUNWNsM0REM292WWdOTS1jYjFGcjVhV3ZRdXVPaTBMYS1maEFnbWFUdUloN3ZsdEN6eDNKUVR2djBBMEVOei1UN3R5M1MtVk84dXdfMDFXTnBENA?oc=5",
+      "published_at": "2026-12-07T18:52:39+00:00",
+      "ts": 1796669559,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -158,17 +169,6 @@
       ]
     },
     {
-      "id": "72b8b02e17e0",
-      "title": "RGTI 10.05SPLOPENB (EE1XB) - Cours Turbo | FRBNPP12EGA5 - Cotation EURONEXT ACCESS PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaUItRWVvcThELU9pYTRNNVY2ZzJmQzlhcHVMU1hVUzkxMVlaUDU0enVMQVpWTE4tdWdSR0FBczJVZGs5VlNVSUREcjBLazc0NTN1MnNWVmxuV1E0MV80QjlFMzExX2JGa3B1VEkyeHVTYWpmcXNGUE04UGxHV2NEeU41bHJnRHhSNzk4azNEaEdRdmstUWZ2VWNoN3pST3lyVFlyelpMaWpvV1FyNlUwYlVXaw?oc=5",
-      "published_at": "2026-12-07T16:31:34+00:00",
-      "ts": 1796661094,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "a3a44b615a9f",
       "title": "RHMG 955.8TPIOPENB (ER78B) - Cours Turbo | NLBNPNL3TXD4 - Cotation EURONEXT ACCESS PARIS",
       "source": "Bourse Direct",
@@ -213,23 +213,12 @@
       ]
     },
     {
-      "id": "43dad26ee628",
-      "title": "ICE Canola Futures Weaker",
-      "source": "marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTHNGQTMtZFdqUlJQMUktOUJkZUlzcWpkTElkV20xX0JZMDltM1hLRFRsQzctdFBFZjVjTThLMDdPOGE1Yy14Z2JzVnFLRXBEU0wtdmJVLVhabHphMzdEVXctYVQ4WjdJdkFCV2JLQVNhSEhqOWxHc1ZmclM3MmdLSGpDOFE?oc=5",
-      "published_at": "2026-12-07T14:35:18+00:00",
-      "ts": 1796654118,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "093677989d19",
       "title": "Canola futures weaker Monday morning - Manitoba Co-operator",
       "source": "Manitoba Co-operator",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRFN4TFVQNV9HQWJsQ0poS1EtRGFjQ1RLYVI5N2FzaEFzc0ZESERiYlNRTTVLRjg0NGIzSE01WExDYkd6ZFNsUUN6dnVsckF2UDZvOEs0R1ptUllYVHBXNnFod3lVOWFNSFVkTndnbmlSb1VIT0Y3Q2NCQWxJTnFscVNha1FGbzNkUF9QbWlaZ20?oc=5",
-      "published_at": "2026-12-07T14:03:24+00:00",
-      "ts": 1796652204,
+      "published_at": "2026-12-07T14:03:28+00:00",
+      "ts": 1796652208,
       "tags": [
         "COLZA"
       ]
@@ -239,10 +228,21 @@
       "title": "ICE Canadian Canola Board Margin Index Close — Dec. 4",
       "source": "The Western Producer",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM2l6NjRZaWE1Z0cySklYdXJIVFpmVVlSUUlQWmtuSUlRcTJVdnUtc0lFam1WYjhSSlBmanE4clozNGxJdlpVNVNJZ0hpQllPMDRneFEzZ0dxb0hJaE1SVmlQSEphWGhXaDJsWkhWdDV5M1JYdDBzbGljUU03M1JVMVlSZDlWX0FBR2Y2ckZBRi16QS1I?oc=5",
-      "published_at": "2026-12-07T13:33:19+00:00",
-      "ts": 1796650399,
+      "published_at": "2026-12-07T13:33:21+00:00",
+      "ts": 1796650401,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "45ae74d72e9f",
+      "title": "Prix mondiaux du maïs, 7 déc. 2026 : EUR 0.118/kg FOB",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTjZRQnM5RlRjaVdEWTVUZTJ3V2ctdmZyWHpOTVdWQlM5cmd4YllkWHh0dWdlaElMQjZuNTZHcmVVbkJrVG5xakxHbUJaWTBIa2oxOHJIY2YyTmdCMnJRdDRoWlpFRTJIMjNhbDRNQzQxSG9ucW9iVEFuVHJKYXdFQjdsbktpcnFpdDdKUG1DRklTMjFUSnhQSXlGX092RmVaVlhQbWZsVWY4MGZvbHBsWWt5Q0FDS3VFZ3NLWE5oWXRpaEVlaW5nNWFPWmtDNWYwUHpfMDhrRmtlX09kZ0pyb2RGYmlSb1FIQmdwUFo0aDZLMElMWXNmZS12cDdLd3Nlbmc?oc=5",
+      "published_at": "2026-12-07T07:57:24+00:00",
+      "ts": 1796630244,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -341,17 +341,6 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOS1lmc3ZOLTFSeTV3R1ItTmJlNEVEN0dBWF9YMzgyYk10dzRmcnN1bmh6cjh5WGVRSVZUODZtSTZmejh5LUpEc0FLWVprbV9lUEk5NGZaZ3dmdklobmxuZ2xqRGg0QzIwVGgtTTAxVi1EYVZOd2pWV0hDdnhzS25OMnhpdjVXTG5rUU5OSG5QWHZDbWRBbDdJRFJoS2RqMWY5TEVKaNIBqgFBVV95cUxQbmVsMkwtZjdhNHBlMnhRSG5odFRaeHBnSGk5WG5yU1pKWWoyUmJqSlVaNk1hcFFPalpuMDI5UzJ4TmdZa0w4bm05ZWhueEV2NXVkRE8zamowMnNFOGZtQnRVQWhCZXl0ci11OUI0UkhBLVd1UHBYdF9HT3VxSE02Q3ZoY0lGNFlJbEtYckxKNmRQVTE0MmtrcnRKczBWdHpGOWN5Rlc2Wl93UQ?oc=5",
       "published_at": "2026-12-02T14:32:01+00:00",
       "ts": 1796221921,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "894907388ae9",
-      "title": "Les céréales en baisse sur Euronext",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcG5JRnQ5blRmNkoxcUhEMXVCZGJrOXhSLUNnemlEVXRhV1Q0RE9pTnVLWGEzMi1SNWxqS0wybUZVWHdlMkhsRkpxT0hOSjRXZnRBNnRVOGd4TmdGdmZQLWIta3RndGl6Q1RzUVVib0FHLWtHZFF1Q2gtMlRMeno1Rm1kbjl6R3BUS0RwNW1yU01zMzl4bm9kV1hvcUxORlpiLU9R0gGoAUFVX3lxTE8xbVh5Nnhoa3kyaFlYTlg3ZEJUMURMRGNHd2V4S1VYVW00ejdMZGtIWC1zbG9HemgwQW9VaUI5UTFLaEU2LTZteHVqUGUwQms2ZDZHaHphazhxak9MLXkwT1ByYXA2R3FTa3lJSU8xcGd4a2Q0cGd4TGNFTnNpd1lqNnpzanoyZDNuMGFQcWVydXd1emRmT2l5amhhSE5HYnFMLTNteTNqUg?oc=5",
-      "published_at": "2026-12-01T10:41:00+00:00",
-      "ts": 1796121660,
       "tags": [
         "CÉRÉALES"
       ]
@@ -526,6 +515,17 @@
       ]
     },
     {
+      "id": "f44250966b33",
+      "title": "Elevated Supply Risks Continue to Influence Grain Markets",
+      "source": "Czapp",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWC1Wak5raHJaMlFYZ0xudGQzVGRMalMzSWVYakRsNUN5b2NWSUVTOGZNRzBXUFV1SUYwWWdFOEZ4ZmphdGp2ZDI2dWtVRGVERVBKTmhtcjk0bDk0OE5QbjdvMF9jRTVzTnUtWjQ2R2ZpMGhqZ0dFNUlZdXpWa3VuNy02VEpEV0ZOYmZfeVpVSkVPU3E2MzdfV3N1WVNVUQ?oc=5",
+      "published_at": "2026-10-05T07:00:00+00:00",
+      "ts": 1791183600,
+      "tags": [
+        "MACRO"
+      ]
+    },
+    {
       "id": "7e1914f2cbfe",
       "title": "Grain Markets Mixed as Traders Await USDA Stocks Report",
       "source": "Farms.com",
@@ -556,17 +556,6 @@
       "ts": 1789472652,
       "tags": [
         "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
-      "id": "7adb3d2e113b",
-      "title": "Grains End Lower Post-WASDE: Is the Rally Over?",
-      "source": "AgWeb",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWnNWcnJZbnRfODd6dU8xQkpCdDJQQ1VEMlN5dmtBRkNjMmpReWhzaTRwckYzTkJMZTliVE90QjRLSTlaajJ4UC1nUkVYenNYWTlkSVh6NWVPXzMybmp0V21IOFk2WEZvQWZCbnhuOENoWDdqY1VxbFd5NldJdjZtNzhDSXBKdWUyNWVwQQ?oc=5",
-      "published_at": "2026-09-11T07:00:00+00:00",
-      "ts": 1789110000,
-      "tags": [
         "MACRO"
       ]
     },
@@ -605,6 +594,17 @@
       ]
     },
     {
+      "id": "970d2a80d5ce",
+      "title": "Germany’s biodiesel trade accelerates as EU demand strengthens",
+      "source": "Biofuels International Magazine",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQlcwMENyNUo1a3Ffd3VvcXZRbjZTS3ZpNEd6bmpLZU80VVhIQWVuS0RTaUlCYWhjemNfbkVzNFpqYnExaWtRMmJIZEs5NnY3ZFBsMjVBd2VLejRfYkV3NDJJVU5heWVFZ3gwSHJLTjN4ODM0MFFfY0F2QmdyMUc4cl9NSWMtM2Q3TUNtODN2ZXg0RzJlLWsyMw?oc=5",
+      "published_at": "2026-08-28T07:00:00+00:00",
+      "ts": 1787900400,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
+    {
       "id": "14e8a0c6c921",
       "title": "Washington state agencies break biodiesel mandate again",
       "source": "Capital Press",
@@ -620,8 +620,8 @@
       "title": "Europe at 'breaking point' as extreme summer dries up waterways",
       "source": "ABC News & Headlines – Australian Broadcasting Corporation",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnU5aHNKT1ltaUl1ekxjNXdlSXN3UkVROHplelQydEhYSHdSTmpLeXpYN28tTTdOLXlWYUh6MEF3QmtJVWRPbjM5UEZsUFoxekpQVFFtbDdtVERJVGZ0MEZ3SERwWi1FZi1zcG9fOV9MMnVjNGpkLUIyS29WeTVDYWsyd0Z6bFNFUWJKaHhtRmFxQnU3bmc?oc=5",
-      "published_at": "2026-08-23T07:00:00+00:00",
-      "ts": 1787468400,
+      "published_at": "2026-08-24T07:00:00+00:00",
+      "ts": 1787554800,
       "tags": [
         "LOGISTIQUE"
       ]
