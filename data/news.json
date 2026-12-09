@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T19:35:42.914763+00:00",
+  "updated_at": "2026-12-09T20:50:30.072073+00:00",
   "count": 60,
   "items": [
     {
@@ -113,17 +113,6 @@
       ]
     },
     {
-      "id": "5af3b0c962d5",
-      "title": "ICE Canola Midday: Still pushing higher - Manitoba Co-operator",
-      "source": "Manitoba Co-operator",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTzNEN0ZreWpYNTdNWWhCckxmSzlkZDZsOW9vT2MydlNmcV9xRzQ0MGhZcE5ONFgzMnlhcVhxMVdrR1pKLURzdVhIdWYwS0ttUjRSdDRPMU9rNTJHZ0FZWG80T3BnaWppQWZ4cE1KOHpJUXEyblRsUDVnZGpXaThWaTNtYlJmWHc0Ui1vZ0V0V0w?oc=5",
-      "published_at": "2026-12-09T16:10:14+00:00",
-      "ts": 1796832614,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "c34628b9e802",
       "title": "Le blé Euronext reste bloqué dans le rouge - Terre-net",
       "source": "Terre-net",
@@ -159,10 +148,10 @@
     {
       "id": "02250e7c284e",
       "title": "ICE Canadian Canola Board Margin Index Close — Dec. 8",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOTNBMzRGTWJ6Nmp3OFlwZTd4ZGJYOHlteDctRktVbDMtNEEwQlJsM2R5dW8tRy1ZeVBmSHV5aEV1dk1vakpNcURzS1ByQWhscUlQOFJiOWNZTVRTaEl0Q3Mwb3NTMVNkU2hUQ2ZtN2F3cW9Pckx1VHhWZzRxUTU5MGpLeXU0TXdUb25qeTVDTU84WU42?oc=5",
-      "published_at": "2026-12-09T13:45:25+00:00",
-      "ts": 1796823925,
+      "source": "Alberta Farmer Express",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUtLVGE2cGctTVJkRXpEaFEtNElnRm4zN1J0SWRFS2Fza1NIUk5DcGJpMmZvZ0wtLTVBUzBPSVFBYVlqSlpONlB1WmNKbzJialNGQnVZb2J1MWdmb1pSMGV1NHg0cFRSS2FPZmRvazJGdWVtaEltMnpXdDdPVWtGSHdtRGg0RHA5MHVsbWVUdDBaTzc2YXpvYXFseXF6cmgt?oc=5",
+      "published_at": "2026-12-09T13:21:06+00:00",
+      "ts": 1796822466,
       "tags": [
         "COLZA"
       ]
@@ -223,17 +212,6 @@
         "COLZA",
         "CÉRÉALES",
         "MACRO"
-      ]
-    },
-    {
-      "id": "37e7bb46ec35",
-      "title": "Le blé se relance sur Euronext - Terre-net",
-      "source": "Terre-net",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaEowbnprVV9HZjdUc2ozZEJqOVMtOFRKcy0zVzV6enlqZmhPclRfRGtVMkRyWjZWQ1JfQUlKWm9fSXRBY1dycFNNTXFubkVwWjBEdXNSb0diR21ZNmp0a09TMzVyTUFzUWRUeS1pUlNKVHNXclhuM3FYNk1lR0lTSGp6YTIxU242RV9GZmN2OWtDSmVPRHUxSTk1ci1ZYlZ20gGmAUFVX3lxTE9IZ2JhWWtKWnhoZDdTRDJFanBaZ3FXWnM3bkZtWDRCTTJFeFRQTGdISXhYVkNfSkxOZ0RSMnB2WjFLSUdsMVljeGhfS0t6SVVUdzlmWXV3S2pZTVZMS2VBU3JWdWZsUGlEbFltbDhKdHF3RVNfVW5FZW9KZ3R5ZHN6dVMteDlRNmJBVUlkMEdSbTRXdU1EWkdMX2ZkYnViVHlNeHJCSEE?oc=5",
-      "published_at": "2026-12-08T19:11:09+00:00",
-      "ts": 1796757069,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -359,6 +337,17 @@
       ]
     },
     {
+      "id": "ba5d9375053f",
+      "title": "Le blé Euronext enregistre des gains supplémentaires - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbzM0OEZFZTJCcE1LdndWTUdQcUUyeVR0LS1oYzE1Q0xsOUxwVWlhLXhIZWI1ZlRQeWdWdEI3OXEyZVk0TlVFb2hqcXdDMTlsS2oxWkk2UXdReDhhd2xmQWNHNldCZlhsWlBxeXFSLVpYN0Y0U2xWMGYzTXJteDJMdmZwY0pVdmZFMUwtbFFsc0RqejdEMGdpN253MEt6WWo1YVRwVFl6VkJFY1h3T2xIUm5KM0RVNTlO0gG-AUFVX3lxTFA0M25OTE5SLS15VWRZemRsS0VrX2FNNlk5cVNGTnEzbk9uM2h2UEY5NjdNbjhOeF9YbmxkREpBVVdhUG9FYmxOLWxhX01SZ2QxVTlXVGhGVzAxREgwelRtSkdyMXJKdlBfTXZxMm1rYmNqZUdQeGV3U1JhUE02YUJlY3BZZEhheVJkbHp6bVo4eHplUzUyTVk3VjVSdEtndHNKd0V6bWJwUXVJdms3M1FTY1ZyVXFHc2hxN2VnVnc?oc=5",
+      "published_at": "2026-11-30T03:45:54+00:00",
+      "ts": 1796010354,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "bcc51eb0bdc7",
       "title": "EU biodiesel demand may boost imports of Canadian canola and rapeseed oil",
       "source": "BioEnergy Times",
@@ -437,6 +426,28 @@
       ]
     },
     {
+      "id": "5bf7f391f564",
+      "title": "ICE canola futures fall as vegoils and crude oil weaken",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN0dkNl9wVTctdG9TM3l0WjZEanNsNWF4THlhSVM5UnY1aWNsMWEtVmxSQTJHbURSbndwczlibWhETDVVYkQxeXMweDFSWkVJNHVsd1Q1NGxRX1ZPTHhBQkFaTGRaVVY1Tkh0SWZfd1hYVzg2NkNFbnA2Y01XM1BjS1pIa1paX2g1UFBuRXZwNFJmY3JWQ20xSmFyU0J0NlRRbFk0VHNlcmhPUjdBR0lTd0FYLTBYY0E?oc=5",
+      "published_at": "2026-11-18T08:00:00+00:00",
+      "ts": 1794988800,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "fbf84c437cc3",
+      "title": "Canola futures firm Tuesday morning",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb0VNaldIUWI1dVYyLVNOYXNIZ3FNM0xKR0ZYX0hTZm5kNjNOQl9Yb1MtRENpaFVoX3hjcEVaQW1JR1BYZzB1SEVWMmhpcVV1QUcwS1pPTU5yazU2R3dlejlzbllLNERPMTJjRDlmOVIxZVl2akZJTUYzVTNhRWQyaA?oc=5",
+      "published_at": "2026-11-17T08:00:00+00:00",
+      "ts": 1794902400,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "515b05bd558a",
       "title": "Les prix du blé et du maïs hésitent sur Euronext",
       "source": "La France Agricole",
@@ -503,17 +514,6 @@
       "tags": [
         "BIODIESEL",
         "MACRO"
-      ]
-    },
-    {
-      "id": "bc518884242c",
-      "title": "EU rapeseed import slowdown highlights shifting biofuel feedstock dynamics",
-      "source": "Biofuels International Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHAzNmliODJUR0E5ZUNUYk8tZjJ6dGY5UUtvWDJhQ1NvNTJXNDYxS3hmTUJWQWVqbEtxNjdwWGRGZmRGZXBqR1hQLWRCaGJHSlNmWDdvME16VlpfTENLWGFqTXFqU0daWWVkTDdheHBlU1cxYjMxdk9QbnZHblhfSjdJSmFwdU00VVNtbkhkN1F4RmsxQkE3VVFKOFVDVFpzWFpTTU1HT0JqZw?oc=5",
-      "published_at": "2026-10-19T07:00:00+00:00",
-      "ts": 1792393200,
-      "tags": [
-        "COLZA"
       ]
     },
     {
