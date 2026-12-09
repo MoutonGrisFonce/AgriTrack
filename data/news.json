@@ -1,14 +1,36 @@
 {
-  "updated_at": "2026-12-09T21:57:33.676977+00:00",
+  "updated_at": "2026-12-09T23:00:53.343052+00:00",
   "count": 60,
   "items": [
     {
+      "id": "7ada825f24f8",
+      "title": "Les cours du blé et du maïs pris dans un mouvement baissier sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbWh4U1dCYlFta2QxblZqU2hRdF80dEhjTXpqUjNKR1A3bWJqaFgyRVJqeHZNOG1vdGFaSzZfM0ZZVlY4WHNFTFQ3d2NxSVJKMWN1a01KZ1BnTWlJN1JZQkVnV0lVclIxem0zM1R6clVWd1hWazZPZThfNXJwSzhqQ1poTlFfOGx0NjFES2tlT3BRY0NfTFVjSVZxMmRYdlNBVHl4RlFWY2o4WUhlaTVkcmtKV3k5Y2sxOXlnakZxVzNiNlRoWWFVeFdWWXhYZFJGRVVvYtIB2gFBVV95cUxNLUY4UjgtNjdtcUVFS2dsdmNjZEJ4aHF4cWt4VDhibnJaNzdJd3lvM3lUaGdhMk1fWmhhMWJlRlRwSGZJTGYtdjc0X0VsZkNpY1VLRDZKblR5UFlCVy1lSUV4TFBSdGJLUDljS2w1ck9VdG1Mek9QbXZIWlJmV0dpY2VicHhvOXJHSkltcFJTSGhyRU1oZ3huS19xbHloUTA0aFVoVEdnOVRJQm9ISUVPSUh6N3FMWU5wdEtZU215dDhXSEpvRGg5VnJhY2RVdmVnclhxZk9pUkMtUQ?oc=5",
+      "published_at": "2026-12-09T22:34:52+00:00",
+      "ts": 1796855692,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "5be3bf5e02f0",
+      "title": "ICE canola futures edge up as weaker Canadian dollar lends support",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNjhpMFJ3OTUwTGdBU09STzNMOUFEa0ZQc0Q5SXlnT3BrRVRvWlY0QVVuZlpEbUxLS05TRDRjOW5OSW5rQnpCZDFTZ1Vnem90YS1tTEpuaVhNREVzeUtpdjRhR0F6cUNacUhLRUdER2UweTNITVAxNHR0WVEzQ3hWejJqbjl4ZUUzekdxWEhTY0xaOEtkcU5QT3NHQ2xrOEJhaTJkczh0SEdoVjdNallTcUQ5eEpsX1p5VHkzUjJvdGdLNk1TS1E?oc=5",
+      "published_at": "2026-12-09T22:00:01+00:00",
+      "ts": 1796853601,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "d66ba90a212f",
       "title": "ICE Closing Review: More increases in canola",
-      "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZDQ0WDBZNlFWWV83eDVkeDJqVEpXUzVuUi0xaFRXZjFic3ZibjlPUXpjbzREcFBOcWtIS2hlMFVEbERiamJYZ0F6RGQtSDhVR2QwUDMwUjVieXJ5NHhtU3AxRmtJUlNGZnFNNHprMG9fYVdkbUZaYllpd2FRcEc3SmdzMEZKS21FX2Z6Q3ZsbGZUc2dvcGc?oc=5",
-      "published_at": "2026-12-09T20:52:30+00:00",
-      "ts": 1796849550,
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN3Y0Y3RvZG9zRk1TaTJfMnRzU2JGeWFaT09KdUNuTVBRb3BaRnplRlpaUTY4cms3MTlxUEt6SUNzWG11X2RwMWZnMTBoeE9ydDh2YjYzQ1VTNWlfREduQ3JqOTRIc3J5UmpGRm9iVDNfMFF1RVgwdDdSUDViQzlpejRsTzZVcFJNUkJF?oc=5",
+      "published_at": "2026-12-09T20:54:42+00:00",
+      "ts": 1796849682,
       "tags": [
         "COLZA"
       ]
@@ -25,12 +47,12 @@
       ]
     },
     {
-      "id": "9c27beac11e7",
-      "title": "DAX 20899TCIOPENS (237BS) - Cours Turbo | DE000SX7DYC5 - Cotation EURONEXT ACCESS PARIS",
+      "id": "45b4b5d96b8a",
+      "title": "NASDQ19236TCIOPENS (929NS) - Cours Turbo | DE000SX7NK78 - Cotation EURONEXT ACCESS PARIS",
       "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLXZTZUtUc1h6OHZ3Y1VxU1h1c21CRGJJZ2drVnZnclFOYXM4QXJibG5XQ21vRE50SGNTWFBKU1JGd2daZ3FqMlJBRkdWV3lfU1Q4UGF1U1dCYVZEMEJGRFcxdkQzekNtdzJFTlc3RnAzcVlwUzktLVp0cTFsdkppR0NPLVhzQVNHT1hvSlJlSlduanFDMkJiWkl5clJIcV9id1VHSk9HM3pKNXpZOHo3SHhR?oc=5",
-      "published_at": "2026-12-09T16:18:52+00:00",
-      "ts": 1796833132,
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ3hjY09GLS12cEtLRWlKdENTVnpOOWxwajdSNXZnT0VuZjI1NC1yUDBhaDFYVFpmZXVyZXlNdUtPeHdhOGVDOWlwVVE3R21iRmZyajIwb1g1QUN6Mi1OcFpCTXFkOFRIN0VYS01lZ2YtSEJobkZvOGF0bnk5TnBlSHRoTmM3MnZIWXUxMFVJUFRmRjV5ZkhocU1LLTNVWnliWGU4bEExSHBMdjBHQnF2LThDaw?oc=5",
+      "published_at": "2026-12-09T16:21:38+00:00",
+      "ts": 1796833298,
       "tags": [
         "CÉRÉALES"
       ]
@@ -80,32 +102,10 @@
       ]
     },
     {
-      "id": "0b2d6d23d52e",
-      "title": "MRVL 84.25TCIOPENS (67Q7S) - Cours Turbo | DE000FH0ZB07 - Cotation EURONEXT ACCESS PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUzAyUUNRM1lMSGhXSFl3UENGTzhpNFl0eVZoYko5b2hnNU9YUUVfMVRpRjNvekV0eWVMU251cHJtTDhQd1hWd1dnUkNWY19XTHltQ3V6MGFNLWliUXZORWlwei1Vbk43dTRGWjlPS1VSNVp3b0toM1Y3Q29RLUJzNnZQQWM3X3UyckFPZ1Jsb1o5dFkwc09TNjd4Ym90ZllmRUttYmF2RXlGVVl2b2g3dVFVQQ?oc=5",
-      "published_at": "2026-12-09T16:17:42+00:00",
-      "ts": 1796833062,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "522e40f56f5e",
       "title": "DANON47.56TCIOPENS (18W9S) - Cours Turbo | DE000SQ1W4V3 - Cotation EURONEXT ACCESS PARIS",
       "source": "Bourse Direct",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaVZkQ2tBY3EyZENaZ3Bib0w3V1FIZzNKaWZjalpVcDM2M1NQUjM0ekh4UWRrQ0dpT3EzQk04YnJGZ3ptbi04WUh0RWxVbm9TZ0FhR3F4bmZlT1c1U0JhN2UyYnoxX3hUQ2JHaEVzX2VsTXo3WW9KUG5MNl9HTTVaZWRQZXF6UUQ3NlV3ZXA2dnBDbkN1QmVRamdKTUl3cXhFVFRiWFBURjRjZ3dIa1liSDZhOA?oc=5",
-      "published_at": "2026-12-09T16:17:34+00:00",
-      "ts": 1796833054,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "571995d2e135",
-      "title": "GOLD 2859TCIOPENS (3U87S) - Cours Turbo | DE000SW7KEU5 - Cotation EURONEXT ACCESS PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONjFOSVRldloweGloQlhKb3RFU0lHM2hubUhwYzFjakZFR1lnX2d3bkJ2SFNOeDZJbE5hMmE1cmdhc0NRV0R5eFlTMjhXV1Y2N1ZtODFSREh1MDQtSjVLdWFBcXUwX2tFMUZrWW94TXhKNWNJUk9ncHA2LWwxREJXRDdVYzNSUEZIRHUyRWJPU0hHb0JWQnVHRzB6Ui1Oend5cUJtVTNBQzNUUXNxcnNMZEpn?oc=5",
       "published_at": "2026-12-09T16:17:34+00:00",
       "ts": 1796833054,
       "tags": [
@@ -124,14 +124,14 @@
       ]
     },
     {
-      "id": "c433999d3130",
-      "title": "AIRLQ74.17TCIOPENS (55T3S) - Cours Turbo | DE000SD36Z20 - Cotation EURONEXT ACCESS PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWGFyTnJsaUpNTUhpNXF6TXFWeTdDQWtVQ0k0OExMWmg5SFJEVU0tUm55YVc5T0ozOC02bFV6LUZibDhvTXRxMVoxLThjWWw2V0dRZVZMcEFmdTdrM1RoWE5sYjlqRTZjdlFjQzU3U3lyNW5nMXZxMExYSkYzeFBOYVBxTGNyUEI2cnVaMktrRFVjVWoyYWlmOFc5ZVZ6V0R3aTU1UHRab3Jyd21mYmtIbXEyRQ?oc=5",
-      "published_at": "2026-12-09T16:16:36+00:00",
-      "ts": 1796832996,
+      "id": "5af3b0c962d5",
+      "title": "ICE Canola Midday: Still pushing higher - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTzNEN0ZreWpYNTdNWWhCckxmSzlkZDZsOW9vT2MydlNmcV9xRzQ0MGhZcE5ONFgzMnlhcVhxMVdrR1pKLURzdVhIdWYwS0ttUjRSdDRPMU9rNTJHZ0FZWG80T3BnaWppQWZ4cE1KOHpJUXEyblRsUDVnZGpXaThWaTNtYlJmWHc0Ui1vZ0V0V0w?oc=5",
+      "published_at": "2026-12-09T16:10:14+00:00",
+      "ts": 1796832614,
       "tags": [
-        "CÉRÉALES"
+        "COLZA"
       ]
     },
     {
@@ -141,6 +141,17 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMng2UHc5MXd1VUFobHVKdmRRMTQzaEh5YWtGY1hpMU5Ea3ZieFZHcVpsdXZJb0FoOHVnR2F2N05ocHF3YW1wMHYtWFNsMW1SdmtyUThTc294LTFjdHhfUEFzVXphNnpmdjZncHBfOE9WOURkNVNtR0hYQVpsZzhQX2p3NC1nbEZvNXpiVEdIMkFmTUpYSVh6eGRiZHB2YTg?oc=5",
       "published_at": "2026-12-09T14:39:21+00:00",
       "ts": 1796827161,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "f94421bb37d1",
+      "title": "Canola futures continue higher Wednesday morning - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX2JLSm05c1BuS1d4VjVwRHlVTXZrZlcyaXBnUUhJZmxZMzM5akk5RGlucjU2UzFlTEhwWkZEWTZtTzlJZncwWk56ZXN5QXdxOXl3LTRhUmw1djJJRFp1NU9mVTdZcDdpZWJpcVZtOVF1cjBxNEljQmRta3NUb0M4RmxLMUFvMlFGdjBqc3pZYkpIUWdnb2dlMUtLcVhrUQ?oc=5",
+      "published_at": "2026-12-09T14:31:25+00:00",
+      "ts": 1796826685,
       "tags": [
         "COLZA"
       ]
@@ -157,24 +168,25 @@
       ]
     },
     {
-      "id": "f94421bb37d1",
-      "title": "Canola futures continue higher Wednesday morning - Manitoba Co-operator",
-      "source": "Manitoba Co-operator",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX2JLSm05c1BuS1d4VjVwRHlVTXZrZlcyaXBnUUhJZmxZMzM5akk5RGlucjU2UzFlTEhwWkZEWTZtTzlJZncwWk56ZXN5QXdxOXl3LTRhUmw1djJJRFp1NU9mVTdZcDdpZWJpcVZtOVF1cjBxNEljQmRta3NUb0M4RmxLMUFvMlFGdjBqc3pZYkpIUWdnb2dlMUtLcVhrUQ?oc=5",
-      "published_at": "2026-12-09T14:16:30+00:00",
-      "ts": 1796825790,
+      "id": "ea8aca45f6e9",
+      "title": "Anheuser-Busch InBev Feb 2027",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTkdIWGNOMDJ1bDlYY0t4MzRVUUpySHhSSEV3YU8wMTlkZDJxUm1BZUxmaGx6c1o0eGFNcm5nNUxod0ZJWEpwc0xFcl91S0JvTnVNcjB2dFl4YjdZVVM5Z3d5MEJmdVNQWVpMYXEyV3g2M0xOSFFCbG1FbnF6UFVxbzlDUHA3cXl5YkdrMUVsSThoa3Z6Y2hfRE9HZkN6R3p6X0cxclVsbnk2NnhyVXdtU1FwUnZkb2JLeHU4bzk2UlQ1TGZwWlV5UGlXRnlSX0Ji?oc=5",
+      "published_at": "2026-12-09T14:10:54+00:00",
+      "ts": 1796825454,
       "tags": [
         "COLZA"
       ]
     },
     {
-      "id": "7ada825f24f8",
-      "title": "Les cours du blé et du maïs pris dans un mouvement baissier sur Euronext",
+      "id": "dd670c4ffe13",
+      "title": "Les prix du colza poursuivent leur baisse sur Euronext",
       "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbWh4U1dCYlFta2QxblZqU2hRdF80dEhjTXpqUjNKR1A3bWJqaFgyRVJqeHZNOG1vdGFaSzZfM0ZZVlY4WHNFTFQ3d2NxSVJKMWN1a01KZ1BnTWlJN1JZQkVnV0lVclIxem0zM1R6clVWd1hWazZPZThfNXJwSzhqQ1poTlFfOGx0NjFES2tlT3BRY0NfTFVjSVZxMmRYdlNBVHl4RlFWY2o4WUhlaTVkcmtKV3k5Y2sxOXlnakZxVzNiNlRoWWFVeFdWWXhYZFJGRVVvYtIB2gFBVV95cUxNLUY4UjgtNjdtcUVFS2dsdmNjZEJ4aHF4cWt4VDhibnJaNzdJd3lvM3lUaGdhMk1fWmhhMWJlRlRwSGZJTGYtdjc0X0VsZkNpY1VLRDZKblR5UFlCVy1lSUV4TFBSdGJLUDljS2w1ck9VdG1Mek9QbXZIWlJmV0dpY2VicHhvOXJHSkltcFJTSGhyRU1oZ3huS19xbHloUTA0aFVoVEdnOVRJQm9ISUVPSUh6N3FMWU5wdEtZU215dDhXSEpvRGg5VnJhY2RVdmVnclhxZk9pUkMtUQ?oc=5",
-      "published_at": "2026-12-09T10:59:02+00:00",
-      "ts": 1796813942,
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaUdFRmxFaDZaLTQ5Vk9SM3hTZ2RGMkNod2pTRXFBOFhzd2RPM2lHeGFzVVBfZTEzVVFmUHFRUkNhVnZwejEyeHI4RF92ZUNCajNCVVhXMFZVNU94UUtTdUt6LUtxVHg2UnVKNHB3TDZKSTZmVlhLVWtSblVSY2JCTUljRTBaczFJMTZMOFBTYU96ZnlEV1h6Y0J2U211Q3p2QktFaEtDZVBuSW4xM1RxTS1ILXYtUVBPdXh4Tm1VWdIBxAFBVV95cUxPMWZHMTRjWmRaLTg1Q0IzdmtsUENXZGxlcy1EeDUyYzhXZFIwU0pTRDdwQnRXZjJKeVd3NFVjYjMwQ2ZOd0c0QWdLLWVDTzRoQVFBcWhwMDFSbklGLTJSU3E0bldydFhFb2owTlNha25nb3JxRlVBbXoxbThzOGpCV3R6TS10VEdvWFdfckNXVzR1MkNhY3ZLcEkxOWgzX0FQeHU3SjBYSldvRXlRYmhyZEhldUg0Wk96dW0yYTliVXFqNVhV?oc=5",
+      "published_at": "2026-12-09T10:58:00+00:00",
+      "ts": 1796813880,
       "tags": [
+        "COLZA",
         "CÉRÉALES"
       ]
     },
@@ -238,17 +250,6 @@
       ]
     },
     {
-      "id": "37e7bb46ec35",
-      "title": "Le blé se relance sur Euronext - Terre-net",
-      "source": "Terre-net",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaEowbnprVV9HZjdUc2ozZEJqOVMtOFRKcy0zVzV6enlqZmhPclRfRGtVMkRyWjZWQ1JfQUlKWm9fSXRBY1dycFNNTXFubkVwWjBEdXNSb0diR21ZNmp0a09TMzVyTUFzUWRUeS1pUlNKVHNXclhuM3FYNk1lR0lTSGp6YTIxU242RV9GZmN2OWtDSmVPRHUxSTk1ci1ZYlZ20gGmAUFVX3lxTE9IZ2JhWWtKWnhoZDdTRDJFanBaZ3FXWnM3bkZtWDRCTTJFeFRQTGdISXhYVkNfSkxOZ0RSMnB2WjFLSUdsMVljeGhfS0t6SVVUdzlmWXV3S2pZTVZMS2VBU3JWdWZsUGlEbFltbDhKdHF3RVNfVW5FZW9KZ3R5ZHN6dVMteDlRNmJBVUlkMEdSbTRXdU1EWkdMX2ZkYnViVHlNeHJCSEE?oc=5",
-      "published_at": "2026-12-08T19:11:09+00:00",
-      "ts": 1796757069,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "ec82163120ae",
       "title": "ICE Canola Futures Correcting Higher",
       "source": "marketscreener.com",
@@ -262,10 +263,10 @@
     {
       "id": "54b2b5d2668e",
       "title": "Canola futures correcting higher Tuesday morning",
-      "source": "Farmtario",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc2tnUVJMaUJZU0F4MzRRWnd2LW5pQ1NycEJ0M3g0SlNERXh2STQ0QldPRlNfTllqVWVxaW5zQlBzajRhSDFlTjQ4WmZ5UnNqaHNhUkdSc3BZOWJrM0pHZUhkcjFmTUw0OHFDcVB6dEIwVUV3blFiay13aTFud3RSSm1fMU40T3FNQ0xZVEJn?oc=5",
-      "published_at": "2026-12-08T14:22:47+00:00",
-      "ts": 1796739767,
+      "source": "Alberta Farmer Express",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSzVtMTVoVDE2S2hfWTlMYXFjeFo5MC10UlRpbC1SSzhJdERLbzdsZVB3clZ0b2lmWDZlNkcwNU5OZmprN1M4QXZpeUkyM1VQUm4xMUxQYUgtVUk4MXNyRUZ2VlRrb3FGdVhLbFB2RGN1OGY2X2lweUlKZWJuQy1GaTZCa3dvTEtlbVh2S2w4bjd6dnN0cnBEWGpVTy0wUQ?oc=5",
+      "published_at": "2026-12-08T14:36:26+00:00",
+      "ts": 1796740586,
       "tags": [
         "COLZA"
       ]
@@ -279,17 +280,6 @@
       "ts": 1796690859,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "72bcc525b40c",
-      "title": "Canola futures weaker Monday morning",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQODgzWnl3SVRkcnRMSjcyeUNOS29IcU1mRkVSdWhFX19sNjZPdTJydVVnTWtMT2NHZmNTRExrUll1YjhGY2pjUGFVMm1VUS1UeHF2R1UzcmV4OUZKbWxJbnhHdy15VjNNOHhKS3Ata1l1QkxFZi1zaG9rODhDSXRZVGtGU2U?oc=5",
-      "published_at": "2026-12-07T14:37:40+00:00",
-      "ts": 1796654260,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -405,17 +395,6 @@
       ]
     },
     {
-      "id": "c630e552428e",
-      "title": "ICE canola futures close lower on Friday after flat week",
-      "source": "Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdTZIUzBCTzJmdG1jTnBEcEhQNnRJc3dFSmw2a0VIQ1ZiM1RSZmdZRW9DZFFhWVNpXzljaXZmcEstNW14a0FfTFk5MmdsaG1ReldDYUc2VG1OcmVYRTdDTF9BcVo2cC1pODM2NE93YkNjV01oTVI4WHNUWVVNZmZBVl9QQ2habF9oSjJTZzJjRENLR05zTEQ1N3RJcTVnTmotaWpQcTRBMlJQUFB4X1pBZWNsTjBwNUh6?oc=5",
-      "published_at": "2026-11-20T08:00:00+00:00",
-      "ts": 1795161600,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "2b7dce4eb5ee",
       "title": "Les prix du blé et du maïs se tassent sur Euronext",
       "source": "La France Agricole",
@@ -446,17 +425,6 @@
       "ts": 1795075200,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "5bf7f391f564",
-      "title": "ICE canola futures fall as vegoils and crude oil weaken",
-      "source": "Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN0dkNl9wVTctdG9TM3l0WjZEanNsNWF4THlhSVM5UnY1aWNsMWEtVmxSQTJHbURSbndwczlibWhETDVVYkQxeXMweDFSWkVJNHVsd1Q1NGxRX1ZPTHhBQkFaTGRaVVY1Tkh0SWZfd1hYVzg2NkNFbnA2Y01XM1BjS1pIa1paX2g1UFBuRXZwNFJmY3JWQ20xSmFyU0J0NlRRbFk0VHNlcmhPUjdBR0lTd0FYLTBYY0E?oc=5",
-      "published_at": "2026-11-18T08:00:00+00:00",
-      "ts": 1794988800,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -526,6 +494,17 @@
       "tags": [
         "BIODIESEL",
         "MACRO"
+      ]
+    },
+    {
+      "id": "6e721bcc607f",
+      "title": "Le maïs subit un rapide retournement baissier sur Euronext - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeUVSdnNyTjRDUkRtdVFCTkdTTksxUHlxUnlWU2pGWjRHRWNhT3BjVUw3UUhYZVhWNlplb2xXdEg4d0JFdnQ5RWUzbzdWM0owQ2RibFR3Q0k5Y1pyUXdyQ19fWnItODBKRXhnNThkY0J5Umg5Vzh2c2NieDlmMnM4eG5lbnZKZDRNdGRvTGlrdTBNUl82YzFPNkNWbkZfLTN4ZXd5bnJfVjQ0Yk3SAbABQVVfeXFMUG82TlVnNnVSZWJVNkt2bFNlbElLYXRwLUdGR09tYkFaVEJiYWp6NnhfVEFGQzFZWVlsZ01vSHpDS3JvVUhOd054SjBtWUdxZ2xUTzl6Y0lIX29uSWdwUlh2Uk5aWGVZU3BXcUZYejlSeXJyT05vS2FScnNJQkRabXhSQXlLMXlESmVzTGhXay0tcHpCcnc4TjFaX1dMd1dteS1RU2puVEVIc2xDaEtRTDM?oc=5",
+      "published_at": "2026-10-16T07:00:00+00:00",
+      "ts": 1792134000,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -669,6 +648,28 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd2o2M2hETkZpcENJRndHVk9YdlRFc3d5NnYxeE1VUVo4YlBHbXNSbTVhNTFwQ0xPNFl4OUhvMVpGTzFJQXp5d3NVUmh2b2tNR25uTGF6RlJReXdXX1FBSy1ZS0pjdmNwaHNfMnBLeU9Ha1NIeUl2S0E1MVNlaHRzZUFybGJqekl0RkI4cnh6ek1xTlZYV0NnZV91UGhRY2lxNXBFNVFZSXhMNlJvU0ZaS1ZWUFY5NGxz?oc=5",
       "published_at": "2026-08-18T07:00:00+00:00",
       "ts": 1787036400,
+      "tags": [
+        "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "f5c959f7845e",
+      "title": "Canola Futures Price Chart — ICEUS:RS1!",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTGVFRW9uRFZCcy1PR2IwTUZxdUJ2NlBxM3Jmb1NFQlhza0xNZk1ocFRHcWVDOGtnTmp2MmJWRlJ4T25SZnZyeU1iUUpJcTNEYnRwMHZub3VOOUU?oc=5",
+      "published_at": "2026-08-17T07:00:00+00:00",
+      "ts": 1786950000,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "a24fcf89b7a4",
+      "title": "This is how the Celts lived and ate 2000 years ago before the Romans arrived: cereals and wild fruits, but no legumes",
+      "source": "La Brújula Verde",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdWdkTU1YSFA5VHZNdHIzb0NrUmp1aTNTZHdINnp0dGxwTE53WjRhb2tsMW90aFBiN01pQzgydEtCX0FTaTFrSjF5NTBVOEtER20xbkg4R3BoZUpJUW1meEVpalpKNGNHWnhXQi1GemVCYzJiTWNGNnpaZEcyRlNiWUZVRkwzZUNkZ1UzZ19uYnBmSVJaWlVmOUsxSV9HWjJzSjVBVUV6dGNDT0puVnczSXQ2bHBrdlRKaE9xN2tObWxJS2xZMnBRRjNjQndaeHJYaG15U3p5X1dxeFV6ZnR4UWpjRUVHb1VOcmd2dG9WUQ?oc=5",
+      "published_at": "2026-08-12T07:00:00+00:00",
+      "ts": 1786518000,
       "tags": [
         "LOGISTIQUE"
       ]
