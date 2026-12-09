@@ -1,14 +1,47 @@
 {
-  "updated_at": "2026-12-09T04:59:42.621838+00:00",
+  "updated_at": "2026-12-09T06:38:14.676285+00:00",
   "count": 60,
   "items": [
     {
-      "id": "9abcf92e67b1",
-      "title": "ALPHC272.2SPLOPENH (O5KHH) - Cours Autre | DE000GN8NUG7 - Cotation EURONEXT ACCESS PARIS",
+      "id": "c947b1565d92",
+      "title": "EUUSD1.086TCIOPENS (58F1S) - Cours Warrant | DE000FH1UYM6 - Cotation EURONEXT ACCESS PARIS",
       "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWFVCRmpfaE1XV3ZaUWQycE9obllMSVpTbjNzWXJEMS1JaXJaU1F0dzdibWNUMXcxNXczQ192ZWRPT1BEdG1VMjZXMlRnWVppRmhkRThFbUdYUGVRdUgyTGVXWGFDaXRIaWFzRU40amFqTmZ4ZEc1Zjh5Y09lWEs2Z0lZY0ZhMTFsR1Z1MFZwS0E1N0hieEJkSVRKWE9oYWNiNjFlMlpCNWhwSU9mblVyU1NhYw?oc=5",
-      "published_at": "2026-12-09T03:51:25+00:00",
-      "ts": 1796788285,
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdTY5ZklxcURXVGctNmxsdV9lSW9TT0d0X0h4Q0R3b3dhTU9CLW9Vcm12ejdkakFaV01fTGpxWXExTXVEbVFVVnhZb3FiOE92Ylg5UWlidnVYVHJCM0t2Y0Jya0xLUUlndUF0czIxYTJ4c21OcHFaX0t3a0gwN3UtQlpfc3NCSWVndFpqNXptY3BMWjJZWlJ2ajJ6XzRzckpUWmVzMG1LQkZXcmZFeDhYRExsSQ?oc=5",
+      "published_at": "2026-12-09T05:09:29+00:00",
+      "ts": 1796792969,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "173e8cf05c35",
+      "title": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
+      "published_at": "2026-12-09T03:32:40+00:00",
+      "ts": 1796787160,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "4d4ab44df43b",
+      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
+      "published_at": "2026-12-09T03:24:34+00:00",
+      "ts": 1796786674,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "c97a1e0d09f2",
+      "title": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
+      "published_at": "2026-12-09T03:11:45+00:00",
+      "ts": 1796785905,
       "tags": [
         "CÉRÉALES"
       ]
@@ -18,8 +51,30 @@
       "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
-      "published_at": "2026-12-09T02:12:21+00:00",
-      "ts": 1796782341,
+      "published_at": "2026-12-09T03:10:31+00:00",
+      "ts": 1796785831,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "a89f8b7ffdb1",
+      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
+      "published_at": "2026-12-09T02:16:21+00:00",
+      "ts": 1796782581,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "e43437ed79bc",
+      "title": "VIRIDIEN Cours Action VIRI, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15WlZRN0ZxanJKSXNxYmE2WlgzcGRVNGhublZBWjhxS2YwT19NSzh1aWYwYWdTWlltRkdiZ3VjRlhvMDlmRFRDTndhY0ctc3U5U2JV?oc=5",
+      "published_at": "2026-12-09T02:06:53+00:00",
+      "ts": 1796782013,
       "tags": [
         "CÉRÉALES"
       ]
@@ -29,8 +84,19 @@
       "title": "DASSAULT AVIATION Cours Action AM, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CNHFIRnpybGtzVmJtc2tvSWs0cDBnT0ZzZWs1aF9hNmJqRU1KVzk5RGlXTmhmXzlaWFBiTE94OUtxVEU0ajEyRXBGRDdTbEtM?oc=5",
-      "published_at": "2026-12-09T00:56:15+00:00",
-      "ts": 1796777775,
+      "published_at": "2026-12-09T02:00:52+00:00",
+      "ts": 1796781652,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "336af4915142",
+      "title": "MC CALL 440 06/27 (100) (MC1F27440) - Cours Option | FREX04287410 - Cotation EURONEXT PARIS MONEP",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMm43S0JhN3pIX3RlV1FTTERVRENiMklPV2pnWG9TVHpuVjNzWDRuYVh0N2tBOUdYSDU1M19sN05ITzlkcXlGV0hBX2RpUHVOWlJPd09wV1ZySzdVV1JNSktBYm9GR3pVdDVLMnZncGZPb1ZEQXdRMU1vVWxDMHVQdmJ6NEZiclN4cVZiRGZxa2NWbXpJWVF0S19CX2ZqRkxWYWRFYjMxNG1qR1hOWkhHd3lzdWFKUEswWDJjdk01eEZEdw?oc=5",
+      "published_at": "2026-12-09T01:22:43+00:00",
+      "ts": 1796779363,
       "tags": [
         "CÉRÉALES"
       ]
@@ -58,39 +124,6 @@
       ]
     },
     {
-      "id": "e43437ed79bc",
-      "title": "VIRIDIEN Cours Action VIRI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15WlZRN0ZxanJKSXNxYmE2WlgzcGRVNGhublZBWjhxS2YwT19NSzh1aWYwYWdTWlltRkdiZ3VjRlhvMDlmRFRDTndhY0ctc3U5U2JV?oc=5",
-      "published_at": "2026-12-09T00:38:09+00:00",
-      "ts": 1796776689,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "4d4ab44df43b",
-      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
-      "published_at": "2026-12-09T00:29:59+00:00",
-      "ts": 1796776199,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "a89f8b7ffdb1",
-      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
-      "published_at": "2026-12-09T00:01:24+00:00",
-      "ts": 1796774484,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "ce7f52629c23",
       "title": "SOPRA STERIA Cours Action SOP, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
@@ -113,18 +146,6 @@
       ]
     },
     {
-      "id": "14319646d067",
-      "title": "S&P 500 Evening Wrap 08-12-2026: Canola Up, Wheat Down, What Next?",
-      "source": "Kalkine Media",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdnprOUVoS2h5enFMWDRDSUF6bk1acjZoQ1AxQU9FZHVXLUpRcVdzVDYzUWpOZ3NDeFNIOWNJQVl2V09XSjlURngxRHBacTI4Z282NXlHYmNsS1RDN0E4SUdidDhTMl8wd2hrem1ETVdtWHJWVE85b25FU3NiUkN4SElUZ0x2dDBxVExUN0I2bmNIRDdWRkd3QVBfQWtMakIwd0NfZ2plemRxdzg?oc=5",
-      "published_at": "2026-12-08T21:57:00+00:00",
-      "ts": 1796767020,
-      "tags": [
-        "COLZA",
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "4c2b0ca37f22",
       "title": "ICE Closing Review: Canola bounces back - Manitoba Co-operator",
       "source": "Manitoba Co-operator",
@@ -136,45 +157,23 @@
       ]
     },
     {
-      "id": "ea41a0e7b198",
-      "title": "COPPE4.375TCIOPENB (TE2PB) - Cours Turbo | FRBNPP07AF08 - Cotation EURONEXT ACCESS PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR29ZWjZBUW9wekRacjQwX3psYXNxcjYyMHNlQnphTU5UNUN0NW5zaTJYekM4TWVhUWhhTmJpZGViZGt6T0JkYTR6YVlWWVN5cG9ZUGNTQmYxUnpnczU4OVo0TWs3YlRqNXc3S3JpVERkSlEyZllQeEZ6S3EwQU04YXlQN2FQUWdLRnJRQjRtbVRzWUFCS1Q0M1NxN3hTeGN2Y0NpeWxEYlpEVVBnSm0zcWl3Zw?oc=5",
-      "published_at": "2026-12-08T19:31:59+00:00",
-      "ts": 1796758319,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "e250595f8745",
-      "title": "CAPGE105.5TCIOPENS (295YS) - Cours Turbo | DE000FG8MFX5 - Cotation EURONEXT ACCESS PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZHl6SEFHZGoxYmVIY2RSRlpfd3ZKaDB1WEswbFpySlVvZU9yTWVRT2dHbjhvT0RHQng0d0xvbTgxdENfUFZTUXl1djJZaDNXazFHY1ZpbXZQRkp5UlBCOUtabDRRdGp5ZGdQSUJockxQdVlseDNoRWlmZm5OckxYTk5nNjBjWTFRNEViTnE0TU9fLUdlem4xNTdKamNTS2dlTjFUTXB3Q1gtdFFxX1JVb0gxdw?oc=5",
-      "published_at": "2026-12-08T19:31:54+00:00",
-      "ts": 1796758314,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "138d8114e300",
-      "title": "ESILO107.1TCIOPENS (748WS) - Cours Turbo | DE000FE416Y8 - Cotation EURONEXT ACCESS PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMjU4MVh5U0NReDJaeVNDb0RMV2E3NVA2MUdvQjhPY29uMi1wR2RJRlVZVFhpQ2d3bEJKYW5MZFRCcUhrekdUVmNOdFF5LTR5QWQwWmVVRnlCRjdmaWxnYlJIWUdOR0xoVHlIa1hxZVJZOTBScDdvUnJJWWNLSE1mNmVNbTctaXY5TGUwekNCOWNfRmUyV2QtdDExSWZXcHl4STZIZXFpTVJxbDA1ZFVDT2RhUQ?oc=5",
-      "published_at": "2026-12-08T19:30:21+00:00",
-      "ts": 1796758221,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "5bfae0f2932c",
       "title": "ICE Canola Midday: A turnaround Tuesday",
       "source": "The Western Producer",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZHpxOVhTeDMxY0NNUkpldkF5Ul9oczNCamZ4ZXZqMGxqRWx5c3NYSjIwd2hnQzRWSVpqa3NSdzJVUTFUWTVNanh4R2RWZ0tsTmc2aF9RZmR3dkZQSk9peXFfSkVHQks1RGJXTklSV0otdEVpeUpVQVloRzJoR0taNFhOejU?oc=5",
-      "published_at": "2026-12-08T16:31:13+00:00",
-      "ts": 1796747473,
+      "published_at": "2026-12-08T16:34:34+00:00",
+      "ts": 1796747674,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "54b2b5d2668e",
+      "title": "Canola futures correcting higher Tuesday morning",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkxZMGhDWk9KeVJTbWtiOVJUdGo1Z2ZxYWZGYXlXVHlwRm1Da2QyQ2xNajZSeklCNFl1NTZvWU1YV18ySU8yT0RHcnFBRGxJamJPVGFKMnV5cUI2c3F1S09KanpUd1VfWmJqYVJXem4tLW9JR3JWd0RIY29hN0dYQVdTejZCMjJlRkFzZVdYcnRJZw?oc=5",
+      "published_at": "2026-12-08T14:51:48+00:00",
+      "ts": 1796741508,
       "tags": [
         "COLZA"
       ]
@@ -186,17 +185,6 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWHB4bUJVM3U3NFoyMm9BM1JFOW9zS2pzeHBuekFLNWFrVEF5VWtZVkUwcF9KYVZPMFdnX2p6d0U1R20yLUFuQXZPazVDV3FLcVRfMnNFOC1rNDJjV2FqaENQZDlodlZKdGk1b1AzUWV5SWdla0ZsenA4TkxmcDlJRUdIT2FCcU9IVE91WGhOTUdUb1E?oc=5",
       "published_at": "2026-12-08T14:41:37+00:00",
       "ts": 1796740897,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "54b2b5d2668e",
-      "title": "Canola futures correcting higher Tuesday morning",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkxZMGhDWk9KeVJTbWtiOVJUdGo1Z2ZxYWZGYXlXVHlwRm1Da2QyQ2xNajZSeklCNFl1NTZvWU1YV18ySU8yT0RHcnFBRGxJamJPVGFKMnV5cUI2c3F1S09KanpUd1VfWmJqYVJXem4tLW9JR3JWd0RIY29hN0dYQVdTejZCMjJlRkFzZVdYcnRJZw?oc=5",
-      "published_at": "2026-12-08T14:39:21+00:00",
-      "ts": 1796740761,
       "tags": [
         "COLZA"
       ]
@@ -219,17 +207,6 @@
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZnNFWVVxdWtMRlZQZFRaWFFTcXEwdlU3T3RZZDlTYUJuRkMtdnhsQXZ5TTNpR1pQbVRqdnY2bUpldVdSQ3JpeVRvNU5aZTVLaHAxeFlMcGlNRVNBTXlzVGl1UzBhZFlFSUgyMllkeGV4OURlWUtXWVNwclZHUWNvRTREWlpTdmNUb3kydjE4QXNDMVZxTUZzZXpLZ0MwV1NjbWROMnY1Q19SbGRZUjJvSUxlTXBpTVoyN0JBYjhaeGxhOURYRTF2ZEV3RHg4TXFfeEHSAdIBQVVfeXFMT2ZzRVlVcXVrTEZWUGRUWlhRU3FxMHZVN090WWQ5U2FCbkZDLXZ4bEF2eU0zaUdaUG1UanZ2Nm1KZXVXUkNyaXlUbzVOWmU1S2hwMXhZTHBpTUVTQU15c1RpdVMwYWRZRUlIMjJZZHhleDlEZVlLV1lTcHJWR1Fjb0U0RFpaU3ZjVG95MnYxOEFzQzFWcU1Gc2V6S2dDMFdTY21kTjJ2NUNfUmxkWVIyb0lMZU1waU1aMjdCQWI4WnhsYTlEWEUxdmRFd0R4OE1xX3hB?oc=5",
       "published_at": "2026-12-08T10:53:55+00:00",
       "ts": 1796727235,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "f080853a7c37",
-      "title": "Rapeseed Price Canada, 8 Dec 2026: Tighter Supply Risk",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONEdOOG93eld1eGI2SkRmY2hldkVmc0dFdXBOX1FFWVZkQWNfLWlGMUl3MGZZUVdfVWlJTE01QUp0UE4wbmNoZWxMR1NfVXlHLVczRkRsd0xrR19pSjVTZXN0S3R0UTM5V3M5bHlMbjNOMTlNaExncGh2Z2NnUlduN3BSVHI5MlVkVlVFVm1B?oc=5",
-      "published_at": "2026-12-08T09:12:02+00:00",
-      "ts": 1796721122,
       "tags": [
         "COLZA"
       ]
@@ -270,17 +247,6 @@
       ]
     },
     {
-      "id": "45ae74d72e9f",
-      "title": "Prix mondiaux du maïs, 7 déc. 2026 : EUR 0.118/kg FOB",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTjZRQnM5RlRjaVdEWTVUZTJ3V2ctdmZyWHpOTVdWQlM5cmd4YllkWHh0dWdlaElMQjZuNTZHcmVVbkJrVG5xakxHbUJaWTBIa2oxOHJIY2YyTmdCMnJRdDRoWlpFRTJIMjNhbDRNQzQxSG9ucW9iVEFuVHJKYXdFQjdsbktpcnFpdDdKUG1DRklTMjFUSnhQSXlGX092RmVaVlhQbWZsVWY4MGZvbHBsWWt5Q0FDS3VFZ3NLWE5oWXRpaEVlaW5nNWFPWmtDNWYwUHpfMDhrRmtlX09kZ0pyb2RGYmlSb1FIQmdwUFo0aDZLMElMWXNmZS12cDdLd3Nlbmc?oc=5",
-      "published_at": "2026-12-07T07:57:24+00:00",
-      "ts": 1796630244,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "31e92b94a07a",
       "title": "Prix mondiaux du maïs, 7 déc. 2026 : pression exercée par l’importante récolte américaine",
       "source": "CMB News",
@@ -298,6 +264,17 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRVBzRmZXVmRfSHNWNk5WdFNLZHhGa0tBakdnLUxMRkNhZ1Jub2V0QnVwRzVkek1IVFl5V0tRNTl4YWY2M2paVWtacjl1MEx2T1VGcW9NelVrekZ2LTljWEwwbGpGc3ZwRnFUbVBsbXdvTE1CZHhGSDVsaXhkbF9zU3ZwZWxjajBtbkREVUpIZTRwY2J1UlpvUkh6Q01aaW_SAaQBQVVfeXFMT3Zkc0NWbVJpVVNmTFF6dmpQT3F3UnlKLTEyNFN5a0FfbU93YTZyc2xQSHBtdGlYM1JfNFlGNzM1X0J1RFRTZVkyVmNPVXN6SXdwQ1FMU2h5S0E5TXVyVWJPS2pZeUlqWG1fd0R3b2NoUW9MV0hWLXdWQ0RKVXZsOF9OY3puRU1mbndwYzFmdUZtOC1kLWF4Qm0yNmJIdGVLRXJ1SEM?oc=5",
       "published_at": "2026-12-07T06:44:32+00:00",
       "ts": 1796625872,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "4795064572df",
+      "title": "Augmentation des estimations de production mondiale de maïs - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSXVTaHc4Y1dnaThjdzNrRzM2b091ZXd0V0hnZ2lka0xPakZfcXVWbzN2ZzRxU0c4bDBRMEJfc2VaYnJaWHlvN2dGRFh5WnQ2SEw4dGlua3hMcDNxTHJxUjA2TVZXeWROTVNYMUxQTDllYmFKdmNETEsxZWpleVJIRmpoQjY0ZFA0eW5acGFhcmpGTzMzNFpTRG5JbWtsNm1NNnY4NUhTU2gzb0Y5MmhRcjdnc2ktZ1NyVmlIMkdNZXXSAcYBQVVfeXFMUE5zS0hPcVQ4MGpkd2kzU3lPTFJFVmdQYkJ5SnMwXzNZWXBHQ1dsWXZCMHpzR2o4Z2xTTktMd2JDVGdOZ2Q4UktGaGhyWXN6Z25ZZC10M1dYNmFDakFjc0VsdVNSdm1oUVF1N2NCMjQ5MEx6OEEtUDJ3X3FEQzcxT1lTTXJOdktlUEctbVl2ekhmMlhLOE5aUHc4RS1IY0xQRmlRSFBUQ2xTOVZHUFZZZktGMURYdTAzLW5OTXVqZVZQRXBkZHpR?oc=5",
+      "published_at": "2026-12-06T08:00:00+00:00",
+      "ts": 1796544000,
       "tags": [
         "CÉRÉALES"
       ]
@@ -368,6 +345,17 @@
       "tags": [
         "COLZA",
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "680649bd7c03",
+      "title": "Closing market update: Canola down, U.S. futures mixed in pre-Thanksgiving trade | Nov. 25, 2026",
+      "source": "Farmtario",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTGJCR1hlcjFMbWdWcFcyNURZaXYzZlA2ZWRjOHFXUjk5Wi13aWVFSFlma1EtejU4MmpVSXdpeDFYeU91Q250V1VrdThTaWgwUWlfNm5qbDFGMnk5bmNOX2RadVFNYmxDVVltbjVmX0JDcl92MHhmMFM3WUF0VFlCWGxhNDNOMm80LUdGQ0MyVFhRTGU3cXdxelhmc3prd0ZyRUl0NGl6NVpPUHpsd3pOVXRvUXRPb05ZdUE?oc=5",
+      "published_at": "2026-11-25T23:54:42+00:00",
+      "ts": 1795650882,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -503,6 +491,17 @@
       "tags": [
         "BIODIESEL",
         "MACRO"
+      ]
+    },
+    {
+      "id": "bc518884242c",
+      "title": "EU rapeseed import slowdown highlights shifting biofuel feedstock dynamics",
+      "source": "Biofuels International Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHAzNmliODJUR0E5ZUNUYk8tZjJ6dGY5UUtvWDJhQ1NvNTJXNDYxS3hmTUJWQWVqbEtxNjdwWGRGZmRGZXBqR1hQLWRCaGJHSlNmWDdvME16VlpfTENLWGFqTXFqU0daWWVkTDdheHBlU1cxYjMxdk9QbnZHblhfSjdJSmFwdU00VVNtbkhkN1F4RmsxQkE3VVFKOFVDVFpzWFpTTU1HT0JqZw?oc=5",
+      "published_at": "2026-10-19T07:00:00+00:00",
+      "ts": 1792393200,
+      "tags": [
+        "COLZA"
       ]
     },
     {
