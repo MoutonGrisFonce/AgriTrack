@@ -1,14 +1,146 @@
 {
-  "updated_at": "2026-12-09T15:29:13.249169+00:00",
+  "updated_at": "2026-12-09T17:08:14.967332+00:00",
   "count": 60,
   "items": [
     {
-      "id": "3a165042a252",
-      "title": "Canola futures continue higher Wednesday morning",
-      "source": "Farmtario",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbnIxcXk5bkd4SGxZOG9kaDl0LVBjMEhtbzdib1ZmcFk0S1Rkb2lCbGVVZl93NmFxNGlOeWt2NFBrc3RObUlUcGV4bVRpYmZRMk9jSTBRNjJIbDZkSTZkNUh6dHJQNmFoNzlKQ3BPajhIbXVLbGZFaWNnVzBlZ2stY0w2NE01N2NOd3JnQUZ3?oc=5",
-      "published_at": "2026-12-09T14:17:27+00:00",
-      "ts": 1796825847,
+      "id": "66bd996d93aa",
+      "title": "GOLD 2822TCIOPENS (X957S) - Cours Turbo | DE000SU0YAH8 - Cotation EURONEXT ACCESS PARIS",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeW1zdHlIUDBmQVUtSkx5UlFfQ1dfMHM3RDVueDVjSlQzQXF0WmZ3RWhfR3IzWmNCVWlwOC1FY3Vpb3Y3SzBEaDlUZGQtTHBXVUFZWEtzUGdrYk54T1gxeVNqTjBKTmhHRmtVcDJ5QkJPNjJTbTc2N3ozUnNMUEZaczhhZGlMVkN3Vi1yZFJ1RnRrSDJaVWJrZlZWamNodGlGUG1Za2FWTHZrQ2JscVM3djFR?oc=5",
+      "published_at": "2026-12-09T16:23:51+00:00",
+      "ts": 1796833431,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "4c785d14f807",
+      "title": "ICE Canola Midday: Still pushing higher",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORjBkRW9NS21ZQ2ZfLWotYWdrb3ZTUWJDN1l3UEE4Z2FDaTVuZmRRMS1lRTdhelpFMnIxN29wdjY4bnRvUHdQbnJzamZfZXRkSG1nVTJjRTdIU0hYbGJ6QUtTSF82S2dqRjl5UVFVTGFpdWdranFaMFdnQVRSVFlDeWE3aHE?oc=5",
+      "published_at": "2026-12-09T16:22:37+00:00",
+      "ts": 1796833357,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "9c27beac11e7",
+      "title": "DAX 20899TCIOPENS (237BS) - Cours Turbo | DE000SX7DYC5 - Cotation EURONEXT ACCESS PARIS",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLXZTZUtUc1h6OHZ3Y1VxU1h1c21CRGJJZ2drVnZnclFOYXM4QXJibG5XQ21vRE50SGNTWFBKU1JGd2daZ3FqMlJBRkdWV3lfU1Q4UGF1U1dCYVZEMEJGRFcxdkQzekNtdzJFTlc3RnAzcVlwUzktLVp0cTFsdkppR0NPLVhzQVNHT1hvSlJlSlduanFDMkJiWkl5clJIcV9id1VHSk9HM3pKNXpZOHo3SHhR?oc=5",
+      "published_at": "2026-12-09T16:18:52+00:00",
+      "ts": 1796833132,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "99a278069ded",
+      "title": "LEGRD45.51TCIOPENS (2551Z) - Cours Turbo | DE000CL5A193 - Cotation EURONEXT ACCESS PARIS",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSzJTWXpZQmFEYktEYmNWNmVTQUR5NHY2UjNtaERNbHZ3VU1ZcUVJQ0daWl9FcFhYazhGQTRGcjBRVmxTRDdyZWZsek85RmxLZHhkdHhSdzZmajR1MkVid085WHZxbjlzVDM0YWxaNjlOb2FhUGUxWmZTT2lrcUJsOEVtbzl3UEdBdHhMVTk0NGhVRUdfbVpObHpQYk8xRC1Lbk5xM3ZfdUVUWWZMRGpGSUNNbw?oc=5",
+      "published_at": "2026-12-09T16:18:51+00:00",
+      "ts": 1796833131,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "064b01d51fb9",
+      "title": "NVDA 84.25TCIOPENS (H169S) - Cours Turbo | DE000SU7Z1H1 - Cotation EURONEXT ACCESS PARIS",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSGRjMHZiRW40MHduMVlNNHdqaDdmc0NvVXVPQnY5TVQ4ejg1YldiVkZQSmFiaDlhVDFzaEljT21kakVTNDVhNUJlLVUxT0J2dEpvVk9fNHhMcmpidFZ5SlpldTU4bVZJMEdIRUo0MU9wQjBwNGx1dTdTeVJQWGNlNHpueGRZNjZRd3FLTjYzb05IdVpEM0tCaDlTNjdKeDd1MTlkT2dOak1VNUJtVHFrUlBfcw?oc=5",
+      "published_at": "2026-12-09T16:18:01+00:00",
+      "ts": 1796833081,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "a5363e915d01",
+      "title": "MICRO531.9TCIOPENS (1M49S) - Cours Turbo | DE000FE4UPD0 - Cotation EURONEXT ACCESS PARIS",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNWhzWWN2T3BlZEtMbmpsMEw0TXpkWmhtVVFqSzZYVDFUcVJMZ1lEMTZCWV9zYnFkMm4tWnRJMVRqTVpuSkdMcDduZ2M5eThteVlUYVBQRDQ5QXUzbzdpY2NiUUFWdTFUUWpOc21taE5zajdnRjRBMXJZdFd0a0pWTFVCMVdDdXZOckUwRXBLS3YyWGpVSTF1MHg4Z2gzaFFpQXpUYVI0LXBMMU5LT3ljdTluZw?oc=5",
+      "published_at": "2026-12-09T16:17:50+00:00",
+      "ts": 1796833070,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "0b2d6d23d52e",
+      "title": "MRVL 84.25TCIOPENS (67Q7S) - Cours Turbo | DE000FH0ZB07 - Cotation EURONEXT ACCESS PARIS",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUzAyUUNRM1lMSGhXSFl3UENGTzhpNFl0eVZoYko5b2hnNU9YUUVfMVRpRjNvekV0eWVMU251cHJtTDhQd1hWd1dnUkNWY19XTHltQ3V6MGFNLWliUXZORWlwei1Vbk43dTRGWjlPS1VSNVp3b0toM1Y3Q29RLUJzNnZQQWM3X3UyckFPZ1Jsb1o5dFkwc09TNjd4Ym90ZllmRUttYmF2RXlGVVl2b2g3dVFVQQ?oc=5",
+      "published_at": "2026-12-09T16:17:42+00:00",
+      "ts": 1796833062,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "522e40f56f5e",
+      "title": "DANON47.56TCIOPENS (18W9S) - Cours Turbo | DE000SQ1W4V3 - Cotation EURONEXT ACCESS PARIS",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaVZkQ2tBY3EyZENaZ3Bib0w3V1FIZzNKaWZjalpVcDM2M1NQUjM0ekh4UWRrQ0dpT3EzQk04YnJGZ3ptbi04WUh0RWxVbm9TZ0FhR3F4bmZlT1c1U0JhN2UyYnoxX3hUQ2JHaEVzX2VsTXo3WW9KUG5MNl9HTTVaZWRQZXF6UUQ3NlV3ZXA2dnBDbkN1QmVRamdKTUl3cXhFVFRiWFBURjRjZ3dIa1liSDZhOA?oc=5",
+      "published_at": "2026-12-09T16:17:34+00:00",
+      "ts": 1796833054,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "571995d2e135",
+      "title": "GOLD 2859TCIOPENS (3U87S) - Cours Turbo | DE000SW7KEU5 - Cotation EURONEXT ACCESS PARIS",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONjFOSVRldloweGloQlhKb3RFU0lHM2hubUhwYzFjakZFR1lnX2d3bkJ2SFNOeDZJbE5hMmE1cmdhc0NRV0R5eFlTMjhXV1Y2N1ZtODFSREh1MDQtSjVLdWFBcXUwX2tFMUZrWW94TXhKNWNJUk9ncHA2LWwxREJXRDdVYzNSUEZIRHUyRWJPU0hHb0JWQnVHRzB6Ui1Oend5cUJtVTNBQzNUUXNxcnNMZEpn?oc=5",
+      "published_at": "2026-12-09T16:17:34+00:00",
+      "ts": 1796833054,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "55734503e749",
+      "title": "CABK 9.252TCIOPENS (P24WS) - Cours Turbo | DE000FD5C7W9 - Cotation EURONEXT ACCESS PARIS",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd1lxM1hjMFZ0bnNIelIwQXFzcXZHSVpBWWpReUc3dDV3ekpHb0t5YXpxQVhSMk1BdmIwcHN6MjBaYjBCelBsU2tBaGpiYjRzQTdjVWpDRHVkUFZYMHB3dDUyU2JQZTBIZXIzMmR3UHFSSy1TUWtkU0RiRnEwQmVIc0JMaXJUZDhFaXZfS2hQZkJPcWp4YkJVeXBZZTNLLUJjamxWeVFVeGtmbGVOU1dBT0tWNA?oc=5",
+      "published_at": "2026-12-09T16:17:31+00:00",
+      "ts": 1796833051,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "c433999d3130",
+      "title": "AIRLQ74.17TCIOPENS (55T3S) - Cours Turbo | DE000SD36Z20 - Cotation EURONEXT ACCESS PARIS",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWGFyTnJsaUpNTUhpNXF6TXFWeTdDQWtVQ0k0OExMWmg5SFJEVU0tUm55YVc5T0ozOC02bFV6LUZibDhvTXRxMVoxLThjWWw2V0dRZVZMcEFmdTdrM1RoWE5sYjlqRTZjdlFjQzU3U3lyNW5nMXZxMExYSkYzeFBOYVBxTGNyUEI2cnVaMktrRFVjVWoyYWlmOFc5ZVZ6V0R3aTU1UHRab3Jyd21mYmtIbXEyRQ?oc=5",
+      "published_at": "2026-12-09T16:16:36+00:00",
+      "ts": 1796832996,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "c34628b9e802",
+      "title": "Le blé Euronext reste bloqué dans le rouge - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS0ZwUDR2Vmc1SlkxVldfV3A3RmZGSUIwWC1oUi1rOXowd3VnenhEaU5CcWFNMzZZQ1JVRjNMVElwUUxiT3V3djNzdjRmbkxMRVZkLWdjS3RkMzVaclZWVUFyR2JMX3Q4YVNDaG94QkZWSUFrTVQ5a2cxdU5fT2RKdWtDY1BTM3JUVnJSbDJrVUpZTGPSAZgBQVVfeXFMTTd5akduQk1sS0xBYXN4U0Z1OWZoZ2VLekRDMFA1TFhmeThuaGdtSDk2d3NOZnpCUHJCdllCb29rRWh6VHpnTmJ1S3J4bUNaSDhyTHV4ZWFodFV2alQ0WEVvZ2gzb3FNXzNKaEZtblNjNVJ4bXlmZmNFNDZfX3RQS3hwU1lnck04bkpLczRxYVI4aXlTS1JfZnQ?oc=5",
+      "published_at": "2026-12-09T14:31:04+00:00",
+      "ts": 1796826664,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "f94421bb37d1",
+      "title": "Canola futures continue higher Wednesday morning - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX2JLSm05c1BuS1d4VjVwRHlVTXZrZlcyaXBnUUhJZmxZMzM5akk5RGlucjU2UzFlTEhwWkZEWTZtTzlJZncwWk56ZXN5QXdxOXl3LTRhUmw1djJJRFp1NU9mVTdZcDdpZWJpcVZtOVF1cjBxNEljQmRta3NUb0M4RmxLMUFvMlFGdjBqc3pZYkpIUWdnb2dlMUtLcVhrUQ?oc=5",
+      "published_at": "2026-12-09T14:16:30+00:00",
+      "ts": 1796825790,
       "tags": [
         "COLZA"
       ]
@@ -27,10 +159,10 @@
     {
       "id": "02250e7c284e",
       "title": "ICE Canadian Canola Board Margin Index Close — Dec. 8",
-      "source": "Alberta Farmer Express",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUtLVGE2cGctTVJkRXpEaFEtNElnRm4zN1J0SWRFS2Fza1NIUk5DcGJpMmZvZ0wtLTVBUzBPSVFBYVlqSlpONlB1WmNKbzJialNGQnVZb2J1MWdmb1pSMGV1NHg0cFRSS2FPZmRvazJGdWVtaEltMnpXdDdPVWtGSHdtRGg0RHA5MHVsbWVUdDBaTzc2YXpvYXFseXF6cmgt?oc=5",
-      "published_at": "2026-12-09T13:21:06+00:00",
-      "ts": 1796822466,
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOTNBMzRGTWJ6Nmp3OFlwZTd4ZGJYOHlteDctRktVbDMtNEEwQlJsM2R5dW8tRy1ZeVBmSHV5aEV1dk1vakpNcURzS1ByQWhscUlQOFJiOWNZTVRTaEl0Q3Mwb3NTMVNkU2hUQ2ZtN2F3cW9Pckx1VHhWZzRxUTU5MGpLeXU0TXdUb25qeTVDTU84WU42?oc=5",
+      "published_at": "2026-12-09T13:45:25+00:00",
+      "ts": 1796823925,
       "tags": [
         "COLZA"
       ]
@@ -47,23 +179,12 @@
       ]
     },
     {
-      "id": "f39392758388",
-      "title": "CITI 167.1SPSOPENB (6X5WB) - Cours Turbo | NLBNPNL3NSU1 - Cotation EURONEXT ACCESS PARIS",
+      "id": "a0bb7d2e08ea",
+      "title": "NIKEI78597TPIOPENS (EC07S) - Cours Turbo | DE000FG0V228 - Cotation EURONEXT ACCESS PARIS",
       "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVFludENwMXdCYXFDQ0x1OHFZS2REd3Z6czZfdVBBalZ3bTNZZnJOWmk4bFNjeXFiSnlmRV8tejdLOGkwMGpobS04cGM0YmhzOUkzZTlrVWg3R3pER1hCYzhTZkoxNi1Cc1NZczBOOFVEaHJyZmRKclN3aWpsZmd0aFlNOElxVFZsN1oxa0VkWFdqaWthN0szWkYyNmhIb1FZT01IZEs2dEsyZ1VKVndOSzFmaw?oc=5",
-      "published_at": "2026-12-09T10:33:49+00:00",
-      "ts": 1796812429,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "0288597729fe",
-      "title": "Vantiva met le cap sur Euronext Growth",
-      "source": "Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUzZucUp6b2tXN3l5VjZNbDJuc2V0clpvX3dfb0pSTVIyWVpTTWpITXhGYWFCZDViTFE1Z3djeTJ1TFVPNVF0NnpXOHlQRWdfa20zWVlBVzBnWThBNGxkUm5BSVM4MUlIRFJJTEZCU0VBcEV2bVNfZzNnSTIzUGxtNk5xZDFvQVNlX0pFZllTZUlOQUIyeEd6NG5GSGZld1AtQzZodWNsRXNMb3dEelc2Nw?oc=5",
-      "published_at": "2026-12-09T08:30:54+00:00",
-      "ts": 1796805054,
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbGdiOXVoQlVmRzBvTVg5RDFQVG5aSkt5cUdweUd0NzMzcE94N1hzUFNrQjc3bUdtR1hiODJEbUFEMG84QzhibjRtcWFqMVlwRnc2Q1NJNzFYSnhmUlVDV2Z1ekdjU2ltdHZRNGk4ZWpmaUc4QlZEOGJEdzdHVVJsR1hia1RRd2xtOHlxVXFsaVRmNGFESEFzMFZ3dk9YR2xIaVJ2XzJ3ZXhaM3BnaXQtVlljaw?oc=5",
+      "published_at": "2026-12-09T10:32:55+00:00",
+      "ts": 1796812375,
       "tags": [
         "CÉRÉALES"
       ]
@@ -104,122 +225,23 @@
       ]
     },
     {
-      "id": "618df1b100db",
-      "title": "CAC40 8380TL 0227S (56R1S) - Cours Warrant | DE000FH1UX39 - Cotation EURONEXT ACCESS PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZzBfU1ZsYnRMaWN6VFJ3aTl6dmhlNXFQODNmd1JNTkRfRzg1dXUya3FGYnRxTnFWT3lDM3pUZl9ZVTJrQnByZFE1VFl2MUNXYmZ5ZHRQVHVJVFVOYzFXOHBvRk9CeXNkUUhSc2k2QzlzX2wtS0VDZGl2cVo4NjRVQ3F0OHY0Snl6a3l4eEpnejl3VGVaRXRZMTVHdTZyWlNkNW1yd3JUMTlSOGRXbXRlbkVoMA?oc=5",
-      "published_at": "2026-12-09T05:09:30+00:00",
-      "ts": 1796792970,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "c947b1565d92",
-      "title": "EUUSD1.086TCIOPENS (58F1S) - Cours Warrant | DE000FH1UYM6 - Cotation EURONEXT ACCESS PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdTY5ZklxcURXVGctNmxsdV9lSW9TT0d0X0h4Q0R3b3dhTU9CLW9Vcm12ejdkakFaV01fTGpxWXExTXVEbVFVVnhZb3FiOE92Ylg5UWlidnVYVHJCM0t2Y0Jya0xLUUlndUF0czIxYTJ4c21OcHFaX0t3a0gwN3UtQlpfc3NCSWVndFpqNXptY3BMWjJZWlJ2ajJ6XzRzckpUWmVzMG1LQkZXcmZFeDhYRExsSQ?oc=5",
-      "published_at": "2026-12-09T05:09:29+00:00",
-      "ts": 1796792969,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "09f140d57f81",
-      "title": "CRDO 120TPIOPENS (8772S) - Cours Warrant | DE000FH1UYX3 - Cotation EURONEXT ACCESS PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPckJOZDZJb215LTRHaUxHb1dBNVZpeWMwSURCRHV3ckVKTHRlM3FvZXhYQ1VyM0dKQmpfTDd6NWhWbjVyRUxBZnFLMDB4eUkwZTNhSjVXQ2l5eWJabzdPN0lHdS1BdFZWUm1pRjZYMGRrc19lQVRETktISG9NSEFNS3d2X0JYRXJ0M1lHMkZrdnlsS3BGbXFFNEo4SW1XT3FkMmprOTJBMmgyVDZRYnBZUA?oc=5",
-      "published_at": "2026-12-09T05:09:29+00:00",
-      "ts": 1796792969,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "cb5b91e531b9",
-      "title": "DASAU 13.7TCIOPENS (C92KS) - Cours Turbo | DE000FD95WY2 - Cotation EURONEXT ACCESS PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRXdmNzM4TkNRckRPNHRQRHJENzE1TzQ3RXY2NUNGTUZhbGRSYnpkOGwtTlFhRk9JZG8tMVBvMkktT3B1TFR1eWFlSlktQmhWLWtUZENuMkNpMUl0amZ6LTFxVlE5dzdTMEI1WVVNTnhXeGZQcVBOdVlqM3hWWE9PR0NMOUJqUXI3RUxHUHJSUmxoSWoyTDkxR2liN0JRS2lxUWpHUmNTemZRQjhXVW1Bcm1YTQ?oc=5",
-      "published_at": "2026-12-09T04:47:23+00:00",
-      "ts": 1796791643,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "ba9f433ba598",
-      "title": "NASDQ26500TL 0227H (O5PQH) - Cours Autre | DE000GN80AT7 - Cotation EURONEXT ACCESS PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQjI0bkM2Q0x6dFFxT1laRTdlYkNuV2JCN3JELWRyUEh2dGQ1X2ZycThwRWFlNnllSUFKaUYxY3pWdGVab3BzRy1hWUpRbmYzdDRvbl95UXZNRzVEbFU3UlNmY3BnNkVGQ3M2VVNvdnNyYjY0S2tOZ3A2NGNGVmlrZUlPb2ZGVkdxY29MVkJoS2R5N29zNHVxMm1mU1l6TW9Wb3RNekI1RlFxQkdXRXlRdHhsRQ?oc=5",
-      "published_at": "2026-12-09T03:51:26+00:00",
-      "ts": 1796788286,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "9abcf92e67b1",
-      "title": "ALPHC272.2SPLOPENH (O5KHH) - Cours Autre | DE000GN8NUG7 - Cotation EURONEXT ACCESS PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWFVCRmpfaE1XV3ZaUWQycE9obllMSVpTbjNzWXJEMS1JaXJaU1F0dzdibWNUMXcxNXczQ192ZWRPT1BEdG1VMjZXMlRnWVppRmhkRThFbUdYUGVRdUgyTGVXWGFDaXRIaWFzRU40amFqTmZ4ZEc1Zjh5Y09lWEs2Z0lZY0ZhMTFsR1Z1MFZwS0E1N0hieEJkSVRKWE9oYWNiNjFlMlpCNWhwSU9mblVyU1NhYw?oc=5",
-      "published_at": "2026-12-09T03:51:25+00:00",
-      "ts": 1796788285,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "22e496fc5f6c",
-      "title": "DJIND49600TL 0327H (O5PAH) - Cours Autre | DE000GN80AB5 - Cotation EURONEXT ACCESS PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnVUdDl3TUtZaE5tcmZqQzljQXduQ2tNSV95Tzk3Z216ZG1ZbGd6YXJtb01CNzdVUUxwUVZkTFJiX0tNTzMtRnJKcUdJSDdYNE9nUXhneXVMSHhYN0p5Y3FkRWJ6SlNlUmx4Q0xneXRxQzJLRjhrQ3Vtb2g1ZE1FN0Y5SGZwNFVmd213Y3R0NE9wa1V5cnpjenpRZ2RETXlfeTZaWGFwOGJrZzBZcDNOQjJMcw?oc=5",
-      "published_at": "2026-12-09T03:51:17+00:00",
-      "ts": 1796788277,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "b4dd83dbdd9d",
-      "title": "UCB Dec 2026 380 Call",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQkJ2TUwzLUVKYTJoOHdpU2hjczZuSWxGSkNCXzhWLWJ2WFJkYU1JWHVNemJnNFhSaWg0OVVDR1hPSmtUck1xTFU5YkNwM1U3eHZpTWdWelJDenFqelhWYjlmSnlZclN1R0p5M01mRDR1U3gtMFowYnZ2UXVyQnVUXzJnakpjVmlkMXRodllIaktocHFQYWI4bXRBX2QxTFE4OXB0QUlldUptSTdEMS1mR1ZtSHhham9vdGlhMzctS0tiVGtlZm5n?oc=5",
-      "published_at": "2026-12-09T01:20:50+00:00",
-      "ts": 1796779250,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "ac4b59277156",
-      "title": "UCB - Mini Stock Option (10) J",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTXFBcGFhMG5oMllpTDRydUU2a3Iwc3B5TV85eFBpMlZrTnR5ZzVTTVNMYmo5NmRFcFk1TGE5QU03NkU3T1g4WlNLa29CYXd6bDFrVnNRU0F4cUpCSlEzeHdsV0NyWHpJNW1WRGpzT1RsNm93ZnA5NEZsQlNZUjRJblA2UW10eUdqamIySTdha3lIUWI0cDUxUVFkU1JJcTBqR2R5QkI1WmtNREhGVkdzWlFTdGFzQkpnSXJYZlJwcU1rVkV6bGF5WkE1VFFlX2s?oc=5",
-      "published_at": "2026-12-09T01:20:46+00:00",
-      "ts": 1796779246,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "54b2b5d2668e",
-      "title": "Canola futures correcting higher Tuesday morning",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkxZMGhDWk9KeVJTbWtiOVJUdGo1Z2ZxYWZGYXlXVHlwRm1Da2QyQ2xNajZSeklCNFl1NTZvWU1YV18ySU8yT0RHcnFBRGxJamJPVGFKMnV5cUI2c3F1S09KanpUd1VfWmJqYVJXem4tLW9JR3JWd0RIY29hN0dYQVdTejZCMjJlRkFzZVdYcnRJZw?oc=5",
-      "published_at": "2026-12-08T14:51:48+00:00",
-      "ts": 1796741508,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "ec82163120ae",
       "title": "ICE Canola Futures Correcting Higher",
       "source": "marketscreener.com",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWHB4bUJVM3U3NFoyMm9BM1JFOW9zS2pzeHBuekFLNWFrVEF5VWtZVkUwcF9KYVZPMFdnX2p6d0U1R20yLUFuQXZPazVDV3FLcVRfMnNFOC1rNDJjV2FqaENQZDlodlZKdGk1b1AzUWV5SWdla0ZsenA4TkxmcDlJRUdIT2FCcU9IVE91WGhOTUdUb1E?oc=5",
       "published_at": "2026-12-08T14:41:37+00:00",
       "ts": 1796740897,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "010f8a45c520",
+      "title": "Canola futures correcting higher Tuesday morning - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWVloUHplSlJta184RkktWTlXVU5nSzZwOElQd1ZiVUpNa1RVXzdKWHZXWGtYMjhqeGtKYi1WYl9XaXRpbDdmcEZfSnNVajdwQVlNN1U0TkhZTDBYNkV5ay0ybG1La25OY2tjR3YtdlNfQno0SUduNXVRNURrYVFIcHFvMnQtTnNqMHFwMHAwcjdHSWwzczV5V0JrcGIydw?oc=5",
+      "published_at": "2026-12-08T14:04:00+00:00",
+      "ts": 1796738640,
       "tags": [
         "COLZA"
       ]
@@ -233,17 +255,6 @@
       "ts": 1796690859,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "093677989d19",
-      "title": "Canola futures weaker Monday morning - Manitoba Co-operator",
-      "source": "Manitoba Co-operator",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRFN4TFVQNV9HQWJsQ0poS1EtRGFjQ1RLYVI5N2FzaEFzc0ZESERiYlNRTTVLRjg0NGIzSE01WExDYkd6ZFNsUUN6dnVsckF2UDZvOEs0R1ptUllYVHBXNnFod3lVOWFNSFVkTndnbmlSb1VIT0Y3Q2NCQWxJTnFscVNha1FGbzNkUF9QbWlaZ20?oc=5",
-      "published_at": "2026-12-07T14:27:19+00:00",
-      "ts": 1796653639,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -345,6 +356,17 @@
       "tags": [
         "COLZA",
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "680649bd7c03",
+      "title": "Closing market update: Canola down, U.S. futures mixed in pre-Thanksgiving trade | Nov. 25, 2026",
+      "source": "Farmtario",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTGJCR1hlcjFMbWdWcFcyNURZaXYzZlA2ZWRjOHFXUjk5Wi13aWVFSFlma1EtejU4MmpVSXdpeDFYeU91Q250V1VrdThTaWgwUWlfNm5qbDFGMnk5bmNOX2RadVFNYmxDVVltbjVmX0JDcl92MHhmMFM3WUF0VFlCWGxhNDNOMm80LUdGQ0MyVFhRTGU3cXdxelhmc3prd0ZyRUl0NGl6NVpPUHpsd3pOVXRvUXRPb05ZdUE?oc=5",
+      "published_at": "2026-11-25T23:54:42+00:00",
+      "ts": 1795650882,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -489,17 +511,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeUVSdnNyTjRDUkRtdVFCTkdTTksxUHlxUnlWU2pGWjRHRWNhT3BjVUw3UUhYZVhWNlplb2xXdEg4d0JFdnQ5RWUzbzdWM0owQ2RibFR3Q0k5Y1pyUXdyQ19fWnItODBKRXhnNThkY0J5Umg5Vzh2c2NieDlmMnM4eG5lbnZKZDRNdGRvTGlrdTBNUl82YzFPNkNWbkZfLTN4ZXd5bnJfVjQ0Yk3SAbABQVVfeXFMUG82TlVnNnVSZWJVNkt2bFNlbElLYXRwLUdGR09tYkFaVEJiYWp6NnhfVEFGQzFZWVlsZ01vSHpDS3JvVUhOd054SjBtWUdxZ2xUTzl6Y0lIX29uSWdwUlh2Uk5aWGVZU3BXcUZYejlSeXJyT05vS2FScnNJQkRabXhSQXlLMXlESmVzTGhXay0tcHpCcnc4TjFaX1dMd1dteS1RU2puVEVIc2xDaEtRTDM?oc=5",
       "published_at": "2026-10-16T07:00:00+00:00",
       "ts": 1792134000,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "884ee48440f8",
-      "title": "Les prix du maïs européen portés par la récolte catastrophique - Terre-net",
-      "source": "Terre-net",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWkNYSHFaS2NHYzRpNlUwTTlnTk9jQllkVktIZlExUHEwSzZEaks5a2pHeWtvNTgtdFBEUjA0U1FYWU5yRVJMQktKaS1qbzRheGJjc2VaN2ZJTDJDOFVPOGxvTndWUTBfR2prQnk2Y0J2MFoydWxkMmZLbFhWVGVYSXRnRkFNT0g1M09GMWFaYkpxMW1XMVEyOV96RUJKUzRJbWpRcUMzbTdfX0p6QmVDTm5B0gG3AUFVX3lxTE10LWxheVJRejBKcHU0Y3VqTWw2THkxcUxTMkZXM3JiR2REMjVONHQzeG90dE1lcVRpRjR4S0xnSmhEU09tZi00dVRBWm5HVlBoZVFQOWlaRWNaVmV4WHdlYi1lb0tSaHlmcXo4cDIwNFdfYzZONVVfZHREZTE4aFZNb1FWNHN3ek9UOWV1eWJ2UXlsSE1LZXpsMnFpOGI2MnQ5cnBaSzF6ZmtNTk5yRW5CSmlFZ0JXcw?oc=5",
-      "published_at": "2026-10-15T07:00:00+00:00",
-      "ts": 1792047600,
       "tags": [
         "CÉRÉALES"
       ]
@@ -658,17 +669,6 @@
       "ts": 1787036400,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "e60a3fc77204",
-      "title": "Drought and heat: Twin woes punishing Europe’s economy",
-      "source": "The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd2o2M2hETkZpcENJRndHVk9YdlRFc3d5NnYxeE1VUVo4YlBHbXNSbTVhNTFwQ0xPNFl4OUhvMVpGTzFJQXp5d3NVUmh2b2tNR25uTGF6RlJReXdXX1FBSy1ZS0pjdmNwaHNfMnBLeU9Ha1NIeUl2S0E1MVNlaHRzZUFybGJqekl0RkI4cnh6ek1xTlZYV0NnZV91UGhRY2lxNXBFNVFZSXhMNlJvU0ZaS1ZWUFY5NGxz?oc=5",
-      "published_at": "2026-08-18T07:00:00+00:00",
-      "ts": 1787036400,
-      "tags": [
-        "LOGISTIQUE"
       ]
     }
   ]
