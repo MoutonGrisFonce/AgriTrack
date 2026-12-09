@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T18:27:24.456705+00:00",
+  "updated_at": "2026-12-09T19:35:42.914763+00:00",
   "count": 60,
   "items": [
     {
@@ -11,17 +11,6 @@
       "ts": 1796833431,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "4c785d14f807",
-      "title": "ICE Canola Midday: Still pushing higher",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORjBkRW9NS21ZQ2ZfLWotYWdrb3ZTUWJDN1l3UEE4Z2FDaTVuZmRRMS1lRTdhelpFMnIxN29wdjY4bnRvUHdQbnJzamZfZXRkSG1nVTJjRTdIU0hYbGJ6QUtTSF82S2dqRjl5UVFVTGFpdWdranFaMFdnQVRSVFlDeWE3aHE?oc=5",
-      "published_at": "2026-12-09T16:22:37+00:00",
-      "ts": 1796833357,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -121,6 +110,17 @@
       "ts": 1796832996,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "5af3b0c962d5",
+      "title": "ICE Canola Midday: Still pushing higher - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTzNEN0ZreWpYNTdNWWhCckxmSzlkZDZsOW9vT2MydlNmcV9xRzQ0MGhZcE5ONFgzMnlhcVhxMVdrR1pKLURzdVhIdWYwS0ttUjRSdDRPMU9rNTJHZ0FZWG80T3BnaWppQWZ4cE1KOHpJUXEyblRsUDVnZGpXaThWaTNtYlJmWHc0Ui1vZ0V0V0w?oc=5",
+      "published_at": "2026-12-09T16:10:14+00:00",
+      "ts": 1796832614,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -226,6 +226,17 @@
       ]
     },
     {
+      "id": "37e7bb46ec35",
+      "title": "Le blé se relance sur Euronext - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaEowbnprVV9HZjdUc2ozZEJqOVMtOFRKcy0zVzV6enlqZmhPclRfRGtVMkRyWjZWQ1JfQUlKWm9fSXRBY1dycFNNTXFubkVwWjBEdXNSb0diR21ZNmp0a09TMzVyTUFzUWRUeS1pUlNKVHNXclhuM3FYNk1lR0lTSGp6YTIxU242RV9GZmN2OWtDSmVPRHUxSTk1ci1ZYlZ20gGmAUFVX3lxTE9IZ2JhWWtKWnhoZDdTRDJFanBaZ3FXWnM3bkZtWDRCTTJFeFRQTGdISXhYVkNfSkxOZ0RSMnB2WjFLSUdsMVljeGhfS0t6SVVUdzlmWXV3S2pZTVZMS2VBU3JWdWZsUGlEbFltbDhKdHF3RVNfVW5FZW9KZ3R5ZHN6dVMteDlRNmJBVUlkMEdSbTRXdU1EWkdMX2ZkYnViVHlNeHJCSEE?oc=5",
+      "published_at": "2026-12-08T19:11:09+00:00",
+      "ts": 1796757069,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "ec82163120ae",
       "title": "ICE Canola Futures Correcting Higher",
       "source": "marketscreener.com",
@@ -248,17 +259,6 @@
       ]
     },
     {
-      "id": "ccef633cbc9a",
-      "title": "Prix du maïs en Europe, 8 déc. 2026 : EUR 1.319/kg FOB",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQjEyWDNiY0w5VmwyYlpUR1o4d2poZUV2SmtReHZBWWZYbERURGRETEFIa2hjQmRJWWZZM3A3c2pHdG1USXd0Q3E5WlhEOXNxZVo5WE1TcFloWjlWWlNBRnJQcGVkNmpkSlY5aGhtYm1DWUNjWDhBVGluWW1oajNSR1J3UmNGUW5ocTZ2VkVoSXBSN1RvYTBhYloxNWVLWnU3Y2drQV83dUxzekd4WS16RGNBNWVWbXl0M001Y0ZubGY4dThLaGMw?oc=5",
-      "published_at": "2026-12-08T07:58:43+00:00",
-      "ts": 1796716723,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "80590ecb5e87",
       "title": "Les cours du blé repartent à la baisse - Terre-net",
       "source": "Terre-net",
@@ -276,6 +276,17 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSaWVWMldtQ0xvTW9uMTZqclBVTkFia2RybHhVUEV3dVlpR082Y1JqN0lhUl9UT3doVzZaU09KTGVJUjMzcnFfM01aQ3JQLTNzUkE?oc=5",
       "published_at": "2026-12-07T08:00:00+00:00",
       "ts": 1796630400,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "45ae74d72e9f",
+      "title": "Prix mondiaux du maïs, 7 déc. 2026 : EUR 0.118/kg FOB",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTjZRQnM5RlRjaVdEWTVUZTJ3V2ctdmZyWHpOTVdWQlM5cmd4YllkWHh0dWdlaElMQjZuNTZHcmVVbkJrVG5xakxHbUJaWTBIa2oxOHJIY2YyTmdCMnJRdDRoWlpFRTJIMjNhbDRNQzQxSG9ucW9iVEFuVHJKYXdFQjdsbktpcnFpdDdKUG1DRklTMjFUSnhQSXlGX092RmVaVlhQbWZsVWY4MGZvbHBsWWt5Q0FDS3VFZ3NLWE5oWXRpaEVlaW5nNWFPWmtDNWYwUHpfMDhrRmtlX09kZ0pyb2RGYmlSb1FIQmdwUFo0aDZLMElMWXNmZS12cDdLd3Nlbmc?oc=5",
+      "published_at": "2026-12-07T07:57:24+00:00",
+      "ts": 1796630244,
       "tags": [
         "CÉRÉALES"
       ]
@@ -343,17 +354,6 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMjlNWFo4ZGRLV0dqdmNfcEI5cWNXZ1phb01qdkpocks0R1Vmc1NqZmhDeVk3dE1mQndFR2g0R1RhbTgzSTE5QThBcE9pYm4xNlFpOGwza3VwUGEzZjlPNUtMOGI1aWV0NlNLVnRRNEJ3N1llYW5PUUs0elZJWXU1MWpNLVN0YnlqbWdQNkZQS1Z5QjlhQm1rUzhadHhtTGNmZTl6Rlg2eDc2M0RTaFkzWE92ai1WV1ZRLUtuRVdR?oc=5",
       "published_at": "2026-12-03T08:00:00+00:00",
       "ts": 1796284800,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "ba5d9375053f",
-      "title": "Le blé Euronext enregistre des gains supplémentaires - Terre-net",
-      "source": "Terre-net",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbzM0OEZFZTJCcE1LdndWTUdQcUUyeVR0LS1oYzE1Q0xsOUxwVWlhLXhIZWI1ZlRQeWdWdEI3OXEyZVk0TlVFb2hqcXdDMTlsS2oxWkk2UXdReDhhd2xmQWNHNldCZlhsWlBxeXFSLVpYN0Y0U2xWMGYzTXJteDJMdmZwY0pVdmZFMUwtbFFsc0RqejdEMGdpN253MEt6WWo1YVRwVFl6VkJFY1h3T2xIUm5KM0RVNTlO0gG-AUFVX3lxTFA0M25OTE5SLS15VWRZemRsS0VrX2FNNlk5cVNGTnEzbk9uM2h2UEY5NjdNbjhOeF9YbmxkREpBVVdhUG9FYmxOLWxhX01SZ2QxVTlXVGhGVzAxREgwelRtSkdyMXJKdlBfTXZxMm1rYmNqZUdQeGV3U1JhUE02YUJlY3BZZEhheVJkbHp6bVo4eHplUzUyTVk3VjVSdEtndHNKd0V6bWJwUXVJdms3M1FTY1ZyVXFHc2hxN2VnVnc?oc=5",
-      "published_at": "2026-11-30T03:45:54+00:00",
-      "ts": 1796010354,
       "tags": [
         "CÉRÉALES"
       ]
@@ -437,17 +437,6 @@
       ]
     },
     {
-      "id": "5bf7f391f564",
-      "title": "ICE canola futures fall as vegoils and crude oil weaken",
-      "source": "Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN0dkNl9wVTctdG9TM3l0WjZEanNsNWF4THlhSVM5UnY1aWNsMWEtVmxSQTJHbURSbndwczlibWhETDVVYkQxeXMweDFSWkVJNHVsd1Q1NGxRX1ZPTHhBQkFaTGRaVVY1Tkh0SWZfd1hYVzg2NkNFbnA2Y01XM1BjS1pIa1paX2g1UFBuRXZwNFJmY3JWQ20xSmFyU0J0NlRRbFk0VHNlcmhPUjdBR0lTd0FYLTBYY0E?oc=5",
-      "published_at": "2026-11-18T08:00:00+00:00",
-      "ts": 1794988800,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "515b05bd558a",
       "title": "Les prix du blé et du maïs hésitent sur Euronext",
       "source": "La France Agricole",
@@ -514,6 +503,17 @@
       "tags": [
         "BIODIESEL",
         "MACRO"
+      ]
+    },
+    {
+      "id": "bc518884242c",
+      "title": "EU rapeseed import slowdown highlights shifting biofuel feedstock dynamics",
+      "source": "Biofuels International Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHAzNmliODJUR0E5ZUNUYk8tZjJ6dGY5UUtvWDJhQ1NvNTJXNDYxS3hmTUJWQWVqbEtxNjdwWGRGZmRGZXBqR1hQLWRCaGJHSlNmWDdvME16VlpfTENLWGFqTXFqU0daWWVkTDdheHBlU1cxYjMxdk9QbnZHblhfSjdJSmFwdU00VVNtbkhkN1F4RmsxQkE3VVFKOFVDVFpzWFpTTU1HT0JqZw?oc=5",
+      "published_at": "2026-10-19T07:00:00+00:00",
+      "ts": 1792393200,
+      "tags": [
+        "COLZA"
       ]
     },
     {
