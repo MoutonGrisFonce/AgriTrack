@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T20:54:41.966946+00:00",
+  "updated_at": "2026-12-10T22:06:58.157956+00:00",
   "count": 60,
   "items": [
     {
@@ -25,6 +25,17 @@
       ]
     },
     {
+      "id": "ee05c269df77",
+      "title": "ICE Canola Midday: Strong gains",
+      "source": "Alberta Farmer Express",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc09VS1ZzenI4NGgwZ0FWQTdrelBSZVpaU0tSX3lsczhGREk5Yk1sbmo0VUdjRGFOUDBFSmFjVzVwbExfT19JeEt4SjhyWkQ1RGRpNTBBLU9uZW5lczNOTWNnU1hqbWszSWhJbVpraGRwREh6dTgzdlU4UFFvRTFmbmIyb3o0dw?oc=5",
+      "published_at": "2026-12-10T16:38:09+00:00",
+      "ts": 1796920689,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "6b28de17696d",
       "title": "ICE Canola Futures at Six-week Highs Early Thursday",
       "source": "marketscreener.com",
@@ -36,23 +47,12 @@
       ]
     },
     {
-      "id": "b3b0df40af32",
-      "title": "ICE Canadian Canola Board Margin Index Close — Dec. 9",
-      "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcG9pVlNNajRiSWZrbXpQeE9QZVcxZzZQYi1GVjkwakw1SkpoX3BfbDFCT3BlbEhfdUtuRUI4VFgxODBwV1d6QnBmdTZrSThRNnY5c0N5TTFzckhLY2ZJb2ZTWlBTa2NDemIwT2FrMmpjUGFkTEJyVGdfeEtNZ3VLdE1vNXlSbmxLNmNsSUk4cWVVamJhOXJfYW9DREZFZ1E?oc=5",
-      "published_at": "2026-12-10T14:38:52+00:00",
-      "ts": 1796913532,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "1b0c32574af2",
       "title": "Canola futures at six-week highs early Thursday",
-      "source": "Alberta Farmer Express",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOThXYlhjYkMxQVVHNVpScF9tS0VPVndWdm5kZk8zaTVKeTEzVXpndXhPTFFneW5WTmY3cUc3T3ZQS2dYMkxLLWtnUnJXejdWV21rNjZwdFdrX1RYS2J4anFnSklmeDBJNFcxWUtzc0JPNFgtN2NNNVNZbEo2LVk5Z1BFM3lMSmdfcmFHT2JMQ1pqVjNTXzdBWXJid2c?oc=5",
-      "published_at": "2026-12-10T14:10:18+00:00",
-      "ts": 1796911818,
+      "source": "Canadian Cattlemen",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNlFKcV9iOWtNMmJQWUlfSkNiTTFVckNSc0ZuVzdNcHR2ZjU0ejlublRoaUQwdGxBTTBaQmR4bmEzRUdxNjN0a1hBckZvRG1IWTR0UGVteEpGeTNnVlFvS1g2OGR4OS1ITWktV3R3cXF2VDU4V0U4SWtfZzBDYzdocjNxcXI0Sk5KLVdzRVRCQlVjV0Q1U2hsTGVCcw?oc=5",
+      "published_at": "2026-12-10T13:45:00+00:00",
+      "ts": 1796910300,
       "tags": [
         "COLZA"
       ]
@@ -204,6 +204,17 @@
       ]
     },
     {
+      "id": "de820d00e3f7",
+      "title": "CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xWm5HTWQ2S2xzeU5QS00xVTdHdWxMTDBESEltN2t5eUdxVzlfZnJTbUlnSUQ2ZC1mV3RuTW1FMGY5d3Fnb1pyWFZNLUx4RklvLVE?oc=5",
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "ts": 1796803200,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "b5c15ddd2549",
       "title": "Rapeseed Prices Fall in Europe, 9 Dec 2026: EUR 0.55/kg FOB",
       "source": "CMB News",
@@ -301,17 +312,6 @@
       "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
-      "published_at": "2026-12-08T08:00:00+00:00",
-      "ts": 1796716800,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "59c3dfa52a8e",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
       "published_at": "2026-12-08T08:00:00+00:00",
       "ts": 1796716800,
       "tags": [
