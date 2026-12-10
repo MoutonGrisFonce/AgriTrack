@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-10T14:59:51.935008+00:00",
+  "updated_at": "2026-12-10T16:36:30.179016+00:00",
   "count": 60,
   "items": [
     {
       "id": "1b0c32574af2",
       "title": "Canola futures at six-week highs early Thursday",
-      "source": "Grainews",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVzZxOGU4WlpOdUN6dnpkV2huV2Y4NTNFLWt6SC1lXzd0NFpYQzZWbEtvRGNFN1I0SXNxTS1JQWFtMDRBZW1KRlNOcXh1NnJrXzZFMzYyR3VSUTEwMUx4WkxEN3lZLWFSNnZiZFJhc200ZjZ1elBKTmUzMzNxWDFydDhad05mTUVneFFtV29JOA?oc=5",
-      "published_at": "2026-12-10T14:13:47+00:00",
-      "ts": 1796912027,
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc0tBc0N0SXFIdGU1Zk9VSjBJOUxfekZVNjF1WEMxMy1vbTNWdjlxRU1yTURpMWFuclNYRFhxZzNZUnpkZzRWcVktdTJIcWZkWTB6RjZZUGVrOHZXX05BRms0bWktRzM0QTQ4WkFoWjNMaHBkMFpKXzV3dFRoSXpaQkktZjBYYm5tcFE0djFOWEI?oc=5",
+      "published_at": "2026-12-10T14:18:29+00:00",
+      "ts": 1796912309,
       "tags": [
         "COLZA"
       ]
@@ -112,17 +112,6 @@
       "ts": 1796897512,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "7a0bc387ffec",
-      "title": "Rapeseed Prices Edge Higher in Ukraine, 10 Dec 2026: EUR 0.45/kg FCA",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbVZSMk9pTUEzcXA5NDVJODVkV25HTlR1YWgxTW1waW93MHNqRkdwaTJzR0VHNm1oQ3Y0NkRzbjRoRGY5cUQzMGF1OV9hcDJ3X1I5VWc1OWlIWVgzU1ZHNEpPNFVDVDdZWW92dzhvN01hYzJIX1hiTWJjTXZmVThMRk9oM1Z3Rzh1SjVSOGhWRDhvRmoyYk1BX1FvdVdrdVdwYklKY1ZRYw?oc=5",
-      "published_at": "2026-12-10T07:56:12+00:00",
-      "ts": 1796889372,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -306,6 +295,17 @@
       ]
     },
     {
+      "id": "54b2b5d2668e",
+      "title": "Canola futures correcting higher Tuesday morning",
+      "source": "Canadian Cattlemen",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVFNjUVVvNnlpSWZKVGNFUms4Mnc5Q05fZ1Y2Unk3d3k5TGdIR1VJX2pJNDhuc0taT3NVWURfa0ZPZ1hsV3hRVHVwUnRRQ05MOEQ5OElXcEJmRmVTak5RRWlsdldFMHdrRXdxczdVTXJ6OEN5ckU5enFZNVNMcTRrRExMU3ZFZC16SnZlbVQ1WUF0aGktbTRQOXFrWms?oc=5",
+      "published_at": "2026-12-08T14:31:49+00:00",
+      "ts": 1796740309,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "983582f21140",
       "title": "Les cours du colza baissent dans le sillage des huiles végétales",
       "source": "La France Agricole",
@@ -356,17 +356,6 @@
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTjZRQnM5RlRjaVdEWTVUZTJ3V2ctdmZyWHpOTVdWQlM5cmd4YllkWHh0dWdlaElMQjZuNTZHcmVVbkJrVG5xakxHbUJaWTBIa2oxOHJIY2YyTmdCMnJRdDRoWlpFRTJIMjNhbDRNQzQxSG9ucW9iVEFuVHJKYXdFQjdsbktpcnFpdDdKUG1DRklTMjFUSnhQSXlGX092RmVaVlhQbWZsVWY4MGZvbHBsWWt5Q0FDS3VFZ3NLWE5oWXRpaEVlaW5nNWFPWmtDNWYwUHpfMDhrRmtlX09kZ0pyb2RGYmlSb1FIQmdwUFo0aDZLMElMWXNmZS12cDdLd3Nlbmc?oc=5",
       "published_at": "2026-12-07T07:57:24+00:00",
       "ts": 1796630244,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "31e92b94a07a",
-      "title": "Prix mondiaux du maïs, 7 déc. 2026 : pression exercée par l’importante récolte américaine",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZW5wVC1GWnZ5LWprMGRZU0dtMUtfMC15bm4tVlRWTzNVSXN0ZGFHQnhINzZNS1RPS2EwNW42Z3F1RjdJaTE2NnhUcFFYYXZ6Q1JCMjE4TjA4Ukx2dUxEUzRtYzNKSVd2dlVnYU1pZ2U4Q1VuWGUzT3pIZ0Utc2s0amhoSGJna1pBTnp5UElUc0RyeGpURHExQVJWSklDaGt5cWc2c0k4bVpwSVFVTjE2dDNWVQ?oc=5",
-      "published_at": "2026-12-07T07:11:27+00:00",
-      "ts": 1796627487,
       "tags": [
         "CÉRÉALES"
       ]
@@ -459,6 +448,17 @@
       "ts": 1795075200,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "515b05bd558a",
+      "title": "Les prix du blé et du maïs hésitent sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdWo1bjlFTHBRNmNrZUdydC1OZzR3OF9ySzlDeVNuUU1lRC1lQzF5ajI4V1drcER1am5VM253US1TNW9hOVcwOXZJakdYcm55blZZVzRTeTgtTFJHZVZ6ajE2WWJwVWg1NUk1RE1TWkZ3RVpnV28zd240VUlmclRpZHY1NDNjZEVUYXFKMkVpY3lLbU1FamNxWjhRWF9fNXBPdVdPcjY1QUNvc2RuQU1iTmNHcjFHOFnSAbwBQVVfeXFMTmhlalRQUFViVkloajdKVk95WWU3anpyOXFzOEFyMTFRQ2FOdTVPUGp3NTVXYkV3SjR5N2FSRjliNDJhYnk1a1lfSFdzaXNtZGJNbGZoTGRtMFphSmlsRDJfY2JUVUZ4LXZ0SkN6VlJtaGdCSzJqQ25UbWUydWhMWkQwU0l3UUt1UUs3bU11aUlDYU9WYVh1M0l1Q3lkajVXVmstWkowLWg2aDVPYU5ydGF0YWdQUXJ4SURqZEk?oc=5",
+      "published_at": "2026-11-17T08:00:00+00:00",
+      "ts": 1794902400,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
