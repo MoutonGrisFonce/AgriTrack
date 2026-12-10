@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T18:10:14.655935+00:00",
+  "updated_at": "2026-12-10T19:33:03.976559+00:00",
   "count": 60,
   "items": [
     {
@@ -27,10 +27,10 @@
     {
       "id": "1b0c32574af2",
       "title": "Canola futures at six-week highs early Thursday",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc0tBc0N0SXFIdGU1Zk9VSjBJOUxfekZVNjF1WEMxMy1vbTNWdjlxRU1yTURpMWFuclNYRFhxZzNZUnpkZzRWcVktdTJIcWZkWTB6RjZZUGVrOHZXX05BRms0bWktRzM0QTQ4WkFoWjNMaHBkMFpKXzV3dFRoSXpaQkktZjBYYm5tcFE0djFOWEI?oc=5",
-      "published_at": "2026-12-10T14:18:29+00:00",
-      "ts": 1796912309,
+      "source": "Alberta Farmer Express",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOThXYlhjYkMxQVVHNVpScF9tS0VPVndWdm5kZk8zaTVKeTEzVXpndXhPTFFneW5WTmY3cUc3T3ZQS2dYMkxLLWtnUnJXejdWV21rNjZwdFdrX1RYS2J4anFnSklmeDBJNFcxWUtzc0JPNFgtN2NNNVNZbEo2LVk5Z1BFM3lMSmdfcmFHT2JMQ1pqVjNTXzdBWXJid2c?oc=5",
+      "published_at": "2026-12-10T14:10:18+00:00",
+      "ts": 1796911818,
       "tags": [
         "COLZA"
       ]
@@ -273,17 +273,6 @@
       ]
     },
     {
-      "id": "54b2b5d2668e",
-      "title": "Canola futures correcting higher Tuesday morning",
-      "source": "Farmtario",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc2tnUVJMaUJZU0F4MzRRWnd2LW5pQ1NycEJ0M3g0SlNERXh2STQ0QldPRlNfTllqVWVxaW5zQlBzajRhSDFlTjQ4WmZ5UnNqaHNhUkdSc3BZOWJrM0pHZUhkcjFmTUw0OHFDcVB6dEIwVUV3blFiay13aTFud3RSSm1fMU40T3FNQ0xZVEJn?oc=5",
-      "published_at": "2026-12-08T14:22:47+00:00",
-      "ts": 1796739767,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "983582f21140",
       "title": "Les cours du colza baissent dans le sillage des huiles végétales",
       "source": "La France Agricole",
@@ -384,12 +373,12 @@
       ]
     },
     {
-      "id": "f07da0de50d4",
-      "title": "Marché des céréales du 4 décembre 2026 : Les cours du blé et maïs sous pression : Chicago recule, Euronext fait de la résistance",
-      "source": "Réussir",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZVk5cEJGMDhLV3M3eFp4NkhfeXhZdENCMl9XRy1KcU1zaWZzZXItT2x0ZVdMRGF3V3loUFFVYjF5ZGRpQmxfelNURm1aeEpyQWs1aFRacVNEQ1pvSnpCVUFPcEtwcEozaWplVVpmOWhsVDROLXVXTmVLNE9tWjEzeVF1UFRLTkNJNmJhX1pPdlFJZVpDeVk5ai1LUWZjOWZ0MDdNbzc4LXNSdVlXWEk2eGRFWWVQeUhv?oc=5",
-      "published_at": "2026-12-04T08:00:00+00:00",
-      "ts": 1796371200,
+      "id": "85685ee30628",
+      "title": "Le blé Euronext se redresse sous l'impulsion d'une demande soutenue - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYVpHRzZRT0RaTWlxVkhFX1UxNUs3aFI2RzlZMDU1SkJ4cmVkV18tWTZaTER4ck8yM1lWNnd0V0IxM19sLVgzZVIxWEVWSEhwVHpfdjNvQ0hNM0RwbXNWQ0RSbUpIMDMxUEt0MlIxNEtPR3pTdGlzT3Nyd0FOVTgxX09FQkhSQUR4NTQxMlo1UTc5NWhBWUxr0gGcAUFVX3lxTE5SWm9PNWE1WkpSYWRRM1I5Z216MmJLS2c3Rm1LVk1XUjRrdkhpSE04RmIyTGpmb3JXT2duSW1WeGlGZUxHMURqTzFZYjdhY1RNV3VEeTRZRE1seUFLdEhnOHhIczVpQmlhNTFpRGYzUEdHZjEyX1I4VkR2dWRWMFJCZWVXcUhZWTVmT0JfSmhtZzE3Rjh5Wmlhb1Nvbg?oc=5",
+      "published_at": "2026-12-04T13:00:00+00:00",
+      "ts": 1796389200,
       "tags": [
         "CÉRÉALES"
       ]
@@ -672,6 +661,17 @@
       "ts": 1786518000,
       "tags": [
         "CÉRÉALES",
+        "MACRO"
+      ]
+    },
+    {
+      "id": "3476523b66ff",
+      "title": "USDA Report Looms as Grain Markets Brace for a Volatile Yield Surprise",
+      "source": "AgroLatam",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGxXbng4RDg3bUFYQW9nLXhONFNKbzY2NDBmTUdNYUFHSjA2TVV3U2pIS0l6OW5TU3d6TmRsWWZOWkRfZFlQS3BLakJIQWYxcTc3TXNRdnBnM0dfeGFqa05oVzFfSF94Q0NTNHdVY2FxZTdQbWZmd1BiVVY2VE5yLVAzdnNzVktBLW1hc2V4c0o?oc=5",
+      "published_at": "2026-08-12T07:00:00+00:00",
+      "ts": 1786518000,
+      "tags": [
         "MACRO"
       ]
     }
