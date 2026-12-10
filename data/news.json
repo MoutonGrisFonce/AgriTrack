@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-10T16:36:30.179016+00:00",
+  "updated_at": "2026-12-10T18:10:14.655935+00:00",
   "count": 60,
   "items": [
     {
-      "id": "1b0c32574af2",
-      "title": "Canola futures at six-week highs early Thursday",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc0tBc0N0SXFIdGU1Zk9VSjBJOUxfekZVNjF1WEMxMy1vbTNWdjlxRU1yTURpMWFuclNYRFhxZzNZUnpkZzRWcVktdTJIcWZkWTB6RjZZUGVrOHZXX05BRms0bWktRzM0QTQ4WkFoWjNMaHBkMFpKXzV3dFRoSXpaQkktZjBYYm5tcFE0djFOWEI?oc=5",
-      "published_at": "2026-12-10T14:18:29+00:00",
-      "ts": 1796912309,
+      "id": "6b28de17696d",
+      "title": "ICE Canola Futures at Six-week Highs Early Thursday",
+      "source": "marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2lHQ2kwX3dqbmZTeDNFVG10dFQ3M0o2OTRfaWhQNWYzdllyazBkcV81UkpZUVdkSGcxNllXYS1XS0hXVkFCeWdSZmZQRlpGOTRpTndyUlpNRU13OVB2Q1NnclR1elIwd2trUEpLbWZLaGE5VlNfQk9jUUNJNGlkTDVKZGY3aXhJLThIM19aUHpKU2NKT1IxRV90bnRWSWhJSE1TaHNoZw?oc=5",
+      "published_at": "2026-12-10T14:39:16+00:00",
+      "ts": 1796913556,
       "tags": [
         "COLZA"
       ]
@@ -16,10 +16,21 @@
     {
       "id": "b3b0df40af32",
       "title": "ICE Canadian Canola Board Margin Index Close — Dec. 9",
-      "source": "Alberta Farmer Express",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY3lrWV9TNEZBcmswaFR0cjh6NXRVS29PclpUeUIyMnRiUXhiMzF2TWFNVkxETDJwVlZoSERBR3RKUXBmclhTWURsa1ZBbUNack5BNkJUZTBZb1NuMGpRREh6OUFfY3RpMHpOZ01oOTNocVFETkZCREZIZjhNRGtkQWd4UklyYlU0MkRDSllkSU93VmpZRGp0OWxObjVHM0F1?oc=5",
-      "published_at": "2026-12-10T13:41:29+00:00",
-      "ts": 1796910089,
+      "source": "Canadian Cattlemen",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcG9pVlNNajRiSWZrbXpQeE9QZVcxZzZQYi1GVjkwakw1SkpoX3BfbDFCT3BlbEhfdUtuRUI4VFgxODBwV1d6QnBmdTZrSThRNnY5c0N5TTFzckhLY2ZJb2ZTWlBTa2NDemIwT2FrMmpjUGFkTEJyVGdfeEtNZ3VLdE1vNXlSbmxLNmNsSUk4cWVVamJhOXJfYW9DREZFZ1E?oc=5",
+      "published_at": "2026-12-10T14:38:52+00:00",
+      "ts": 1796913532,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "1b0c32574af2",
+      "title": "Canola futures at six-week highs early Thursday",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc0tBc0N0SXFIdGU1Zk9VSjBJOUxfekZVNjF1WEMxMy1vbTNWdjlxRU1yTURpMWFuclNYRFhxZzNZUnpkZzRWcVktdTJIcWZkWTB6RjZZUGVrOHZXX05BRms0bWktRzM0QTQ4WkFoWjNMaHBkMFpKXzV3dFRoSXpaQkktZjBYYm5tcFE0djFOWEI?oc=5",
+      "published_at": "2026-12-10T14:18:29+00:00",
+      "ts": 1796912309,
       "tags": [
         "COLZA"
       ]
@@ -49,17 +60,6 @@
       ]
     },
     {
-      "id": "ce7f52629c23",
-      "title": "SOPRA STERIA Cours Action SOP, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaVmRvLXo3eUxhY1lXOXBmNlNUaTJNX2xDemVHQXBmY05sbk1wQ3BtaXlMQURSMDNvSUo3N3pJY1N5WFh6bnRlai0ydG9UdjZ6ZUE?oc=5",
-      "published_at": "2026-12-10T11:26:18+00:00",
-      "ts": 1796901978,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "6ee38ae40f23",
       "title": "Marché bio : la nutrition animale tire les prix des céréales et oléagineux à la hausse",
       "source": "Réussir",
@@ -77,39 +77,6 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSG1PRXR4SVdqY2c0dmpRUmlzSGl1WVlneUdHd2d3OVE2eXhFY0tFTms3MC1Hd2w2VkR4cDQ0VzlSU1N2X3FjQjlHNERHUFo0eEFQNHpfWVU2cnZQOU1oLTNpNmpwakx3Wm5CbjVlZE9LZTBCU3RwRS03NUo0VWo4SUlDZGNJZTc2ZlJ3SFpkMVVSY0VpT2YwdUYxVnpualdYUk9pNHJuS3pjWjNYTl9UX2dyTDlFVDF3NHZBcHVGSdIBxAFBVV95cUxOQ1hTWnRXVFBuSEpIMU1xcXFVM18yS1ZyM09PWXplckZUVnBTTzdoRUZiQWFtS3pJU3lGWHJXZGtXeTV5dVN4djgxTnRkT0t3UTJZRERhMk9VRkdLS1pOU0Z2Slk4OVBsRG5ETDNqeTkyaTJZYjhlclduS2NSV2wtWHNsS0FERHlScFpfVFVtZ1lSN0hJS05DRTh6YXFTamVwVk5vbjJzaU9uYkZFNlI3R2pjTEd4SmN5SmZid290bWN4Q2VW?oc=5",
       "published_at": "2026-12-10T10:49:00+00:00",
       "ts": 1796899740,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "be60a0561e66",
-      "title": "VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81dFRQMXV6RUpQQmtqcGVSTFhJa2dsVVlfdElHcXlkOXZraS12QlFTYmY5NkVqYVBuTFRtLW0wbU1jbUdOOF9TY1FFSm0xTjJp?oc=5",
-      "published_at": "2026-12-10T10:23:50+00:00",
-      "ts": 1796898230,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "9b418fe01ab1",
-      "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
-      "published_at": "2026-12-10T10:17:48+00:00",
-      "ts": 1796897868,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "9ac884f50fb8",
-      "title": "CARREFOUR Cours Action CA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtZU5uaUhjMk1BUEU2R21SZlNmWVV0QV9MZ0hYZWNaR0VaOGNrWkxpMmNXYWtTYlB2OVlMSTMzZUk1UTV6QkpERFRrVnphQ3Bk?oc=5",
-      "published_at": "2026-12-10T10:11:52+00:00",
-      "ts": 1796897512,
       "tags": [
         "CÉRÉALES"
       ]
@@ -237,6 +204,17 @@
       ]
     },
     {
+      "id": "e0ae423d11a3",
+      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "ts": 1796803200,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "b5c15ddd2549",
       "title": "Rapeseed Prices Fall in Europe, 9 Dec 2026: EUR 0.55/kg FOB",
       "source": "CMB News",
@@ -297,10 +275,10 @@
     {
       "id": "54b2b5d2668e",
       "title": "Canola futures correcting higher Tuesday morning",
-      "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVFNjUVVvNnlpSWZKVGNFUms4Mnc5Q05fZ1Y2Unk3d3k5TGdIR1VJX2pJNDhuc0taT3NVWURfa0ZPZ1hsV3hRVHVwUnRRQ05MOEQ5OElXcEJmRmVTak5RRWlsdldFMHdrRXdxczdVTXJ6OEN5ckU5enFZNVNMcTRrRExMU3ZFZC16SnZlbVQ1WUF0aGktbTRQOXFrWms?oc=5",
-      "published_at": "2026-12-08T14:31:49+00:00",
-      "ts": 1796740309,
+      "source": "Farmtario",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc2tnUVJMaUJZU0F4MzRRWnd2LW5pQ1NycEJ0M3g0SlNERXh2STQ0QldPRlNfTllqVWVxaW5zQlBzajRhSDFlTjQ4WmZ5UnNqaHNhUkdSc3BZOWJrM0pHZUhkcjFmTUw0OHFDcVB6dEIwVUV3blFiay13aTFud3RSSm1fMU40T3FNQ0xZVEJn?oc=5",
+      "published_at": "2026-12-08T14:22:47+00:00",
+      "ts": 1796739767,
       "tags": [
         "COLZA"
       ]
@@ -314,6 +292,28 @@
       "ts": 1796727235,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "1fbed069ecda",
+      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "ts": 1796716800,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "59c3dfa52a8e",
+      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "ts": 1796716800,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -399,8 +399,8 @@
       "title": "EU biodiesel demand may boost imports of Canadian canola and rapeseed oil",
       "source": "BioEnergy Times",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT0hBQUpyWFpRQWp6WW1GSEpsa2lDNnZNeHZBMTl2RUx4T1d2RW9YMUlaOWNNRFU2aFExTHJOZHlDcjY4eHNyZ0NDR2RvS1VrQnl6RlItR1oycnlnTG4zQkRMamU5WE1uUURrdUw1THV1Q3pTV2JpN0c5QTBmU01LSUM1YlZoaXJlWngyVDF0RU1xSlVpRGhqV1RuNXB6RVBtRnZn?oc=5",
-      "published_at": "2026-11-28T07:32:01+00:00",
-      "ts": 1795851121,
+      "published_at": "2026-11-28T08:00:00+00:00",
+      "ts": 1795852800,
       "tags": [
         "COLZA",
         "BIODIESEL"
