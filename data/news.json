@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-10T19:33:03.976559+00:00",
+  "updated_at": "2026-12-10T20:54:41.966946+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "26f0bf437f82",
+      "title": "ICE Closing Review: More increases for canola - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVW5QOHRKSl93MDVUU2l6eUNkdE11YkU4VGQ4dDlfajQxaDNxdWhpcG1jWTRIUkRsT01tSGtkbUZleDRaYjVMRnRGeFpVWm9hSGdCXzVzV2dkNzlvMzdjX2w5QkRBOTJGbGIxcl9QYUc4YUw1V0Q3Vkt1SzM2cHV6WHpvWFB6Tmw4ZzNwLU1LRThGanRUdFNTVg?oc=5",
+      "published_at": "2026-12-10T19:56:20+00:00",
+      "ts": 1796932580,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "2a43f95afd2d",
+      "title": "Avis d'analystes France : Euronext et bioMérieux trouvent du soutien",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOcEEwbGFiRlFFRXpEbzgydUQ3Q2t3aXdGRTFLMkdxWXkzdDlZRlBOU0ZxTERfSFNkVXNHVjRmdkhwenFxSENiVXpSV0JzYWFoU0JyMnVzc1FQTE51U0tpZjBKcFBwZzJZQ0piNFRFZEtmQXJ3T2JNTXM2QTU1c0RoVkt3QWFNUHQ3N0t4ay1CZC1xa0M4SjJ3dlpsQXBNM2dDLTFQNzhWYmRfNk01cXRTOHVIakVaSTlFOWFCZHRMQmNmdWJVS3hUajE1ZnFfRVYzTjZRS3p2YTBtYzFjdUlOek1DOC1BTXVLTDQtZmdWQVh2ZEJ4WUVjX1l0TDB1bTRvOC12REJTQjNwUE5ETDZMcnVnOWJVUQ?oc=5",
+      "published_at": "2026-12-10T19:41:00+00:00",
+      "ts": 1796931660,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "6b28de17696d",
       "title": "ICE Canola Futures at Six-week Highs Early Thursday",
@@ -104,45 +126,12 @@
       ]
     },
     {
-      "id": "2a43f95afd2d",
-      "title": "Avis d'analystes France : Euronext et bioMérieux trouvent du soutien",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOcEEwbGFiRlFFRXpEbzgydUQ3Q2t3aXdGRTFLMkdxWXkzdDlZRlBOU0ZxTERfSFNkVXNHVjRmdkhwenFxSENiVXpSV0JzYWFoU0JyMnVzc1FQTE51U0tpZjBKcFBwZzJZQ0piNFRFZEtmQXJ3T2JNTXM2QTU1c0RoVkt3QWFNUHQ3N0t4ay1CZC1xa0M4SjJ3dlpsQXBNM2dDLTFQNzhWYmRfNk01cXRTOHVIakVaSTlFOWFCZHRMQmNmdWJVS3hUajE1ZnFfRVYzTjZRS3p2YTBtYzFjdUlOek1DOC1BTXVLTDQtZmdWQVh2ZEJ4WUVjX1l0TDB1bTRvOC12REJTQjNwUE5ETDZMcnVnOWJVUQ?oc=5",
-      "published_at": "2026-12-10T07:37:00+00:00",
-      "ts": 1796888220,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "0827f065efb5",
-      "title": "Rapeseed Meal Prices Firm in Europe, 10 Dec 2026",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRWVHenNObFA1X2V3b0xtc1JfM1NhaTUzMlVua0tSblVVbDZ4dG55eGZIcmtpb2ZCSzRtMHZiS3h1XzdvZjJwVFFNdldud3NYSzl2QTl3b3E1Yk0ta2JwNFVLd3kyaTY5elRHS2dhV1h2ZEpmSmJyMG54T05oeDFQRHNiLUJJY0ZnWi12TWNIcnNnZw?oc=5",
-      "published_at": "2026-12-10T06:13:10+00:00",
-      "ts": 1796883190,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "152ba71319a7",
       "title": "Euronext : RBC Capital Markets initie le suivi à surperformance avec un objectif de cours de 200 EUR.",
       "source": "Zonebourse",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPU0JZRWF5VXBRUEhSNkUzaXlORzBocUROLTF6alB2U3JzZHgwSXNoUFl5RjZONXlwWHpKSlM3eFhnSkNjRmJ5Y3VlNVRTVVcyQjgxR21QS29qalc1VG9MUHRNeDNDUWh2YkRqYkdQTnZ1aXVKaWdaX0tzV0dnNG5pd1RKTlA0SUpaR0ZVcnJYRWJscEFCOTRpcENfRDRZYWxTU3c5bThDdjV1Ym9mUWphTmNKMjhkTlpnSDdWQ2V2VHpHOE9mb09SazRfWnVPcENyajhFN1hXWkVkcnRTbWROVVU0WmpGQVI3b2xnb3FfV2k?oc=5",
       "published_at": "2026-12-10T05:45:20+00:00",
       "ts": 1796881520,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "5d20b4f89c68",
-      "title": "SCBSM BSA 2026 (CBSBS) - Cours Bon | FR001401DBK8 - Cotation EURONEXT GROWTH PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcENIdHpNSE9WOW0yaXlhQzY0T1NYNlVJXzBpZ3RIQzYtRXhIdTZ3c21XTno5T00zRGpxU0lqMFF5akhBWXpSd2tSUldFRk94UVlyY1VJOHhfcm5hTUhuVDhCdHV4ckszWkcwRmlvXzJRY2hhcGVPWUFWYmdWbVN4MUxqbEFVNy1jX1Z3aF9GMzFmeG1Pa1FwNGhaX0YyUkplci1mU3hpeVI1Nk92UFE?oc=5",
-      "published_at": "2026-12-10T02:50:32+00:00",
-      "ts": 1796871032,
       "tags": [
         "CÉRÉALES"
       ]
@@ -273,6 +262,17 @@
       ]
     },
     {
+      "id": "54b2b5d2668e",
+      "title": "Canola futures correcting higher Tuesday morning",
+      "source": "Farmtario",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc2tnUVJMaUJZU0F4MzRRWnd2LW5pQ1NycEJ0M3g0SlNERXh2STQ0QldPRlNfTllqVWVxaW5zQlBzajRhSDFlTjQ4WmZ5UnNqaHNhUkdSc3BZOWJrM0pHZUhkcjFmTUw0OHFDcVB6dEIwVUV3blFiay13aTFud3RSSm1fMU40T3FNQ0xZVEJn?oc=5",
+      "published_at": "2026-12-08T14:22:47+00:00",
+      "ts": 1796739767,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "983582f21140",
       "title": "Les cours du colza baissent dans le sillage des huiles végétales",
       "source": "La France Agricole",
@@ -281,6 +281,19 @@
       "ts": 1796727235,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "cdb16f27c8d1",
+      "title": "Marché des oléagineux du 7 décembre 2026 – Le soja cède encore du terrain sur le Cbot alors que le colza déprime sur Euronext",
+      "source": "Réussir",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT24yRWo1UHFGbkVQWXVQYTI3LTk5eEUxQlRvTXNYYjlwakFrQnhyc3UzTTFyQk1VTENHa1FqNTJyRjIxMUZvazBoQVF0YUhiTnlwLTFkM2prdXlpYTVwa0tEOTBjNV81eUxQTzZ6VS1rMjNWUnBFdWxDQ2Z6WGFBR3JJcVlXRHZ6S3hmbXNCOWFQdlRtWkNrOGlFMnEtcUcwTDdBTTlxX1pkYXFpMk95RFdQREpWbnhQMFNlUkV3?oc=5",
+      "published_at": "2026-12-08T08:24:06+00:00",
+      "ts": 1796718246,
+      "tags": [
+        "COLZA",
+        "CÉRÉALES",
+        "MACRO"
       ]
     },
     {
@@ -350,6 +363,17 @@
       ]
     },
     {
+      "id": "31e92b94a07a",
+      "title": "Prix mondiaux du maïs, 7 déc. 2026 : pression exercée par l’importante récolte américaine",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZW5wVC1GWnZ5LWprMGRZU0dtMUtfMC15bm4tVlRWTzNVSXN0ZGFHQnhINzZNS1RPS2EwNW42Z3F1RjdJaTE2NnhUcFFYYXZ6Q1JCMjE4TjA4Ukx2dUxEUzRtYzNKSVd2dlVnYU1pZ2U4Q1VuWGUzT3pIZ0Utc2s0amhoSGJna1pBTnp5UElUc0RyeGpURHExQVJWSklDaGt5cWc2c0k4bVpwSVFVTjE2dDNWVQ?oc=5",
+      "published_at": "2026-12-07T07:11:27+00:00",
+      "ts": 1796627487,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "a10fad7265c7",
       "title": "Le blé Euronext recule face à une offre mondiale révisée à la hausse - Terre-net",
       "source": "Terre-net",
@@ -370,17 +394,6 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
-      ]
-    },
-    {
-      "id": "85685ee30628",
-      "title": "Le blé Euronext se redresse sous l'impulsion d'une demande soutenue - Terre-net",
-      "source": "Terre-net",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYVpHRzZRT0RaTWlxVkhFX1UxNUs3aFI2RzlZMDU1SkJ4cmVkV18tWTZaTER4ck8yM1lWNnd0V0IxM19sLVgzZVIxWEVWSEhwVHpfdjNvQ0hNM0RwbXNWQ0RSbUpIMDMxUEt0MlIxNEtPR3pTdGlzT3Nyd0FOVTgxX09FQkhSQUR4NTQxMlo1UTc5NWhBWUxr0gGcAUFVX3lxTE5SWm9PNWE1WkpSYWRRM1I5Z216MmJLS2c3Rm1LVk1XUjRrdkhpSE04RmIyTGpmb3JXT2duSW1WeGlGZUxHMURqTzFZYjdhY1RNV3VEeTRZRE1seUFLdEhnOHhIczVpQmlhNTFpRGYzUEdHZjEyX1I4VkR2dWRWMFJCZWVXcUhZWTVmT0JfSmhtZzE3Rjh5Wmlhb1Nvbg?oc=5",
-      "published_at": "2026-12-04T13:00:00+00:00",
-      "ts": 1796389200,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -661,17 +674,6 @@
       "ts": 1786518000,
       "tags": [
         "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
-      "id": "3476523b66ff",
-      "title": "USDA Report Looms as Grain Markets Brace for a Volatile Yield Surprise",
-      "source": "AgroLatam",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGxXbng4RDg3bUFYQW9nLXhONFNKbzY2NDBmTUdNYUFHSjA2TVV3U2pIS0l6OW5TU3d6TmRsWWZOWkRfZFlQS3BLakJIQWYxcTc3TXNRdnBnM0dfeGFqa05oVzFfSF94Q0NTNHdVY2FxZTdQbWZmd1BiVVY2VE5yLVAzdnNzVktBLW1hc2V4c0o?oc=5",
-      "published_at": "2026-08-12T07:00:00+00:00",
-      "ts": 1786518000,
-      "tags": [
         "MACRO"
       ]
     }
