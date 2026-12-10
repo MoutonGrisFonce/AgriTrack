@@ -1,7 +1,40 @@
 {
-  "updated_at": "2026-12-10T04:05:26.919932+00:00",
+  "updated_at": "2026-12-10T05:52:26.029570+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "e43437ed79bc",
+      "title": "VIRIDIEN Cours Action VIRI, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15WlZRN0ZxanJKSXNxYmE2WlgzcGRVNGhublZBWjhxS2YwT19NSzh1aWYwYWdTWlltRkdiZ3VjRlhvMDlmRFRDTndhY0ctc3U5U2JV?oc=5",
+      "published_at": "2026-12-10T04:02:57+00:00",
+      "ts": 1796875377,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "4e122ee30153",
+      "title": "UNIBAIL-RODAMCO-WESTFIELD Cours Action URW, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZVDFrUHBST0plNURtb3dSOGhYS2Y3ZjRTcnBURTFKbklmTnZBQWZuVk1IVFk3bjVBSnN3anlqUk9BZFNldGVWREJDT2dQOHp6OEE?oc=5",
+      "published_at": "2026-12-10T03:46:47+00:00",
+      "ts": 1796874407,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "173e8cf05c35",
+      "title": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
+      "published_at": "2026-12-10T03:21:05+00:00",
+      "ts": 1796872865,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "5d20b4f89c68",
       "title": "SCBSM BSA 2026 (CBSBS) - Cours Bon | FR001401DBK8 - Cotation EURONEXT GROWTH PARIS",
@@ -20,6 +53,17 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
       "published_at": "2026-12-10T02:48:37+00:00",
       "ts": 1796870917,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "3f8410ff315d",
+      "title": "DASSAULT AVIATION Cours Action AM, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CNHFIRnpybGtzVmJtc2tvSWs0cDBnT0ZzZWs1aF9hNmJqRU1KVzk5RGlXTmhmXzlaWFBiTE94OUtxVEU0ajEyRXBGRDdTbEtM?oc=5",
+      "published_at": "2026-12-10T02:38:10+00:00",
+      "ts": 1796870290,
       "tags": [
         "CÉRÉALES"
       ]
@@ -47,77 +91,21 @@
       ]
     },
     {
-      "id": "d80e15dffe5f",
-      "title": "Offres à l'exportation USDA Louisiane et Texas — maïs, soja, blé (9 décembre 2026) - Actualités et statistiques",
-      "source": "IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVzRSYURhVUt2dVZWWF9vWkxQR1JXdGZNY280djI1dGF4V3ZkUWpkVTVGSjIzZlZGUTJ5aGstcFJpMm15Sk5rU3Y5YmJTMDNUTVJwbXRoN2pwNlBtQXZhdG03VmI4SjcwbzF1QWd5TGVydUZ6MzY4M3NRQ3Y3NHg1RWVGckY4dlpVMm5odzA0bVpOdGdhWUVjOU1zTjZXbk9yM0dubVFTWFRaNHJ2dVJONTVuYUFLM3dl?oc=5",
-      "published_at": "2026-12-09T17:30:45+00:00",
-      "ts": 1796837445,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
-      "id": "66bd996d93aa",
-      "title": "GOLD 2822TCIOPENS (X957S) - Cours Turbo | DE000SU0YAH8 - Cotation EURONEXT ACCESS PARIS",
+      "id": "58a60621ced4",
+      "title": "AYV 7.583TCIOPENS (629YS) - Cours Turbo | DE000FG89P53 - Cotation EURONEXT ACCESS PARIS",
       "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeW1zdHlIUDBmQVUtSkx5UlFfQ1dfMHM3RDVueDVjSlQzQXF0WmZ3RWhfR3IzWmNCVWlwOC1FY3Vpb3Y3SzBEaDlUZGQtTHBXVUFZWEtzUGdrYk54T1gxeVNqTjBKTmhHRmtVcDJ5QkJPNjJTbTc2N3ozUnNMUEZaczhhZGlMVkN3Vi1yZFJ1RnRrSDJaVWJrZlZWamNodGlGUG1Za2FWTHZrQ2JscVM3djFR?oc=5",
-      "published_at": "2026-12-09T16:23:51+00:00",
-      "ts": 1796833431,
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVFZiQ3VuT0IxT0ItQWpLVFg0TTRPU2xMRnpXZnBBc3FWajJrd1VjQ0phckgwbFhOZHRHVG83alpmQUp3TXZqZDVpeTFFWHdteUJVSk54N2c3QThHaFNYR0lnLXhYSFlfNDN3TFFKVERnSElNNDF4OHBlY0w3QVJqbzl2UWhNd3N4Qm1LR2FjZE5PbDFUdVhmcE0xTEEzX3d2aWw1cWI4MGNINmd6dnNaVnN3?oc=5",
+      "published_at": "2026-12-09T16:17:31+00:00",
+      "ts": 1796833051,
       "tags": [
         "CÉRÉALES"
       ]
     },
     {
-      "id": "45b4b5d96b8a",
-      "title": "NASDQ19236TCIOPENS (929NS) - Cours Turbo | DE000SX7NK78 - Cotation EURONEXT ACCESS PARIS",
+      "id": "12f75f01989e",
+      "title": "GECIN46.55TCIOPENS (1P23S) - Cours Turbo | DE000FE2QVZ3 - Cotation EURONEXT ACCESS PARIS",
       "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ3hjY09GLS12cEtLRWlKdENTVnpOOWxwajdSNXZnT0VuZjI1NC1yUDBhaDFYVFpmZXVyZXlNdUtPeHdhOGVDOWlwVVE3R21iRmZyajIwb1g1QUN6Mi1OcFpCTXFkOFRIN0VYS01lZ2YtSEJobkZvOGF0bnk5TnBlSHRoTmM3MnZIWXUxMFVJUFRmRjV5ZkhocU1LLTNVWnliWGU4bEExSHBMdjBHQnF2LThDaw?oc=5",
-      "published_at": "2026-12-09T16:21:38+00:00",
-      "ts": 1796833298,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "bb61b30fb649",
-      "title": "MRNA 59.85TCIOPENS (Z123S) - Cours Turbo | DE000FG25SA0 - Cotation EURONEXT ACCESS PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV2FqRVlaMVRBUld0MFV1UmNYNG5xLUYzcks5UndWX3ZuX2M4YWZGRkJ6UEpteFl2Y3VLZWhITDJ4clNIOFpuTE5INHJkOV94SzAxRTNGbUUwLTRSVHJtNlhVbHRVWTdnQjJHZE13b2g0YTh5eVBteWswYVVmaklrVW5ETjhhWE1kS3VwOXQ4WS1ITmloU3M5WmM1eHFNRllGSGpfVXl1VWMxTzZvdW5LVHBpWQ?oc=5",
-      "published_at": "2026-12-09T16:18:55+00:00",
-      "ts": 1796833135,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "25aca7127c37",
-      "title": "NASDQ24804TCIOPENS (96K2S) - Cours Turbo | DE000FE3JMZ5 - Cotation EURONEXT ACCESS PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWkR3VEw4c3dGN0ZTdVBPQXlOMGhRVEhheHUzalowVk4zU2VicUFUekpWdXI1V1ZYS2VnbzlmTHI1X3YteXROQUxxX0c4NjFyTXZUZnRhZ3JIemRvWE1KaXc3ODlFdGM5SWNrbjUycnBxSk92ZmFQNE8tQkhPWnhwU25hOGtDcXhFWTBDWXE4ZHRJZ0xBM3lySFV5UWM5OTdOcGFDZGR4bWZzT2hWRVZYSzQ3MA?oc=5",
-      "published_at": "2026-12-09T16:18:54+00:00",
-      "ts": 1796833134,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "52a7f5b18ea8",
-      "title": "BOLLO2.801TCIOPENS (1U49S) - Cours Turbo | DE000SB34F77 - Cotation EURONEXT ACCESS PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM29uZzNnMWdHR0xDV05HczdnYXlnU29NV1UwbU9DSG1TQld4am1ybWpBakR2NUx3cXdvNzNrVHNKbEtNcG56ck9Fcl9HRlcxVG01c1NucWFDbGlpZDdhblBuVVRhcExZSGJCaF8xUFExODlMNmgtZUpGLTJnekV1S3lQQXd0NDlaUzBRckpDUWNhZkVzZnFCNDJuYldyT0xmbC1Ja0VROTFQYS1SNkJaWW5ldw?oc=5",
-      "published_at": "2026-12-09T16:18:47+00:00",
-      "ts": 1796833127,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "10c293f16a84",
-      "title": "NASDQ24555TCIOPENS (461ES) - Cours Turbo | DE000FE3EG35 - Cotation EURONEXT ACCESS PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXpmNVktZjZnb3ItRC0xUS1abERWQy0xUjhEbXZmS3R2R0xWd1MzdThqMFQxLUhMcnRjenJfQUkyMkhuN1BmangwNTNsN0E0ZmdPNkxCdDBORDlMdEFYa1B0enBsZ3BMb0tDVG1VajUtNGRXNkh2NVVPSUtNYkNDZGxudHV1dEY2cnVFVl9MZGJscFQwUVA2aU1yYnZEVUtOalZQVl8tM0RSZ1ZNcGpRWE83bw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLVdVb3pSUEtWR29KdnJpM2hkcUpuNE1DN3A1LTllVVhNVkxTRDk4OXVYbWVQRmtWU1lGZzlHVThGelQxTmhWMURITXlwZGRLWlJxMlMxMDNZS2xkODh3Q1dRQkJZTFh0cFpXYTZaWDhNalJ4RjE4SUQtMGdwbm9EVVJLSzVvQ1dxQ1UxbjhhTEVzTTZQU2tZeWZMVzBmWWVTb2hiLTdMTEEtemlFQzU3Y28zYw?oc=5",
       "published_at": "2026-12-09T16:17:30+00:00",
       "ts": 1796833050,
       "tags": [
@@ -144,6 +132,17 @@
       "ts": 1796826664,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "ea8aca45f6e9",
+      "title": "Anheuser-Busch InBev Feb 2027",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTkdIWGNOMDJ1bDlYY0t4MzRVUUpySHhSSEV3YU8wMTlkZDJxUm1BZUxmaGx6c1o0eGFNcm5nNUxod0ZJWEpwc0xFcl91S0JvTnVNcjB2dFl4YjdZVVM5Z3d5MEJmdVNQWVpMYXEyV3g2M0xOSFFCbG1FbnF6UFVxbzlDUHA3cXl5YkdrMUVsSThoa3Z6Y2hfRE9HZkN6R3p6X0cxclVsbnk2NnhyVXdtU1FwUnZkb2JLeHU4bzk2UlQ1TGZwWlV5UGlXRnlSX0Ji?oc=5",
+      "published_at": "2026-12-09T14:10:54+00:00",
+      "ts": 1796825454,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -270,17 +269,6 @@
       "ts": 1796654260,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "d31ebf8a2391",
-      "title": "Euronext, Cours Action ENX, Bourse Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSaWVWMldtQ0xvTW9uMTZqclBVTkFia2RybHhVUEV3dVlpR082Y1JqN0lhUl9UT3doVzZaU09KTGVJUjMzcnFfM01aQ3JQLTNzUkE?oc=5",
-      "published_at": "2026-12-07T08:00:00+00:00",
-      "ts": 1796630400,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -495,6 +483,17 @@
       "ts": 1792393200,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "6e721bcc607f",
+      "title": "Le maïs subit un rapide retournement baissier sur Euronext - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeUVSdnNyTjRDUkRtdVFCTkdTTksxUHlxUnlWU2pGWjRHRWNhT3BjVUw3UUhYZVhWNlplb2xXdEg4d0JFdnQ5RWUzbzdWM0owQ2RibFR3Q0k5Y1pyUXdyQ19fWnItODBKRXhnNThkY0J5Umg5Vzh2c2NieDlmMnM4eG5lbnZKZDRNdGRvTGlrdTBNUl82YzFPNkNWbkZfLTN4ZXd5bnJfVjQ0Yk3SAbABQVVfeXFMUG82TlVnNnVSZWJVNkt2bFNlbElLYXRwLUdGR09tYkFaVEJiYWp6NnhfVEFGQzFZWVlsZ01vSHpDS3JvVUhOd054SjBtWUdxZ2xUTzl6Y0lIX29uSWdwUlh2Uk5aWGVZU3BXcUZYejlSeXJyT05vS2FScnNJQkRabXhSQXlLMXlESmVzTGhXay0tcHpCcnc4TjFaX1dMd1dteS1RU2puVEVIc2xDaEtRTDM?oc=5",
+      "published_at": "2026-10-16T07:00:00+00:00",
+      "ts": 1792134000,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
