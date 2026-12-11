@@ -1,14 +1,25 @@
 {
-  "updated_at": "2026-12-11T06:05:38.585807+00:00",
+  "updated_at": "2026-12-11T07:55:26.311760+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "a89f8b7ffdb1",
+      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
+      "published_at": "2026-12-11T05:44:24+00:00",
+      "ts": 1796967864,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "e0ae423d11a3",
       "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
-      "published_at": "2026-12-11T05:18:14+00:00",
-      "ts": 1796966294,
+      "published_at": "2026-12-11T05:42:45+00:00",
+      "ts": 1796967765,
       "tags": [
         "CÉRÉALES"
       ]
@@ -18,8 +29,19 @@
       "title": "SPIE Cours Action SPIE, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50ZFV1eTg5ZHI2TEllWU5KY3d4ZVBQUnF6aG5iaGxSQkdmUXU2azBRUVQ0MFFreVhYR1VSbkhCX3B6a2lka3NLcWlIX1E5LVRmOFlv?oc=5",
-      "published_at": "2026-12-11T04:43:58+00:00",
-      "ts": 1796964238,
+      "published_at": "2026-12-11T05:42:23+00:00",
+      "ts": 1796967743,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "5490c25a7ffe",
+      "title": "ARCELORMITTAL Cours Action MT, Cotation Bourse Euronext Amsterdam",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZR1doelFQQkEzcXg4QzhWY01xSHBkcnZOVmx6NTk1UFFYV3MyeUlkZHVOZ1FkajdfanMxYkI3VzlqenprU0ZlRGNrUWRuZER0?oc=5",
+      "published_at": "2026-12-11T05:41:57+00:00",
+      "ts": 1796967717,
       "tags": [
         "CÉRÉALES"
       ]
@@ -123,17 +145,6 @@
         "COLZA",
         "CÉRÉALES",
         "MACRO"
-      ]
-    },
-    {
-      "id": "6ee38ae40f23",
-      "title": "Marché bio : la nutrition animale tire les prix des céréales et oléagineux à la hausse",
-      "source": "Réussir",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdGRINllVeUdOY3JoVUtZNV9jNFllZkg5TWh1N2Z6THFKTkVHT3dBLTdqbVdidHc0ZkdRUzhSSmxiQWZsRHF5RGFrNEhEYUI0dHRrM19pYU13M193SzVSbXpXbHBGMzBDR2hwZjZvMHFHQmdpMVRCSVZvTVIxaWhUamVSUkQxT3BPaloyR0p2czJDMmVFUVdiTHZ3eGNsOU5hMVBlTE5aQldHMWJMVjZqR2x0VDI?oc=5",
-      "published_at": "2026-12-10T11:01:00+00:00",
-      "ts": 1796900460,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -259,19 +270,6 @@
       ]
     },
     {
-      "id": "f503c369d74b",
-      "title": "Marché des oléagineux du 8 décembre 2026 – Le soja rebondit nettement sur le rapproché sur le Cbot alors que le colza continue de perdre du terrain sur Euronext",
-      "source": "Réussir",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTUh5MTFhLU42WlA3OHJESEtMMmFJb0t6NHRsd3lBSnNCcWNKRFdEWVRzaXU4YlNtbGd1OWo2RVk1SDRqUllMcmFlNjRBV2dKU0huSlRIS3lwSUgtT3oxdTRma3pvbFNSbjZuN1dwb0QweVJzQWRRbFlkUlczUGVkQ1hleEtsSk9wRTh4czJpUTBRNTkxT0poNDJ4dmgwa05WMzY4YVJuSkRSTzNVNHgwSTRxbzF1ei16aVBoVQ?oc=5",
-      "published_at": "2026-12-09T07:41:59+00:00",
-      "ts": 1796802119,
-      "tags": [
-        "COLZA",
-        "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
       "id": "a5963d64d8ad",
       "title": "Marché des céréales du 8 décembre 2026 – Les cours du blé et du maïs restent sous pression à la veille du Wasde",
       "source": "Réussir",
@@ -373,6 +371,17 @@
       ]
     },
     {
+      "id": "47a8a847d238",
+      "title": "Record canola acreage in Pacific Northwest",
+      "source": "Capital Press",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOUt2c0h4bXU4cVBpNm5OMFdMR0xqTm5PaTQwZVZ1ME1XM2VoQXFZY3pmX2cyekRiMlZlbWJla0hXZ1k4ZERZbkVNdVMyaFVPeG1FZlJvZU8zT2c4WUJMUEVIaUwtdUFfT2lxRko4b0IzOTc0YmRwZUN1bWZ0bjZEb3JJNUtjZw?oc=5",
+      "published_at": "2026-12-03T18:24:12+00:00",
+      "ts": 1796322252,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "bcc51eb0bdc7",
       "title": "EU biodiesel demand may boost imports of Canadian canola and rapeseed oil",
       "source": "BioEnergy Times",
@@ -393,6 +402,17 @@
       "ts": 1795518420,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "fb9ab716e4ed",
+      "title": "Canola futures firm Thursday morning",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbVZUcUdDaDVrRW5QTHRTaWtTR0l1VGFuUFNlcVRkQlJXQkxEbTNXYzhlTVl4dEJlZkJHalg1ajVwa2FqSlRkLTRYZ0dQOWszcDU1YjIzV2hSNGRxc1E1bmpCVzktVjFyQ3pDUFJFNnBHeHlBR2ZBSWxDR1lfNy1uRk5B?oc=5",
+      "published_at": "2026-11-19T14:36:46+00:00",
+      "ts": 1795099006,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -476,17 +496,6 @@
       ]
     },
     {
-      "id": "bc518884242c",
-      "title": "EU rapeseed import slowdown highlights shifting biofuel feedstock dynamics",
-      "source": "Biofuels International Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHAzNmliODJUR0E5ZUNUYk8tZjJ6dGY5UUtvWDJhQ1NvNTJXNDYxS3hmTUJWQWVqbEtxNjdwWGRGZmRGZXBqR1hQLWRCaGJHSlNmWDdvME16VlpfTENLWGFqTXFqU0daWWVkTDdheHBlU1cxYjMxdk9QbnZHblhfSjdJSmFwdU00VVNtbkhkN1F4RmsxQkE3VVFKOFVDVFpzWFpTTU1HT0JqZw?oc=5",
-      "published_at": "2026-10-19T07:00:00+00:00",
-      "ts": 1792393200,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "f7ae0a8465dd",
       "title": "Little League® Europe and Africa Region Director, Beata Kaszuba-Baker, Inducted into Arizona State University Athletics Hall of Fame",
       "source": "Little League",
@@ -495,17 +504,6 @@
       "ts": 1791788400,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "954cd0b92655",
-      "title": "Final Canola Harvest Estimates",
-      "source": "Pullman Radio",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByWExvQ0tuYzc2SmZNdE83Qm5oaGFIMWk2Zzg4Xzc0WDVGd0t0VFJSblpTX1d6bEhfRUMtcWtZdmtlaGxyUWZjZll4TGtRZTg4eDJhdWZVX081Q1dLeEdQR2JIMzRudkU?oc=5",
-      "published_at": "2026-10-09T07:00:00+00:00",
-      "ts": 1791529200,
-      "tags": [
-        "COLZA"
       ]
     },
     {
