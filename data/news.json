@@ -1,7 +1,62 @@
 {
-  "updated_at": "2026-12-11T20:15:51.161294+00:00",
+  "updated_at": "2026-12-11T21:32:36.448795+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "7d6be15c1c18",
+      "title": "ICE Closing Review: Crude oil weakens canola, most veg oils",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZzZub0VyaExsMmFKQjJ4eEVsa1dFSTMzNzJoNzhkbkNLdWlXZUpjQXFZN0RVbmNFMzlWcWlpd1h6YVlSempmZWpBeXFjMnJNd3o2SnloemVkeWtXMW9qdHI2bEwzcUlaT3VERWVScjZZS01YNU5xeHQ4c1lNQ1pJVXdxb3U4TFp2T2xLbzhUNnc5VlcwaktxUFdCc1hvUQ?oc=5",
+      "published_at": "2026-12-11T20:25:12+00:00",
+      "ts": 1797020712,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "8d0f9b2e8462",
+      "title": "VIVENDI Cours Action VIV, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsbzMwdXd0bjNDWTI5cW5QSDJxZENTWWFQaW5MRGN2dVl4Nlhwb3JtUWJNVlFCTldSOEkxNjhWZUQyNVZwNmt5eDRIYlNGX1BTWFE?oc=5",
+      "published_at": "2026-12-11T20:21:17+00:00",
+      "ts": 1797020477,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "be60a0561e66",
+      "title": "VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81dFRQMXV6RUpQQmtqcGVSTFhJa2dsVVlfdElHcXlkOXZraS12QlFTYmY5NkVqYVBuTFRtLW0wbU1jbUdOOF9TY1FFSm0xTjJp?oc=5",
+      "published_at": "2026-12-11T19:51:06+00:00",
+      "ts": 1797018666,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "e43437ed79bc",
+      "title": "VIRIDIEN Cours Action VIRI, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15WlZRN0ZxanJKSXNxYmE2WlgzcGRVNGhublZBWjhxS2YwT19NSzh1aWYwYWdTWlltRkdiZ3VjRlhvMDlmRFRDTndhY0ctc3U5U2JV?oc=5",
+      "published_at": "2026-12-11T19:00:51+00:00",
+      "ts": 1797015651,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "1fbed069ecda",
+      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
+      "published_at": "2026-12-11T18:07:07+00:00",
+      "ts": 1797012427,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "c14a667c4b3f",
       "title": "Rapeseed Prices Firm Globally, 11 Dec 2026",
@@ -11,6 +66,17 @@
       "ts": 1797009132,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "c5a50407a9ff",
+      "title": "SEB Cours Action SK, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCeUwzX0lSYXdhcHhCMXVxNDNqaDBnQ3FhMWliV29PVUt1VUItc29HMEtlYTZRLXphUkpja2pvYUlsMzNaS0FFQ3ZmOVJTRE5n?oc=5",
+      "published_at": "2026-12-11T16:54:51+00:00",
+      "ts": 1797008091,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -36,9 +102,20 @@
       ]
     },
     {
+      "id": "1931eb9816c3",
+      "title": "Les cours du colza retombent déjà en territoire négatif - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcERDR0J2V1pDaEEtRnBRdkxETzY4amYwUEFxaDg1RGlpMmZyb2QtZ2x6bU5xVlMwRUZ2VllXbF9pQ1loZlNEX1hwMVNtNFVmQ09TZVVISF9oRTRKbGJMZEtFRXU3VEg4SjVtZXEwbUExNUs1R0YtWmVob2RjYkxObUt5M1hrSDhUZjdHa3RmVloyc0V4bjdN0gGcAUFVX3lxTE1YWkU2Z0VZYkxKWi01TXpVZ3FMdUNVQWhuOG9SdjljWmRtV0h4aU1aSUpGbFdVTE9sa0g5WktVU0tlYzdvQ19uLWtVMnBXbV91UGZUcXB3UGU1VElPNm0zV2s5VE9tRHlfZEtlWEpGdk03blJ6Q0IzYjRNTWwtelFXQ3NlYnVDeHhpdHFoMHhTcUJLX2w0WTVPMWhTcg?oc=5",
+      "published_at": "2026-12-11T16:03:00+00:00",
+      "ts": 1797004980,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "e3bca93516f3",
       "title": "ICE Canola Futures Correcting Lower",
-      "source": "www.marketscreener.com",
+      "source": "marketscreener.com",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVHVNczh2emMzTUtWeUFIVEk0YUx6Tmt3UzhNUm9zNkFQUHRvUVFxZzlETkE2eEZkWXlRRTlxSEtNdnNzMmZsMGlSV04xRERJWDVnUVFKeldTaXJJUzFZYkVUOXdnU2FWcl9fM2RVZU9BNzFhVE5sV3pVdHNHNFFXNDhNWTVZTVZYSEdUdEFOTS1IQQ?oc=5",
       "published_at": "2026-12-11T14:29:17+00:00",
       "ts": 1796999357,
@@ -47,12 +124,12 @@
       ]
     },
     {
-      "id": "9700137cd3b2",
-      "title": "Canola futures correcting lower Friday morning",
-      "source": "Farmtario",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV1hSOWRtTERVWkhtRGRBckdMZzY2Wm1oXzEtbi1MQ1Q5V2o3czcyNHR1SFVERGVBelNybHpSSlktX0l4eUluQlJwelJHalFabEJscjhub0swNkd2R1lpWU1JYWVBYVJZeTBDTnRORXg0YzZhTTlGbWQwZWItMmVjRUVoOXhtMWkyU1E4?oc=5",
-      "published_at": "2026-12-11T14:24:00+00:00",
-      "ts": 1796999040,
+      "id": "093633ba3a25",
+      "title": "Canola futures correcting lower Friday morning - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZEJEY2ExUjY3M0lnRmQ3VzVENzBjT1FmWGZLcUVpblJuU2NMZTFpSWxtaHlkWjVibEgtUWRacTdwYnNhbzZNTFM0cW1Ga0hvLU43aGs3TE52ckYtQUQ5ZjVPbjF6azJxR2JIZUFOMTNzc2JNOUxRaTB1S3FTTjFPVmNLeU14TjI3RHlqRFk2RmliSXFsUWtfcjY1WQ?oc=5",
+      "published_at": "2026-12-11T14:19:59+00:00",
+      "ts": 1796998799,
       "tags": [
         "COLZA"
       ]
@@ -88,6 +165,17 @@
       "ts": 1796980424,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "da3e0befbd9a",
+      "title": "Marché des oléagineux et coproduits du 2 au 9 décembre 2026 - Les prix du colza chutent dans le sillage du complexe oléagineux mondial et du pétrole",
+      "source": "Réussir",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSDd3ZXlqb3VuRVRBNGNFOG5WU3NlU1IzS0VDUnZiRHZsTEYxSkhRYU41UjRfQUFSRE1XODZfRzJ0eWtGQ1VVOHc0LTI2cVJlNjNMSFViVkQ5UElnVHNzT3oyZHBLTDdxWE1pc3JVeG53VWRZS3J3bmVPZ1dfak9TZVRlOHp4ZFdRMzBXNGJSbDV0aGNENVJwUGlXRm52cjI5ZGFhVTNIajZXWHR0U3VZWG9QVEEyQ0NfY094OTY3OA?oc=5",
+      "published_at": "2026-12-11T08:31:00+00:00",
+      "ts": 1796977860,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -138,6 +226,19 @@
       ]
     },
     {
+      "id": "cc0c50b5d07b",
+      "title": "Marché des oléagineux du 10 décembre 2026 – Le soja en très légère hausse sur le Cbot, bond en avant du colza coté sur Euronext",
+      "source": "Réussir",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdTVfM2Izc1pZTVVDRVlwS1N6QXhTa2VSeEtGb2xRNlBMcHdSX3o5Y1VrQ25ZSWI3TDVwLVpIUUJZSTBlZ05LX2I1WFUxWVp0aXphVmpFeHRQU291X1FHbXc2ZWhheG9vRl9Eb3VwUDRwUlpIZVIwV3Fydi01NHlBbFFDQmJNTTd2OVlCRzJhMm5JTkpVZGZ0TmNvZ3RkT1REOVZ1NVpmY3FzZjZNeHA3dW0xYktTVmgxUWJqSg?oc=5",
+      "published_at": "2026-12-11T07:19:23+00:00",
+      "ts": 1796973563,
+      "tags": [
+        "COLZA",
+        "CÉRÉALES",
+        "MACRO"
+      ]
+    },
+    {
       "id": "d36b129480b1",
       "title": "Rapeseed Prices Edge Up in Ukraine, 11 Dec 2026: EUR 0.45/kg FCA",
       "source": "CMB News",
@@ -168,6 +269,19 @@
       "ts": 1796907600,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "7f8413761cde",
+      "title": "Marché des oléagineux du 9 décembre 2026 – Le soja poursuit sa hausse sur le Cbot alors que le colza continue de perdre du terrain sur Euronext",
+      "source": "Réussir",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMGVlLTVwZ1ozYkI3S1pVZ2FBVVNWdWlGdnJJTXZpclV5UjlhbFl0WGVwcUl0X2p5ODZ2bTFlR3Fja2M2ZHJxbFozTFZKeTZVZE8wSGRDT3l6MENiMkRoaXl3bk5leWRITzFwZWp3bTItQTNRYnlPYWVYU0NrTjZzRExCWC1VZUVlVEdXTEx6UmtRaHBfNkVnenpzTV96TGgxTmtjOGpsMExoSUdvUkNOMTVyTFBJS08zVWtLSmV3?oc=5",
+      "published_at": "2026-12-10T11:49:06+00:00",
+      "ts": 1796903346,
+      "tags": [
+        "COLZA",
+        "CÉRÉALES",
+        "MACRO"
       ]
     },
     {
@@ -249,6 +363,30 @@
       ]
     },
     {
+      "id": "bb7d79de5566",
+      "title": "Vantiva quitte le marché réglementé pour Euronext Growth le 11 décembre",
+      "source": "Idéal Investisseur",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV0JGVENBTzh1X2tVMzd2TGx0Qm8ybUh4NmVLYUtnM01CeWRBVzVDMDFCZ3hCbHY2RG4waHFKTWxYVmxHUmhqdFJNcjNpOEhPWkEzSUEyaVJFZHFMYWYteGc5ek11VTlId2doX3duSTZPd0E3VWIzWW43OTI3b3dLM2NXMmZvQlVudmVsUHg5aWhib201eGJoMHlxdk8xelV6U0VRQ0t6MW00T2tMdTl5d000dUNDeGItVnM2TGxiQ0tUV2h3?oc=5",
+      "published_at": "2026-12-09T07:48:00+00:00",
+      "ts": 1796802480,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "f503c369d74b",
+      "title": "Marché des oléagineux du 8 décembre 2026 – Le soja rebondit nettement sur le rapproché sur le Cbot alors que le colza continue de perdre du terrain sur Euronext",
+      "source": "Réussir",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTUh5MTFhLU42WlA3OHJESEtMMmFJb0t6NHRsd3lBSnNCcWNKRFdEWVRzaXU4YlNtbGd1OWo2RVk1SDRqUllMcmFlNjRBV2dKU0huSlRIS3lwSUgtT3oxdTRma3pvbFNSbjZuN1dwb0QweVJzQWRRbFlkUlczUGVkQ1hleEtsSk9wRTh4czJpUTBRNTkxT0poNDJ4dmgwa05WMzY4YVJuSkRSTzNVNHgwSTRxbzF1ei16aVBoVQ?oc=5",
+      "published_at": "2026-12-09T07:41:59+00:00",
+      "ts": 1796802119,
+      "tags": [
+        "COLZA",
+        "CÉRÉALES",
+        "MACRO"
+      ]
+    },
+    {
       "id": "a5963d64d8ad",
       "title": "Marché des céréales du 8 décembre 2026 – Les cours du blé et du maïs restent sous pression à la veille du Wasde",
       "source": "Réussir",
@@ -278,6 +416,17 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkxZMGhDWk9KeVJTbWtiOVJUdGo1Z2ZxYWZGYXlXVHlwRm1Da2QyQ2xNajZSeklCNFl1NTZvWU1YV18ySU8yT0RHcnFBRGxJamJPVGFKMnV5cUI2c3F1S09KanpUd1VfWmJqYVJXem4tLW9JR3JWd0RIY29hN0dYQVdTejZCMjJlRkFzZVdYcnRJZw?oc=5",
       "published_at": "2026-12-08T14:51:48+00:00",
       "ts": 1796741508,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "983582f21140",
+      "title": "Les cours du colza baissent dans le sillage des huiles végétales",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZnNFWVVxdWtMRlZQZFRaWFFTcXEwdlU3T3RZZDlTYUJuRkMtdnhsQXZ5TTNpR1pQbVRqdnY2bUpldVdSQ3JpeVRvNU5aZTVLaHAxeFlMcGlNRVNBTXlzVGl1UzBhZFlFSUgyMllkeGV4OURlWUtXWVNwclZHUWNvRTREWlpTdmNUb3kydjE4QXNDMVZxTUZzZXpLZ0MwV1NjbWROMnY1Q19SbGRZUjJvSUxlTXBpTVoyN0JBYjhaeGxhOURYRTF2ZEV3RHg4TXFfeEHSAdIBQVVfeXFMT2ZzRVlVcXVrTEZWUGRUWlhRU3FxMHZVN090WWQ5U2FCbkZDLXZ4bEF2eU0zaUdaUG1UanZ2Nm1KZXVXUkNyaXlUbzVOWmU1S2hwMXhZTHBpTUVTQU15c1RpdVMwYWRZRUlIMjJZZHhleDlEZVlLV1lTcHJWR1Fjb0U0RFpaU3ZjVG95MnYxOEFzQzFWcU1Gc2V6S2dDMFdTY21kTjJ2NUNfUmxkWVIyb0lMZU1waU1aMjdCQWI4WnhsYTlEWEUxdmRFd0R4OE1xX3hB?oc=5",
+      "published_at": "2026-12-08T10:53:55+00:00",
+      "ts": 1796727235,
       "tags": [
         "COLZA"
       ]
@@ -527,155 +676,6 @@
       "ts": 1786950000,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "a24fcf89b7a4",
-      "title": "This is how the Celts lived and ate 2000 years ago before the Romans arrived: cereals and wild fruits, but no legumes",
-      "source": "La Brújula Verde",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdWdkTU1YSFA5VHZNdHIzb0NrUmp1aTNTZHdINnp0dGxwTE53WjRhb2tsMW90aFBiN01pQzgydEtCX0FTaTFrSjF5NTBVOEtER20xbkg4R3BoZUpJUW1meEVpalpKNGNHWnhXQi1GemVCYzJiTWNGNnpaZEcyRlNiWUZVRkwzZUNkZ1UzZ19uYnBmSVJaWlVmOUsxSV9HWjJzSjVBVUV6dGNDT0puVnczSXQ2bHBrdlRKaE9xN2tObWxJS2xZMnBRRjNjQndaeHJYaG15U3p5X1dxeFV6ZnR4UWpjRUVHb1VOcmd2dG9WUQ?oc=5",
-      "published_at": "2026-08-12T07:00:00+00:00",
-      "ts": 1786518000,
-      "tags": [
-        "LOGISTIQUE"
-      ]
-    },
-    {
-      "id": "7f0e28949e04",
-      "title": "Grains Explode Higher on WASDE, Black Sea Export Concerns: How High Could Prices Go?",
-      "source": "AgWeb",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOam1ydWxldE5wbHhaN3NXalJ5UGMxZTZ4QWx4V1RCSzQ0d29WS0RoZFBBVk9OX0JiREZjU2dvU1hSWnB3MkxZYVVLckdmZXo0S3gtN3hEbWp5Nzl0Rm93czNaMmtGYmJianNxUVZvYVp5Q19pVXFfY0pZQVo2OGh6MTF4TUxYNU9PNURXOGZ6ZTR1cVBNTmJCZ24tUm5KUnRqMEtfRjlsOVpUSUotRFB4NFdlMzdBVXhJSS1N?oc=5",
-      "published_at": "2026-08-12T07:00:00+00:00",
-      "ts": 1786518000,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
-      "id": "3476523b66ff",
-      "title": "USDA Report Looms as Grain Markets Brace for a Volatile Yield Surprise",
-      "source": "AgroLatam",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGxXbng4RDg3bUFYQW9nLXhONFNKbzY2NDBmTUdNYUFHSjA2TVV3U2pIS0l6OW5TU3d6TmRsWWZOWkRfZFlQS3BLakJIQWYxcTc3TXNRdnBnM0dfeGFqa05oVzFfSF94Q0NTNHdVY2FxZTdQbWZmd1BiVVY2VE5yLVAzdnNzVktBLW1hc2V4c0o?oc=5",
-      "published_at": "2026-08-12T07:00:00+00:00",
-      "ts": 1786518000,
-      "tags": [
-        "MACRO"
-      ]
-    },
-    {
-      "id": "3a6e644c5525",
-      "title": "First Thing Today | Wheat leads grains higher ahead of WASDE",
-      "source": "Pro Farmer",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNVRiNFpGejlfQnpDckhmU0ZqU2lSeUM3ekxXYkxMWlF5b01JS05HeUdWQXdERkRFUFNQN09oZjNYR003ZmVxR01zV0xKaVdyUUdPLXgwOFpwcmhiZ1lfUzJMbnI1OG05Wkx6RG1TbTR3RUdRT25qMm5DYXZSY2l6WVpLclNnM3M5RG9nZUEzMzRkZmEwLXBrOXptQXY4U29kY3JjNHFtTQ?oc=5",
-      "published_at": "2026-08-12T07:00:00+00:00",
-      "ts": 1786518000,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
-      "id": "53064f1f88a6",
-      "title": "USDA cautious on Black Sea wheat exports",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mTjhJazBnX0JPbW1DNkM5a2w1SzhiTHRVQ2ZKS1l3NGRHVVNMSjdheGZiS2FUR25yNGI2NjhnNm11dW90cEYwbVJNdzd4alVxUFYyc09qVElhRk5jZDhfTnFyWFc2bnhzVENoUkxfUWZqeFZYSE44M2NGeUY4QUk?oc=5",
-      "published_at": "2026-08-12T07:00:00+00:00",
-      "ts": 1786518000,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
-      "id": "3b8a0581a837",
-      "title": "August WASDE Report Analysis: Corn Leads Market Shifting Trends as Wheat and Soybeans Face Dynamic Demand",
-      "source": "Oklahoma Farm Report",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa0pJQXZJYUVIWUZYZ1VFYTlIVVppb2tqMU1IYW5remlPd0MyMEdOcG12OUk4T09NbG4tOWw4NU1SelJLYjNfVzd6NTQ1VGFoMjRaX2dyUEtmMVUzQWx3SXJkX3NRd1dzQ0NuNllCSktkMHJkLVJ6ZTI0b1Z6dlFBRmZCcVZ4S3gzV1JlTlFPbzVMdDNyYThpd3A0VE1WLTFSYTFDb0VqZm9oaWJOTDRDRk51Yy1TM0poRU5qRkZ4T2Y3UHJzWGtMMEwza2U2NjlCRHhFRnRhRGNhNllVc1VQMg?oc=5",
-      "published_at": "2026-08-12T07:00:00+00:00",
-      "ts": 1786518000,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
-      "id": "c79cf8343bfd",
-      "title": "WASDE Surprise Looms as Trade War, Weather and China Reshape Grain Markets",
-      "source": "AgroLatam",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaElxWXNONnV1UUZYU1NvdmQzM0t4NnRGb3E2SDRkUGVQbWhjTUxvTXZQcXZxbTlyQnFLNkxvMmxtY1pqSWhQQURyaWFjR2hWU0FKN01FaU92ZE1kWWp4ek9pVlg5ZkJadnlPNTFWaFIyOUtTNGtUZWI5LTZpREFISENDV1F3dWt4bW1RN0hFNHgtekU?oc=5",
-      "published_at": "2026-08-11T07:00:00+00:00",
-      "ts": 1786431600,
-      "tags": [
-        "MACRO"
-      ]
-    },
-    {
-      "id": "63badca46521",
-      "title": "Grain prices sink before WASDE, putting U.S. farm margins under fresh pressure",
-      "source": "AgroLatam",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNEJsM25iWmlUQjhGbFhINTBxT1lyVUZMSm5wOUY5aWRCZVY3MHVOdm9DaHlLb2ZRTnR1NkNxMGZSeFh6Wi1LVW9VWHROeF9ZRVRXbHdXNnJmaVJ3Y3VURVYwcFdxaC10cFdTX1hJY1hYUnpObmZDb0pwUnd2VE5iYVJGMkpZRzRFTnZSNQ?oc=5",
-      "published_at": "2026-08-11T07:00:00+00:00",
-      "ts": 1786431600,
-      "tags": [
-        "MACRO"
-      ]
-    },
-    {
-      "id": "ed4bc81df7c2",
-      "title": "Europe's getting hotter, markets are taking note",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWGVzcGFNZ1c5WlpIeXI4dWlKLUNPWmNUYXFCbWxCazFPV2swT3dyR0ZvUW54X2Nnb3ZsMWh5NmtoUHpUb3B4V1l2dV9aTGd6V2tlbTQ1aGNrUEIzdWZ3YkhWNW81dDFGdVhmdnM4N3dka1lYTy1ZZFZaSGE4RzZBTVJCTm8wb21CUGN0aTd0MU5NMFNjd2lUV2k4dTRsNG9XWWhFdmtB?oc=5",
-      "published_at": "2026-08-06T07:00:00+00:00",
-      "ts": 1785999600,
-      "tags": [
-        "LOGISTIQUE"
-      ]
-    },
-    {
-      "id": "24225e8d82b2",
-      "title": "The summer at a minimum for the great European rivers forces alterations to cruise routes | Entertainment news",
-      "source": "El Mundo America",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbkFYWC1hNkVxa2phMnB1VTRHUllXUDdybnluMVpZMkFaa2VFc05pck1FVDhUN3ZsLXF4RnNjWklRQy1DTmtwdzNPVVZuVGlwWkI0S2htQmJCek5TR0NkSnZNVXVCVmdsdDBYbzF5WEQ2VzJyZ0lPOV9Ec2JwX3lxXzN2MzdmRVNMdW9v?oc=5",
-      "published_at": "2026-08-05T07:00:00+00:00",
-      "ts": 1785913200,
-      "tags": [
-        "LOGISTIQUE"
-      ]
-    },
-    {
-      "id": "72a47c927786",
-      "title": "Albania battles wildfire, low levels on rivers as Europe feels the heat",
-      "source": "RTE.ie",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkRXVESWNSaFdncnZMeVRZR3lHbDlOUVpUa1BxS1poQXRBQ3JTZ3JsaHl5UHZSODc0WW0yd1Q3MzIxbnBkUXpmT1BQbFVjaWhqRWhWbzExTWFtRU1GTlNub2JxY1Z0amhybDBwaDJJZjJuSjNj?oc=5",
-      "published_at": "2026-08-05T07:00:00+00:00",
-      "ts": 1785913200,
-      "tags": [
-        "LOGISTIQUE"
-      ]
-    },
-    {
-      "id": "e6c66e69d6bb",
-      "title": "EXCLUSIVE: China opens Australian canola imports to private crushers as ties improve",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRURZTUFMeS1ZQU5abmEzenhIVG9mdGN2RTZyQ2lYcTFVLThRc01kS0ctZ3Q2Ymx6V0w3MDZRZ3Jlby1lZTFLbk1wQ0IydmFucXJ6UkF4cXJDaGJFdzJGTFBkLW55YWxoVmpxa3lDSXAzWjFveU0xbGk4RnhWTHhjRTY4SnRXOWo4LWV2dmV5cHZRU1U0MjhLN3F5SGFGa0VLUGdXS0pyZDJQQW8wV0FjM09UWTg5SmNPcExvZktn?oc=5",
-      "published_at": "2026-07-13T07:00:00+00:00",
-      "ts": 1783926000,
-      "tags": [
-        "COLZA",
-        "MACRO"
-      ]
-    },
-    {
-      "id": "4c64031ca950",
-      "title": "Grain Markets Surge as Black Sea Tensions, USDA Supply Cuts Ignite Price Rally",
-      "source": "Hoosier Ag Today",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41bS0zVFJpcTdJWmp1RHZnQ0N2SU9QLXBZQXRJSHBMcFAzczlXc0NXY3RCQTRyWnhfRGE2Njk5ZmdtWWU3WGdYOXdoVHdGd2ZRNFhKUW5jLXdjc2ZoeWU5TXUzVmJlZ1R1OTQyemt6QQ?oc=5",
-      "published_at": "2026-07-10T07:00:00+00:00",
-      "ts": 1783666800,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
       ]
     }
   ]
