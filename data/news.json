@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T15:51:16.720927+00:00",
+  "updated_at": "2026-12-12T16:54:56.232197+00:00",
   "count": 60,
   "items": [
     {
@@ -31,17 +31,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsbzMwdXd0bjNDWTI5cW5QSDJxZENTWWFQaW5MRGN2dVl4Nlhwb3JtUWJNVlFCTldSOEkxNjhWZUQyNVZwNmt5eDRIYlNGX1BTWFE?oc=5",
       "published_at": "2026-12-12T11:52:34+00:00",
       "ts": 1797076354,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "a89f8b7ffdb1",
-      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
-      "published_at": "2026-12-12T11:48:37+00:00",
-      "ts": 1797076117,
       "tags": [
         "CÉRÉALES"
       ]
@@ -86,17 +75,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaVmRvLXo3eUxhY1lXOXBmNlNUaTJNX2xDemVHQXBmY05sbk1wQ3BtaXlMQURSMDNvSUo3N3pJY1N5WFh6bnRlai0ydG9UdjZ6ZUE?oc=5",
       "published_at": "2026-12-12T10:22:57+00:00",
       "ts": 1797070977,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "2fa0e3c0ccde",
-      "title": "ADP Cours Action ADP, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PVTN6aXJJNGxMbmE2RDFEMWdiRWNzU0hZU1hxTkFGTVNCdXBPX2hDQTdSSGI2N1hmLVpwUS0zRUhlYThrbjdRVThKTHNZc2Yza2c?oc=5",
-      "published_at": "2026-12-12T10:13:59+00:00",
-      "ts": 1797070439,
       "tags": [
         "CÉRÉALES"
       ]
@@ -291,6 +269,19 @@
       ]
     },
     {
+      "id": "cc0c50b5d07b",
+      "title": "Marché des oléagineux du 10 décembre 2026 – Le soja en très légère hausse sur le Cbot, bond en avant du colza coté sur Euronext",
+      "source": "Réussir",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdTVfM2Izc1pZTVVDRVlwS1N6QXhTa2VSeEtGb2xRNlBMcHdSX3o5Y1VrQ25ZSWI3TDVwLVpIUUJZSTBlZ05LX2I1WFUxWVp0aXphVmpFeHRQU291X1FHbXc2ZWhheG9vRl9Eb3VwUDRwUlpIZVIwV3Fydi01NHlBbFFDQmJNTTd2OVlCRzJhMm5JTkpVZGZ0TmNvZ3RkT1REOVZ1NVpmY3FzZjZNeHA3dW0xYktTVmgxUWJqSg?oc=5",
+      "published_at": "2026-12-11T07:19:23+00:00",
+      "ts": 1796973563,
+      "tags": [
+        "COLZA",
+        "CÉRÉALES",
+        "MACRO"
+      ]
+    },
+    {
       "id": "937f7c40178c",
       "title": "Meilleure récolte de maïs cette année, moins bon prix?",
       "source": "Le Bulletin des agriculteurs",
@@ -310,6 +301,19 @@
       "ts": 1796907600,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "7f8413761cde",
+      "title": "Marché des oléagineux du 9 décembre 2026 – Le soja poursuit sa hausse sur le Cbot alors que le colza continue de perdre du terrain sur Euronext",
+      "source": "Réussir",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMGVlLTVwZ1ozYkI3S1pVZ2FBVVNWdWlGdnJJTXZpclV5UjlhbFl0WGVwcUl0X2p5ODZ2bTFlR3Fja2M2ZHJxbFozTFZKeTZVZE8wSGRDT3l6MENiMkRoaXl3bk5leWRITzFwZWp3bTItQTNRYnlPYWVYU0NrTjZzRExCWC1VZUVlVEdXTEx6UmtRaHBfNkVnenpzTV96TGgxTmtjOGpsMExoSUdvUkNOMTVyTFBJS08zVWtLSmV3?oc=5",
+      "published_at": "2026-12-10T11:49:06+00:00",
+      "ts": 1796903346,
+      "tags": [
+        "COLZA",
+        "CÉRÉALES",
+        "MACRO"
       ]
     },
     {
@@ -470,57 +474,12 @@
       ]
     },
     {
-      "id": "18aa775855ad",
-      "title": "The palm oil equation: Balancing Indonesia’s B50 mandate, SAF opportunity, and food security",
-      "source": "Indonesia Business Post",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMHdrcTRnWGJvVGlQZEx5QnBpMVpndllrR2RMdl9rbDlZVkF2am5MN3NRVzc4dlFGVVpGcUVoV2EzWF85UU1LV3JnVF9YTDdFSDg5Y21ZZk9xRzVxRzF3YXV2aVR6dU9xa2FHWlZkWjMySTlmMmZVQVBSOVQtbDVKRUtXN281Sm13TVhDRncwNlJteWd1alpJNXRjQTRFWHFYNW56QWRVUi1aMkZaYWlHT0NNQjE0YXppYzJYb1c2SE56RDBpSUZIUXpLU01lZ1EtVXRlS2NFdw?oc=5",
-      "published_at": "2026-11-21T08:00:00+00:00",
-      "ts": 1795248000,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
-      "id": "9ea35bec9584",
-      "title": "Canola to benefit from slumping palm oil exports",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORXFEMmdqTXNuU1p6dVNNSE02TW1HVlZVZjItZVl0QmpaUUI0ZGFrRmZZVzJqanJTZ0pOLVN3dDBSaGdYdnhlNWtRZ3NmSm15OVNQUjFMNnhfd3ZGMVBxVEVtRkpFbDlRTHpmYk1kTWNQWlo0MUhIcldqUUh0RTRsZ2M3UFliZEFGcGc?oc=5",
-      "published_at": "2026-11-20T08:00:00+00:00",
-      "ts": 1795161600,
-      "tags": [
-        "COLZA",
-        "BIODIESEL"
-      ]
-    },
-    {
       "id": "d06964fe63e4",
       "title": "Thailand biodiesel demand set to surge as higher blending mandate boosts consumption",
       "source": "Biofuels International Magazine",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQy1SN1FwUUh1UlF5dWN5UEV2bEVWN3RQUDdQaS1KeEFLazZqREZwU0FLbko4TTZKdDJxdVFXcGdUT1diVDlDdWlaVEVueGJHWXhIaWsxQTRJeUIwVC1RalpvVG9YVW1CT2Q3M3hyMDVWNDJjcURkYmtXZ1BKMlU2TnlIeE9fWjc4ZTFKZHRoVGx1ZEl4dmFoaXBOeTFTUDVyWmZmaXUtV29CRFpERDFqSUVKZV96NzA?oc=5",
       "published_at": "2026-11-19T08:00:00+00:00",
       "ts": 1795075200,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
-      "id": "649d19107974",
-      "title": "NoPalm Ingredients Showcases Palm Oil Alternative at FiE",
-      "source": "Food Ingredients First",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85aGFQQzlGNHNFdVJfN252SXdRc3BTVXFobUdZczNIX3NRT29PVU5JdzVFVFh6ZDd1Tlp1Mzl0VlNaVWswaUNTS2Z4VEl0cDhhR0xwWm9JZGdPM005TVdEVm4zX2VBUnpUUDdGcUxWNEhrNUtmR0ZtUGJGQQ?oc=5",
-      "published_at": "2026-11-19T08:00:00+00:00",
-      "ts": 1795075200,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
-      "id": "965dda69ae06",
-      "title": "Govt to reassess B50 biodiesel mandate amid supply, funding concerns",
-      "source": "The Jakarta Post",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTkc2N2pQTWtlb0ZSYVR6MXhOaXJIbWRCcXhxaTVaSDhtN2haT05NbS10S1NxWGJoTy1ROVlEbU5KM0N1X3FpLVl1OEozMllaNlc2aVE1cFB4LXdhTmN5VUpZcWtSY1JraU1Zb2VhOUFBVkJWNHdvb01SNXJFMmQ1WmllbXRlUFpCeTI4WWtLRUFDenJ3OHNBRnBVTW9tRV90cUthM2dMOVExVm4yVjUxcVNQc243R0VWVWc?oc=5",
-      "published_at": "2026-11-13T08:00:00+00:00",
-      "ts": 1794556800,
       "tags": [
         "BIODIESEL"
       ]
@@ -669,6 +628,51 @@
       "ts": 1787036400,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "deac8d8ce612",
+      "title": "Indonesia’s transition to B50 biodiesel mandate projected to raise…",
+      "source": "Oils & Fats International",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMEZELTJMVElvSzNZbHJ1Q283dllON1ZDbkVlTXhHTXF5MHU1OVdQZTZ6MkwyYVpsa24yYWpsSDBSYTAxS19UWFlCamFZcC1idWljS3dBdEozQkxkdlIyTkdWRXZpMlhLMnlUVzlUeHk2ZTBEaEpHamJiRDg2ZXBRd0Y4a2RoaXJzMlZ1NTdXb0pDNXRZRlY1YnVXUlQ0aUoxZzQ2QXhRSzdsNHAzWjNyNUJpb2RJNE9Jd2E3MWY2SUQ2VVYwM3hETHliQzNCcDlTdFJCTG5lZlNlRzE4YS1wWXVrajZLa1lobUE?oc=5",
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "ts": 1787036400,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
+    {
+      "id": "e60a3fc77204",
+      "title": "Drought and heat: Twin woes punishing Europe’s economy",
+      "source": "The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd2o2M2hETkZpcENJRndHVk9YdlRFc3d5NnYxeE1VUVo4YlBHbXNSbTVhNTFwQ0xPNFl4OUhvMVpGTzFJQXp5d3NVUmh2b2tNR25uTGF6RlJReXdXX1FBSy1ZS0pjdmNwaHNfMnBLeU9Ha1NIeUl2S0E1MVNlaHRzZUFybGJqekl0RkI4cnh6ek1xTlZYV0NnZV91UGhRY2lxNXBFNVFZSXhMNlJvU0ZaS1ZWUFY5NGxz?oc=5",
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "ts": 1787036400,
+      "tags": [
+        "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "f5c959f7845e",
+      "title": "Canola Futures Price Chart — ICEUS:RS1!",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTGVFRW9uRFZCcy1PR2IwTUZxdUJ2NlBxM3Jmb1NFQlhza0xNZk1ocFRHcWVDOGtnTmp2MmJWRlJ4T25SZnZyeU1iUUpJcTNEYnRwMHZub3VOOUU?oc=5",
+      "published_at": "2026-08-17T07:00:00+00:00",
+      "ts": 1786950000,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "31541ad98682",
+      "title": "Rapeseed/Colza Futures Price Chart — EURONEXT:ECO1!",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yZXNoMGhxbG9ZaE43dFU4bEZPbW41NUdIRlp5MTYteXFnb2t4bXJ5aTRoNGRVTTdEMU1iLVdGdlFqbl9CN3o2WFljRlpoMWVmVkJZbzBYV3FESFFFUWZTOQ?oc=5",
+      "published_at": "2026-08-17T07:00:00+00:00",
+      "ts": 1786950000,
+      "tags": [
+        "COLZA",
+        "CÉRÉALES"
       ]
     }
   ]
