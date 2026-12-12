@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-12T05:39:36.045526+00:00",
+  "updated_at": "2026-12-12T07:00:11.349443+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "255236a2a64e",
+      "title": "HAL HOLDING N.V. (HAL) - Cours Action | CWN3916K1077 - Cotation EURONEXT AMSTERDAM",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdGtoWmt4WExnQmlydVVfODJDTVBEa2xUYnhrT2l1MzBCREJ3QktOZnBzRU8ycFk4QVJyOVRPZGF6R2RSVDZubEhtUzhGVlJuRXJ1dzBTVDNFZnpkanpjTHBxbHptZndkcHdrOExTQmxXTjlkaWxMWXJhdFJsQUN4OFFsRWNPQllKQmZWYVhFWjlrb1ZlWmlueV9ZcEgybmhxSy1KZThSWkY?oc=5",
+      "published_at": "2026-12-12T05:39:24+00:00",
+      "ts": 1797053964,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "173e8cf05c35",
       "title": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris",
@@ -20,6 +31,17 @@
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CNHFIRnpybGtzVmJtc2tvSWs0cDBnT0ZzZWs1aF9hNmJqRU1KVzk5RGlXTmhmXzlaWFBiTE94OUtxVEU0ajEyRXBGRDdTbEtM?oc=5",
       "published_at": "2026-12-12T04:35:22+00:00",
       "ts": 1797050122,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "8d0f9b2e8462",
+      "title": "VIVENDI Cours Action VIV, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsbzMwdXd0bjNDWTI5cW5QSDJxZENTWWFQaW5MRGN2dVl4Nlhwb3JtUWJNVlFCTldSOEkxNjhWZUQyNVZwNmt5eDRIYlNGX1BTWFE?oc=5",
+      "published_at": "2026-12-12T04:32:39+00:00",
+      "ts": 1797049959,
       "tags": [
         "CÉRÉALES"
       ]
@@ -80,17 +102,6 @@
       ]
     },
     {
-      "id": "905ceadf52b3",
-      "title": "NATIXIS FX NOV31 EUR (FR001401BTA5) - Cours Obligation | FR001401BTA5 - Cotation EURONEXT PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONjJjb1ZHeG9FZVVhRThxWkFlVUlXZU8zaWJEYWs1RTZpQnhtQnBHeUZpcnMwSDlZbVFJZEVsNEdBUlUyN2JWQmRmSnFlTDVfdVVMV0FKUHAtTU56NlBPeVI4dTFaN3lsQnY0MW9FZ3JnaGVVckxFZjd3MzFPbVVaV0Zlam5nbVJSdkZiemZFX0wxUUpubHhvNS1zY2F5MjVYTlNUb1RDWWpjT0Fuc0NCenlBNXFvZw?oc=5",
-      "published_at": "2026-12-12T01:30:39+00:00",
-      "ts": 1797039039,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "e0ae423d11a3",
       "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
@@ -113,17 +124,6 @@
       ]
     },
     {
-      "id": "f7ffe29333e5",
-      "title": "ICE Closing Review: Crude oil weakens canola, most veg oils - Manitoba Co-operator",
-      "source": "Manitoba Co-operator",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb21yTU9hc2tiT3Z0RnZGdVg3V0VjNUFTWll0ZVRjdDA3Yl9EeFRuRGM1N3h3YVlzdzg2ME1SMkMzNFVONDd0NHpLWmhIZEp6dzZXakUzc1hVY0t0WW4tMlNEeUhzSWFMdTJzQ3oybjV2c2hBN0RoYXdsajlPZWJmQkJlSnAwMHgxU1BncU9aMXN4STlNdHd1VF9Wb292M1E1MUg5ZFBTbEE1Zw?oc=5",
-      "published_at": "2026-12-11T19:49:24+00:00",
-      "ts": 1797018564,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "c14a667c4b3f",
       "title": "Rapeseed Prices Firm Globally, 11 Dec 2026",
       "source": "CMB News",
@@ -143,6 +143,17 @@
       "ts": 1797006967,
       "tags": [
         "MACRO"
+      ]
+    },
+    {
+      "id": "50a4e789a111",
+      "title": "ICE Canola Midday: Heavy pressure from crude oil - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTlJ4STFGOUVkM3dVdktrUHc3b0dfSFRHYjFGTXhXZzBjeVNsU0VpRnptV1VDZWpXSTRVS09jdW8xdWVvMkpoZmt4ZzhsOXZwMWNRYU9ia2ZPQW1UNmcyZU44Y1IwRllOZGRmeFhVYTdTbEdsSmZBV05Sc0dzeDRSYS1scnk5Ym05QmhzT09KVGtNVTlVVGw5RmZ3SEs?oc=5",
+      "published_at": "2026-12-11T16:20:00+00:00",
+      "ts": 1797006000,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -258,19 +269,6 @@
       ]
     },
     {
-      "id": "cc0c50b5d07b",
-      "title": "Marché des oléagineux du 10 décembre 2026 – Le soja en très légère hausse sur le Cbot, bond en avant du colza coté sur Euronext",
-      "source": "Réussir",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdTVfM2Izc1pZTVVDRVlwS1N6QXhTa2VSeEtGb2xRNlBMcHdSX3o5Y1VrQ25ZSWI3TDVwLVpIUUJZSTBlZ05LX2I1WFUxWVp0aXphVmpFeHRQU291X1FHbXc2ZWhheG9vRl9Eb3VwUDRwUlpIZVIwV3Fydi01NHlBbFFDQmJNTTd2OVlCRzJhMm5JTkpVZGZ0TmNvZ3RkT1REOVZ1NVpmY3FzZjZNeHA3dW0xYktTVmgxUWJqSg?oc=5",
-      "published_at": "2026-12-11T07:19:23+00:00",
-      "ts": 1796973563,
-      "tags": [
-        "COLZA",
-        "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
       "id": "d36b129480b1",
       "title": "Rapeseed Prices Edge Up in Ukraine, 11 Dec 2026: EUR 0.45/kg FCA",
       "source": "CMB News",
@@ -326,17 +324,6 @@
       ]
     },
     {
-      "id": "959e4830753d",
-      "title": "ICE canola futures edge up as weaker Canadian dollar lends support By Investing.com",
-      "source": "Investing.com South Africa",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS0dOOVhQeU5hZ2J6NFM4MXhWNS0yTzliUkVRSDBYdXdxZ3JVbVdtZFJtVHVKM2FPbjEzN09GcVVGbkROX2dIcnB3QzJXdHp2TlI5SWZRcUpCdDBhN0Q1Z2UtZ0pKc3FZWTlwUDA0bjJpdTR4R0d0NEgzLWsxeTVtdXVmRU9ldFNCdjMyNmhOYU9IdUtmOGpQcGNLQzVla2IyZnl3SVBYUzR4QWI1MU5FRnVxcURXZ3BPbmpVaFBGQXRmVndnMGc?oc=5",
-      "published_at": "2026-12-09T22:55:53+00:00",
-      "ts": 1796856953,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "7ada825f24f8",
       "title": "Les cours du blé et du maïs pris dans un mouvement baissier sur Euronext",
       "source": "La France Agricole",
@@ -378,18 +365,6 @@
       "ts": 1796826664,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "fa4510ca6f4e",
-      "title": "Russia considers turning some fuel export terminals into import facilities, Kommersant says - Euronext Markets: Real-time Stock Market Data | live",
-      "source": "Euronext Markets: Real-time Stock Market Data | live",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa3psNVBFcFBsMTVVb0x1UHpDUlFBYTlmaTZSTDV1OGFtbi1Xb1oxWEFLSElkdUREakE3dmlPc3BCT1AzZEtuSUxqRG5OWVp2S1g4dnM1Z0NZUGtuak5HZVRlaUJCVGtXT3RsNnFDOTBxSGxXakxkVzNoaHRyX2hrb3lEUks5QUNoeGRFYUFHdDR3OEd1am9PTFZDcDdaUS1NZzk3WVRSNllVNHYyM3RoTDVJbWQ2TjBOQmM4T3VPUlFiQQ?oc=5",
-      "published_at": "2026-12-09T08:33:46+00:00",
-      "ts": 1796805226,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
       ]
     },
     {
@@ -552,6 +527,17 @@
       ]
     },
     {
+      "id": "954cd0b92655",
+      "title": "Final Canola Harvest Estimates",
+      "source": "Pullman Radio",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByWExvQ0tuYzc2SmZNdE83Qm5oaGFIMWk2Zzg4Xzc0WDVGd0t0VFJSblpTX1d6bEhfRUMtcWtZdmtlaGxyUWZjZll4TGtRZTg4eDJhdWZVX081Q1dLeEdQR2JIMzRudkU?oc=5",
+      "published_at": "2026-10-09T07:00:00+00:00",
+      "ts": 1791529200,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "7e1914f2cbfe",
       "title": "Grain Markets Mixed as Traders Await USDA Stocks Report",
       "source": "Farms.com",
@@ -671,6 +657,17 @@
       "ts": 1787036400,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "e60a3fc77204",
+      "title": "Drought and heat: Twin woes punishing Europe’s economy",
+      "source": "The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd2o2M2hETkZpcENJRndHVk9YdlRFc3d5NnYxeE1VUVo4YlBHbXNSbTVhNTFwQ0xPNFl4OUhvMVpGTzFJQXp5d3NVUmh2b2tNR25uTGF6RlJReXdXX1FBSy1ZS0pjdmNwaHNfMnBLeU9Ha1NIeUl2S0E1MVNlaHRzZUFybGJqekl0RkI4cnh6ek1xTlZYV0NnZV91UGhRY2lxNXBFNVFZSXhMNlJvU0ZaS1ZWUFY5NGxz?oc=5",
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "ts": 1787036400,
+      "tags": [
+        "LOGISTIQUE"
       ]
     }
   ]
