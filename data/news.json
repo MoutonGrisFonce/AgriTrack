@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-12T07:00:11.349443+00:00",
+  "updated_at": "2026-12-12T08:45:43.399830+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "e0ae423d11a3",
+      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
+      "published_at": "2026-12-12T06:29:46+00:00",
+      "ts": 1797056986,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "9ac884f50fb8",
+      "title": "CARREFOUR Cours Action CA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtZU5uaUhjMk1BUEU2R21SZlNmWVV0QV9MZ0hYZWNaR0VaOGNrWkxpMmNXYWtTYlB2OVlMSTMzZUk1UTV6QkpERFRrVnphQ3Bk?oc=5",
+      "published_at": "2026-12-12T05:55:36+00:00",
+      "ts": 1797054936,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "255236a2a64e",
       "title": "HAL HOLDING N.V. (HAL) - Cours Action | CWN3916K1077 - Cotation EURONEXT AMSTERDAM",
@@ -9,6 +31,28 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdGtoWmt4WExnQmlydVVfODJDTVBEa2xUYnhrT2l1MzBCREJ3QktOZnBzRU8ycFk4QVJyOVRPZGF6R2RSVDZubEhtUzhGVlJuRXJ1dzBTVDNFZnpkanpjTHBxbHptZndkcHdrOExTQmxXTjlkaWxMWXJhdFJsQUN4OFFsRWNPQllKQmZWYVhFWjlrb1ZlWmlueV9ZcEgybmhxSy1KZThSWkY?oc=5",
       "published_at": "2026-12-12T05:39:24+00:00",
       "ts": 1797053964,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "9b418fe01ab1",
+      "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
+      "published_at": "2026-12-12T05:28:36+00:00",
+      "ts": 1797053316,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "2723eb4c930b",
+      "title": "GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KMlhiQU9RYjJ2X0RHeE5JS3VXM252aWhLRFdJZzhPR05HSkhLUXhtV2lPRkFXSjNoRkJfOWNBSkMyTWJNZklZLVZRNkJTdWxZLVE?oc=5",
+      "published_at": "2026-12-12T05:14:28+00:00",
+      "ts": 1797052468,
       "tags": [
         "CÉRÉALES"
       ]
@@ -36,12 +80,12 @@
       ]
     },
     {
-      "id": "8d0f9b2e8462",
-      "title": "VIVENDI Cours Action VIV, Cotation Bourse Euronext Paris",
+      "id": "c5a50407a9ff",
+      "title": "SEB Cours Action SK, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsbzMwdXd0bjNDWTI5cW5QSDJxZENTWWFQaW5MRGN2dVl4Nlhwb3JtUWJNVlFCTldSOEkxNjhWZUQyNVZwNmt5eDRIYlNGX1BTWFE?oc=5",
-      "published_at": "2026-12-12T04:32:39+00:00",
-      "ts": 1797049959,
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCeUwzX0lSYXdhcHhCMXVxNDNqaDBnQ3FhMWliV29PVUt1VUItc29HMEtlYTZRLXphUkpja2pvYUlsMzNaS0FFQ3ZmOVJTRE5n?oc=5",
+      "published_at": "2026-12-12T04:30:02+00:00",
+      "ts": 1797049802,
       "tags": [
         "CÉRÉALES"
       ]
@@ -80,34 +124,12 @@
       ]
     },
     {
-      "id": "9ac884f50fb8",
-      "title": "CARREFOUR Cours Action CA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtZU5uaUhjMk1BUEU2R21SZlNmWVV0QV9MZ0hYZWNaR0VaOGNrWkxpMmNXYWtTYlB2OVlMSTMzZUk1UTV6QkpERFRrVnphQ3Bk?oc=5",
-      "published_at": "2026-12-12T01:55:35+00:00",
-      "ts": 1797040535,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "59c3dfa52a8e",
       "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
       "published_at": "2026-12-12T01:48:56+00:00",
       "ts": 1797040136,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "e0ae423d11a3",
-      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
-      "published_at": "2026-12-12T00:30:53+00:00",
-      "ts": 1797035453,
       "tags": [
         "CÉRÉALES"
       ]
@@ -143,17 +165,6 @@
       "ts": 1797006967,
       "tags": [
         "MACRO"
-      ]
-    },
-    {
-      "id": "50a4e789a111",
-      "title": "ICE Canola Midday: Heavy pressure from crude oil - Manitoba Co-operator",
-      "source": "Manitoba Co-operator",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTlJ4STFGOUVkM3dVdktrUHc3b0dfSFRHYjFGTXhXZzBjeVNsU0VpRnptV1VDZWpXSTRVS09jdW8xdWVvMkpoZmt4ZzhsOXZwMWNRYU9ia2ZPQW1UNmcyZU44Y1IwRllOZGRmeFhVYTdTbEdsSmZBV05Sc0dzeDRSYS1scnk5Ym05QmhzT09KVGtNVTlVVGw5RmZ3SEs?oc=5",
-      "published_at": "2026-12-11T16:20:00+00:00",
-      "ts": 1797006000,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -220,17 +231,6 @@
       "ts": 1796980424,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "da3e0befbd9a",
-      "title": "Marché des oléagineux et coproduits du 2 au 9 décembre 2026 - Les prix du colza chutent dans le sillage du complexe oléagineux mondial et du pétrole",
-      "source": "Réussir",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSDd3ZXlqb3VuRVRBNGNFOG5WU3NlU1IzS0VDUnZiRHZsTEYxSkhRYU41UjRfQUFSRE1XODZfRzJ0eWtGQ1VVOHc0LTI2cVJlNjNMSFViVkQ5UElnVHNzT3oyZHBLTDdxWE1pc3JVeG53VWRZS3J3bmVPZ1dfak9TZVRlOHp4ZFdRMzBXNGJSbDV0aGNENVJwUGlXRm52cjI5ZGFhVTNIajZXWHR0U3VZWG9QVEEyQ0NfY094OTY3OA?oc=5",
-      "published_at": "2026-12-11T08:31:00+00:00",
-      "ts": 1796977860,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -516,6 +516,17 @@
       ]
     },
     {
+      "id": "bc518884242c",
+      "title": "EU rapeseed import slowdown highlights shifting biofuel feedstock dynamics",
+      "source": "Biofuels International Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHAzNmliODJUR0E5ZUNUYk8tZjJ6dGY5UUtvWDJhQ1NvNTJXNDYxS3hmTUJWQWVqbEtxNjdwWGRGZmRGZXBqR1hQLWRCaGJHSlNmWDdvME16VlpfTENLWGFqTXFqU0daWWVkTDdheHBlU1cxYjMxdk9QbnZHblhfSjdJSmFwdU00VVNtbkhkN1F4RmsxQkE3VVFKOFVDVFpzWFpTTU1HT0JqZw?oc=5",
+      "published_at": "2026-10-19T07:00:00+00:00",
+      "ts": 1792393200,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "f7ae0a8465dd",
       "title": "Little League® Europe and Africa Region Director, Beata Kaszuba-Baker, Inducted into Arizona State University Athletics Hall of Fame",
       "source": "Little League",
@@ -657,17 +668,6 @@
       "ts": 1787036400,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "e60a3fc77204",
-      "title": "Drought and heat: Twin woes punishing Europe’s economy",
-      "source": "The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd2o2M2hETkZpcENJRndHVk9YdlRFc3d5NnYxeE1VUVo4YlBHbXNSbTVhNTFwQ0xPNFl4OUhvMVpGTzFJQXp5d3NVUmh2b2tNR25uTGF6RlJReXdXX1FBSy1ZS0pjdmNwaHNfMnBLeU9Ha1NIeUl2S0E1MVNlaHRzZUFybGJqekl0RkI4cnh6ek1xTlZYV0NnZV91UGhRY2lxNXBFNVFZSXhMNlJvU0ZaS1ZWUFY5NGxz?oc=5",
-      "published_at": "2026-08-18T07:00:00+00:00",
-      "ts": 1787036400,
-      "tags": [
-        "LOGISTIQUE"
       ]
     }
   ]
