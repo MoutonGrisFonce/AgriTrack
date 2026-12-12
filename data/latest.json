@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at": "2026-12-12T00:42:32.269436+00:00",
-    "updated_paris": "12/12/2026 01:42 CET",
+    "updated_at": "2026-12-12T02:32:07.747045+00:00",
+    "updated_paris": "12/12/2026 03:32 CET",
     "euronext_open": false,
     "global_open": false,
     "daily_2y_date": "2026-12-12"
@@ -47893,35 +47893,35 @@
   "rhine": [
     {
       "station": "Maxau",
-      "value_cm": 557.0,
+      "value_cm": 562.0,
       "low_threshold": 400,
       "crit_threshold": 350,
       "status": "ok",
-      "timestamp": "2026-12-12T01:30:00+01:00"
+      "timestamp": "2026-12-12T03:15:00+01:00"
     },
     {
       "station": "Kaub",
-      "value_cm": 113.0,
+      "value_cm": 116.0,
       "low_threshold": 120,
       "crit_threshold": 78,
       "status": "low",
-      "timestamp": "2026-12-12T01:30:00+01:00"
+      "timestamp": "2026-12-12T03:30:00+01:00"
     },
     {
       "station": "Köln",
-      "value_cm": 185.0,
+      "value_cm": 186.0,
       "low_threshold": 160,
       "crit_threshold": 100,
       "status": "ok",
-      "timestamp": "2026-12-12T01:30:00+01:00"
+      "timestamp": "2026-12-12T03:15:00+01:00"
     },
     {
       "station": "Duisburg-Ruhrort",
-      "value_cm": 271.0,
+      "value_cm": 272.0,
       "low_threshold": 250,
       "crit_threshold": 190,
       "status": "ok",
-      "timestamp": "2026-12-12T01:30:00+01:00"
+      "timestamp": "2026-12-12T03:30:00+01:00"
     }
   ]
 }
