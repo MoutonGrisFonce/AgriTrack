@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T23:44:36.842778+00:00",
+  "updated_at": "2026-12-12T00:42:39.814258+00:00",
   "count": 60,
   "items": [
     {
@@ -14,12 +14,23 @@
       ]
     },
     {
-      "id": "8d0f9b2e8462",
-      "title": "VIVENDI Cours Action VIV, Cotation Bourse Euronext Paris",
+      "id": "2fa0e3c0ccde",
+      "title": "ADP Cours Action ADP, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsbzMwdXd0bjNDWTI5cW5QSDJxZENTWWFQaW5MRGN2dVl4Nlhwb3JtUWJNVlFCTldSOEkxNjhWZUQyNVZwNmt5eDRIYlNGX1BTWFE?oc=5",
-      "published_at": "2026-12-11T22:18:22+00:00",
-      "ts": 1797027502,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PVTN6aXJJNGxMbmE2RDFEMWdiRWNzU0hZU1hxTkFGTVNCdXBPX2hDQTdSSGI2N1hmLVpwUS0zRUhlYThrbjdRVThKTHNZc2Yza2c?oc=5",
+      "published_at": "2026-12-11T23:16:46+00:00",
+      "ts": 1797031006,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "c5a50407a9ff",
+      "title": "SEB Cours Action SK, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCeUwzX0lSYXdhcHhCMXVxNDNqaDBnQ3FhMWliV29PVUt1VUItc29HMEtlYTZRLXphUkpja2pvYUlsMzNaS0FFQ3ZmOVJTRE5n?oc=5",
+      "published_at": "2026-12-11T22:14:00+00:00",
+      "ts": 1797027240,
       "tags": [
         "CÉRÉALES"
       ]
@@ -36,14 +47,14 @@
       ]
     },
     {
-      "id": "7d6be15c1c18",
-      "title": "ICE Closing Review: Crude oil weakens canola, most veg oils",
-      "source": "Country Guide",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS191Y09Fc3QtQXhzTk5ad25GbzAyd0RCMDZmQTdoVEp4bTBxOEpwdFV3OTYtd3ZxbFBzZF9FSEwwTUZKOXFOaXpCT1RBSThsZWFjY0l1REVuSTJZbU5Qb2tyNFNUYXBFLXJNc3JyYlh5VF9KYzdOVU5jU3ZLOWd5bk1rOHUxcHA1LXBsUl9pX3JUSEhRVlRZV05lSnpiUERZT05R?oc=5",
-      "published_at": "2026-12-11T20:23:36+00:00",
-      "ts": 1797020616,
+      "id": "8d0f9b2e8462",
+      "title": "VIVENDI Cours Action VIV, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsbzMwdXd0bjNDWTI5cW5QSDJxZENTWWFQaW5MRGN2dVl4Nlhwb3JtUWJNVlFCTldSOEkxNjhWZUQyNVZwNmt5eDRIYlNGX1BTWFE?oc=5",
+      "published_at": "2026-12-11T21:19:37+00:00",
+      "ts": 1797023977,
       "tags": [
-        "COLZA"
+        "CÉRÉALES"
       ]
     },
     {
@@ -58,6 +69,17 @@
       ]
     },
     {
+      "id": "f7ffe29333e5",
+      "title": "ICE Closing Review: Crude oil weakens canola, most veg oils - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb21yTU9hc2tiT3Z0RnZGdVg3V0VjNUFTWll0ZVRjdDA3Yl9EeFRuRGM1N3h3YVlzdzg2ME1SMkMzNFVONDd0NHpLWmhIZEp6dzZXakUzc1hVY0t0WW4tMlNEeUhzSWFMdTJzQ3oybjV2c2hBN0RoYXdsajlPZWJmQkJlSnAwMHgxU1BncU9aMXN4STlNdHd1VF9Wb292M1E1MUg5ZFBTbEE1Zw?oc=5",
+      "published_at": "2026-12-11T19:49:23+00:00",
+      "ts": 1797018563,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "94feafd78d80",
       "title": "OSU Crop Marketing Specialist Todd Hubbs talks December WASDE, Global Grain Supplies, and 2027 Outlook",
       "source": "Oklahoma Farm Report",
@@ -69,45 +91,12 @@
       ]
     },
     {
-      "id": "cc2b4deddfa6",
-      "title": "MERSEN Cours Action MRN, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5ek9pWV9RdTBRTjJ6UENaZFpkbFREM2l2WTBHOGFVaXpXUGZuRFJTUXFLYWZZd2ZWWUo1c2FIRHpxdl9TTXc4WVpVMUcxUXc3TkE?oc=5",
-      "published_at": "2026-12-11T17:30:58+00:00",
-      "ts": 1797010258,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "c14a667c4b3f",
       "title": "Rapeseed Prices Firm Globally, 11 Dec 2026",
       "source": "CMB News",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeHZKYVBZN0RqNjk2c1ljYkRfSnotYThLTDc0RHl3VG00Mnk3SVMyei1kcG80dGJNWFpuLTJnVHhhYmhBN1JOTGZRcUVPUzJ0SWtET3BFenI5UXVHUWtEd3NWZ0tzQ29VcGhNcHh3Z0dlMzZIWVhad251NHlCSE1MeGtSRWRZMC1zLXBLNDd3?oc=5",
       "published_at": "2026-12-11T17:12:12+00:00",
       "ts": 1797009132,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "c5a50407a9ff",
-      "title": "SEB Cours Action SK, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCeUwzX0lSYXdhcHhCMXVxNDNqaDBnQ3FhMWliV29PVUt1VUItc29HMEtlYTZRLXphUkpja2pvYUlsMzNaS0FFQ3ZmOVJTRE5n?oc=5",
-      "published_at": "2026-12-11T16:54:51+00:00",
-      "ts": 1797008091,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "50a4e789a111",
-      "title": "ICE Canola Midday: Heavy pressure from crude oil - Manitoba Co-operator",
-      "source": "Manitoba Co-operator",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTlJ4STFGOUVkM3dVdktrUHc3b0dfSFRHYjFGTXhXZzBjeVNsU0VpRnptV1VDZWpXSTRVS09jdW8xdWVvMkpoZmt4ZzhsOXZwMWNRYU9ia2ZPQW1UNmcyZU44Y1IwRllOZGRmeFhVYTdTbEdsSmZBV05Sc0dzeDRSYS1scnk5Ym05QmhzT09KVGtNVTlVVGw5RmZ3SEs?oc=5",
-      "published_at": "2026-12-11T16:19:57+00:00",
-      "ts": 1797005997,
       "tags": [
         "COLZA"
       ]
@@ -187,18 +176,6 @@
       "ts": 1796977860,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "5ae69cd48b0c",
-      "title": "USDA lowered its forecast for global oilseed production, particularly rapeseed and sunflower, but slightly increased its estimate for soybean harvest, so rapeseed quotes are recovering.",
-      "source": "електронна зернова біржа України",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcURmd0FLZFB1UG9JMDVTWUZiVjV5YTFZeE1QWmJZbmRiQkFfTnNZbldfWWJ5TVZZaXZHQk5PYlJNTzdUdXhNc1BOeEZxUmw0OE9pcE8wT05mTi1IOWthRmZ6SUNWZEhtczJKMFl2ekFhSWtmRzhhMWk0VWtrbThjV1NweUc3ZEQycS12aHNyLTlNUGlxY080UkZQZlJNeVhFZ090elhRbjN4WVh3MW9ocVZVUmJCUkU4TUFrYUNNb05LOFZKX0FQOG9ISGU?oc=5",
-      "published_at": "2026-12-11T08:12:57+00:00",
-      "ts": 1796976777,
-      "tags": [
-        "COLZA",
-        "MACRO"
       ]
     },
     {
@@ -421,6 +398,17 @@
       ]
     },
     {
+      "id": "54b2b5d2668e",
+      "title": "Canola futures correcting higher Tuesday morning",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkxZMGhDWk9KeVJTbWtiOVJUdGo1Z2ZxYWZGYXlXVHlwRm1Da2QyQ2xNajZSeklCNFl1NTZvWU1YV18ySU8yT0RHcnFBRGxJamJPVGFKMnV5cUI2c3F1S09KanpUd1VfWmJqYVJXem4tLW9JR3JWd0RIY29hN0dYQVdTejZCMjJlRkFzZVdYcnRJZw?oc=5",
+      "published_at": "2026-12-08T14:51:48+00:00",
+      "ts": 1796741508,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "983582f21140",
       "title": "Les cours du colza baissent dans le sillage des huiles végétales",
       "source": "La France Agricole",
@@ -632,6 +620,17 @@
       "ts": 1787122800,
       "tags": [
         "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "70a21e139cef",
+      "title": "Canola harvest begins in North Dakota",
+      "source": "AgUpdate",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlkwckl6dHRKdTVrNjRVeTFFVnJqNTJ3bDZWWHR2NGpleWk0VnhMVFdmc2V6dDJOcWx2blJLNjZ3YnhwM0lnTnJwWFF2WGMtQ2FOSGFMMUZqdFpLWWVDb1gtTHFFNXNCakRlakdfR09lc2k2OUJjZXVGMElYX2lZWWxYTWMzdXM0VW5RVUJUaWRoNTZkV2hGVnphcUZmUUNUOHRz?oc=5",
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "ts": 1787036400,
+      "tags": [
+        "COLZA"
       ]
     },
     {
