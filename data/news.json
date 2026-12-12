@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-12T17:54:45.774484+00:00",
+  "updated_at": "2026-12-12T18:52:14.279214+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "10ddeb0da09e",
+      "title": "Reduction in canola production fails to move the market",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9LdVlKVmRMTnRfVF9aZG56Zmx6bzJuZjZiNDhBWTlORjJpcTREZkFOdDNzblMtQzFLd0s1MEc0dUx1QVpjbHVXRzBB?oc=5",
+      "published_at": "2026-12-12T17:34:04+00:00",
+      "ts": 1797096844,
+      "tags": [
+        "COLZA"
+      ]
+    },
     {
       "id": "90fd110ee6b1",
       "title": "Rapeseed Prices Firm in Ukraine, 12 Dec 2026",
@@ -135,6 +146,17 @@
       ]
     },
     {
+      "id": "093633ba3a25",
+      "title": "Canola futures correcting lower Friday morning - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZEJEY2ExUjY3M0lnRmQ3VzVENzBjT1FmWGZLcUVpblJuU2NMZTFpSWxtaHlkWjVibEgtUWRacTdwYnNhbzZNTFM0cW1Ga0hvLU43aGs3TE52ckYtQUQ5ZjVPbjF6azJxR2JIZUFOMTNzc2JNOUxRaTB1S3FTTjFPVmNLeU14TjI3RHlqRFk2RmliSXFsUWtfcjY1WQ?oc=5",
+      "published_at": "2026-12-11T14:20:01+00:00",
+      "ts": 1796998801,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "6b530b1cc924",
       "title": "Récolte de maïs polonaise retardée : offre de maïs sec resserrée",
       "source": "CMB News",
@@ -143,17 +165,6 @@
       "ts": 1796998256,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "9700137cd3b2",
-      "title": "Canola futures correcting lower Friday morning",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQazdRS3U3VlVJWVJtNU96clNIdzA3Z1NiTUZFUWVqQ1NfdXdxbkxfZ1FIYzVFekFtdC1JejRYZzU3OFYzY0pOUGhoU0NDOEI3eGU0SnJhZ0RwNEpCTE00WHJ1b3RXQXhpWEpMY3pTQVNpY1RyX0ItTGRtZi14N09WMHJ0aGJfX1dXRngyc280TQ?oc=5",
-      "published_at": "2026-12-11T13:43:56+00:00",
-      "ts": 1796996636,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -663,17 +674,6 @@
       "ts": 1787036400,
       "tags": [
         "LOGISTIQUE"
-      ]
-    },
-    {
-      "id": "f5c959f7845e",
-      "title": "Canola Futures Price Chart — ICEUS:RS1!",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTGVFRW9uRFZCcy1PR2IwTUZxdUJ2NlBxM3Jmb1NFQlhza0xNZk1ocFRHcWVDOGtnTmp2MmJWRlJ4T25SZnZyeU1iUUpJcTNEYnRwMHZub3VOOUU?oc=5",
-      "published_at": "2026-08-17T07:00:00+00:00",
-      "ts": 1786950000,
-      "tags": [
-        "COLZA"
       ]
     }
   ]
