@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T16:54:56.232197+00:00",
+  "updated_at": "2026-12-12T17:54:45.774484+00:00",
   "count": 60,
   "items": [
     {
@@ -69,17 +69,6 @@
       ]
     },
     {
-      "id": "ce7f52629c23",
-      "title": "SOPRA STERIA Cours Action SOP, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaVmRvLXo3eUxhY1lXOXBmNlNUaTJNX2xDemVHQXBmY05sbk1wQ3BtaXlMQURSMDNvSUo3N3pJY1N5WFh6bnRlai0ydG9UdjZ6ZUE?oc=5",
-      "published_at": "2026-12-12T10:22:57+00:00",
-      "ts": 1797070977,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "393a291fb3b6",
       "title": "Rapeseed Prices Rise Worldwide, 12 Dec 2026",
       "source": "CMB News",
@@ -88,39 +77,6 @@
       "ts": 1797070317,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "6ba162f24bf2",
-      "title": "TRIGANO Cours Action TRI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sVmxBNURjelhaeHZSMzJwRlYzVEs3ZU9yU1hITFJLdHhZZGY5MVpGV25ERm8wdlhyc01VN0dWQzBYSmpEcThCWkVUOE5qdFJxWFE?oc=5",
-      "published_at": "2026-12-12T09:00:46+00:00",
-      "ts": 1797066046,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "173e8cf05c35",
-      "title": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
-      "published_at": "2026-12-12T07:34:53+00:00",
-      "ts": 1797060893,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "cc2b4deddfa6",
-      "title": "MERSEN Cours Action MRN, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5ek9pWV9RdTBRTjJ6UENaZFpkbFREM2l2WTBHOGFVaXpXUGZuRFJTUXFLYWZZd2ZWWUo1c2FIRHpxdl9TTXc4WVpVMUcxUXc3TkE?oc=5",
-      "published_at": "2026-12-12T06:17:03+00:00",
-      "ts": 1797056223,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -243,6 +199,39 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
+      ]
+    },
+    {
+      "id": "1fbed069ecda",
+      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "ts": 1796976000,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "59c3dfa52a8e",
+      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "ts": 1796976000,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "e0ae423d11a3",
+      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "ts": 1796976000,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -405,6 +394,19 @@
       ]
     },
     {
+      "id": "f503c369d74b",
+      "title": "Marché des oléagineux du 8 décembre 2026 – Le soja rebondit nettement sur le rapproché sur le Cbot alors que le colza continue de perdre du terrain sur Euronext",
+      "source": "Réussir",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTUh5MTFhLU42WlA3OHJESEtMMmFJb0t6NHRsd3lBSnNCcWNKRFdEWVRzaXU4YlNtbGd1OWo2RVk1SDRqUllMcmFlNjRBV2dKU0huSlRIS3lwSUgtT3oxdTRma3pvbFNSbjZuN1dwb0QweVJzQWRRbFlkUlczUGVkQ1hleEtsSk9wRTh4czJpUTBRNTkxT0poNDJ4dmgwa05WMzY4YVJuSkRSTzNVNHgwSTRxbzF1ei16aVBoVQ?oc=5",
+      "published_at": "2026-12-09T07:41:59+00:00",
+      "ts": 1796802119,
+      "tags": [
+        "COLZA",
+        "CÉRÉALES",
+        "MACRO"
+      ]
+    },
+    {
       "id": "a5963d64d8ad",
       "title": "Marché des céréales du 8 décembre 2026 – Les cours du blé et du maïs restent sous pression à la veille du Wasde",
       "source": "Réussir",
@@ -478,6 +480,17 @@
       "title": "Thailand biodiesel demand set to surge as higher blending mandate boosts consumption",
       "source": "Biofuels International Magazine",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQy1SN1FwUUh1UlF5dWN5UEV2bEVWN3RQUDdQaS1KeEFLazZqREZwU0FLbko4TTZKdDJxdVFXcGdUT1diVDlDdWlaVEVueGJHWXhIaWsxQTRJeUIwVC1RalpvVG9YVW1CT2Q3M3hyMDVWNDJjcURkYmtXZ1BKMlU2TnlIeE9fWjc4ZTFKZHRoVGx1ZEl4dmFoaXBOeTFTUDVyWmZmaXUtV29CRFpERDFqSUVKZV96NzA?oc=5",
+      "published_at": "2026-11-19T08:00:00+00:00",
+      "ts": 1795075200,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
+    {
+      "id": "649d19107974",
+      "title": "NoPalm Ingredients Showcases Palm Oil Alternative at FiE",
+      "source": "Food Ingredients First",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85aGFQQzlGNHNFdVJfN252SXdRc3BTVXFobUdZczNIX3NRT29PVU5JdzVFVFh6ZDd1Tlp1Mzl0VlNaVWswaUNTS2Z4VEl0cDhhR0xwWm9JZGdPM005TVdEVm4zX2VBUnpUUDdGcUxWNEhrNUtmR0ZtUGJGQQ?oc=5",
       "published_at": "2026-11-19T08:00:00+00:00",
       "ts": 1795075200,
       "tags": [
@@ -661,18 +674,6 @@
       "ts": 1786950000,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "31541ad98682",
-      "title": "Rapeseed/Colza Futures Price Chart — EURONEXT:ECO1!",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yZXNoMGhxbG9ZaE43dFU4bEZPbW41NUdIRlp5MTYteXFnb2t4bXJ5aTRoNGRVTTdEMU1iLVdGdlFqbl9CN3o2WFljRlpoMWVmVkJZbzBYV3FESFFFUWZTOQ?oc=5",
-      "published_at": "2026-08-17T07:00:00+00:00",
-      "ts": 1786950000,
-      "tags": [
-        "COLZA",
-        "CÉRÉALES"
       ]
     }
   ]
