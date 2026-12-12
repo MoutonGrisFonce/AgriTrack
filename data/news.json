@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-12T12:19:33.567119+00:00",
+  "updated_at": "2026-12-12T13:51:51.389530+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "8d0f9b2e8462",
+      "title": "VIVENDI Cours Action VIV, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsbzMwdXd0bjNDWTI5cW5QSDJxZENTWWFQaW5MRGN2dVl4Nlhwb3JtUWJNVlFCTldSOEkxNjhWZUQyNVZwNmt5eDRIYlNGX1BTWFE?oc=5",
+      "published_at": "2026-12-12T11:52:34+00:00",
+      "ts": 1797076354,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "5490c25a7ffe",
+      "title": "ARCELORMITTAL Cours Action MT, Cotation Bourse Euronext Amsterdam",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZR1doelFQQkEzcXg4QzhWY01xSHBkcnZOVmx6NTk1UFFYV3MyeUlkZHVOZ1FkajdfanMxYkI3VzlqenprU0ZlRGNrUWRuZER0?oc=5",
+      "published_at": "2026-12-12T11:22:36+00:00",
+      "ts": 1797074556,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "3f8410ff315d",
       "title": "DASSAULT AVIATION Cours Action AM, Cotation Bourse Euronext Paris",
@@ -14,12 +36,34 @@
       ]
     },
     {
+      "id": "9ac884f50fb8",
+      "title": "CARREFOUR Cours Action CA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtZU5uaUhjMk1BUEU2R21SZlNmWVV0QV9MZ0hYZWNaR0VaOGNrWkxpMmNXYWtTYlB2OVlMSTMzZUk1UTV6QkpERFRrVnphQ3Bk?oc=5",
+      "published_at": "2026-12-12T11:04:22+00:00",
+      "ts": 1797073462,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "59c3dfa52a8e",
+      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
+      "published_at": "2026-12-12T11:00:20+00:00",
+      "ts": 1797073220,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "2723eb4c930b",
       "title": "GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KMlhiQU9RYjJ2X0RHeE5JS3VXM252aWhLRFdJZzhPR05HSkhLUXhtV2lPRkFXSjNoRkJfOWNBSkMyTWJNZklZLVZRNkJTdWxZLVE?oc=5",
-      "published_at": "2026-12-12T10:28:16+00:00",
-      "ts": 1797071296,
+      "published_at": "2026-12-12T10:29:18+00:00",
+      "ts": 1797071358,
       "tags": [
         "CÉRÉALES"
       ]
@@ -31,6 +75,17 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaVmRvLXo3eUxhY1lXOXBmNlNUaTJNX2xDemVHQXBmY05sbk1wQ3BtaXlMQURSMDNvSUo3N3pJY1N5WFh6bnRlai0ydG9UdjZ6ZUE?oc=5",
       "published_at": "2026-12-12T10:22:57+00:00",
       "ts": 1797070977,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "1fbed069ecda",
+      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
+      "published_at": "2026-12-12T10:18:20+00:00",
+      "ts": 1797070700,
       "tags": [
         "CÉRÉALES"
       ]
@@ -69,28 +124,6 @@
       ]
     },
     {
-      "id": "fa2584bd7518",
-      "title": "NEXANS Cours Action NEX, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82djB1RmVXWUNtdjFXVlVMVzFrdWlPUldOUnY5bnc1UWNHZ3VYTmNaM3lLdkIxTFFzNG4tWjZ6Q0p3dzZxZUFiUDdidHh1Rmpkc0E?oc=5",
-      "published_at": "2026-12-12T09:54:14+00:00",
-      "ts": 1797069254,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "9ac884f50fb8",
-      "title": "CARREFOUR Cours Action CA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtZU5uaUhjMk1BUEU2R21SZlNmWVV0QV9MZ0hYZWNaR0VaOGNrWkxpMmNXYWtTYlB2OVlMSTMzZUk1UTV6QkpERFRrVnphQ3Bk?oc=5",
-      "published_at": "2026-12-12T09:35:01+00:00",
-      "ts": 1797068101,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "e0ae423d11a3",
       "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
@@ -119,50 +152,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
       "published_at": "2026-12-12T08:50:10+00:00",
       "ts": 1797065410,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "59c3dfa52a8e",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published_at": "2026-12-12T07:55:09+00:00",
-      "ts": 1797062109,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "173e8cf05c35",
-      "title": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
-      "published_at": "2026-12-12T07:34:53+00:00",
-      "ts": 1797060893,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "9b418fe01ab1",
-      "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
-      "published_at": "2026-12-12T05:28:36+00:00",
-      "ts": 1797053316,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "1fbed069ecda",
-      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
-      "published_at": "2026-12-12T00:08:46+00:00",
-      "ts": 1797034126,
       "tags": [
         "CÉRÉALES"
       ]
@@ -390,6 +379,17 @@
       ]
     },
     {
+      "id": "bb7d79de5566",
+      "title": "Vantiva quitte le marché réglementé pour Euronext Growth le 11 décembre",
+      "source": "Idéal Investisseur",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV0JGVENBTzh1X2tVMzd2TGx0Qm8ybUh4NmVLYUtnM01CeWRBVzVDMDFCZ3hCbHY2RG4waHFKTWxYVmxHUmhqdFJNcjNpOEhPWkEzSUEyaVJFZHFMYWYteGc5ek11VTlId2doX3duSTZPd0E3VWIzWW43OTI3b3dLM2NXMmZvQlVudmVsUHg5aWhib201eGJoMHlxdk8xelV6U0VRQ0t6MW00T2tMdTl5d000dUNDeGItVnM2TGxiQ0tUV2h3?oc=5",
+      "published_at": "2026-12-09T07:48:00+00:00",
+      "ts": 1796802480,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "a5963d64d8ad",
       "title": "Marché des céréales du 8 décembre 2026 – Les cours du blé et du maïs restent sous pression à la veille du Wasde",
       "source": "Réussir",
@@ -492,17 +492,6 @@
       ]
     },
     {
-      "id": "4856d553b1e6",
-      "title": "Canola futures retreating early Wednesday",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSVB4M2VTU3Y1TjdWSE5oTDZhMjBvNUZPTlRIc0dKTkVQbWM0bUxXOVhaaHN0YURaR2dDZkVBbmdvb0lydHpHOG1hdE1Ud3VsLVkwTldTRURGb2RRTF9RdmdodU9xSno0c0NValdUckljMXAtZHlOR1dkS2phUDZvaXNDdWF6b1Fk?oc=5",
-      "published_at": "2026-11-18T14:33:11+00:00",
-      "ts": 1795012391,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "06b4f18b7cd1",
       "title": "Wheat Market: Euronext Above EUR 230/t, Black Sea Talks, WASDE Impact",
       "source": "CMB News",
@@ -527,6 +516,17 @@
       ]
     },
     {
+      "id": "bc518884242c",
+      "title": "EU rapeseed import slowdown highlights shifting biofuel feedstock dynamics",
+      "source": "Biofuels International Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHAzNmliODJUR0E5ZUNUYk8tZjJ6dGY5UUtvWDJhQ1NvNTJXNDYxS3hmTUJWQWVqbEtxNjdwWGRGZmRGZXBqR1hQLWRCaGJHSlNmWDdvME16VlpfTENLWGFqTXFqU0daWWVkTDdheHBlU1cxYjMxdk9QbnZHblhfSjdJSmFwdU00VVNtbkhkN1F4RmsxQkE3VVFKOFVDVFpzWFpTTU1HT0JqZw?oc=5",
+      "published_at": "2026-10-19T07:00:00+00:00",
+      "ts": 1792393200,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "f7ae0a8465dd",
       "title": "Little League® Europe and Africa Region Director, Beata Kaszuba-Baker, Inducted into Arizona State University Athletics Hall of Fame",
       "source": "Little League",
@@ -535,6 +535,17 @@
       "ts": 1791788400,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "954cd0b92655",
+      "title": "Final Canola Harvest Estimates",
+      "source": "Pullman Radio",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByWExvQ0tuYzc2SmZNdE83Qm5oaGFIMWk2Zzg4Xzc0WDVGd0t0VFJSblpTX1d6bEhfRUMtcWtZdmtlaGxyUWZjZll4TGtRZTg4eDJhdWZVX081Q1dLeEdQR2JIMzRudkU?oc=5",
+      "published_at": "2026-10-09T07:00:00+00:00",
+      "ts": 1791529200,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -657,17 +668,6 @@
       "ts": 1787036400,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "e60a3fc77204",
-      "title": "Drought and heat: Twin woes punishing Europe’s economy",
-      "source": "The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd2o2M2hETkZpcENJRndHVk9YdlRFc3d5NnYxeE1VUVo4YlBHbXNSbTVhNTFwQ0xPNFl4OUhvMVpGTzFJQXp5d3NVUmh2b2tNR25uTGF6RlJReXdXX1FBSy1ZS0pjdmNwaHNfMnBLeU9Ha1NIeUl2S0E1MVNlaHRzZUFybGJqekl0RkI4cnh6ek1xTlZYV0NnZV91UGhRY2lxNXBFNVFZSXhMNlJvU0ZaS1ZWUFY5NGxz?oc=5",
-      "published_at": "2026-08-18T07:00:00+00:00",
-      "ts": 1787036400,
-      "tags": [
-        "LOGISTIQUE"
       ]
     }
   ]
