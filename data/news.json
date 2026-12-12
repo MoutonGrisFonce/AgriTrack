@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T18:52:14.279214+00:00",
+  "updated_at": "2026-12-12T20:13:03.321933+00:00",
   "count": 60,
   "items": [
     {
@@ -20,17 +20,6 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdGdFT19PZEU4ckljaFZsQjEtXzRNcm5zYXBlMThEaHFBV2lUdVpCdEtRUExJcURNMUFaVXBDZmprM2JzV3VTUlViU21rYnhWcUdtUkRXN3FLdjh1c2xYZWRBcmNtYUd4Y3Fabkh1enhnWXhQUDZaQXlPeF80WDQwWUtrR2RkOTZ0RGJWRl9PN1k3SHV0?oc=5",
       "published_at": "2026-12-12T15:11:50+00:00",
       "ts": 1797088310,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "9fffd63ab22f",
-      "title": "Expected strong canola demand points to tight supply",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMTRJYkNHSzUwSFdwOTlqSm1jcDFxckNIX3Y1RXRabktLbGlBOHBhSFUwREo1dWI3bXVzNV9zdXdzODBNbnU3Z1dHbWZWUHJNRGJ1STdJMmc5TGRVRGxuUEhBQUxrVFV6UE02M2JPLTNSUmNzTXVZczVTLS1xWXdTNHRsSW1mREJpRjhvcjZ1aw?oc=5",
-      "published_at": "2026-12-12T14:29:59+00:00",
-      "ts": 1797085799,
       "tags": [
         "COLZA"
       ]
@@ -235,17 +224,6 @@
       ]
     },
     {
-      "id": "e0ae423d11a3",
-      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
-      "published_at": "2026-12-11T08:00:00+00:00",
-      "ts": 1796976000,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "2a2d77d67001",
       "title": "Prix du maïs en baisse sur le marché mondial, 11 déc. 2026",
       "source": "CMB News",
@@ -441,6 +419,17 @@
       ]
     },
     {
+      "id": "54b2b5d2668e",
+      "title": "Canola futures correcting higher Tuesday morning",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkxZMGhDWk9KeVJTbWtiOVJUdGo1Z2ZxYWZGYXlXVHlwRm1Da2QyQ2xNajZSeklCNFl1NTZvWU1YV18ySU8yT0RHcnFBRGxJamJPVGFKMnV5cUI2c3F1S09KanpUd1VfWmJqYVJXem4tLW9JR3JWd0RIY29hN0dYQVdTejZCMjJlRkFzZVdYcnRJZw?oc=5",
+      "published_at": "2026-12-08T14:51:48+00:00",
+      "ts": 1796741508,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "f76093330529",
       "title": "USDA Reports Leave Grain Markets Moving Sideways as Oklahoma Growers Weigh Wheat and ARC/PLC Decisions",
       "source": "Oklahoma Farm Report",
@@ -541,6 +530,17 @@
       "ts": 1791788400,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "954cd0b92655",
+      "title": "Final Canola Harvest Estimates",
+      "source": "Pullman Radio",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByWExvQ0tuYzc2SmZNdE83Qm5oaGFIMWk2Zzg4Xzc0WDVGd0t0VFJSblpTX1d6bEhfRUMtcWtZdmtlaGxyUWZjZll4TGtRZTg4eDJhdWZVX081Q1dLeEdQR2JIMzRudkU?oc=5",
+      "published_at": "2026-10-09T07:00:00+00:00",
+      "ts": 1791529200,
+      "tags": [
+        "COLZA"
       ]
     },
     {
