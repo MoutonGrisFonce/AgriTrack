@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T08:41:58.669551+00:00",
+  "updated_at": "2026-12-13T10:06:49.708251+00:00",
   "count": 60,
   "items": [
     {
@@ -20,6 +20,17 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
       "published_at": "2026-12-13T06:57:03+00:00",
       "ts": 1797145023,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "e43437ed79bc",
+      "title": "VIRIDIEN Cours Action VIRI, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15WlZRN0ZxanJKSXNxYmE2WlgzcGRVNGhublZBWjhxS2YwT19NSzh1aWYwYWdTWlltRkdiZ3VjRlhvMDlmRFRDTndhY0ctc3U5U2JV?oc=5",
+      "published_at": "2026-12-13T06:31:57+00:00",
+      "ts": 1797143517,
       "tags": [
         "CÉRÉALES"
       ]
@@ -47,17 +58,6 @@
       ]
     },
     {
-      "id": "abcb2fc628f6",
-      "title": "VALNEVA Cours Action VLA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FTHkyZWhJRkFQRVVIM3R0WlhkRWR4YVZjbVp3RHFHVTZHYVJna2sxUFd2aldYR1ZlMGFibW8xRjlWbmxzeVQ1TUdLN2hONGRSaEE?oc=5",
-      "published_at": "2026-12-13T04:50:51+00:00",
-      "ts": 1797137451,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "2723eb4c930b",
       "title": "GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
@@ -80,17 +80,6 @@
       ]
     },
     {
-      "id": "e43437ed79bc",
-      "title": "VIRIDIEN Cours Action VIRI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15WlZRN0ZxanJKSXNxYmE2WlgzcGRVNGhublZBWjhxS2YwT19NSzh1aWYwYWdTWlltRkdiZ3VjRlhvMDlmRFRDTndhY0ctc3U5U2JV?oc=5",
-      "published_at": "2026-12-12T23:13:58+00:00",
-      "ts": 1797117238,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "10ddeb0da09e",
       "title": "Reduction in canola production fails to move the market",
       "source": "The Western Producer",
@@ -108,17 +97,6 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb3hUb2VwNU0weEE3Tzd2SHVHamlkUzdBb1ZiWHZlTFhTSjg3cXJYZXRfWXpISEFIcS04Q3p6VG1JZkd6cUZvY1hTS193YUM0aTVUaVhzYXdab3l2U2NsSDNERHJhc2hIUkNROXBOaGdHQ1hOTUR2VzNSTHFkbG5vOFh0aF84bzN0SmRrVjQyMjA?oc=5",
       "published_at": "2026-12-12T10:11:57+00:00",
       "ts": 1797070317,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "c14a667c4b3f",
-      "title": "Rapeseed Prices Firm Globally, 11 Dec 2026",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeHZKYVBZN0RqNjk2c1ljYkRfSnotYThLTDc0RHl3VG00Mnk3SVMyei1kcG80dGJNWFpuLTJnVHhhYmhBN1JOTGZRcUVPUzJ0SWtET3BFenI5UXVHUWtEd3NWZ0tzQ29VcGhNcHh3Z0dlMzZIWVhad251NHlCSE1MeGtSRWRZMC1zLXBLNDd3?oc=5",
-      "published_at": "2026-12-11T17:12:12+00:00",
-      "ts": 1797009132,
       "tags": [
         "COLZA"
       ]
@@ -157,17 +135,6 @@
       ]
     },
     {
-      "id": "093633ba3a25",
-      "title": "Canola futures correcting lower Friday morning - Manitoba Co-operator",
-      "source": "Manitoba Co-operator",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZEJEY2ExUjY3M0lnRmQ3VzVENzBjT1FmWGZLcUVpblJuU2NMZTFpSWxtaHlkWjVibEgtUWRacTdwYnNhbzZNTFM0cW1Ga0hvLU43aGs3TE52ckYtQUQ5ZjVPbjF6azJxR2JIZUFOMTNzc2JNOUxRaTB1S3FTTjFPVmNLeU14TjI3RHlqRFk2RmliSXFsUWtfcjY1WQ?oc=5",
-      "published_at": "2026-12-11T14:20:01+00:00",
-      "ts": 1796998801,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "6b530b1cc924",
       "title": "Récolte de maïs polonaise retardée : offre de maïs sec resserrée",
       "source": "CMB News",
@@ -176,6 +143,17 @@
       "ts": 1796998256,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "9700137cd3b2",
+      "title": "Canola futures correcting lower Friday morning",
+      "source": "Grainews",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWWFVV3NVRENRNjVqRkVndlVoVG8ySnN6S0JiSnh0VG5wcDVLMUJtSDFMNVdKTk9va0dCRjFwMDBDTU5TQi16SkpxMWY4YTU0dmw3TGw1d0dxanZfQTRkNFQ4NTI5b2JpYXF6M2VnYXJ1ZkJrTFI0alVoNjZDUFM5ODd4Y0RVQ3VmbndpMjNn?oc=5",
+      "published_at": "2026-12-11T13:58:37+00:00",
+      "ts": 1796997517,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -198,6 +176,17 @@
       "ts": 1796977860,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "1fbed069ecda",
+      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "ts": 1796976000,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -384,17 +373,6 @@
       ]
     },
     {
-      "id": "37e7bb46ec35",
-      "title": "Le blé se relance sur Euronext - Terre-net",
-      "source": "Terre-net",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaEowbnprVV9HZjdUc2ozZEJqOVMtOFRKcy0zVzV6enlqZmhPclRfRGtVMkRyWjZWQ1JfQUlKWm9fSXRBY1dycFNNTXFubkVwWjBEdXNSb0diR21ZNmp0a09TMzVyTUFzUWRUeS1pUlNKVHNXclhuM3FYNk1lR0lTSGp6YTIxU242RV9GZmN2OWtDSmVPRHUxSTk1ci1ZYlZ20gGmAUFVX3lxTE9IZ2JhWWtKWnhoZDdTRDJFanBaZ3FXWnM3bkZtWDRCTTJFeFRQTGdISXhYVkNfSkxOZ0RSMnB2WjFLSUdsMVljeGhfS0t6SVVUdzlmWXV3S2pZTVZMS2VBU3JWdWZsUGlEbFltbDhKdHF3RVNfVW5FZW9KZ3R5ZHN6dVMteDlRNmJBVUlkMEdSbTRXdU1EWkdMX2ZkYnViVHlNeHJCSEE?oc=5",
-      "published_at": "2026-12-08T19:11:09+00:00",
-      "ts": 1796757069,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "54b2b5d2668e",
       "title": "Canola futures correcting higher Tuesday morning",
       "source": "The Western Producer",
@@ -474,6 +452,17 @@
       ]
     },
     {
+      "id": "18aa775855ad",
+      "title": "The palm oil equation: Balancing Indonesia’s B50 mandate, SAF opportunity, and food security",
+      "source": "Indonesia Business Post",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMHdrcTRnWGJvVGlQZEx5QnBpMVpndllrR2RMdl9rbDlZVkF2am5MN3NRVzc4dlFGVVpGcUVoV2EzWF85UU1LV3JnVF9YTDdFSDg5Y21ZZk9xRzVxRzF3YXV2aVR6dU9xa2FHWlZkWjMySTlmMmZVQVBSOVQtbDVKRUtXN281Sm13TVhDRncwNlJteWd1alpJNXRjQTRFWHFYNW56QWRVUi1aMkZaYWlHT0NNQjE0YXppYzJYb1c2SE56RDBpSUZIUXpLU01lZ1EtVXRlS2NFdw?oc=5",
+      "published_at": "2026-11-21T08:00:00+00:00",
+      "ts": 1795248000,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
+    {
       "id": "d06964fe63e4",
       "title": "Thailand biodiesel demand set to surge as higher blending mandate boosts consumption",
       "source": "Biofuels International Magazine",
@@ -520,6 +509,28 @@
       ]
     },
     {
+      "id": "bc518884242c",
+      "title": "EU rapeseed import slowdown highlights shifting biofuel feedstock dynamics",
+      "source": "Biofuels International Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHAzNmliODJUR0E5ZUNUYk8tZjJ6dGY5UUtvWDJhQ1NvNTJXNDYxS3hmTUJWQWVqbEtxNjdwWGRGZmRGZXBqR1hQLWRCaGJHSlNmWDdvME16VlpfTENLWGFqTXFqU0daWWVkTDdheHBlU1cxYjMxdk9QbnZHblhfSjdJSmFwdU00VVNtbkhkN1F4RmsxQkE3VVFKOFVDVFpzWFpTTU1HT0JqZw?oc=5",
+      "published_at": "2026-10-19T07:00:00+00:00",
+      "ts": 1792393200,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "6e721bcc607f",
+      "title": "Le maïs subit un rapide retournement baissier sur Euronext - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeUVSdnNyTjRDUkRtdVFCTkdTTksxUHlxUnlWU2pGWjRHRWNhT3BjVUw3UUhYZVhWNlplb2xXdEg4d0JFdnQ5RWUzbzdWM0owQ2RibFR3Q0k5Y1pyUXdyQ19fWnItODBKRXhnNThkY0J5Umg5Vzh2c2NieDlmMnM4eG5lbnZKZDRNdGRvTGlrdTBNUl82YzFPNkNWbkZfLTN4ZXd5bnJfVjQ0Yk3SAbABQVVfeXFMUG82TlVnNnVSZWJVNkt2bFNlbElLYXRwLUdGR09tYkFaVEJiYWp6NnhfVEFGQzFZWVlsZ01vSHpDS3JvVUhOd054SjBtWUdxZ2xUTzl6Y0lIX29uSWdwUlh2Uk5aWGVZU3BXcUZYejlSeXJyT05vS2FScnNJQkRabXhSQXlLMXlESmVzTGhXay0tcHpCcnc4TjFaX1dMd1dteS1RU2puVEVIc2xDaEtRTDM?oc=5",
+      "published_at": "2026-10-16T07:00:00+00:00",
+      "ts": 1792134000,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "f7ae0a8465dd",
       "title": "Little League® Europe and Africa Region Director, Beata Kaszuba-Baker, Inducted into Arizona State University Athletics Hall of Fame",
       "source": "Little League",
@@ -528,17 +539,6 @@
       "ts": 1791788400,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "954cd0b92655",
-      "title": "Final Canola Harvest Estimates",
-      "source": "Pullman Radio",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByWExvQ0tuYzc2SmZNdE83Qm5oaGFIMWk2Zzg4Xzc0WDVGd0t0VFJSblpTX1d6bEhfRUMtcWtZdmtlaGxyUWZjZll4TGtRZTg4eDJhdWZVX081Q1dLeEdQR2JIMzRudkU?oc=5",
-      "published_at": "2026-10-09T07:00:00+00:00",
-      "ts": 1791529200,
-      "tags": [
-        "COLZA"
       ]
     },
     {
