@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T10:06:49.708251+00:00",
+  "updated_at": "2026-12-13T11:29:18.751228+00:00",
   "count": 60,
   "items": [
     {
@@ -58,28 +58,6 @@
       ]
     },
     {
-      "id": "2723eb4c930b",
-      "title": "GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KMlhiQU9RYjJ2X0RHeE5JS3VXM252aWhLRFdJZzhPR05HSkhLUXhtV2lPRkFXSjNoRkJfOWNBSkMyTWJNZklZLVZRNkJTdWxZLVE?oc=5",
-      "published_at": "2026-12-13T02:20:25+00:00",
-      "ts": 1797128425,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "3f8410ff315d",
-      "title": "DASSAULT AVIATION Cours Action AM, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CNHFIRnpybGtzVmJtc2tvSWs0cDBnT0ZzZWs1aF9hNmJqRU1KVzk5RGlXTmhmXzlaWFBiTE94OUtxVEU0ajEyRXBGRDdTbEtM?oc=5",
-      "published_at": "2026-12-13T01:25:19+00:00",
-      "ts": 1797125119,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "10ddeb0da09e",
       "title": "Reduction in canola production fails to move the market",
       "source": "The Western Producer",
@@ -99,6 +77,17 @@
       "ts": 1797070317,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "3f8410ff315d",
+      "title": "DASSAULT AVIATION Cours Action AM, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CNHFIRnpybGtzVmJtc2tvSWs0cDBnT0ZzZWs1aF9hNmJqRU1KVzk5RGlXTmhmXzlaWFBiTE94OUtxVEU0ajEyRXBGRDdTbEtM?oc=5",
+      "published_at": "2026-12-11T17:20:43+00:00",
+      "ts": 1797009643,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -135,6 +124,17 @@
       ]
     },
     {
+      "id": "093633ba3a25",
+      "title": "Canola futures correcting lower Friday morning - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZEJEY2ExUjY3M0lnRmQ3VzVENzBjT1FmWGZLcUVpblJuU2NMZTFpSWxtaHlkWjVibEgtUWRacTdwYnNhbzZNTFM0cW1Ga0hvLU43aGs3TE52ckYtQUQ5ZjVPbjF6azJxR2JIZUFOMTNzc2JNOUxRaTB1S3FTTjFPVmNLeU14TjI3RHlqRFk2RmliSXFsUWtfcjY1WQ?oc=5",
+      "published_at": "2026-12-11T14:20:01+00:00",
+      "ts": 1796998801,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "6b530b1cc924",
       "title": "Récolte de maïs polonaise retardée : offre de maïs sec resserrée",
       "source": "CMB News",
@@ -146,14 +146,14 @@
       ]
     },
     {
-      "id": "9700137cd3b2",
-      "title": "Canola futures correcting lower Friday morning",
-      "source": "Grainews",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWWFVV3NVRENRNjVqRkVndlVoVG8ySnN6S0JiSnh0VG5wcDVLMUJtSDFMNVdKTk9va0dCRjFwMDBDTU5TQi16SkpxMWY4YTU0dmw3TGw1d0dxanZfQTRkNFQ4NTI5b2JpYXF6M2VnYXJ1ZkJrTFI0alVoNjZDUFM5ODd4Y0RVQ3VmbndpMjNn?oc=5",
-      "published_at": "2026-12-11T13:58:37+00:00",
-      "ts": 1796997517,
+      "id": "2c12e5e99af6",
+      "title": "Le blé Euronext reste sous pression - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV1BxUFBQNnc1TEdHQ08zdGM3VnhWWndzR3FWNjhmWFJhM3hBdTc2enBYazdaa0dBZC1fcUtKWmRNbU1YNnBWeldWek14b3Jwem9fM1pyRjdKRnVvMVBHbUM4ZTFVcU1WZ2FNQm54aUpXX0cyOW5tQjBWUEN1aWFULWtxVUtGVW5qRENnWl9tMVl0Q29RempGSXhGdGhMd9IBowFBVV95cUxNSnIyM2dZTV9TQnZZS2NkcW1aelJ4VUhVVkxKVU13SUVjeHNMTE4xRFU3M0lUekVKbC1oRFBjNGpBSWlTSmtnVkZZN2piRzVyM29yRnlKdWRKTi1jZ1I1Q0FvcG9GbVFDb1RhUnBBMHdmbUs5VkRvczNQZGlqeVJHTTUtX3hBeE53MWFOY0RSUzF3azZhZEN4TTJvbENCNXNfYVQw?oc=5",
+      "published_at": "2026-12-11T13:00:00+00:00",
+      "ts": 1796994000,
       "tags": [
-        "COLZA"
+        "CÉRÉALES"
       ]
     },
     {
@@ -179,10 +179,10 @@
       ]
     },
     {
-      "id": "1fbed069ecda",
-      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
+      "id": "e0ae423d11a3",
+      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
       "published_at": "2026-12-11T08:00:00+00:00",
       "ts": 1796976000,
       "tags": [
@@ -395,6 +395,17 @@
       ]
     },
     {
+      "id": "983582f21140",
+      "title": "Les cours du colza baissent dans le sillage des huiles végétales",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSHlXeW04OEwtd1p2cncxVFNYZ1hkU0dUc2ZsbDQyQlc0ZkFUdVg5YWM1djhpZXRhbndpSGd0dy1vQnNYNkN4VGc1RVRjQTJ1U3RCcDlmOTRDaG9XeUFtY2FuYkxOeWs0U0lvS3JhZndXMG5lZWk3b1JOSjFkc25keS1KekpPdnJNUGF1elFWMkFVeXhCd2FjZUJFRUZZcG1FTVRYbjI5MmdmN2E5VEsyN19XNmdSUWhWclltYnV6Y0sxd2JBcU9HbEtPV2_SAdIBQVVfeXFMT2ZzRVlVcXVrTEZWUGRUWlhRU3FxMHZVN090WWQ5U2FCbkZDLXZ4bEF2eU0zaUdaUG1UanZ2Nm1KZXVXUkNyaXlUbzVOWmU1S2hwMXhZTHBpTUVTQU15c1RpdVMwYWRZRUlIMjJZZHhleDlEZVlLV1lTcHJWR1Fjb0U0RFpaU3ZjVG95MnYxOEFzQzFWcU1Gc2V6S2dDMFdTY21kTjJ2NUNfUmxkWVIyb0lMZU1waU1aMjdCQWI4WnhsYTlEWEUxdmRFd0R4OE1xX3hB?oc=5",
+      "published_at": "2026-12-08T10:47:00+00:00",
+      "ts": 1796726820,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "f76093330529",
       "title": "USDA Reports Leave Grain Markets Moving Sideways as Oklahoma Growers Weigh Wheat and ARC/PLC Decisions",
       "source": "Oklahoma Farm Report",
@@ -517,17 +528,6 @@
       "ts": 1792393200,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "6e721bcc607f",
-      "title": "Le maïs subit un rapide retournement baissier sur Euronext - Terre-net",
-      "source": "Terre-net",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeUVSdnNyTjRDUkRtdVFCTkdTTksxUHlxUnlWU2pGWjRHRWNhT3BjVUw3UUhYZVhWNlplb2xXdEg4d0JFdnQ5RWUzbzdWM0owQ2RibFR3Q0k5Y1pyUXdyQ19fWnItODBKRXhnNThkY0J5Umg5Vzh2c2NieDlmMnM4eG5lbnZKZDRNdGRvTGlrdTBNUl82YzFPNkNWbkZfLTN4ZXd5bnJfVjQ0Yk3SAbABQVVfeXFMUG82TlVnNnVSZWJVNkt2bFNlbElLYXRwLUdGR09tYkFaVEJiYWp6NnhfVEFGQzFZWVlsZ01vSHpDS3JvVUhOd054SjBtWUdxZ2xUTzl6Y0lIX29uSWdwUlh2Uk5aWGVZU3BXcUZYejlSeXJyT05vS2FScnNJQkRabXhSQXlLMXlESmVzTGhXay0tcHpCcnc4TjFaX1dMd1dteS1RU2puVEVIc2xDaEtRTDM?oc=5",
-      "published_at": "2026-10-16T07:00:00+00:00",
-      "ts": 1792134000,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
