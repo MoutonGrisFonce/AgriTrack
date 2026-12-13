@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T11:29:18.751228+00:00",
+  "updated_at": "2026-12-13T12:33:56.107648+00:00",
   "count": 60,
   "items": [
     {
@@ -153,6 +153,18 @@
       "published_at": "2026-12-11T13:00:00+00:00",
       "ts": 1796994000,
       "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "debe2c180286",
+      "title": "Le prix du colza fait le yoyo sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVnBaM3RmTFUwNTM4Y1o0dlhYckQxdldCbDN5S3NPcmpaUERtbHhOMDE5MUtycXMwbzJ5dDlIVV8tYzJEaXRNREtCcDZFN3VnbHU3WlFhWXB1NzY0d1VuNmtUdDM2S0oyb1FuM1E5MVBIb3VYdU5iamVVaDVkX0QybjE5X1JVNGc2eGt5S3lUdXJZUFl2d1owZkR1dnkxZWc2eGtzMmo2WnZ3bkluSUJv0gG0AUFVX3lxTFBxcFh4VGNuZkU2TDh3dG5mS0laUVpvN09YN2pPRkJhYms4eE9TNWFtOEYtd1lQSHR4VHN1dXNlWHdHdnBaZjdaS0lZNzI5RXZDeG5ndTFkeDNnNTRIZnlOYmE3YThTd0VBSzBLOGFKcE5yZktzcllGeWd3cEtwQ1hNaGRGUlF1UTVZdXVjQm5laTFoMUREdEN3OEREUFBHRW1scmR2dzZxajFadUlfWDFMWWxmbw?oc=5",
+      "published_at": "2026-12-11T10:16:00+00:00",
+      "ts": 1796984160,
+      "tags": [
+        "COLZA",
         "CÉRÉALES"
       ]
     },
@@ -395,17 +407,6 @@
       ]
     },
     {
-      "id": "983582f21140",
-      "title": "Les cours du colza baissent dans le sillage des huiles végétales",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSHlXeW04OEwtd1p2cncxVFNYZ1hkU0dUc2ZsbDQyQlc0ZkFUdVg5YWM1djhpZXRhbndpSGd0dy1vQnNYNkN4VGc1RVRjQTJ1U3RCcDlmOTRDaG9XeUFtY2FuYkxOeWs0U0lvS3JhZndXMG5lZWk3b1JOSjFkc25keS1KekpPdnJNUGF1elFWMkFVeXhCd2FjZUJFRUZZcG1FTVRYbjI5MmdmN2E5VEsyN19XNmdSUWhWclltYnV6Y0sxd2JBcU9HbEtPV2_SAdIBQVVfeXFMT2ZzRVlVcXVrTEZWUGRUWlhRU3FxMHZVN090WWQ5U2FCbkZDLXZ4bEF2eU0zaUdaUG1UanZ2Nm1KZXVXUkNyaXlUbzVOWmU1S2hwMXhZTHBpTUVTQU15c1RpdVMwYWRZRUlIMjJZZHhleDlEZVlLV1lTcHJWR1Fjb0U0RFpaU3ZjVG95MnYxOEFzQzFWcU1Gc2V6S2dDMFdTY21kTjJ2NUNfUmxkWVIyb0lMZU1waU1aMjdCQWI4WnhsYTlEWEUxdmRFd0R4OE1xX3hB?oc=5",
-      "published_at": "2026-12-08T10:47:00+00:00",
-      "ts": 1796726820,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "f76093330529",
       "title": "USDA Reports Leave Grain Markets Moving Sideways as Oklahoma Growers Weigh Wheat and ARC/PLC Decisions",
       "source": "Oklahoma Farm Report",
@@ -463,17 +464,6 @@
       ]
     },
     {
-      "id": "18aa775855ad",
-      "title": "The palm oil equation: Balancing Indonesia’s B50 mandate, SAF opportunity, and food security",
-      "source": "Indonesia Business Post",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMHdrcTRnWGJvVGlQZEx5QnBpMVpndllrR2RMdl9rbDlZVkF2am5MN3NRVzc4dlFGVVpGcUVoV2EzWF85UU1LV3JnVF9YTDdFSDg5Y21ZZk9xRzVxRzF3YXV2aVR6dU9xa2FHWlZkWjMySTlmMmZVQVBSOVQtbDVKRUtXN281Sm13TVhDRncwNlJteWd1alpJNXRjQTRFWHFYNW56QWRVUi1aMkZaYWlHT0NNQjE0YXppYzJYb1c2SE56RDBpSUZIUXpLU01lZ1EtVXRlS2NFdw?oc=5",
-      "published_at": "2026-11-21T08:00:00+00:00",
-      "ts": 1795248000,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
       "id": "d06964fe63e4",
       "title": "Thailand biodiesel demand set to surge as higher blending mandate boosts consumption",
       "source": "Biofuels International Magazine",
@@ -520,17 +510,6 @@
       ]
     },
     {
-      "id": "bc518884242c",
-      "title": "EU rapeseed import slowdown highlights shifting biofuel feedstock dynamics",
-      "source": "Biofuels International Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHAzNmliODJUR0E5ZUNUYk8tZjJ6dGY5UUtvWDJhQ1NvNTJXNDYxS3hmTUJWQWVqbEtxNjdwWGRGZmRGZXBqR1hQLWRCaGJHSlNmWDdvME16VlpfTENLWGFqTXFqU0daWWVkTDdheHBlU1cxYjMxdk9QbnZHblhfSjdJSmFwdU00VVNtbkhkN1F4RmsxQkE3VVFKOFVDVFpzWFpTTU1HT0JqZw?oc=5",
-      "published_at": "2026-10-19T07:00:00+00:00",
-      "ts": 1792393200,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "f7ae0a8465dd",
       "title": "Little League® Europe and Africa Region Director, Beata Kaszuba-Baker, Inducted into Arizona State University Athletics Hall of Fame",
       "source": "Little League",
@@ -539,6 +518,17 @@
       "ts": 1791788400,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "954cd0b92655",
+      "title": "Final Canola Harvest Estimates",
+      "source": "Pullman Radio",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByWExvQ0tuYzc2SmZNdE83Qm5oaGFIMWk2Zzg4Xzc0WDVGd0t0VFJSblpTX1d6bEhfRUMtcWtZdmtlaGxyUWZjZll4TGtRZTg4eDJhdWZVX081Q1dLeEdQR2JIMzRudkU?oc=5",
+      "published_at": "2026-10-09T07:00:00+00:00",
+      "ts": 1791529200,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -672,6 +662,17 @@
       "ts": 1787036400,
       "tags": [
         "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "f5c959f7845e",
+      "title": "Canola Futures Price Chart — ICEUS:RS1!",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTGVFRW9uRFZCcy1PR2IwTUZxdUJ2NlBxM3Jmb1NFQlhza0xNZk1ocFRHcWVDOGtnTmp2MmJWRlJ4T25SZnZyeU1iUUpJcTNEYnRwMHZub3VOOUU?oc=5",
+      "published_at": "2026-08-17T07:00:00+00:00",
+      "ts": 1786950000,
+      "tags": [
+        "COLZA"
       ]
     }
   ]
