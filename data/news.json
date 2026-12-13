@@ -1,29 +1,7 @@
 {
-  "updated_at": "2026-12-13T16:31:36.987170+00:00",
+  "updated_at": "2026-12-13T17:40:06.491241+00:00",
   "count": 60,
   "items": [
-    {
-      "id": "173e8cf05c35",
-      "title": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
-      "published_at": "2026-12-13T06:57:03+00:00",
-      "ts": 1797145023,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "2fa0e3c0ccde",
-      "title": "ADP Cours Action ADP, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PVTN6aXJJNGxMbmE2RDFEMWdiRWNzU0hZU1hxTkFGTVNCdXBPX2hDQTdSSGI2N1hmLVpwUS0zRUhlYThrbjdRVThKTHNZc2Yza2c?oc=5",
-      "published_at": "2026-12-13T05:34:17+00:00",
-      "ts": 1797140057,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
     {
       "id": "10ddeb0da09e",
       "title": "Reduction in canola production fails to move the market",
@@ -91,6 +69,28 @@
       ]
     },
     {
+      "id": "f2d16cd13f44",
+      "title": "Action Euronext N.V. | Cours ENX Bourse Euronext Paris",
+      "source": "Zonebourse",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmYmktMHd5WnRfMUR4LWVKQlRWLUNyTE5DWFE2NkFWY1c5b2lnY1d2WFYyUUNtYUhDUjZwekhkeE9aLWNsTEljbnM4TG9fVTN4aEZUWnY5QTN3NEVuMmJhbUtIY3p5bVRqUUg1Q3NHOA?oc=5",
+      "published_at": "2026-12-11T16:55:00+00:00",
+      "ts": 1797008100,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "f4317cc3a34c",
+      "title": "STELLANTIS Cours Action STLAP, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NR0Rfci13d0ZjSVNlQXVlSU5WdG9HZTJmNTRzZ1BhWXhiQzlKa1diY25Ebi1KS0ZiN0NLWENYOTRFOUtLRjVvWmRsdk1NUS0zblRQeg?oc=5",
+      "published_at": "2026-12-11T16:39:31+00:00",
+      "ts": 1797007171,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "d31ebf8a2391",
       "title": "Euronext, Cours Action ENX, Bourse Paris",
       "source": "Boursorama",
@@ -113,23 +113,23 @@
       ]
     },
     {
-      "id": "e0ae423d11a3",
-      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
-      "published_at": "2026-12-11T16:35:23+00:00",
-      "ts": 1797006923,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "1fbed069ecda",
       "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
       "published_at": "2026-12-11T16:35:16+00:00",
       "ts": 1797006916,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "9b418fe01ab1",
+      "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
+      "published_at": "2026-12-11T16:35:10+00:00",
+      "ts": 1797006910,
       "tags": [
         "CÉRÉALES"
       ]
@@ -157,17 +157,6 @@
       ]
     },
     {
-      "id": "093633ba3a25",
-      "title": "Canola futures correcting lower Friday morning - Manitoba Co-operator",
-      "source": "Manitoba Co-operator",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZEJEY2ExUjY3M0lnRmQ3VzVENzBjT1FmWGZLcUVpblJuU2NMZTFpSWxtaHlkWjVibEgtUWRacTdwYnNhbzZNTFM0cW1Ga0hvLU43aGs3TE52ckYtQUQ5ZjVPbjF6azJxR2JIZUFOMTNzc2JNOUxRaTB1S3FTTjFPVmNLeU14TjI3RHlqRFk2RmliSXFsUWtfcjY1WQ?oc=5",
-      "published_at": "2026-12-11T14:20:01+00:00",
-      "ts": 1796998801,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "6b530b1cc924",
       "title": "Récolte de maïs polonaise retardée : offre de maïs sec resserrée",
       "source": "CMB News",
@@ -176,6 +165,17 @@
       "ts": 1796998256,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "9700137cd3b2",
+      "title": "Canola futures correcting lower Friday morning",
+      "source": "Grainews",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWWFVV3NVRENRNjVqRkVndlVoVG8ySnN6S0JiSnh0VG5wcDVLMUJtSDFMNVdKTk9va0dCRjFwMDBDTU5TQi16SkpxMWY4YTU0dmw3TGw1d0dxanZfQTRkNFQ4NTI5b2JpYXF6M2VnYXJ1ZkJrTFI0alVoNjZDUFM5ODd4Y0RVQ3VmbndpMjNn?oc=5",
+      "published_at": "2026-12-11T13:58:37+00:00",
+      "ts": 1796997517,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -316,17 +316,6 @@
       ]
     },
     {
-      "id": "8e6da10d4536",
-      "title": "Le blé tente de rebondir sur Euronext - Terre-net",
-      "source": "Terre-net",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa0E4Nkd2eWcyUUZUQ2dIS0R2Q1RGeDNsb201bU9HRmNMNVowZUlSQWpPTU01VTNvaHpUTXhxSlB4YWZ4dDFoTW1ONERTQ0lsQ09WXzFPNW9ZNmdFRFpFSFFYVm9uWW53aldLODRDMlJHOFdObjJwRnZidWRpRlNqM1NxX2UyWGNiQ1lRSzFuWDNDTTRWRERV0gGcAUFVX3lxTE80Q1d3T3Z5YWpaTXhCRTc3SHczN3NrNWtPbEJLZkN0dzlMaG56VmRmWDFqbzJVNUhpNTNBems4VS1JNlVhdFFRNndLWWZ0YUZ1cmx4S3J3MlhRc0FXVlB6QXU5WU9QbXZiSVoxclczS1J4c2psS05TcE5LMTg4dnFnb2h1X283SjNJZHRROHJJODNVMGJwNEFXemxfQQ?oc=5",
-      "published_at": "2026-12-10T03:16:43+00:00",
-      "ts": 1796872603,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "7ada825f24f8",
       "title": "Les cours du blé et du maïs pris dans un mouvement baissier sur Euronext",
       "source": "La France Agricole",
@@ -402,6 +391,17 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
+      ]
+    },
+    {
+      "id": "37e7bb46ec35",
+      "title": "Le blé se relance sur Euronext - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaEowbnprVV9HZjdUc2ozZEJqOVMtOFRKcy0zVzV6enlqZmhPclRfRGtVMkRyWjZWQ1JfQUlKWm9fSXRBY1dycFNNTXFubkVwWjBEdXNSb0diR21ZNmp0a09TMzVyTUFzUWRUeS1pUlNKVHNXclhuM3FYNk1lR0lTSGp6YTIxU242RV9GZmN2OWtDSmVPRHUxSTk1ci1ZYlZ20gGmAUFVX3lxTE9IZ2JhWWtKWnhoZDdTRDJFanBaZ3FXWnM3bkZtWDRCTTJFeFRQTGdISXhYVkNfSkxOZ0RSMnB2WjFLSUdsMVljeGhfS0t6SVVUdzlmWXV3S2pZTVZMS2VBU3JWdWZsUGlEbFltbDhKdHF3RVNfVW5FZW9KZ3R5ZHN6dVMteDlRNmJBVUlkMEdSbTRXdU1EWkdMX2ZkYnViVHlNeHJCSEE?oc=5",
+      "published_at": "2026-12-08T19:11:09+00:00",
+      "ts": 1796757069,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -492,18 +492,6 @@
       "ts": 1795075200,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "06b4f18b7cd1",
-      "title": "Wheat Market: Euronext Above EUR 230/t, Black Sea Talks, WASDE Impact",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMGdvYWR3elgwdExKTXdmbnJNUV9QV200SDlycHd2dGZuc09yVy1MOEZUR3BKN2ItOHh5UkNoaEFzV3NWczkxR0JmbWUzTDV5VkNTcm10VkYzd3FjUmt5WnFoNVBvMmdmdlFEbE01MVNVRkZqdVMzcmdaeDZZby1faks2M3RkWExSMTVNd3J2cHd2SVFSMlZiS1B3Mzg?oc=5",
-      "published_at": "2026-11-11T08:00:00+00:00",
-      "ts": 1794384000,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
       ]
     },
     {
@@ -671,6 +659,17 @@
       "ts": 1787036400,
       "tags": [
         "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "f5c959f7845e",
+      "title": "Canola Futures Price Chart — ICEUS:RS1!",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTGVFRW9uRFZCcy1PR2IwTUZxdUJ2NlBxM3Jmb1NFQlhza0xNZk1ocFRHcWVDOGtnTmp2MmJWRlJ4T25SZnZyeU1iUUpJcTNEYnRwMHZub3VOOUU?oc=5",
+      "published_at": "2026-08-17T07:00:00+00:00",
+      "ts": 1786950000,
+      "tags": [
+        "COLZA"
       ]
     }
   ]
