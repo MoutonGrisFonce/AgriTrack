@@ -1,27 +1,16 @@
 {
-  "updated_at": "2026-12-14T13:14:10.740524+00:00",
+  "updated_at": "2026-12-14T15:09:09.707543+00:00",
   "count": 60,
   "items": [
     {
-      "id": "a89f8b7ffdb1",
-      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
-      "published_at": "2026-12-14T10:51:59+00:00",
-      "ts": 1797245519,
+      "id": "83a47a9fbb92",
+      "title": "ICE canola extends downturn",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ENFFtSGU3WkN5MGRfMDA4QzdiSTUyMUZSMjBsOWlrSjJFbTI5ZUlaamNEeWpGZWMzM3ZCYWtkWDg5ZjhBNjBRTHZrbjlZSDJydG1JRDVJX21kdnNPSEVzUlM1ZFhaQkJFSktLTW9iV3BuU3dSUTFIUQ?oc=5",
+      "published_at": "2026-12-14T14:24:54+00:00",
+      "ts": 1797258294,
       "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "be60a0561e66",
-      "title": "VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81dFRQMXV6RUpQQmtqcGVSTFhJa2dsVVlfdElHcXlkOXZraS12QlFTYmY5NkVqYVBuTFRtLW0wbU1jbUdOOF9TY1FFSm0xTjJp?oc=5",
-      "published_at": "2026-12-14T09:07:43+00:00",
-      "ts": 1797239263,
-      "tags": [
-        "CÉRÉALES"
+        "COLZA"
       ]
     },
     {
@@ -58,23 +47,23 @@
       ]
     },
     {
+      "id": "be60a0561e66",
+      "title": "VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81dFRQMXV6RUpQQmtqcGVSTFhJa2dsVVlfdElHcXlkOXZraS12QlFTYmY5NkVqYVBuTFRtLW0wbU1jbUdOOF9TY1FFSm0xTjJp?oc=5",
+      "published_at": "2026-12-13T08:00:00+00:00",
+      "ts": 1797148800,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "10ddeb0da09e",
       "title": "Reduction in canola production fails to move the market",
       "source": "The Western Producer",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ0VRbWl2NVlxQVVmYjdMc2Q5REhZTk1mdU8ySlVHZEhmUUxDd1kzOVd6NmJoZTh0TkZ2U2szNTdwT1JncG1YWUU3Uk5OYlprR1FwY25kR0pGRlJVeVV1el9mQlJkZlFtU2Fyc2JfU3RzU09ER0FSLVFseDVSdHM1RUFsQnIwU1BlVnJ1a0EwQjFCd0U?oc=5",
       "published_at": "2026-12-12T17:04:03+00:00",
       "ts": 1797095043,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "9fffd63ab22f",
-      "title": "Expected strong canola demand points to tight supply",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMTRJYkNHSzUwSFdwOTlqSm1jcDFxckNIX3Y1RXRabktLbGlBOHBhSFUwREo1dWI3bXVzNV9zdXdzODBNbnU3Z1dHbWZWUHJNRGJ1STdJMmc5TGRVRGxuUEhBQUxrVFV6UE02M2JPLTNSUmNzTXVZczVTLS1xWXdTNHRsSW1mREJpRjhvcjZ1aw?oc=5",
-      "published_at": "2026-12-12T15:37:55+00:00",
-      "ts": 1797089875,
       "tags": [
         "COLZA"
       ]
@@ -91,12 +80,23 @@
       ]
     },
     {
-      "id": "59c3dfa52a8e",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
+      "id": "c720397dfc49",
+      "title": "Canola prices poised for spring highs, canary seed outlook cautiously optimistic",
+      "source": "MooseJawToday.com",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS25SdHhXcUliU210UEJmNWNrSnFmZVFNellsSlUzMW1OcXFucHRyOUh3MDZ4NldIaXd0TUdqNGFqblh1V2JYa0NTQ1hTcFplUDFuUkxLMVVJZDF4Sy00YzMxRE5pYURJaFZROWVuSTAxRzhZYUdTbVZzeFF6MW5QTzY1UkVscTZWcllSZVdHZ2hub2lOQ2gtdGFoZEdUMGNETmVGenpIRmlpSENwcHVQakpoYnQzdmliYlNlc2I2WTJhcWcyNTIxWUw5YlFKcEk2?oc=5",
+      "published_at": "2026-12-11T23:31:49+00:00",
+      "ts": 1797031909,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "a89f8b7ffdb1",
+      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published_at": "2026-12-12T01:33:00+00:00",
-      "ts": 1797039180,
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
+      "published_at": "2026-12-11T17:20:41+00:00",
+      "ts": 1797009641,
       "tags": [
         "CÉRÉALES"
       ]
@@ -238,6 +238,17 @@
       ]
     },
     {
+      "id": "59c3dfa52a8e",
+      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "ts": 1796976000,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "1fbed069ecda",
       "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
@@ -257,6 +268,28 @@
       "ts": 1796976000,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "2a2d77d67001",
+      "title": "Prix du maïs en baisse sur le marché mondial, 11 déc. 2026",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbmRTRk5SenFWeFF6UHc2cl9mMzRjSENuTVRQbVJ5QVIwa3RqZ0xBenRaRGdyQS1mcS1xaExKU0JPM0xIOTJUSUpGN3JrcXV6RHlWeTJvT0R2ZTVtWjhYQ0VMNjZmQ2dIekZsaUtCMUpoRTdadjJyNUNnTFVTNFBGR2JNNUx0djRMdXA2RzFPN09lV2NDc2FWeHBJR3NlTE5ZNUJGQ0pGd3ZDcF9LbVNfSHdxZEVXVU9jbDlDMGNVNUtnYXgxR2NDazI0eTUyd3dYYXY2aTgtVDhISlk?oc=5",
+      "published_at": "2026-12-11T07:41:42+00:00",
+      "ts": 1796974902,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "ddc260d143fc",
+      "title": "Rapeseed Prices Steady in Ukraine and EU, 11 Dec 2026: EUR 0.45/kg FCA",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR0wxQW5LaXR2aF9odFVqMk1Ya2w0ekR1U1hLdXgxd29aM0lhU0lOUFN0TVBGZDZjRHNyR1NfNlhvVVB2ZjFITmI0bWtXQ2kyOFlkSGZkQTMzMkdqaTN4a2ZQZmdYc0djTEdlNmNpQ2ZxVjF6S0VHbWMxVURVWUZBVHIzTzlDdFo3R3hRUGtrMGI3bG12UUhvZlZEVDAwMEVvMUZQMw?oc=5",
+      "published_at": "2026-12-11T07:36:38+00:00",
+      "ts": 1796974598,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -307,12 +340,12 @@
       ]
     },
     {
-      "id": "1b0c32574af2",
-      "title": "Canola futures at six-week highs early Thursday",
-      "source": "Grainews",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVzZxOGU4WlpOdUN6dnpkV2huV2Y4NTNFLWt6SC1lXzd0NFpYQzZWbEtvRGNFN1I0SXNxTS1JQWFtMDRBZW1KRlNOcXh1NnJrXzZFMzYyR3VSUTEwMUx4WkxEN3lZLWFSNnZiZFJhc200ZjZ1elBKTmUzMzNxWDFydDhad05mTUVneFFtV29JOA?oc=5",
-      "published_at": "2026-12-10T14:14:48+00:00",
-      "ts": 1796912088,
+      "id": "85283a94233c",
+      "title": "Canola futures at six-week highs early Thursday - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSTBBUDlKWjBnTTl2ejN6cVI5WUc5eU5wQlRFeVlLRWVwYnVWaUlvekd1MzlRNTZjX3c4aTBURjMyY0JWOE8ybFowSGNCelhaQ3JCOV9qNlYtUFo4dlQ3NlpPMDYyc1RodUEzOHdONlVxZDVOVEdfcjhLNVg0dVFHeHdKZE5FOUhkYWpydEFSOFJYOHVCcDNNaTVEM1c?oc=5",
+      "published_at": "2026-12-10T14:07:53+00:00",
+      "ts": 1796911673,
       "tags": [
         "COLZA"
       ]
@@ -432,18 +465,6 @@
       ]
     },
     {
-      "id": "98ba3e1f3f70",
-      "title": "Marché des céréales du 19 août 2026 – Des prix du blé et du maïs en hausse tant sur le Cbot que sur Euronext",
-      "source": "www.reussir.fr",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYUJLelA4ZXRrYmNzbjZUSzNoTEtXbEJmLVE3Q1hDajdQU3Njc1VzS09SSVlVNUxZT0paMjF5dy05d0lyVHhkQURkUnVpTmlVQlFnRFRPNlNXYlFSSTlXdm9zRHNtMnFCY1lWRWVwMmtFRGZkbmZaVFhRdjRnM01mNUJ0eFFiZGtVUl8yY0R1X1ZSeWdvaHVOTnhpUEk4YTRpaFhHRlJnXzBsZE1KNkVVbUdvejR6S21YSEdibWpB?oc=5",
-      "published_at": "2026-12-09T08:00:00+00:00",
-      "ts": 1796803200,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
       "id": "bb7d79de5566",
       "title": "Vantiva quitte le marché réglementé pour Euronext Growth le 11 décembre",
       "source": "Idéal Investisseur",
@@ -464,17 +485,6 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
-      ]
-    },
-    {
-      "id": "54b2b5d2668e",
-      "title": "Canola futures correcting higher Tuesday morning",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkxZMGhDWk9KeVJTbWtiOVJUdGo1Z2ZxYWZGYXlXVHlwRm1Da2QyQ2xNajZSeklCNFl1NTZvWU1YV18ySU8yT0RHcnFBRGxJamJPVGFKMnV5cUI2c3F1S09KanpUd1VfWmJqYVJXem4tLW9JR3JWd0RIY29hN0dYQVdTejZCMjJlRkFzZVdYcnRJZw?oc=5",
-      "published_at": "2026-12-08T14:51:48+00:00",
-      "ts": 1796741508,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -658,25 +668,14 @@
       ]
     },
     {
-      "id": "deac8d8ce612",
-      "title": "Indonesia’s transition to B50 biodiesel mandate projected to raise…",
-      "source": "Oils & Fats International",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMEZELTJMVElvSzNZbHJ1Q283dllON1ZDbkVlTXhHTXF5MHU1OVdQZTZ6MkwyYVpsa24yYWpsSDBSYTAxS19UWFlCamFZcC1idWljS3dBdEozQkxkdlIyTkdWRXZpMlhLMnlUVzlUeHk2ZTBEaEpHamJiRDg2ZXBRd0Y4a2RoaXJzMlZ1NTdXb0pDNXRZRlY1YnVXUlQ0aUoxZzQ2QXhRSzdsNHAzWjNyNUJpb2RJNE9Jd2E3MWY2SUQ2VVYwM3hETHliQzNCcDlTdFJCTG5lZlNlRzE4YS1wWXVrajZLa1lobUE?oc=5",
+      "id": "70a21e139cef",
+      "title": "Canola harvest begins in North Dakota",
+      "source": "AgUpdate",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlkwckl6dHRKdTVrNjRVeTFFVnJqNTJ3bDZWWHR2NGpleWk0VnhMVFdmc2V6dDJOcWx2blJLNjZ3YnhwM0lnTnJwWFF2WGMtQ2FOSGFMMUZqdFpLWWVDb1gtTHFFNXNCakRlakdfR09lc2k2OUJjZXVGMElYX2lZWWxYTWMzdXM0VW5RVUJUaWRoNTZkV2hGVnphcUZmUUNUOHRz?oc=5",
       "published_at": "2026-08-18T07:00:00+00:00",
       "ts": 1787036400,
       "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
-      "id": "e60a3fc77204",
-      "title": "Drought and heat: Twin woes punishing Europe’s economy",
-      "source": "The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd2o2M2hETkZpcENJRndHVk9YdlRFc3d5NnYxeE1VUVo4YlBHbXNSbTVhNTFwQ0xPNFl4OUhvMVpGTzFJQXp5d3NVUmh2b2tNR25uTGF6RlJReXdXX1FBSy1ZS0pjdmNwaHNfMnBLeU9Ha1NIeUl2S0E1MVNlaHRzZUFybGJqekl0RkI4cnh6ek1xTlZYV0NnZV91UGhRY2lxNXBFNVFZSXhMNlJvU0ZaS1ZWUFY5NGxz?oc=5",
-      "published_at": "2026-08-18T07:00:00+00:00",
-      "ts": 1787036400,
-      "tags": [
-        "LOGISTIQUE"
+        "COLZA"
       ]
     }
   ]
