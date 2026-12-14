@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T02:58:54.725045+00:00",
+  "updated_at": "2026-12-14T04:45:25.444057+00:00",
   "count": 60,
   "items": [
     {
@@ -42,17 +42,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
       "published_at": "2026-12-11T17:20:39+00:00",
       "ts": 1797009639,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "2723eb4c930b",
-      "title": "GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KMlhiQU9RYjJ2X0RHeE5JS3VXM252aWhLRFdJZzhPR05HSkhLUXhtV2lPRkFXSjNoRkJfOWNBSkMyTWJNZklZLVZRNkJTdWxZLVE?oc=5",
-      "published_at": "2026-12-11T17:20:37+00:00",
-      "ts": 1797009637,
       "tags": [
         "CÉRÉALES"
       ]
@@ -102,21 +91,21 @@
       ]
     },
     {
-      "id": "1fbed069ecda",
-      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
+      "id": "e0ae423d11a3",
+      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
-      "published_at": "2026-12-11T16:35:16+00:00",
-      "ts": 1797006916,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
+      "published_at": "2026-12-11T16:35:23+00:00",
+      "ts": 1797006923,
       "tags": [
         "CÉRÉALES"
       ]
     },
     {
-      "id": "64ecbc07a0b3",
-      "title": "SPIE Cours Action SPIE, Cotation Bourse Euronext Paris",
+      "id": "1fbed069ecda",
+      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50ZFV1eTg5ZHI2TEllWU5KY3d4ZVBQUnF6aG5iaGxSQkdmUXU2azBRUVQ0MFFreVhYR1VSbkhCX3B6a2lka3NLcWlIX1E5LVRmOFlv?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
       "published_at": "2026-12-11T16:35:16+00:00",
       "ts": 1797006916,
       "tags": [
@@ -294,17 +283,6 @@
       ]
     },
     {
-      "id": "da00853309c3",
-      "title": "Prix du maïs en hausse en mer Noire et UE, 10 déc. 2026 : EUR 0.16/kg FCA",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUTR2NW5abER0NXNIVlY2azV1X21nVllhM3FyZW1BTTdhdTJhWkxPUjktal9fSkxGSmk5dmlCMmJ3WkF4dEl6aTZuQnc4UThoN2c4LXozUDFkTnIxeUpfajBvR3h4TTNXTElOVkt6SV9EYXNyZ2RQSlNGNnRzWGRLdVJYZE5YOEVQVVhfWVlmNWk4R0w1ZFFOcUZ4LTFSVm5fQ09JVnp0c0dDdFVsbGZudDhHR1pRTTYxd3pBWU4yeTNzb0Nhd3FXdWZLcWNpalI0NDZNTXpxMC1laUx5THlwb2p3TmFEemhJdEl3TDRn?oc=5",
-      "published_at": "2026-12-10T07:45:44+00:00",
-      "ts": 1796888744,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "8e6da10d4536",
       "title": "Le blé tente de rebondir sur Euronext - Terre-net",
       "source": "Terre-net",
@@ -417,6 +395,17 @@
       ]
     },
     {
+      "id": "80590ecb5e87",
+      "title": "Les cours du blé repartent à la baisse - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVkM4WEx6ZUNIdmJ3NUJnVkdJM2w3WTg1UDMwODlkSTMzaDI5N2pYSGdrRkZTb0hYb2ZYczNDLWVCVjh5dGc1NzhBYVNtSEpPSzVacE9kV1RXSjUxSDA1OTYyMV9SRWlDdEZCb3I5QVlxYjVSWmRyNGVONTljeTZXRVJ1UEhuWmI3VW9idHJQZ2pPSXV6cVVQSzBqRdIBoAFBVV95cUxQWXFic3pBMVFkOGZnTl9ZYUVVdGpGaFZsVk5MVER5Q3V2YlN0Y3RudkNYNEo0dmxibnhtWkZfUkdJS1ZfM2tac1B5dEVuQU9GaklqWTBYNXNRNllrdkFWcGVxSlhfYVVwOVF0eHp0V2pwYldBcF84bTRLMzBYdHhuWTVPQUswV2RlbnN6bE1XR0lIZWVGQWFtdjJJSXFwNUhi?oc=5",
+      "published_at": "2026-12-08T13:00:00+00:00",
+      "ts": 1796734800,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "f76093330529",
       "title": "USDA Reports Leave Grain Markets Moving Sideways as Oklahoma Growers Weigh Wheat and ARC/PLC Decisions",
       "source": "Oklahoma Farm Report",
@@ -426,6 +415,17 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
+      ]
+    },
+    {
+      "id": "47a8a847d238",
+      "title": "Record canola acreage in Pacific Northwest",
+      "source": "Capital Press",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOUt2c0h4bXU4cVBpNm5OMFdMR0xqTm5PaTQwZVZ1ME1XM2VoQXFZY3pmX2cyekRiMlZlbWJla0hXZ1k4ZERZbkVNdVMyaFVPeG1FZlJvZU8zT2c4WUJMUEVIaUwtdUFfT2lxRko4b0IzOTc0YmRwZUN1bWZ0bjZEb3JJNUtjZw?oc=5",
+      "published_at": "2026-12-03T08:00:00+00:00",
+      "ts": 1796284800,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -516,6 +516,17 @@
       "ts": 1791788400,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "954cd0b92655",
+      "title": "Final Canola Harvest Estimates",
+      "source": "Pullman Radio",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByWExvQ0tuYzc2SmZNdE83Qm5oaGFIMWk2Zzg4Xzc0WDVGd0t0VFJSblpTX1d6bEhfRUMtcWtZdmtlaGxyUWZjZll4TGtRZTg4eDJhdWZVX081Q1dLeEdQR2JIMzRudkU?oc=5",
+      "published_at": "2026-10-09T07:00:00+00:00",
+      "ts": 1791529200,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -660,18 +671,6 @@
       "ts": 1786950000,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "7f0e28949e04",
-      "title": "Grains Explode Higher on WASDE, Black Sea Export Concerns: How High Could Prices Go?",
-      "source": "AgWeb",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOam1ydWxldE5wbHhaN3NXalJ5UGMxZTZ4QWx4V1RCSzQ0d29WS0RoZFBBVk9OX0JiREZjU2dvU1hSWnB3MkxZYVVLckdmZXo0S3gtN3hEbWp5Nzl0Rm93czNaMmtGYmJianNxUVZvYVp5Q19pVXFfY0pZQVo2OGh6MTF4TUxYNU9PNURXOGZ6ZTR1cVBNTmJCZ24tUm5KUnRqMEtfRjlsOVpUSUotRFB4NFdlMzdBVXhJSS1N?oc=5",
-      "published_at": "2026-08-12T07:00:00+00:00",
-      "ts": 1786518000,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
       ]
     }
   ]
