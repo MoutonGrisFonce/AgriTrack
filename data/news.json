@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T00:19:05.601993+00:00",
+  "updated_at": "2026-12-15T02:10:06.355421+00:00",
   "count": 60,
   "items": [
     {
@@ -64,6 +64,17 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ENFFtSGU3WkN5MGRfMDA4QzdiSTUyMUZSMjBsOWlrSjJFbTI5ZUlaamNEeWpGZWMzM3ZCYWtkWDg5ZjhBNjBRTHZrbjlZSDJydG1JRDVJX21kdnNPSEVzUlM1ZFhaQkJFSktLTW9iV3BuU3dSUTFIUQ?oc=5",
       "published_at": "2026-12-14T14:40:00+00:00",
       "ts": 1797259200,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "4153d0ad42bc",
+      "title": "ICE Canadian Canola Board Margin Index Close – Dec. 11",
+      "source": "Alberta Farmer Express",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN3NBWmZjQ3Y5ZnVUS1VGU2JSMHNoa2poU09Xby1GQVlGb0FUcnFOMVhfNEVuMlVNT1VqclZCNDNySTJGanlpb2tQdEFuYS1Qc1puS0xXZ01WM01tQ3RFNUdYNmdLTHBKZkVzNkI3VFhzRW5iSk5adUdkRFk1Y0cwbzN1cWprbkdPdmFwYnVsMTQ1RHRfTGNCbzlwVmotNzRRVUE?oc=5",
+      "published_at": "2026-12-14T14:12:37+00:00",
+      "ts": 1797257557,
       "tags": [
         "COLZA"
       ]
@@ -140,6 +151,17 @@
       "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
+      "published_at": "2026-12-13T08:00:00+00:00",
+      "ts": 1797148800,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "be60a0561e66",
+      "title": "VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81dFRQMXV6RUpQQmtqcGVSTFhJa2dsVVlfdElHcXlkOXZraS12QlFTYmY5NkVqYVBuTFRtLW0wbU1jbUdOOF9TY1FFSm0xTjJp?oc=5",
       "published_at": "2026-12-13T08:00:00+00:00",
       "ts": 1797148800,
       "tags": [
@@ -384,19 +406,6 @@
       ]
     },
     {
-      "id": "7f8413761cde",
-      "title": "Marché des oléagineux du 9 décembre 2026 – Le soja poursuit sa hausse sur le Cbot alors que le colza continue de perdre du terrain sur Euronext",
-      "source": "reussir.fr",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMGVlLTVwZ1ozYkI3S1pVZ2FBVVNWdWlGdnJJTXZpclV5UjlhbFl0WGVwcUl0X2p5ODZ2bTFlR3Fja2M2ZHJxbFozTFZKeTZVZE8wSGRDT3l6MENiMkRoaXl3bk5leWRITzFwZWp3bTItQTNRYnlPYWVYU0NrTjZzRExCWC1VZUVlVEdXTEx6UmtRaHBfNkVnenpzTV96TGgxTmtjOGpsMExoSUdvUkNOMTVyTFBJS08zVWtLSmV3?oc=5",
-      "published_at": "2026-12-10T11:49:06+00:00",
-      "ts": 1796903346,
-      "tags": [
-        "COLZA",
-        "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
       "id": "2926c0ec61c0",
       "title": "Les cours du blé et du maïs à contrecourant sur Euronext",
       "source": "La France Agricole",
@@ -447,18 +456,6 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40aWpsWUc2LTYzNkdJM09SeGVhd2xkcFRCQWpVNHFmS2FtN3o5alhiYUFlekpBMENYNjBuRjg4a1gtcjQ0bkR4eXp1dnJLdl9ldnAtOEtabVhuNTZqMXk0?oc=5",
       "published_at": "2026-12-09T10:28:13+00:00",
       "ts": 1796812093,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
-      "id": "fa4510ca6f4e",
-      "title": "Russia considers turning some fuel export terminals into import facilities, Kommersant says - Euronext Markets: Real-time Stock Market Data | live",
-      "source": "Euronext Markets: Real-time Stock Market Data | live",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa3psNVBFcFBsMTVVb0x1UHpDUlFBYTlmaTZSTDV1OGFtbi1Xb1oxWEFLSElkdUREakE3dmlPc3BCT1AzZEtuSUxqRG5OWVp2S1g4dnM1Z0NZUGtuak5HZVRlaUJCVGtXT3RsNnFDOTBxSGxXakxkVzNoaHRyX2hrb3lEUks5QUNoeGRFYUFHdDR3OEd1am9PTFZDcDdaUS1NZzk3WVRSNllVNHYyM3RoTDVJbWQ2TjBOQmM4T3VPUlFiQQ?oc=5",
-      "published_at": "2026-12-09T08:33:46+00:00",
-      "ts": 1796805226,
       "tags": [
         "CÉRÉALES",
         "MACRO"
@@ -568,6 +565,17 @@
       ]
     },
     {
+      "id": "0dd88863052e",
+      "title": "Indonesia secures its fuel supply at the cost of its food and forests",
+      "source": "East Asia Forum",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa0ZUTlItRFpnUkwzNDRmQjlzbnNwTmZTd0VlY3dHdXRyek1fWlhjd2lZRTIyMm4zMTBybHpZVEIzY3ZPZUd3ZkRKd0cybHJfYzZkQ2ZwdkRpVE9VTFNKY0kxYW5qXzJIWWlUOHBOV3FMN1hBakRkMWtXS0s2eThXQjRoVjZDNU1ZMEhNbVBSMVRCcTlkZEdpa3NPeGdqUzhEWnlQT2o2X0sybG8?oc=5",
+      "published_at": "2026-10-07T07:00:00+00:00",
+      "ts": 1791356400,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
+    {
       "id": "7e1914f2cbfe",
       "title": "Grain Markets Mixed as Traders Await USDA Stocks Report",
       "source": "Farms.com",
@@ -665,17 +673,6 @@
       "ts": 1786518000,
       "tags": [
         "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
-      "id": "3476523b66ff",
-      "title": "USDA Report Looms as Grain Markets Brace for a Volatile Yield Surprise",
-      "source": "AgroLatam",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGxXbng4RDg3bUFYQW9nLXhONFNKbzY2NDBmTUdNYUFHSjA2TVV3U2pIS0l6OW5TU3d6TmRsWWZOWkRfZFlQS3BLakJIQWYxcTc3TXNRdnBnM0dfeGFqa05oVzFfSF94Q0NTNHdVY2FxZTdQbWZmd1BiVVY2VE5yLVAzdnNzVktBLW1hc2V4c0o?oc=5",
-      "published_at": "2026-08-12T07:00:00+00:00",
-      "ts": 1786518000,
-      "tags": [
         "MACRO"
       ]
     }
