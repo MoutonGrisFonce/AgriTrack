@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-15T03:47:24.186301+00:00",
+  "updated_at": "2026-12-15T05:28:20.816865+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "59c3dfa52a8e",
+      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
+      "published_at": "2026-12-15T03:58:39+00:00",
+      "ts": 1797307119,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "64ecbc07a0b3",
+      "title": "SPIE Cours Action SPIE, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50ZFV1eTg5ZHI2TEllWU5KY3d4ZVBQUnF6aG5iaGxSQkdmUXU2azBRUVQ0MFFreVhYR1VSbkhCX3B6a2lka3NLcWlIX1E5LVRmOFlv?oc=5",
+      "published_at": "2026-12-15T03:31:12+00:00",
+      "ts": 1797305472,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "f9861ea39806",
       "title": "Crop Market Update: Todd Hubbs Digs Into Acreage Shifts, Drought Impacts, and Global Grain Markets",
@@ -25,34 +47,23 @@
       ]
     },
     {
+      "id": "d0638a310896",
+      "title": "ICE review: Canola selloff continues Monday",
+      "source": "Country Guide",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZzlrQUhKVzRHazlHd2lPNGgwQWFiY1RoV1FuaGUxSEhFcmRQTnQ4SzY2cjQxcEI2NEExTVJkODRIY0M3MVZSd1Y2YThMaXNqQ3NjUWFEWlRzdDRzb1B6Q1EwQ1Zac1NYMWR3QjZjOHFPU0lsVDI3WlpnVzBNYS1NMlYydWJPakh4RHd6MldLUQ?oc=5",
+      "published_at": "2026-12-14T20:43:25+00:00",
+      "ts": 1797281005,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "a10a89a51567",
       "title": "Closing market update: Canola downturn continues | Dec. 14, 2026 - Manitoba Co-operator",
       "source": "Manitoba Co-operator",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWmJTLXlsUzhGYzZjN1U0RjFycTFlQUtXX1lfc1JfRzhVZmdlbmM2dU1jcHd1ckVGakRTU2NmUjY0TWZQMmNMRzNSbjMtZ3dpUlZzTDNuUExCYlNTTWJNY1VyUUhwQVRVU0ZGVGI0SHFJR2NHUGZuUm5ELWNZdHcxX3MtWmJMMlFJRTR0ejg4QndHM0hudG9YUUpfRkNkLVRmNEE?oc=5",
       "published_at": "2026-12-14T20:23:28+00:00",
       "ts": 1797279808,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "8350aab522f0",
-      "title": "ICE canola continues lower Monday",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pYTlCMWpPak4tUGJ5dE9sSWUtS1NkcjhFVEhhQVl1R2RCbDBSUTlMR3lsRFpnUHJUQ2VNQlVKRnlyM2dqVEtNdEFjSnJUSFlnUm1GamRNUF84UTN5TG12UXZ6UkVCa0tOZ1FWYzNfaS1VZVRDbFhGcDFkM2lidw?oc=5",
-      "published_at": "2026-12-14T17:02:14+00:00",
-      "ts": 1797267734,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "83a47a9fbb92",
-      "title": "ICE canola extends downturn",
-      "source": "Country Guide",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kMmM0NHZJenE4dzFkcF9XR3NnRGRYOGtMemZYV21IVFl6dFAxc3o5Q3FxNHJOMjZYUDdYZEVSXzlHYS05Qjg2bmdHcVVyUkZpdGVfOEYyeEJ4M3NnNnpSczdOWTFjSGxCNVdzTGdVVk4wb1BSNms0TEF2clhjQQ?oc=5",
-      "published_at": "2026-12-14T14:47:31+00:00",
-      "ts": 1797259651,
       "tags": [
         "COLZA"
       ]
@@ -66,6 +77,28 @@
       "ts": 1797259320,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "83a47a9fbb92",
+      "title": "ICE canola extends downturn",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ENFFtSGU3WkN5MGRfMDA4QzdiSTUyMUZSMjBsOWlrSjJFbTI5ZUlaamNEeWpGZWMzM3ZCYWtkWDg5ZjhBNjBRTHZrbjlZSDJydG1JRDVJX21kdnNPSEVzUlM1ZFhaQkJFSktLTW9iV3BuU3dSUTFIUQ?oc=5",
+      "published_at": "2026-12-14T14:40:02+00:00",
+      "ts": 1797259202,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "4153d0ad42bc",
+      "title": "ICE Canadian Canola Board Margin Index Close – Dec. 11",
+      "source": "Alberta Farmer Express",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN3NBWmZjQ3Y5ZnVUS1VGU2JSMHNoa2poU09Xby1GQVlGb0FUcnFOMVhfNEVuMlVNT1VqclZCNDNySTJGanlpb2tQdEFuYS1Qc1puS0xXZ01WM01tQ3RFNUdYNmdLTHBKZkVzNkI3VFhzRW5iSk5adUdkRFk1Y0cwbzN1cWprbkdPdmFwYnVsMTQ1RHRfTGNCbzlwVmotNzRRVUE?oc=5",
+      "published_at": "2026-12-14T14:12:37+00:00",
+      "ts": 1797257557,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -99,6 +132,18 @@
       "published_at": "2026-12-14T10:26:00+00:00",
       "ts": 1797243960,
       "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "f2b3f637ef61",
+      "title": "Le colza remonte sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVTM4UlptcndnWkdPM1ZvTDBnYk5XNmdJXy1Za1duX0xudUNrMnh2YmFUbzBnMExwUFBMdXpqWWF5WVJXTmlUTFpkMW8xQ2xHLXYtNE12OFk3T3lac1M5M3FhdE9jZGxMRkNzNTQzYklJT0RGSzI0bnFLTTdlcElYZi1ZZkVObUkteVBmTGl2UzZuYkRBdjhiYVU4bTNkQdIBowFBVV95cUxOTGdCVXJZYWZhcl9nczJySGlMV3VDUmpPTUJoS2Vrdk9Ha1ljY01ZOXNBUnk4cWZvSzVMNmtuOXZDN1VuSnNJaGhkaV9yRGtjei11RjNrUk5zZV9GSEloZHhKenppZm8tTUNPRjNKSldaWmN4QlFfXzhlQVhJZ2dWbjVzWDcxZTVaYVVfb2M4WWVYSjZTSW5UZk9hNHFkRXJtcEVn?oc=5",
+      "published_at": "2026-12-14T10:23:00+00:00",
+      "ts": 1797243780,
+      "tags": [
+        "COLZA",
         "CÉRÉALES"
       ]
     },
@@ -140,17 +185,6 @@
       "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
-      "published_at": "2026-12-13T08:00:00+00:00",
-      "ts": 1797148800,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "be60a0561e66",
-      "title": "VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81dFRQMXV6RUpQQmtqcGVSTFhJa2dsVVlfdElHcXlkOXZraS12QlFTYmY5NkVqYVBuTFRtLW0wbU1jbUdOOF9TY1FFSm0xTjJp?oc=5",
       "published_at": "2026-12-13T08:00:00+00:00",
       "ts": 1797148800,
       "tags": [
@@ -257,17 +291,6 @@
       ]
     },
     {
-      "id": "e0ae423d11a3",
-      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
-      "published_at": "2026-12-11T08:02:00+00:00",
-      "ts": 1796976120,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "68f1b173d340",
       "title": "L’USDA revoit à la baisse les exportations américaines de maïs",
       "source": "La France Agricole",
@@ -290,28 +313,6 @@
         "COLZA",
         "CÉRÉALES",
         "MACRO"
-      ]
-    },
-    {
-      "id": "1fbed069ecda",
-      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
-      "published_at": "2026-12-11T08:00:00+00:00",
-      "ts": 1796976000,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "d63858395dc7",
-      "title": "Planned ceasefire snipes wheat prices",
-      "source": "Farm Progress",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mZGpWUmdxczNpcjQyLWM1OTJzejQzajRseVh0LTlweUdLa3hPVGROdkJPeTZ1MUYzS1FvT1JaU2g4Y1JaVXVEZm44bE5meFFyeFlHVE9wWElRbExqLTEwOGRUMTBlcFVNaGk0dEM4YWEwcmtfZHJLd2dR?oc=5",
-      "published_at": "2026-12-11T08:00:00+00:00",
-      "ts": 1796976000,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -412,17 +413,6 @@
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNjhpMFJ3OTUwTGdBU09STzNMOUFEa0ZQc0Q5SXlnT3BrRVRvWlY0QVVuZlpEbUxLS05TRDRjOW5OSW5rQnpCZDFTZ1Vnem90YS1tTEpuaVhNREVzeUtpdjRhR0F6cUNacUhLRUdER2UweTNITVAxNHR0WVEzQ3hWejJqbjl4ZUUzekdxWEhTY0xaOEtkcU5QT3NHQ2xrOEJhaTJkczh0SEdoVjdNallTcUQ5eEpsX1p5VHkzUjJvdGdLNk1TS1E?oc=5",
       "published_at": "2026-12-09T22:00:01+00:00",
       "ts": 1796853601,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "3a165042a252",
-      "title": "Canola futures continue higher Wednesday morning",
-      "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVkJjRlRodkFDRmlIV19uMHY0T2JTemVPNWc3eG1MNHhhelU3aTRBc09sVE5uY1VDVFllcUFrc1JHSmFmeWRIYnJtR3JHOGJwUzVoVlZNUUJlbDRDQk1sTEJlUXpMa2ZPZW1YaTR2NXZrNElpa2dCNTZZd1V3TURqbWdlUDBYck15eF9jeldQazR6TjlEU1dSMVBPNWg?oc=5",
-      "published_at": "2026-12-09T14:32:33+00:00",
-      "ts": 1796826753,
       "tags": [
         "COLZA"
       ]
@@ -674,6 +664,17 @@
       "ts": 1787036400,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "e60a3fc77204",
+      "title": "Drought and heat: Twin woes punishing Europe’s economy",
+      "source": "The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd2o2M2hETkZpcENJRndHVk9YdlRFc3d5NnYxeE1VUVo4YlBHbXNSbTVhNTFwQ0xPNFl4OUhvMVpGTzFJQXp5d3NVUmh2b2tNR25uTGF6RlJReXdXX1FBSy1ZS0pjdmNwaHNfMnBLeU9Ha1NIeUl2S0E1MVNlaHRzZUFybGJqekl0RkI4cnh6ek1xTlZYV0NnZV91UGhRY2lxNXBFNVFZSXhMNlJvU0ZaS1ZWUFY5NGxz?oc=5",
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "ts": 1787036400,
+      "tags": [
+        "LOGISTIQUE"
       ]
     }
   ]
