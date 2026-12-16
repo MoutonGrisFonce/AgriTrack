@@ -1,18 +1,7 @@
 {
-  "updated_at": "2026-12-16T22:24:10.186184+00:00",
+  "updated_at": "2026-12-16T22:57:23.454050+00:00",
   "count": 60,
   "items": [
-    {
-      "id": "e0ff137e34b3",
-      "title": "ICE canola weekly: Futures fall, but fundamentals still bullish",
-      "source": "Grainews",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbEVCX3l0NC1WaVFnZy02REhjLVNSaGRqd0dBUFY1WnFlMHBZckhlei1WaHdyX0FHUHhweW5xMkVkQlI3bmtQODRDVXAxWllOejZLRTNKcXVvZjlmaFZWZ3BUTjJKTU1ZWmw1SmpDOTJxbFF0anhUZ0VoS1h5Q1h0cnRmOXU1SGhYcVZJVHBsUjl5cWE3SGdN?oc=5",
-      "published_at": "2026-12-16T22:04:58+00:00",
-      "ts": 1797458698,
-      "tags": [
-        "COLZA"
-      ]
-    },
     {
       "id": "ee2357890ab6",
       "title": "ICE Canada Weekly Outlook : Canola Futures Fall, but Fundamentals Still Bullish",
@@ -33,17 +22,6 @@
       "ts": 1797444711,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "e8c8201f028d",
-      "title": "États-Unis : le blé progresse, le maïs du golfe recule - Actualités et statistiques",
-      "source": "IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZUczYjRsdWZTa0dYNTRRQ0Jua3F3TG4xMFA1Y0ZiTG44UmoyOEhoQ2UyZWZKVVJYbEd4eS1jbHJsME00SDgxaGFweGtXTk5ndjRGbHlNejM3bGxfc29abk52V0ZRUDM2VWtOcVRtVll5WU5MNGZCYWswSE5iaU1kZDhGc2piVHZXOTR5VA?oc=5",
-      "published_at": "2026-12-16T17:21:55+00:00",
-      "ts": 1797441715,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -422,6 +400,17 @@
       ]
     },
     {
+      "id": "045900e95b6e",
+      "title": "Après une récolte 2026 « calamiteuse », les producteurs de maïs appellent à un sursaut - La Vie Économique du Sud-Ouest",
+      "source": "La Vie Économique du Sud-Ouest",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOb3JVSC10Y21CR0diMDBNcmQ3dlktb0MwRFlkNldmaTVSMTh0bk5LNjI4UVFpai1MNl9VcV9rdHZOM0o1TzBGdmNpOGIyRmFkN0ZnS0JJYzcxSGJHUExYUGY1MFJ5RElBN3djNUo5YVEwemg2LW1wcjEzTXNMWWYxS3RNQmt0dWZuLTUyeDBaTFB4TnJZWVlBWThlWVIwaE1qTjdaRTFWVk41VnFUdGJBdC1wWWJTYW9SbHpaYlF5bVVOQQ?oc=5",
+      "published_at": "2026-12-10T13:00:00+00:00",
+      "ts": 1796907600,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "2926c0ec61c0",
       "title": "Les cours du blé et du maïs à contrecourant sur Euronext",
       "source": "La France Agricole",
@@ -439,6 +428,17 @@
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNjhpMFJ3OTUwTGdBU09STzNMOUFEa0ZQc0Q5SXlnT3BrRVRvWlY0QVVuZlpEbUxLS05TRDRjOW5OSW5rQnpCZDFTZ1Vnem90YS1tTEpuaVhNREVzeUtpdjRhR0F6cUNacUhLRUdER2UweTNITVAxNHR0WVEzQ3hWejJqbjl4ZUUzekdxWEhTY0xaOEtkcU5QT3NHQ2xrOEJhaTJkczh0SEdoVjdNallTcUQ5eEpsX1p5VHkzUjJvdGdLNk1TS1E?oc=5",
       "published_at": "2026-12-09T22:00:01+00:00",
       "ts": 1796853601,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "b5c15ddd2549",
+      "title": "Rapeseed Prices Fall in Europe, 9 Dec 2026: EUR 0.55/kg FOB",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUlAyZU1kOU0tbzE4eGtRRDNEMFdqQXB6MzIzS0g0RDBWOGtQSVk0QXNNQ3ZLSEtWNERqQWZkMVQycnNnU0FwWEVyZWN3UVFsaFJFblROZkNudlFQMlhXUTBkaXRDSGJzN1htdjlhbjdDNnY3NG0tZ0N1aEcyWlV5dm85SG5leUhRLThKbXZGOXNuakRxM1JlODltbw?oc=5",
+      "published_at": "2026-12-09T07:54:35+00:00",
+      "ts": 1796802875,
       "tags": [
         "COLZA"
       ]
@@ -546,17 +546,6 @@
       ]
     },
     {
-      "id": "7e1914f2cbfe",
-      "title": "Grain Markets Mixed as Traders Await USDA Stocks Report",
-      "source": "Farms.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT1JUWWNwWlhpYkNORFVONVBWMzVUdWdQeHJaal9ZWmFxSXFYMkVZYTNCVk9wbENla3pVQ1JQalhBTjZNYU9NeG00Zmpfdk44ZElZbTdJUXQyRG53U1kwbm9Zb1ZjTXVtSl93blVvR3AzNllpR1B6dmVsUnR4cXBJcTBDN29jVGk2QW1oWVhzYi1yZUl6Y3lhWmdmVFVnY013Z3U0?oc=5",
-      "published_at": "2026-09-28T07:00:00+00:00",
-      "ts": 1790578800,
-      "tags": [
-        "MACRO"
-      ]
-    },
-    {
       "id": "3bce1809a2fd",
       "title": "Three industry leaders shortlisted for Fleet Europe Hall of Fame 2026",
       "source": "Global Fleet",
@@ -610,6 +599,17 @@
       "ts": 1788418800,
       "tags": [
         "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "a5c5d41090fa",
+      "title": "Grain prices surge as heat and war risk lift U.S. farm revenues",
+      "source": "AgroLatam",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU3lRaDBXTS1pZnJ2cUJObmNKb0tmbFFNMzhzVTF6cldvc0ZnYzVEcjc5bGh4XzEzb0h6UU51SFhkYi1jU05DN1NBYVdzcEh4Z2dpZ2NxZkVsaTFEWTZ6azlrdHVTbWY4M2t4ZFhLNjZ4ZzAwdGVIMUhENlNWeXJRSXRfbnZzejhEMXJtTXBJeVM0NjQ?oc=5",
+      "published_at": "2026-08-28T07:00:00+00:00",
+      "ts": 1787900400,
+      "tags": [
+        "MACRO"
       ]
     },
     {
