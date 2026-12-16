@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T06:20:52.252096+00:00",
+  "updated_at": "2026-12-16T07:30:21.212573+00:00",
   "count": 60,
   "items": [
     {
@@ -20,6 +20,17 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
       "published_at": "2026-12-16T03:19:25+00:00",
       "ts": 1797391165,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "64ecbc07a0b3",
+      "title": "SPIE Cours Action SPIE, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50ZFV1eTg5ZHI2TEllWU5KY3d4ZVBQUnF6aG5iaGxSQkdmUXU2azBRUVQ0MFFreVhYR1VSbkhCX3B6a2lka3NLcWlIX1E5LVRmOFlv?oc=5",
+      "published_at": "2026-12-16T03:01:22+00:00",
+      "ts": 1797390082,
       "tags": [
         "CÉRÉALES"
       ]
@@ -53,17 +64,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
       "published_at": "2026-12-16T01:04:21+00:00",
       "ts": 1797383061,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "e43437ed79bc",
-      "title": "VIRIDIEN Cours Action VIRI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15WlZRN0ZxanJKSXNxYmE2WlgzcGRVNGhublZBWjhxS2YwT19NSzh1aWYwYWdTWlltRkdiZ3VjRlhvMDlmRFRDTndhY0ctc3U5U2JV?oc=5",
-      "published_at": "2026-12-16T00:53:06+00:00",
-      "ts": 1797382386,
       "tags": [
         "CÉRÉALES"
       ]
@@ -103,17 +103,6 @@
       ]
     },
     {
-      "id": "6064e0ac0131",
-      "title": "Radičević and Raičević Enter the EHF Hall of Fame 2026",
-      "source": "KarloBag.eu",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeFFycWFkNU90NzQ3TmxkTzdNVXk4aFQxQjdqcjFhRmpKb3BPcE9SNlk5WHB4S0Q1blZvUjRaZC1wNVI0bTBDcHdZYjNSX1N1UjA0MlpjMHhnOUZtUXFqUjNPWkhQVWgtM05MSl9XbFRBWXJFcFA4YllITFp3Ujl5c1A4Tzh4bTctd2FobjdlNGJ2MFFvSDlEQ3dDa2hOaU5ld3ZCcXRhWXFYblRYWUFPM2luSDktSkVw?oc=5",
-      "published_at": "2026-12-15T14:09:35+00:00",
-      "ts": 1797343775,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
       "id": "929383c819cb",
       "title": "Global grain markets face pressure amid peak export season",
       "source": "Agriland",
@@ -131,6 +120,17 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR3ZDNnFNSWlBTGx1LWNBVURlVzJiSXpjWWZMWV9nd29TalVoNUE0djB3N29qdHIyclplNGVWaTN6U1ZmYjZRYV9uVFNCcTdyT25qRzVCTXdmbTdhUWota05BWEVmYnVwcFo5YkNPcjFqZHJObGh6TTgzZnl2MXQ5UWIydkVmaDJjWm9jTVV6c3lGMWMwQ0MwT2ExcXpSTjVN?oc=5",
       "published_at": "2026-12-15T12:58:17+00:00",
       "ts": 1797339497,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "d6701740906f",
+      "title": "Rapeseed and canola futures decline amid weaker demand",
+      "source": "УкрАгроКонсалт",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU2lWdC1XQVZxRDNuNDNSNFIwZUlxVkF1eHRBTURjZXUzX3NvVWljeHdEWDVWQm5zdVBtbEJFT2RqYUU2UFg0N05ndFZidEdJdUpyZGlvcUFMSmQ0LWVzMEtKMVEtNmNjNW5RemdyNWJKd0VBM0pTSWxZdXZ4ZjhYTHpMX2xpT0VQUmJjTC1TeG1BVzBh?oc=5",
+      "published_at": "2026-12-15T11:12:40+00:00",
+      "ts": 1797333160,
       "tags": [
         "COLZA"
       ]
@@ -216,17 +216,6 @@
       ]
     },
     {
-      "id": "092e9c64b313",
-      "title": "Rapeseed Prices Fall in Europe, 15 Dec 2026",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR3R6eWVGX21LRUtCaXJxaktUbW54S0dRU1FSNmdrTnBKekUyaDVia05aS3hNOFhUV0U1RnNMbjNwMW05RlpxTFVmTXNCMG1FcUVveTRQeWpKNDVKVXRfWVphWVhVcll2aGRhQ1RNVnlqLVVXX2Zzbmc2d3VrRUdpUWE5emxlSDc5RDdv?oc=5",
-      "published_at": "2026-12-15T07:36:36+00:00",
-      "ts": 1797320196,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "f9861ea39806",
       "title": "Crop Market Update: Todd Hubbs Digs Into Acreage Shifts, Drought Impacts, and Global Grain Markets",
       "source": "Oklahoma Farm Report",
@@ -263,10 +252,10 @@
     {
       "id": "83a47a9fbb92",
       "title": "ICE canola extends downturn",
-      "source": "Country Guide",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kMmM0NHZJenE4dzFkcF9XR3NnRGRYOGtMemZYV21IVFl6dFAxc3o5Q3FxNHJOMjZYUDdYZEVSXzlHYS05Qjg2bmdHcVVyUkZpdGVfOEYyeEJ4M3NnNnpSczdOWTFjSGxCNVdzTGdVVk4wb1BSNms0TEF2clhjQQ?oc=5",
-      "published_at": "2026-12-14T14:47:31+00:00",
-      "ts": 1797259651,
+      "source": "Canadian Cattlemen",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLVZ5SzVOMHh6cFJHeUR6dFF2MnAxVDlWVnpjaC13LThZcG80Mm1xem8tWGhPTnBKaDBfUG5Dc3Voelo1Mjd4SzNXWnpLVS1kelpRTFFyclhCOEp5Y1QzcTk2NVhyQ0tabkJ3OUhURnJkN0J0ZkJtQUs3WmVLT3A1dWxSMA?oc=5",
+      "published_at": "2026-12-14T14:45:11+00:00",
+      "ts": 1797259511,
       "tags": [
         "COLZA"
       ]
@@ -352,10 +341,10 @@
     {
       "id": "9700137cd3b2",
       "title": "Canola futures correcting lower Friday morning",
-      "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNclAzaVM5cU5uZlRXUHJ6cHFTaE5TVjJZU1BnTmMyMTRKcWcwMUMyVTA1MWp1WFhXOEk0UWk5bHczVDJnXzRJX01kYTM2OExwdjlzcGtWM1JOenQ0UlBEYXNad1VxSE1iVkZkZFBsR0hkNXpubEJRcHhnQjc3Q0syVGpmbFBMLXJ6dEQzNnVzTEQ2ZnA0dUNCNUdB?oc=5",
-      "published_at": "2026-12-11T14:02:49+00:00",
-      "ts": 1796997769,
+      "source": "Grainews",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWWFVV3NVRENRNjVqRkVndlVoVG8ySnN6S0JiSnh0VG5wcDVLMUJtSDFMNVdKTk9va0dCRjFwMDBDTU5TQi16SkpxMWY4YTU0dmw3TGw1d0dxanZfQTRkNFQ4NTI5b2JpYXF6M2VnYXJ1ZkJrTFI0alVoNjZDUFM5ODd4Y0RVQ3VmbndpMjNn?oc=5",
+      "published_at": "2026-12-11T13:58:37+00:00",
+      "ts": 1796997517,
       "tags": [
         "COLZA"
       ]
@@ -409,21 +398,21 @@
       ]
     },
     {
-      "id": "045900e95b6e",
-      "title": "Après une récolte 2026 « calamiteuse », les producteurs de maïs appellent à un sursaut - La Vie Économique du Sud-Ouest",
-      "source": "La Vie Économique du Sud-Ouest",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOb3JVSC10Y21CR0diMDBNcmQ3dlktb0MwRFlkNldmaTVSMTh0bk5LNjI4UVFpai1MNl9VcV9rdHZOM0o1TzBGdmNpOGIyRmFkN0ZnS0JJYzcxSGJHUExYUGY1MFJ5RElBN3djNUo5YVEwemg2LW1wcjEzTXNMWWYxS3RNQmt0dWZuLTUyeDBaTFB4TnJZWVlBWThlWVIwaE1qTjdaRTFWVk41VnFUdGJBdC1wWWJTYW9SbHpaYlF5bVVOQQ?oc=5",
-      "published_at": "2026-12-10T13:00:00+00:00",
-      "ts": 1796907600,
+      "id": "937f7c40178c",
+      "title": "Meilleure récolte de maïs cette année, moins bon prix?",
+      "source": "Le Bulletin des agriculteurs",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcF9zbXZzUjNzb2Vpd2lzX0VlcDluUlE3YUp3UFFOaGZ2MjNYXzBxSGszQ0ctLVNPbGxqa2hRWUJwQVBSQUVGYlBpOE9wbnpSMEpNT2NhRHJjUFYzX2ZQczYtR1AwbXlzejViNlBtVFl6WmVPdXd4dFFlTmNsQnoyZXZCQ0FrdlJSenlWVXRyWFEzYzYyN2xudll3?oc=5",
+      "published_at": "2026-12-11T01:54:06+00:00",
+      "ts": 1796954046,
       "tags": [
         "CÉRÉALES"
       ]
     },
     {
-      "id": "8e6da10d4536",
-      "title": "Le blé tente de rebondir sur Euronext - Terre-net",
-      "source": "Terre-net",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa0E4Nkd2eWcyUUZUQ2dIS0R2Q1RGeDNsb201bU9HRmNMNVowZUlSQWpPTU01VTNvaHpUTXhxSlB4YWZ4dDFoTW1ONERTQ0lsQ09WXzFPNW9ZNmdFRFpFSFFYVm9uWW53aldLODRDMlJHOFdObjJwRnZidWRpRlNqM1NxX2UyWGNiQ1lRSzFuWDNDTTRWRERV0gGcAUFVX3lxTE80Q1d3T3Z5YWpaTXhCRTc3SHczN3NrNWtPbEJLZkN0dzlMaG56VmRmWDFqbzJVNUhpNTNBems4VS1JNlVhdFFRNndLWWZ0YUZ1cmx4S3J3MlhRc0FXVlB6QXU5WU9QbXZiSVoxclczS1J4c2psS05TcE5LMTg4dnFnb2h1X283SjNJZHRROHJJODNVMGJwNEFXemxfQQ?oc=5",
+      "id": "045900e95b6e",
+      "title": "Après une récolte 2026 « calamiteuse », les producteurs de maïs appellent à un sursaut - La Vie Économique du Sud-Ouest",
+      "source": "La Vie Économique du Sud-Ouest",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOb3JVSC10Y21CR0diMDBNcmQ3dlktb0MwRFlkNldmaTVSMTh0bk5LNjI4UVFpai1MNl9VcV9rdHZOM0o1TzBGdmNpOGIyRmFkN0ZnS0JJYzcxSGJHUExYUGY1MFJ5RElBN3djNUo5YVEwemg2LW1wcjEzTXNMWWYxS3RNQmt0dWZuLTUyeDBaTFB4TnJZWVlBWThlWVIwaE1qTjdaRTFWVk41VnFUdGJBdC1wWWJTYW9SbHpaYlF5bVVOQQ?oc=5",
       "published_at": "2026-12-10T13:00:00+00:00",
       "ts": 1796907600,
       "tags": [
@@ -461,18 +450,6 @@
       "ts": 1796853601,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "3b8a0581a837",
-      "title": "August WASDE Report Analysis: Corn Leads Market Shifting Trends as Wheat and Soybeans Face Dynamic Demand",
-      "source": "Oklahoma Farm Report",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40aWpsWUc2LTYzNkdJM09SeGVhd2xkcFRCQWpVNHFmS2FtN3o5alhiYUFlekpBMENYNjBuRjg4a1gtcjQ0bkR4eXp1dnJLdl9ldnAtOEtabVhuNTZqMXk0?oc=5",
-      "published_at": "2026-12-09T10:28:13+00:00",
-      "ts": 1796812093,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
       ]
     },
     {
@@ -623,6 +600,17 @@
       ]
     },
     {
+      "id": "3bce1809a2fd",
+      "title": "Three industry leaders shortlisted for Fleet Europe Hall of Fame 2026",
+      "source": "Global Fleet",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa3FLbFBIODlrNGxLcktlcElvTlhpLTJyRWdxY0Z4TDh4N0xoeGxaZmx4aS04WXBYSWlpcnlrNmVJTktjTnE4emxaald1cTJTQVZ3eDhIWHc5LXlFSWlkbmNzdS1NV0JtR2NSc1N1REM3SUdXTVZWZTM4WlU2cnJ3SHAtZzRPY21HS3JyZG1mVGhnc05teUhxMzg4S0RuV19XS3ljUENvUEZSZ2FnQzFzV0FfRmc2LUtjd09V?oc=5",
+      "published_at": "2026-09-24T07:00:00+00:00",
+      "ts": 1790233200,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
+    {
       "id": "7adb3d2e113b",
       "title": "Grains End Lower Post-WASDE: Is the Rally Over?",
       "source": "AgWeb",
@@ -676,6 +664,17 @@
       "ts": 1787814000,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "b61e97db821d",
+      "title": "Europe at 'breaking point' as extreme summer dries up waterways",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnU5aHNKT1ltaUl1ekxjNXdlSXN3UkVROHplelQydEhYSHdSTmpLeXpYN28tTTdOLXlWYUh6MEF3QmtJVWRPbjM5UEZsUFoxekpQVFFtbDdtVERJVGZ0MEZ3SERwWi1FZi1zcG9fOV9MMnVjNGpkLUIyS29WeTVDYWsyd0Z6bFNFUWJKaHhtRmFxQnU3bmc?oc=5",
+      "published_at": "2026-08-23T07:00:00+00:00",
+      "ts": 1787468400,
+      "tags": [
+        "LOGISTIQUE"
       ]
     }
   ]
