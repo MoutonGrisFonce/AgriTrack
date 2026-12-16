@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T22:57:23.454050+00:00",
+  "updated_at": "2026-12-16T23:24:49.794428+00:00",
   "count": 60,
   "items": [
     {
@@ -36,12 +36,23 @@
       ]
     },
     {
-      "id": "765d18c04791",
-      "title": "ICE canola rebounds",
+      "id": "1f30fbca3060",
+      "title": "ICE canola rebounds - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2ZFVyX3FKOGZGbTN0b3VySHAtMGpXOVRGekNwNnoyTHRrX2ZiaHpHRlN2OW9xT0hNVXdSMmpZUkVoTFNVZlhGa2FvMU9XakUzTFZHaWdtM01OS3VfT2hzUXhucFdxNWNwdFFjazhFODRJNVdGQjdWRDRB?oc=5",
+      "published_at": "2026-12-16T14:33:15+00:00",
+      "ts": 1797431595,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "f5d9e1388ed4",
+      "title": "ICE Canadian Canola Board Margin Index Close – Dec. 15",
       "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FUTZvRE4wMUx2ZnNKQi1sdUZRNWQtWUpzZHRIZHJUcXNhcXdzYjFYcHp5TEhGWmJuT2FhVkFuX2JYVTQ0R0V0UUFUeTNMV3Nvd2JROWVGYVRpNWNTSU1raWs3UkNla1Rpemw2YVh3UWtoOXVDZTVWNQ?oc=5",
-      "published_at": "2026-12-16T14:13:42+00:00",
-      "ts": 1797430422,
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMmp1VGNMRXNBZTZnSEtDRC1URU9tWXZNbi1QMWdiWmxtSGtubFFVRlFUYldqdnctZ2FIQUlTZGV4a2R2c1RsaE1CcW8yZi1JdmdKRHNMTHRGUnduME1IbWYydkU4azY4eGNPWnZsQzAzdjJnTUVJUDhFM3pQRnRPTDNaWS1yNUQ4OWp4Y3FVLXNWVVltZmp2ejFCWVF3ejVZ?oc=5",
+      "published_at": "2026-12-16T14:00:13+00:00",
+      "ts": 1797429613,
       "tags": [
         "COLZA"
       ]
@@ -270,17 +281,6 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa1RPenhFcGtqcDNkXzlzRmhLSThidXlJREJJWjdoS25HeTBsS3d3cmhJWWd2dTM0ZHRTVnBGd0hIZTRobmYxVzA3UkYxMkx4Qlp4MXE5SlZZbWlacEpqZ1JfS3VLZFZOYWZ0MGhIaWxDLWlCX19pSGZCYjdvcVFjeVJwUWJlS0FiLUphV0hEMEFWUdIBlwFBVV95cUxPZXBwYTJmS3FIMF9GcDNqbDl5SHV4eHRhbTNVSXRVOEk5NkxWU1VRdThuTVJpMGVuS2U0NHFXeW5IRVlDeFlkaEZyMm10RWdyOHVnal94YUdMd2IxdTZJZ09YbnJRTGx0NnR1OElISU5rdFhkRkhSd0RHWUVKWXFaZHVDU1J4ekczMjhDNkpsX1lRa1F0M3Nn?oc=5",
       "published_at": "2026-12-14T13:00:00+00:00",
       "ts": 1797253200,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "da52795e035e",
-      "title": "ING relève son objectif de cours sur Euronext",
-      "source": "Zonebourse",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdHNxN3pXRElFRldGSkRaSFJ4UmhfNzREVDV5dkh1SzMtSVZ1cXdOQWhld0pJQ0xrc3dOOVQ4ckUydFp1eVNDcjBoWlRjQmZKWTFGSm0zNDAwUk9JTXVpQlVDRXpTTzFNVWNJajN0blRVRVFtZWxWLWVweTZ1SkRLemU1V2VhRFhUNFptVE9lUUJaWEpYYUM0aVlZRHZtODF1YXBWSG1PUERPUQ?oc=5",
-      "published_at": "2026-12-14T09:04:19+00:00",
-      "ts": 1797239059,
       "tags": [
         "CÉRÉALES"
       ]
