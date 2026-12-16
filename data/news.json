@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T20:25:32.444324+00:00",
+  "updated_at": "2026-12-16T21:04:28.871660+00:00",
   "count": 60,
   "items": [
     {
@@ -11,17 +11,6 @@
       "ts": 1797444711,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "e8c8201f028d",
-      "title": "États-Unis : le blé progresse, le maïs du golfe recule - Actualités et statistiques",
-      "source": "IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZUczYjRsdWZTa0dYNTRRQ0Jua3F3TG4xMFA1Y0ZiTG44UmoyOEhoQ2UyZWZKVVJYbEd4eS1jbHJsME00SDgxaGFweGtXTk5ndjRGbHlNejM3bGxfc29abk52V0ZRUDM2VWtOcVRtVll5WU5MNGZCYWswSE5iaU1kZDhGc2piVHZXOTR5VA?oc=5",
-      "published_at": "2026-12-16T17:21:55+00:00",
-      "ts": 1797441715,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -287,12 +276,23 @@
       ]
     },
     {
+      "id": "c92e89126458",
+      "title": "Les céréales hésitent sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVXpHZFZPTEJtZ0R5WXBTRXo2X1JRNnVqLVlDMEl1aFBGYnNXaENqRHVMd0VtRDdPUFJHckhkbzZIZGZsSWQ1VmJ0ZnlkcG5FQTQwdHpIMTRSSEZhM3BBekhKVF95c1NZcllrbFlrLUtDV3VjYk5BZURXVVlUUkhOYU9TRzFZSE9yR3BYVHllTzF1LVExQno1X2swOVJYVGduQ2fSAacBQVVfeXFMT3VRMlVRNjRQSWU5Vl9RblA0amJHaElmTEdTa0Q5SDJJX1hIOWVpZlROZzhvOVh6ZnR3QUJqRUZ4QUN6VDFLSFBJVEViTzFNaHZGS1MwaFpudHlxVUNJQm9teXNSOHk1eDRyRThWTHFqV2NuOG55akk4YTNQR2Jqd3VFYmMzbHlDMDBQYlBiYl96dGUyUER6T2lWbTFqRmtpVUNXQnNWNzA?oc=5",
+      "published_at": "2026-12-14T10:26:00+00:00",
+      "ts": 1797243960,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "da52795e035e",
       "title": "ING relève son objectif de cours sur Euronext",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQaWhhdFVpSjBuSktRUE1GbWlsQ1A1dHo5dkd5emJxSXFQb1hWTjV2bHhHR01FaHBRdkNvdTM5TmlvRjlZMUNVS0tURjF4eEJDZ2JHcklBc2o0cVVVMmxtaWRRTUtrUTE3akU0YXRub3IwYUtfekRuSndINnVUN25IOGJUOWJhVGp0MjI1X1dlbUpLeGQ0T0czWmp5VF9vWVlzQnVhZFc0VVZnVFh5dnY1R1Rhd2Fwd2x1bm1MM3AxUW9uWUgyaFhNZEY1UGIxVU1zMmwwMHM5bVhQQ2JTWXhWWHU5dUhNai1yRGNMbUpicnY2WlNVcE1QSThB?oc=5",
-      "published_at": "2026-12-14T09:02:00+00:00",
-      "ts": 1797238920,
+      "source": "Zonebourse",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdHNxN3pXRElFRldGSkRaSFJ4UmhfNzREVDV5dkh1SzMtSVZ1cXdOQWhld0pJQ0xrc3dOOVQ4ckUydFp1eVNDcjBoWlRjQmZKWTFGSm0zNDAwUk9JTXVpQlVDRXpTTzFNVWNJajN0blRVRVFtZWxWLWVweTZ1SkRLemU1V2VhRFhUNFptVE9lUUJaWEpYYUM0aVlZRHZtODF1YXBWSG1PUERPUQ?oc=5",
+      "published_at": "2026-12-14T09:04:19+00:00",
+      "ts": 1797239059,
       "tags": [
         "CÉRÉALES"
       ]
@@ -581,17 +581,6 @@
       ]
     },
     {
-      "id": "7e1914f2cbfe",
-      "title": "Grain Markets Mixed as Traders Await USDA Stocks Report",
-      "source": "Farms.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT1JUWWNwWlhpYkNORFVONVBWMzVUdWdQeHJaal9ZWmFxSXFYMkVZYTNCVk9wbENla3pVQ1JQalhBTjZNYU9NeG00Zmpfdk44ZElZbTdJUXQyRG53U1kwbm9Zb1ZjTXVtSl93blVvR3AzNllpR1B6dmVsUnR4cXBJcTBDN29jVGk2QW1oWVhzYi1yZUl6Y3lhWmdmVFVnY013Z3U0?oc=5",
-      "published_at": "2026-09-28T07:00:00+00:00",
-      "ts": 1790578800,
-      "tags": [
-        "MACRO"
-      ]
-    },
-    {
       "id": "3bce1809a2fd",
       "title": "Three industry leaders shortlisted for Fleet Europe Hall of Fame 2026",
       "source": "Global Fleet",
@@ -645,6 +634,17 @@
       "ts": 1788418800,
       "tags": [
         "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "a5c5d41090fa",
+      "title": "Grain prices surge as heat and war risk lift U.S. farm revenues",
+      "source": "AgroLatam",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU3lRaDBXTS1pZnJ2cUJObmNKb0tmbFFNMzhzVTF6cldvc0ZnYzVEcjc5bGh4XzEzb0h6UU51SFhkYi1jU05DN1NBYVdzcEh4Z2dpZ2NxZkVsaTFEWTZ6azlrdHVTbWY4M2t4ZFhLNjZ4ZzAwdGVIMUhENlNWeXJRSXRfbnZzejhEMXJtTXBJeVM0NjQ?oc=5",
+      "published_at": "2026-08-28T07:00:00+00:00",
+      "ts": 1787900400,
+      "tags": [
+        "MACRO"
       ]
     },
     {
