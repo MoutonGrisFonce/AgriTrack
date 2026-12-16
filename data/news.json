@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-16T17:09:07.634402+00:00",
+  "updated_at": "2026-12-16T17:42:59.611618+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "e7ab4b9cb787",
+      "title": "SMELIIIIA2FRNDEC61 (NL0015000OD4) - Cours Obligation | NL0015000OD4 - Cotation EURONEXT AMSTERDAM",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlpXYmthMXlyS0NQWHF4U19wWS1FY0wxVVByNU5SV2FxUkZIMUZvNWQ4X3c1YmtzNkxZM1dYMEYxR01CZWV4N3A3SjE0NExGUjIwY3lJekhnOHFSbDZRQXNlWjBBaFU4RVBfcC00enBNeG1weHNVajVwUzFMTmRtNzdfVTJLR0xtTUVOcXM1bGYwRGlRSDhOazBOWnFDRFUwbERiQV83VUVtS3NER29LQ21EY0s0QUVm?oc=5",
+      "published_at": "2026-12-16T17:08:59+00:00",
+      "ts": 1797440939,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "765d18c04791",
       "title": "ICE canola rebounds",
@@ -298,17 +309,6 @@
       ]
     },
     {
-      "id": "59c3dfa52a8e",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published_at": "2026-12-14T08:00:00+00:00",
-      "ts": 1797235200,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "c1e42f8b2b87",
       "title": "Marché des céréales du 15 décembre 2026 – Des cours du blé et du maïs partagés entre rebond technique et pression de l’offre mondiale",
       "source": "Réussir",
@@ -581,6 +581,17 @@
       ]
     },
     {
+      "id": "a5c5d41090fa",
+      "title": "Grain prices surge as heat and war risk lift U.S. farm revenues",
+      "source": "AgroLatam",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU3lRaDBXTS1pZnJ2cUJObmNKb0tmbFFNMzhzVTF6cldvc0ZnYzVEcjc5bGh4XzEzb0h6UU51SFhkYi1jU05DN1NBYVdzcEh4Z2dpZ2NxZkVsaTFEWTZ6azlrdHVTbWY4M2t4ZFhLNjZ4ZzAwdGVIMUhENlNWeXJRSXRfbnZzejhEMXJtTXBJeVM0NjQ?oc=5",
+      "published_at": "2026-08-28T07:00:00+00:00",
+      "ts": 1787900400,
+      "tags": [
+        "MACRO"
+      ]
+    },
+    {
       "id": "14e8a0c6c921",
       "title": "Washington state agencies break biodiesel mandate again",
       "source": "Capital Press",
@@ -666,17 +677,6 @@
       "ts": 1786690800,
       "tags": [
         "MACRO"
-      ]
-    },
-    {
-      "id": "a24fcf89b7a4",
-      "title": "This is how the Celts lived and ate 2000 years ago before the Romans arrived: cereals and wild fruits, but no legumes",
-      "source": "La Brújula Verde",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdWdkTU1YSFA5VHZNdHIzb0NrUmp1aTNTZHdINnp0dGxwTE53WjRhb2tsMW90aFBiN01pQzgydEtCX0FTaTFrSjF5NTBVOEtER20xbkg4R3BoZUpJUW1meEVpalpKNGNHWnhXQi1GemVCYzJiTWNGNnpaZEcyRlNiWUZVRkwzZUNkZ1UzZ19uYnBmSVJaWlVmOUsxSV9HWjJzSjVBVUV6dGNDT0puVnczSXQ2bHBrdlRKaE9xN2tObWxJS2xZMnBRRjNjQndaeHJYaG15U3p5X1dxeFV6ZnR4UWpjRUVHb1VOcmd2dG9WUQ?oc=5",
-      "published_at": "2026-08-12T07:00:00+00:00",
-      "ts": 1786518000,
-      "tags": [
-        "LOGISTIQUE"
       ]
     }
   ]
