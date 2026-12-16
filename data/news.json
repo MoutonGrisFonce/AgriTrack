@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-16T07:30:21.212573+00:00",
+  "updated_at": "2026-12-16T08:25:52.539715+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "a923dc5bbb1c",
+      "title": "Prix du maïs en baisse, pression export du Brésil, 16 Dec 2026",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRmFLQVFCSjlub1RsUFM5bURPX1dEcGk1YXdhVlg0SmFsN1NMOHY2V0JidEt5X0w4dHVTRnowankzSVZUelRrRklick8xN1pFbVBDaktRbW5LaTRsMTE0TVJ0d2FUX1JSOTJOMmNhdFZyR1R3a3RsMk9mWkRFMVRGeXV1ZXI2Y1FhQ2wxdm5VNDY4bnRPX3FJclBJZDNuYnc1REh3bVRqM0w5VWtGR2dUeW5HSkVpNHUyUnlrQXRNRVYyNlNPd2xKOTY4R0xIZw?oc=5",
+      "published_at": "2026-12-16T06:18:50+00:00",
+      "ts": 1797401930,
+      "tags": [
+        "CÉRÉALES",
+        "MACRO"
+      ]
+    },
     {
       "id": "8e7d6f12b654",
       "title": "Rapeseed Prices Fall in Europe, 16 Dec 2026: EUR 0.437/kg CPT",
@@ -20,17 +32,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
       "published_at": "2026-12-16T03:19:25+00:00",
       "ts": 1797391165,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "64ecbc07a0b3",
-      "title": "SPIE Cours Action SPIE, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50ZFV1eTg5ZHI2TEllWU5KY3d4ZVBQUnF6aG5iaGxSQkdmUXU2azBRUVQ0MFFreVhYR1VSbkhCX3B6a2lka3NLcWlIX1E5LVRmOFlv?oc=5",
-      "published_at": "2026-12-16T03:01:22+00:00",
-      "ts": 1797390082,
       "tags": [
         "CÉRÉALES"
       ]
@@ -64,6 +65,17 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
       "published_at": "2026-12-16T01:04:21+00:00",
       "ts": 1797383061,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "e43437ed79bc",
+      "title": "VIRIDIEN Cours Action VIRI, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15WlZRN0ZxanJKSXNxYmE2WlgzcGRVNGhublZBWjhxS2YwT19NSzh1aWYwYWdTWlltRkdiZ3VjRlhvMDlmRFRDTndhY0ctc3U5U2JV?oc=5",
+      "published_at": "2026-12-16T00:53:06+00:00",
+      "ts": 1797382386,
       "tags": [
         "CÉRÉALES"
       ]
@@ -284,17 +296,6 @@
       ]
     },
     {
-      "id": "c92e89126458",
-      "title": "Les céréales hésitent sur Euronext",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVXpHZFZPTEJtZ0R5WXBTRXo2X1JRNnVqLVlDMEl1aFBGYnNXaENqRHVMd0VtRDdPUFJHckhkbzZIZGZsSWQ1VmJ0ZnlkcG5FQTQwdHpIMTRSSEZhM3BBekhKVF95c1NZcllrbFlrLUtDV3VjYk5BZURXVVlUUkhOYU9TRzFZSE9yR3BYVHllTzF1LVExQno1X2swOVJYVGduQ2fSAacBQVVfeXFMT3VRMlVRNjRQSWU5Vl9RblA0amJHaElmTEdTa0Q5SDJJX1hIOWVpZlROZzhvOVh6ZnR3QUJqRUZ4QUN6VDFLSFBJVEViTzFNaHZGS1MwaFpudHlxVUNJQm9teXNSOHk1eDRyRThWTHFqV2NuOG55akk4YTNQR2Jqd3VFYmMzbHlDMDBQYlBiYl96dGUyUER6T2lWbTFqRmtpVUNXQnNWNzA?oc=5",
-      "published_at": "2026-12-14T10:26:00+00:00",
-      "ts": 1797243960,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "ddadad69b88b",
       "title": "Prix du maïs en baisse UE/US, 14 déc. 2026 : EUR 0.25/kg FOB",
       "source": "CMB News",
@@ -488,57 +489,12 @@
       ]
     },
     {
-      "id": "18aa775855ad",
-      "title": "The palm oil equation: Balancing Indonesia’s B50 mandate, SAF opportunity, and food security",
-      "source": "Indonesia Business Post",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMHdrcTRnWGJvVGlQZEx5QnBpMVpndllrR2RMdl9rbDlZVkF2am5MN3NRVzc4dlFGVVpGcUVoV2EzWF85UU1LV3JnVF9YTDdFSDg5Y21ZZk9xRzVxRzF3YXV2aVR6dU9xa2FHWlZkWjMySTlmMmZVQVBSOVQtbDVKRUtXN281Sm13TVhDRncwNlJteWd1alpJNXRjQTRFWHFYNW56QWRVUi1aMkZaYWlHT0NNQjE0YXppYzJYb1c2SE56RDBpSUZIUXpLU01lZ1EtVXRlS2NFdw?oc=5",
-      "published_at": "2026-11-21T08:00:00+00:00",
-      "ts": 1795248000,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
-      "id": "9ea35bec9584",
-      "title": "Canola to benefit from slumping palm oil exports",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORXFEMmdqTXNuU1p6dVNNSE02TW1HVlZVZjItZVl0QmpaUUI0ZGFrRmZZVzJqanJTZ0pOLVN3dDBSaGdYdnhlNWtRZ3NmSm15OVNQUjFMNnhfd3ZGMVBxVEVtRkpFbDlRTHpmYk1kTWNQWlo0MUhIcldqUUh0RTRsZ2M3UFliZEFGcGc?oc=5",
-      "published_at": "2026-11-20T08:00:00+00:00",
-      "ts": 1795161600,
-      "tags": [
-        "COLZA",
-        "BIODIESEL"
-      ]
-    },
-    {
       "id": "d06964fe63e4",
       "title": "Thailand biodiesel demand set to surge as higher blending mandate boosts consumption",
       "source": "Biofuels International Magazine",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQy1SN1FwUUh1UlF5dWN5UEV2bEVWN3RQUDdQaS1KeEFLazZqREZwU0FLbko4TTZKdDJxdVFXcGdUT1diVDlDdWlaVEVueGJHWXhIaWsxQTRJeUIwVC1RalpvVG9YVW1CT2Q3M3hyMDVWNDJjcURkYmtXZ1BKMlU2TnlIeE9fWjc4ZTFKZHRoVGx1ZEl4dmFoaXBOeTFTUDVyWmZmaXUtV29CRFpERDFqSUVKZV96NzA?oc=5",
       "published_at": "2026-11-19T08:00:00+00:00",
       "ts": 1795075200,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
-      "id": "649d19107974",
-      "title": "NoPalm Ingredients Showcases Palm Oil Alternative at FiE",
-      "source": "Food Ingredients First",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85aGFQQzlGNHNFdVJfN252SXdRc3BTVXFobUdZczNIX3NRT29PVU5JdzVFVFh6ZDd1Tlp1Mzl0VlNaVWswaUNTS2Z4VEl0cDhhR0xwWm9JZGdPM005TVdEVm4zX2VBUnpUUDdGcUxWNEhrNUtmR0ZtUGJGQQ?oc=5",
-      "published_at": "2026-11-19T08:00:00+00:00",
-      "ts": 1795075200,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
-      "id": "05eeda98f984",
-      "title": "Thailand’s 2026 biodiesel production and consumption forecast to increase by 22%",
-      "source": "Oils & Fats International",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVGNsdzRaMHNrT0RoN2ktQnRtNHNLeFowTFpUb3ZxRm1SX1JPZWZfd1d2OTIyRHRxb1J1VVNiVWpwTENoUVJXLXViMklfUlJ1ZGdXX3EtcjJPRk5TZ2JwdDNOUFF3eS1fWGNsUjBjRzd4czd0TzJCY2xGLVV4ZzhORXRWOHdEamRkRjFKSzBHYTE5c3BMYnVkczE5di1GMXJVbmtQbmkxbG1CZXpGWDI1OQ?oc=5",
-      "published_at": "2026-11-10T08:00:00+00:00",
-      "ts": 1794297600,
       "tags": [
         "BIODIESEL"
       ]
@@ -597,17 +553,6 @@
       "ts": 1790578800,
       "tags": [
         "MACRO"
-      ]
-    },
-    {
-      "id": "3bce1809a2fd",
-      "title": "Three industry leaders shortlisted for Fleet Europe Hall of Fame 2026",
-      "source": "Global Fleet",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa3FLbFBIODlrNGxLcktlcElvTlhpLTJyRWdxY0Z4TDh4N0xoeGxaZmx4aS04WXBYSWlpcnlrNmVJTktjTnE4emxaald1cTJTQVZ3eDhIWHc5LXlFSWlkbmNzdS1NV0JtR2NSc1N1REM3SUdXTVZWZTM4WlU2cnJ3SHAtZzRPY21HS3JyZG1mVGhnc05teUhxMzg4S0RuV19XS3ljUENvUEZSZ2FnQzFzV0FfRmc2LUtjd09V?oc=5",
-      "published_at": "2026-09-24T07:00:00+00:00",
-      "ts": 1790233200,
-      "tags": [
-        "BIODIESEL"
       ]
     },
     {
@@ -675,6 +620,61 @@
       "ts": 1787468400,
       "tags": [
         "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "f813b97252b3",
+      "title": "The great drought devours the heart of Europe: Record-low harvests, historic restrictions and a stalled economy",
+      "source": "EL PAÍS English",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPLXZLYmN0eXhSek1WM0lXSjdqdmppSTloeTNoWmRjbVBLbGVESm4xRTFSbnZBd1Z5UEVEclhZNGdZVHIzR19fYWJzVG9uVkR5WmJ0TElsMW93VVFwVXROQmdaRmtvZ2R5SzB5TDVBbEwxMzdabnlyTllCcG9TWlRoUzhmUzhjZXFRV1J3UWRTaUh6WVhQTVJHb3RNU1QzOGlTVnpPN2xGenhVclhsNFFMNDI5ZWVDX1hlUDNpUDY5TXVjdkliVkNwdzVRd3BYRExWU1dTTEFWd0NzT3RyYkdVSnFXUXgtb2N2bU54NDB6Sy15QdIBhgJBVV95cUxPeGw4UkhRQThyeWpLZUZQR2xWS1pPRGs3Tmw3ZkkxNG9CMGctbXVfQlZzRG1tSWw0M0t5eHpsS0FmNHJBaXVOZG92RENrZXUzUmhWZTI0M0g2Yzc2ZWdjbTVGYUk4V1FMSVN4RDVRX011X2xnZXBrcjVsTGdTaDRreUNHVlhGZVBuQk04MnJiblZnRWZVQnJKS2N4eE81cThvR2VOdGhPRHVHdHQ1YXBMdU1lWXU1bVpsM2tvdk4wTXROcHpCclZ1LXhMYzhHUGRiNXRGcWR0WmhQNGNjaVNWYWp3YWN4Zk85VGNVbW5TRFhEaHI0OWM5aHgzT3BmdlBVLTFwdDZB?oc=5",
+      "published_at": "2026-08-19T07:00:00+00:00",
+      "ts": 1787122800,
+      "tags": [
+        "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "70a21e139cef",
+      "title": "Canola harvest begins in North Dakota",
+      "source": "AgUpdate",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlkwckl6dHRKdTVrNjRVeTFFVnJqNTJ3bDZWWHR2NGpleWk0VnhMVFdmc2V6dDJOcWx2blJLNjZ3YnhwM0lnTnJwWFF2WGMtQ2FOSGFMMUZqdFpLWWVDb1gtTHFFNXNCakRlakdfR09lc2k2OUJjZXVGMElYX2lZWWxYTWMzdXM0VW5RVUJUaWRoNTZkV2hGVnphcUZmUUNUOHRz?oc=5",
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "ts": 1787036400,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "deac8d8ce612",
+      "title": "Indonesia’s transition to B50 biodiesel mandate projected to raise…",
+      "source": "Oils & Fats International",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMEZELTJMVElvSzNZbHJ1Q283dllON1ZDbkVlTXhHTXF5MHU1OVdQZTZ6MkwyYVpsa24yYWpsSDBSYTAxS19UWFlCamFZcC1idWljS3dBdEozQkxkdlIyTkdWRXZpMlhLMnlUVzlUeHk2ZTBEaEpHamJiRDg2ZXBRd0Y4a2RoaXJzMlZ1NTdXb0pDNXRZRlY1YnVXUlQ0aUoxZzQ2QXhRSzdsNHAzWjNyNUJpb2RJNE9Jd2E3MWY2SUQ2VVYwM3hETHliQzNCcDlTdFJCTG5lZlNlRzE4YS1wWXVrajZLa1lobUE?oc=5",
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "ts": 1787036400,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
+    {
+      "id": "e60a3fc77204",
+      "title": "Drought and heat: Twin woes punishing Europe’s economy",
+      "source": "The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd2o2M2hETkZpcENJRndHVk9YdlRFc3d5NnYxeE1VUVo4YlBHbXNSbTVhNTFwQ0xPNFl4OUhvMVpGTzFJQXp5d3NVUmh2b2tNR25uTGF6RlJReXdXX1FBSy1ZS0pjdmNwaHNfMnBLeU9Ha1NIeUl2S0E1MVNlaHRzZUFybGJqekl0RkI4cnh6ek1xTlZYV0NnZV91UGhRY2lxNXBFNVFZSXhMNlJvU0ZaS1ZWUFY5NGxz?oc=5",
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "ts": 1787036400,
+      "tags": [
+        "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "b7fb1990bfe7",
+      "title": "Canola Futures Chart & Price — ICEUS:RS1!",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTGVFRW9uRFZCcy1PR2IwTUZxdUJ2NlBxM3Jmb1NFQlhza0xNZk1ocFRHcWVDOGtnTmp2MmJWRlJ4T25SZnZyeU1iUUpJcTNEYnRwMHZub3VOOUU?oc=5",
+      "published_at": "2026-08-17T07:00:00+00:00",
+      "ts": 1786950000,
+      "tags": [
+        "COLZA"
       ]
     }
   ]
