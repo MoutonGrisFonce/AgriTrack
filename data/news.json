@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T12:40:32.765646+00:00",
+  "updated_at": "2026-12-16T13:38:23.178651+00:00",
   "count": 60,
   "items": [
     {
@@ -11,6 +11,40 @@
       "ts": 1797422580,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "553cd7d70217",
+      "title": "Le cours du colza continue de dévisser sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeGtIb3pRdVFqOEI3VlhlSzRTQmdjM1NRc05tTVhTTDA1SGNVbVJzSUd1cTJGX2JabUJWbUpqLXFfRmN5WkFINW5tLTg1eU40QjgzMkRXOUh0VFVEdVRhbElQWTY5ejFybXhGb2Ewd1Iyd3NKM3BLMkVkSTZNTUJCSzBTSEJyWkpqWTJ4QU5fZmtRWnhEcUgyaW9qLVBnWkxwQUZ0OEpoTnd6blkySHJEdzVLUmhkR095UWNz0gHAAUFVX3lxTFBJS21HNDIzeDFyMDZ5eDRBNlVBV3d1ck9FVnFZMEMtaHZsaE9hcUkwcmMxRlZBS3ExY0FBYk5MbTE1d3k4d2QwZmVfNE5aT0trNllnLTlCb3FPZmc5QzZXcVNKOEVOOVBsVTc3TEMxcGhhMHlqN0lzek5lZXlXSkZ2MEkzdUhfWFgyYWxCN3JmTGU0cFh0QUNnUzI1MXJLckRlMmNGbGhzZ3lrSnNTNWdsUGNvX3VQYXNrdUlSZUt4cA?oc=5",
+      "published_at": "2026-12-16T10:32:39+00:00",
+      "ts": 1797417159,
+      "tags": [
+        "COLZA",
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "5ce7b314e952",
+      "title": "Les prix du blé et du maïs évoluent peu sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYUxJNUZGTzNjVE1NbGYzNHpjaFdFTGtZbUl4UmVaMVlXdFY0Q3Zob0xZNzN1RkRkODJQWEp5WHgzOXl3V3g2bGp5a1NZYVB6THNQOTlIUHR6QVc4dVNNdnFLWnFUWGxROTZnSFRJVVFLNFB6eXVZWW1QcUdLWUFCU2ZyeDMzNXBBNGlEaVlPYTU4VDhjMzE1bmVWYnlpRmM5dW45cUpRYlV0cHdVbjh4NjJudEN6NDVpU0HSAb8BQVVfeXFMTVJ1MEhnYS1HUXpwXzU3cmlVMVZob1I3ci1qSEh1LUthaVVsbHZFdDhxVmdPS1pFa2R5YnhXcXFFb1NiTWNqZEd4SkF5Yi1lbzVRS05XdmFGMjJ4c1hzUVlmTUhkVjJlNFkxZDI3VmJUdi1PX2k0Y0NKV1g5UVFKMzV0OEx4bmxuRWpUWjlFNlhsY2Q3Y0Z6ams2aVFEMEl2Q3NHdFZERFlQa194NUd5N0RtTnBsSGdjNVJJY3pybzg?oc=5",
+      "published_at": "2026-12-16T10:30:56+00:00",
+      "ts": 1797417056,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "9291bf6a8383",
+      "title": "UK announces update to SAF Mandate",
+      "source": "Biodiesel Magazine",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GM213WERpbW1tcHZ5QmhPWXlDbDZZeDZ5UzRPRWVKVndDVUVqeHdWMjItdGFSaXlfNVN1Y01RZjBuR2N0N2hsZjVZc3Zqenl4andtMTdUbXZBRjlIc0s3NGoyQ1lpLURtdktjX0lFX0xXRmhWVWF4MUNGZmlTQQ?oc=5",
+      "published_at": "2026-12-16T08:03:45+00:00",
+      "ts": 1797408225,
+      "tags": [
+        "BIODIESEL"
       ]
     },
     {
@@ -69,17 +103,6 @@
       "tags": [
         "COLZA",
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "99d936f90a74",
-      "title": "ICE Canadian Canola Board Margin Index Close – Dec. 14",
-      "source": "Alberta Farmer Express",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUWNXTWI5R1BmMk5zLU01a1hvckZtbDFBWXpkTnh1RlY5WG5LcDlITzhqSzlJSTkzaV9MVkR3c2d2azI2cGFaQlZiSktzYTFpSVhGTlkxanFHdjMza2I5bDFqcnFORWpyZl9SYnViZ0VvOFByNzVVdnVHVGVpVFFYUUhuNWRYYnlLb2Z2Y0MteUpuV2M5OTRwdjBvTXdERks4RFE?oc=5",
-      "published_at": "2026-12-15T14:56:13+00:00",
-      "ts": 1797346573,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -241,6 +264,17 @@
       ]
     },
     {
+      "id": "83a47a9fbb92",
+      "title": "ICE canola extends downturn",
+      "source": "Canadian Cattlemen",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLVZ5SzVOMHh6cFJHeUR6dFF2MnAxVDlWVnpjaC13LThZcG80Mm1xem8tWGhPTnBKaDBfUG5Dc3Voelo1Mjd4SzNXWnpLVS1kelpRTFFyclhCOEp5Y1QzcTk2NVhyQ0tabkJ3OUhURnJkN0J0ZkJtQUs3WmVLT3A1dWxSMA?oc=5",
+      "published_at": "2026-12-14T14:45:11+00:00",
+      "ts": 1797259511,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "182f7e8d843c",
       "title": "Le colza Euronext tente de retrouver l'équilibre - Terre-net",
       "source": "Terre-net",
@@ -343,10 +377,10 @@
     {
       "id": "9700137cd3b2",
       "title": "Canola futures correcting lower Friday morning",
-      "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNclAzaVM5cU5uZlRXUHJ6cHFTaE5TVjJZU1BnTmMyMTRKcWcwMUMyVTA1MWp1WFhXOEk0UWk5bHczVDJnXzRJX01kYTM2OExwdjlzcGtWM1JOenQ0UlBEYXNad1VxSE1iVkZkZFBsR0hkNXpubEJRcHhnQjc3Q0syVGpmbFBMLXJ6dEQzNnVzTEQ2ZnA0dUNCNUdB?oc=5",
-      "published_at": "2026-12-11T14:02:49+00:00",
-      "ts": 1796997769,
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQazdRS3U3VlVJWVJtNU96clNIdzA3Z1NiTUZFUWVqQ1NfdXdxbkxfZ1FIYzVFekFtdC1JejRYZzU3OFYzY0pOUGhoU0NDOEI3eGU0SnJhZ0RwNEpCTE00WHJ1b3RXQXhpWEpMY3pTQVNpY1RyX0ItTGRtZi14N09WMHJ0aGJfX1dXRngyc280TQ?oc=5",
+      "published_at": "2026-12-11T13:43:56+00:00",
+      "ts": 1796996636,
       "tags": [
         "COLZA"
       ]
@@ -417,17 +451,6 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSG1PRXR4SVdqY2c0dmpRUmlzSGl1WVlneUdHd2d3OVE2eXhFY0tFTms3MC1Hd2w2VkR4cDQ0VzlSU1N2X3FjQjlHNERHUFo0eEFQNHpfWVU2cnZQOU1oLTNpNmpwakx3Wm5CbjVlZE9LZTBCU3RwRS03NUo0VWo4SUlDZGNJZTc2ZlJ3SFpkMVVSY0VpT2YwdUYxVnpualdYUk9pNHJuS3pjWjNYTl9UX2dyTDlFVDF3NHZBcHVGSdIBxAFBVV95cUxOQ1hTWnRXVFBuSEpIMU1xcXFVM18yS1ZyM09PWXplckZUVnBTTzdoRUZiQWFtS3pJU3lGWHJXZGtXeTV5dVN4djgxTnRkT0t3UTJZRERhMk9VRkdLS1pOU0Z2Slk4OVBsRG5ETDNqeTkyaTJZYjhlclduS2NSV2wtWHNsS0FERHlScFpfVFVtZ1lSN0hJS05DRTh6YXFTamVwVk5vbjJzaU9uYkZFNlI3R2pjTEd4SmN5SmZid290bWN4Q2VW?oc=5",
       "published_at": "2026-12-10T10:49:00+00:00",
       "ts": 1796899740,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "7ada825f24f8",
-      "title": "Les cours du blé et du maïs pris dans un mouvement baissier sur Euronext",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbWh4U1dCYlFta2QxblZqU2hRdF80dEhjTXpqUjNKR1A3bWJqaFgyRVJqeHZNOG1vdGFaSzZfM0ZZVlY4WHNFTFQ3d2NxSVJKMWN1a01KZ1BnTWlJN1JZQkVnV0lVclIxem0zM1R6clVWd1hWazZPZThfNXJwSzhqQ1poTlFfOGx0NjFES2tlT3BRY0NfTFVjSVZxMmRYdlNBVHl4RlFWY2o4WUhlaTVkcmtKV3k5Y2sxOXlnakZxVzNiNlRoWWFVeFdWWXhYZFJGRVVvYtIB2gFBVV95cUxNLUY4UjgtNjdtcUVFS2dsdmNjZEJ4aHF4cWt4VDhibnJaNzdJd3lvM3lUaGdhMk1fWmhhMWJlRlRwSGZJTGYtdjc0X0VsZkNpY1VLRDZKblR5UFlCVy1lSUV4TFBSdGJLUDljS2w1ck9VdG1Mek9QbXZIWlJmV0dpY2VicHhvOXJHSkltcFJTSGhyRU1oZ3huS19xbHloUTA0aFVoVEdnOVRJQm9ISUVPSUh6N3FMWU5wdEtZU215dDhXSEpvRGg5VnJhY2RVdmVnclhxZk9pUkMtUQ?oc=5",
-      "published_at": "2026-12-09T22:34:52+00:00",
-      "ts": 1796855692,
       "tags": [
         "CÉRÉALES"
       ]
@@ -654,28 +677,6 @@
       "ts": 1787036400,
       "tags": [
         "LOGISTIQUE"
-      ]
-    },
-    {
-      "id": "b7fb1990bfe7",
-      "title": "Canola Futures Chart & Price — ICEUS:RS1!",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTGVFRW9uRFZCcy1PR2IwTUZxdUJ2NlBxM3Jmb1NFQlhza0xNZk1ocFRHcWVDOGtnTmp2MmJWRlJ4T25SZnZyeU1iUUpJcTNEYnRwMHZub3VOOUU?oc=5",
-      "published_at": "2026-08-17T07:00:00+00:00",
-      "ts": 1786950000,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "6a4db90ffeb8",
-      "title": "Grains Soar This Week on War, Wx and WASDE: Can Markets Continue Higher?",
-      "source": "AgWeb",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTjRJWVFQdjQ5alFVOWd4dlNaV0NmSkhwMTV6aTJkOFZDTkd2U3lzZWMwU2diVW95T19EeGpna1VJcUV0cDlrYlg3dVRlbzczMmxVSmhmdFZIcFJNSDNpamNQM0szWGZQbkNtVnItaWd3amJTdnd3ZzZ5RWhoYU54N19IZXYxX21RZ3Ayb19FWlZRd0xrTWxIeFEtODl0TnRHX1VMTFdZUl90eVE?oc=5",
-      "published_at": "2026-08-14T07:00:00+00:00",
-      "ts": 1786690800,
-      "tags": [
-        "MACRO"
       ]
     }
   ]
