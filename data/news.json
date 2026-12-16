@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-16T21:04:28.871660+00:00",
+  "updated_at": "2026-12-16T21:45:43.857978+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "ee2357890ab6",
+      "title": "ICE Canada Weekly Outlook : Canola Futures Fall, but Fundamentals Still Bullish",
+      "source": "www.marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVEVJV2otaDFGRnoyaTNyaG9USmtnV0dhZ0FzT1p2X2ZYZUsyTFBvaEJ6WG1oQ1ZTSkd0QVFaUE9ya3ZiZFZSYW9NektXTHNORk02RmJmNDRKdWJZaGdPVXlaZnpPU1VCTjg0MWtWXzRRMktMbUJRbGlOMlN0dVZPWEZJclZ4LU9hamNITWVzOEY0UDljRWRXdVhhMVVwM2lIMDUycVppVkw3LUl5M0ZoRzdoS0doVUxxUnU3NWZPU1ZNYWNJM0pYQQ?oc=5",
+      "published_at": "2026-12-16T21:42:22+00:00",
+      "ts": 1797457342,
+      "tags": [
+        "COLZA"
+      ]
+    },
     {
       "id": "5efa682b49e8",
       "title": "Rapeseed Prices Steady in France, 16 Dec 2026",
@@ -25,12 +36,23 @@
       ]
     },
     {
-      "id": "765d18c04791",
-      "title": "ICE canola rebounds",
+      "id": "1f30fbca3060",
+      "title": "ICE canola rebounds - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2ZFVyX3FKOGZGbTN0b3VySHAtMGpXOVRGekNwNnoyTHRrX2ZiaHpHRlN2OW9xT0hNVXdSMmpZUkVoTFNVZlhGa2FvMU9XakUzTFZHaWdtM01OS3VfT2hzUXhucFdxNWNwdFFjazhFODRJNVdGQjdWRDRB?oc=5",
+      "published_at": "2026-12-16T14:33:15+00:00",
+      "ts": 1797431595,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "f5d9e1388ed4",
+      "title": "ICE Canadian Canola Board Margin Index Close – Dec. 15",
       "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FUTZvRE4wMUx2ZnNKQi1sdUZRNWQtWUpzZHRIZHJUcXNhcXdzYjFYcHp5TEhGWmJuT2FhVkFuX2JYVTQ0R0V0UUFUeTNMV3Nvd2JROWVGYVRpNWNTSU1raWs3UkNla1Rpemw2YVh3UWtoOXVDZTVWNQ?oc=5",
-      "published_at": "2026-12-16T14:23:44+00:00",
-      "ts": 1797431024,
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMmp1VGNMRXNBZTZnSEtDRC1URU9tWXZNbi1QMWdiWmxtSGtubFFVRlFUYldqdnctZ2FIQUlTZGV4a2R2c1RsaE1CcW8yZi1JdmdKRHNMTHRGUnduME1IbWYydkU4azY4eGNPWnZsQzAzdjJnTUVJUDhFM3pQRnRPTDNaWS1yNUQ4OWp4Y3FVLXNWVVltZmp2ejFCWVF3ejVZ?oc=5",
+      "published_at": "2026-12-16T14:00:13+00:00",
+      "ts": 1797429613,
       "tags": [
         "COLZA"
       ]
@@ -102,18 +124,6 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
-      ]
-    },
-    {
-      "id": "f06bd5576bb6",
-      "title": "Canadian barley production rises as wheat, canola, and oat harvests decline",
-      "source": "ABP Daily",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTFBmOE1WVG5mUWJXemZFdzNNc3NwV1ExTUpSUVR4ejF3cEY4ck15VG1kRGs1YU81NWhudVNYdHIxUzhGTXprR3FpLTVMSjBIN3VwS0Rzc2hRRDhSQ2hTZ3k4QUdwcF9vTVRvWUs4UWp0VTRjQkUwblZwTDlSQnNZUjVpVlJSYTBQeWhWYW1yU1ZIWGFCNzRpZ3VwOXgyMENPNHc?oc=5",
-      "published_at": "2026-12-15T19:08:19+00:00",
-      "ts": 1797361699,
-      "tags": [
-        "COLZA",
-        "CÉRÉALES"
       ]
     },
     {
@@ -434,17 +444,6 @@
       ]
     },
     {
-      "id": "b5c15ddd2549",
-      "title": "Rapeseed Prices Fall in Europe, 9 Dec 2026: EUR 0.55/kg FOB",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUlAyZU1kOU0tbzE4eGtRRDNEMFdqQXB6MzIzS0g0RDBWOGtQSVk0QXNNQ3ZLSEtWNERqQWZkMVQycnNnU0FwWEVyZWN3UVFsaFJFblROZkNudlFQMlhXUTBkaXRDSGJzN1htdjlhbjdDNnY3NG0tZ0N1aEcyWlV5dm85SG5leUhRLThKbXZGOXNuakRxM1JlODltbw?oc=5",
-      "published_at": "2026-12-09T07:54:35+00:00",
-      "ts": 1796802875,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "f76093330529",
       "title": "USDA Reports Leave Grain Markets Moving Sideways as Oklahoma Growers Weigh Wheat and ARC/PLC Decisions",
       "source": "Oklahoma Farm Report",
@@ -454,6 +453,17 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
+      ]
+    },
+    {
+      "id": "47a8a847d238",
+      "title": "Record canola acreage in Pacific Northwest",
+      "source": "Capital Press",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOUt2c0h4bXU4cVBpNm5OMFdMR0xqTm5PaTQwZVZ1ME1XM2VoQXFZY3pmX2cyekRiMlZlbWJla0hXZ1k4ZERZbkVNdVMyaFVPeG1FZlJvZU8zT2c4WUJMUEVIaUwtdUFfT2lxRko4b0IzOTc0YmRwZUN1bWZ0bjZEb3JJNUtjZw?oc=5",
+      "published_at": "2026-12-03T08:00:00+00:00",
+      "ts": 1796284800,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -469,57 +479,12 @@
       ]
     },
     {
-      "id": "18aa775855ad",
-      "title": "The palm oil equation: Balancing Indonesia’s B50 mandate, SAF opportunity, and food security",
-      "source": "Indonesia Business Post",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMHdrcTRnWGJvVGlQZEx5QnBpMVpndllrR2RMdl9rbDlZVkF2am5MN3NRVzc4dlFGVVpGcUVoV2EzWF85UU1LV3JnVF9YTDdFSDg5Y21ZZk9xRzVxRzF3YXV2aVR6dU9xa2FHWlZkWjMySTlmMmZVQVBSOVQtbDVKRUtXN281Sm13TVhDRncwNlJteWd1alpJNXRjQTRFWHFYNW56QWRVUi1aMkZaYWlHT0NNQjE0YXppYzJYb1c2SE56RDBpSUZIUXpLU01lZ1EtVXRlS2NFdw?oc=5",
-      "published_at": "2026-11-21T08:00:00+00:00",
-      "ts": 1795248000,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
-      "id": "9ea35bec9584",
-      "title": "Canola to benefit from slumping palm oil exports",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORXFEMmdqTXNuU1p6dVNNSE02TW1HVlZVZjItZVl0QmpaUUI0ZGFrRmZZVzJqanJTZ0pOLVN3dDBSaGdYdnhlNWtRZ3NmSm15OVNQUjFMNnhfd3ZGMVBxVEVtRkpFbDlRTHpmYk1kTWNQWlo0MUhIcldqUUh0RTRsZ2M3UFliZEFGcGc?oc=5",
-      "published_at": "2026-11-20T08:00:00+00:00",
-      "ts": 1795161600,
-      "tags": [
-        "COLZA",
-        "BIODIESEL"
-      ]
-    },
-    {
       "id": "d06964fe63e4",
       "title": "Thailand biodiesel demand set to surge as higher blending mandate boosts consumption",
       "source": "Biofuels International Magazine",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQy1SN1FwUUh1UlF5dWN5UEV2bEVWN3RQUDdQaS1KeEFLazZqREZwU0FLbko4TTZKdDJxdVFXcGdUT1diVDlDdWlaVEVueGJHWXhIaWsxQTRJeUIwVC1RalpvVG9YVW1CT2Q3M3hyMDVWNDJjcURkYmtXZ1BKMlU2TnlIeE9fWjc4ZTFKZHRoVGx1ZEl4dmFoaXBOeTFTUDVyWmZmaXUtV29CRFpERDFqSUVKZV96NzA?oc=5",
       "published_at": "2026-11-19T08:00:00+00:00",
       "ts": 1795075200,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
-      "id": "649d19107974",
-      "title": "NoPalm Ingredients Showcases Palm Oil Alternative at FiE",
-      "source": "Food Ingredients First",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85aGFQQzlGNHNFdVJfN252SXdRc3BTVXFobUdZczNIX3NRT29PVU5JdzVFVFh6ZDd1Tlp1Mzl0VlNaVWswaUNTS2Z4VEl0cDhhR0xwWm9JZGdPM005TVdEVm4zX2VBUnpUUDdGcUxWNEhrNUtmR0ZtUGJGQQ?oc=5",
-      "published_at": "2026-11-19T08:00:00+00:00",
-      "ts": 1795075200,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
-      "id": "05eeda98f984",
-      "title": "Thailand’s 2026 biodiesel production and consumption forecast to increase by 22%",
-      "source": "Oils & Fats International",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVGNsdzRaMHNrT0RoN2ktQnRtNHNLeFowTFpUb3ZxRm1SX1JPZWZfd1d2OTIyRHRxb1J1VVNiVWpwTENoUVJXLXViMklfUlJ1ZGdXX3EtcjJPRk5TZ2JwdDNOUFF3eS1fWGNsUjBjRzd4czd0TzJCY2xGLVV4ZzhORXRWOHdEamRkRjFKSzBHYTE5c3BMYnVkczE5di1GMXJVbmtQbmkxbG1CZXpGWDI1OQ?oc=5",
-      "published_at": "2026-11-10T08:00:00+00:00",
-      "ts": 1794297600,
       "tags": [
         "BIODIESEL"
       ]
@@ -676,6 +641,39 @@
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPLXZLYmN0eXhSek1WM0lXSjdqdmppSTloeTNoWmRjbVBLbGVESm4xRTFSbnZBd1Z5UEVEclhZNGdZVHIzR19fYWJzVG9uVkR5WmJ0TElsMW93VVFwVXROQmdaRmtvZ2R5SzB5TDVBbEwxMzdabnlyTllCcG9TWlRoUzhmUzhjZXFRV1J3UWRTaUh6WVhQTVJHb3RNU1QzOGlTVnpPN2xGenhVclhsNFFMNDI5ZWVDX1hlUDNpUDY5TXVjdkliVkNwdzVRd3BYRExWU1dTTEFWd0NzT3RyYkdVSnFXUXgtb2N2bU54NDB6Sy15QdIBhgJBVV95cUxPeGw4UkhRQThyeWpLZUZQR2xWS1pPRGs3Tmw3ZkkxNG9CMGctbXVfQlZzRG1tSWw0M0t5eHpsS0FmNHJBaXVOZG92RENrZXUzUmhWZTI0M0g2Yzc2ZWdjbTVGYUk4V1FMSVN4RDVRX011X2xnZXBrcjVsTGdTaDRreUNHVlhGZVBuQk04MnJiblZnRWZVQnJKS2N4eE81cThvR2VOdGhPRHVHdHQ1YXBMdU1lWXU1bVpsM2tvdk4wTXROcHpCclZ1LXhMYzhHUGRiNXRGcWR0WmhQNGNjaVNWYWp3YWN4Zk85VGNVbW5TRFhEaHI0OWM5aHgzT3BmdlBVLTFwdDZB?oc=5",
       "published_at": "2026-08-19T07:00:00+00:00",
       "ts": 1787122800,
+      "tags": [
+        "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "70a21e139cef",
+      "title": "Canola harvest begins in North Dakota",
+      "source": "AgUpdate",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlkwckl6dHRKdTVrNjRVeTFFVnJqNTJ3bDZWWHR2NGpleWk0VnhMVFdmc2V6dDJOcWx2blJLNjZ3YnhwM0lnTnJwWFF2WGMtQ2FOSGFMMUZqdFpLWWVDb1gtTHFFNXNCakRlakdfR09lc2k2OUJjZXVGMElYX2lZWWxYTWMzdXM0VW5RVUJUaWRoNTZkV2hGVnphcUZmUUNUOHRz?oc=5",
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "ts": 1787036400,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "deac8d8ce612",
+      "title": "Indonesia’s transition to B50 biodiesel mandate projected to raise…",
+      "source": "Oils & Fats International",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMEZELTJMVElvSzNZbHJ1Q283dllON1ZDbkVlTXhHTXF5MHU1OVdQZTZ6MkwyYVpsa24yYWpsSDBSYTAxS19UWFlCamFZcC1idWljS3dBdEozQkxkdlIyTkdWRXZpMlhLMnlUVzlUeHk2ZTBEaEpHamJiRDg2ZXBRd0Y4a2RoaXJzMlZ1NTdXb0pDNXRZRlY1YnVXUlQ0aUoxZzQ2QXhRSzdsNHAzWjNyNUJpb2RJNE9Jd2E3MWY2SUQ2VVYwM3hETHliQzNCcDlTdFJCTG5lZlNlRzE4YS1wWXVrajZLa1lobUE?oc=5",
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "ts": 1787036400,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
+    {
+      "id": "e60a3fc77204",
+      "title": "Drought and heat: Twin woes punishing Europe’s economy",
+      "source": "The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd2o2M2hETkZpcENJRndHVk9YdlRFc3d5NnYxeE1VUVo4YlBHbXNSbTVhNTFwQ0xPNFl4OUhvMVpGTzFJQXp5d3NVUmh2b2tNR25uTGF6RlJReXdXX1FBSy1ZS0pjdmNwaHNfMnBLeU9Ha1NIeUl2S0E1MVNlaHRzZUFybGJqekl0RkI4cnh6ek1xTlZYV0NnZV91UGhRY2lxNXBFNVFZSXhMNlJvU0ZaS1ZWUFY5NGxz?oc=5",
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "ts": 1787036400,
       "tags": [
         "LOGISTIQUE"
       ]
