@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T15:15:20.880926+00:00",
+  "updated_at": "2026-12-16T15:53:34.853798+00:00",
   "count": 60,
   "items": [
     {
@@ -36,6 +36,17 @@
       ]
     },
     {
+      "id": "9291bf6a8383",
+      "title": "UK announces update to SAF Mandate",
+      "source": "Biodiesel Magazine",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GM213WERpbW1tcHZ5QmhPWXlDbDZZeDZ5UzRPRWVKVndDVUVqeHdWMjItdGFSaXlfNVN1Y01RZjBuR2N0N2hsZjVZc3Zqenl4andtMTdUbXZBRjlIc0s3NGoyQ1lpLURtdktjX0lFX0xXRmhWVWF4MUNGZmlTQQ?oc=5",
+      "published_at": "2026-12-16T11:50:34+00:00",
+      "ts": 1797421834,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
+    {
       "id": "553cd7d70217",
       "title": "Le cours du colza continue de dévisser sur Euronext",
       "source": "La France Agricole",
@@ -56,17 +67,6 @@
       "ts": 1797417056,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "9291bf6a8383",
-      "title": "UK announces update to SAF Mandate",
-      "source": "Biodiesel Magazine",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GM213WERpbW1tcHZ5QmhPWXlDbDZZeDZ5UzRPRWVKVndDVUVqeHdWMjItdGFSaXlfNVN1Y01RZjBuR2N0N2hsZjVZc3Zqenl4andtMTdUbXZBRjlIc0s3NGoyQ1lpLURtdktjX0lFX0xXRmhWVWF4MUNGZmlTQQ?oc=5",
-      "published_at": "2026-12-16T08:03:45+00:00",
-      "ts": 1797408225,
-      "tags": [
-        "BIODIESEL"
       ]
     },
     {
@@ -102,18 +102,6 @@
       "ts": 1797399660,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "f06bd5576bb6",
-      "title": "Canadian barley production rises as wheat, canola, and oat harvests decline",
-      "source": "ABP Daily",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTFBmOE1WVG5mUWJXemZFdzNNc3NwV1ExTUpSUVR4ejF3cEY4ck15VG1kRGs1YU81NWhudVNYdHIxUzhGTXprR3FpLTVMSjBIN3VwS0Rzc2hRRDhSQ2hTZ3k4QUdwcF9vTVRvWUs4UWp0VTRjQkUwblZwTDlSQnNZUjVpVlJSYTBQeWhWYW1yU1ZIWGFCNzRpZ3VwOXgyMENPNHc?oc=5",
-      "published_at": "2026-12-15T19:08:19+00:00",
-      "ts": 1797361699,
-      "tags": [
-        "COLZA",
-        "CÉRÉALES"
       ]
     },
     {
@@ -398,6 +386,17 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
+      ]
+    },
+    {
+      "id": "d36b129480b1",
+      "title": "Rapeseed Prices Edge Up in Ukraine, 11 Dec 2026: EUR 0.45/kg FCA",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNFMwTExCeGJiUjZPWU92ZjBSTjFJd01uVlRKaXFrUlFCVUNnWjA3S3Zubzc5U2VRUTVxcktURkhzUGY3MENCWkMtSW02MWF1TEdqZ1JETkZ3OVA1YUM1eGVDZHQ1OFNoSXh0SEU5LXpmU3M1ZVNMVFN2ZTIxMll5OGZsV19TMVh5WXMzdmV0RVFjd2VnNkhfd0o2eVlaa3BWdHhn?oc=5",
+      "published_at": "2026-12-11T02:00:03+00:00",
+      "ts": 1796954403,
+      "tags": [
+        "COLZA"
       ]
     },
     {
