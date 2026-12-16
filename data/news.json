@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-16T11:15:05.751769+00:00",
+  "updated_at": "2026-12-16T11:57:34.698026+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "553cd7d70217",
+      "title": "Le cours du colza continue de dévisser sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeGtIb3pRdVFqOEI3VlhlSzRTQmdjM1NRc05tTVhTTDA1SGNVbVJzSUd1cTJGX2JabUJWbUpqLXFfRmN5WkFINW5tLTg1eU40QjgzMkRXOUh0VFVEdVRhbElQWTY5ejFybXhGb2Ewd1Iyd3NKM3BLMkVkSTZNTUJCSzBTSEJyWkpqWTJ4QU5fZmtRWnhEcUgyaW9qLVBnWkxwQUZ0OEpoTnd6blkySHJEdzVLUmhkR095UWNz0gHAAUFVX3lxTFBJS21HNDIzeDFyMDZ5eDRBNlVBV3d1ck9FVnFZMEMtaHZsaE9hcUkwcmMxRlZBS3ExY0FBYk5MbTE1d3k4d2QwZmVfNE5aT0trNllnLTlCb3FPZmc5QzZXcVNKOEVOOVBsVTc3TEMxcGhhMHlqN0lzek5lZXlXSkZ2MEkzdUhfWFgyYWxCN3JmTGU0cFh0QUNnUzI1MXJLckRlMmNGbGhzZ3lrSnNTNWdsUGNvX3VQYXNrdUlSZUt4cA?oc=5",
+      "published_at": "2026-12-16T10:32:39+00:00",
+      "ts": 1797417159,
+      "tags": [
+        "COLZA",
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "9291bf6a8383",
       "title": "UK announces update to SAF Mandate",
@@ -37,17 +49,6 @@
       ]
     },
     {
-      "id": "a89f8b7ffdb1",
-      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
-      "published_at": "2026-12-16T07:41:50+00:00",
-      "ts": 1797406910,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "b5b1cac22640",
       "title": "Marché des oléagineux du 15 décembre 2026 – Des marchés des oléagineux toujours orientés à la baisse",
       "source": "Réussir",
@@ -56,61 +57,6 @@
       "ts": 1797406664,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "64ecbc07a0b3",
-      "title": "SPIE Cours Action SPIE, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50ZFV1eTg5ZHI2TEllWU5KY3d4ZVBQUnF6aG5iaGxSQkdmUXU2azBRUVQ0MFFreVhYR1VSbkhCX3B6a2lka3NLcWlIX1E5LVRmOFlv?oc=5",
-      "published_at": "2026-12-16T06:55:15+00:00",
-      "ts": 1797404115,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "1fbed069ecda",
-      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
-      "published_at": "2026-12-16T06:40:10+00:00",
-      "ts": 1797403210,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "59c3dfa52a8e",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published_at": "2026-12-16T06:23:09+00:00",
-      "ts": 1797402189,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "3f8410ff315d",
-      "title": "DASSAULT AVIATION Cours Action AM, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CNHFIRnpybGtzVmJtc2tvSWs0cDBnT0ZzZWs1aF9hNmJqRU1KVzk5RGlXTmhmXzlaWFBiTE94OUtxVEU0ajEyRXBGRDdTbEtM?oc=5",
-      "published_at": "2026-12-16T06:20:06+00:00",
-      "ts": 1797402006,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "e0ae423d11a3",
-      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
-      "published_at": "2026-12-16T06:19:09+00:00",
-      "ts": 1797401949,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -135,17 +81,6 @@
       "tags": [
         "COLZA",
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "99d936f90a74",
-      "title": "ICE Canadian Canola Board Margin Index Close – Dec. 14",
-      "source": "Alberta Farmer Express",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUWNXTWI5R1BmMk5zLU01a1hvckZtbDFBWXpkTnh1RlY5WG5LcDlITzhqSzlJSTkzaV9MVkR3c2d2azI2cGFaQlZiSktzYTFpSVhGTlkxanFHdjMza2I5bDFqcnFORWpyZl9SYnViZ0VvOFByNzVVdnVHVGVpVFFYUUhuNWRYYnlLb2Z2Y0MteUpuV2M5OTRwdjBvTXdERks4RFE?oc=5",
-      "published_at": "2026-12-15T14:56:13+00:00",
-      "ts": 1797346573,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -284,6 +219,18 @@
       ]
     },
     {
+      "id": "951fddb2116e",
+      "title": "Le colza Euronext tente de rebondir au-dessus des 500 €/t - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaUhncHdxcl9MTzZacW4wTzhzdEJieU4wQzlyTEFzXzNzWTZTSHZMZllzVTVTeDdWRFFTaXJmS3UtZW01bjRlS2R5enkxWFZQWkJkeXRBVzkzTkppWEF6WlFBN0xwXzQxMUwwMTFBTlZ4dkl0SFpGZTNPVHVwOXlpREJUaFR4QlpEVGNYcExWZXNwNmFfRGp0azRJYVNJSTMydW03VXRONkLSAa4BQVVfeXFMTk0yWGlqTzBYa3drSTZ2VzBXVW9ETkhsRTZ5NWFvME5NSmxKTk54ajNHanFNWV90ckJ0c0t6Y1h3V1N6WU1JampQQU1VUlNCM29EMEt4OGtDbmVMdmJUNk4tS00yQk4yT28yeWRBRTV2UWtoY1QtR1hRbTJBYWJQNThENElDNjBEekl4S2JLX0k1bDY2aHc3UkpxUzNVU1B2XzNVbV9mVWx4VlJBZ29n?oc=5",
+      "published_at": "2026-12-14T23:11:30+00:00",
+      "ts": 1797289890,
+      "tags": [
+        "COLZA",
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "bb7483de046a",
       "title": "Le blé Euronext plie face à la concurrence - Terre-net",
       "source": "Terre-net",
@@ -335,6 +282,50 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVXpHZFZPTEJtZ0R5WXBTRXo2X1JRNnVqLVlDMEl1aFBGYnNXaENqRHVMd0VtRDdPUFJHckhkbzZIZGZsSWQ1VmJ0ZnlkcG5FQTQwdHpIMTRSSEZhM3BBekhKVF95c1NZcllrbFlrLUtDV3VjYk5BZURXVVlUUkhOYU9TRzFZSE9yR3BYVHllTzF1LVExQno1X2swOVJYVGduQ2fSAacBQVVfeXFMT3VRMlVRNjRQSWU5Vl9RblA0amJHaElmTEdTa0Q5SDJJX1hIOWVpZlROZzhvOVh6ZnR3QUJqRUZ4QUN6VDFLSFBJVEViTzFNaHZGS1MwaFpudHlxVUNJQm9teXNSOHk1eDRyRThWTHFqV2NuOG55akk4YTNQR2Jqd3VFYmMzbHlDMDBQYlBiYl96dGUyUER6T2lWbTFqRmtpVUNXQnNWNzA?oc=5",
       "published_at": "2026-12-14T10:26:00+00:00",
       "ts": 1797243960,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "d31ebf8a2391",
+      "title": "Euronext, Cours Action ENX, Bourse Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSaWVWMldtQ0xvTW9uMTZqclBVTkFia2RybHhVUEV3dVlpR082Y1JqN0lhUl9UT3doVzZaU09KTGVJUjMzcnFfM01aQ3JQLTNzUkE?oc=5",
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "ts": 1797235200,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "1fbed069ecda",
+      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "ts": 1797235200,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "59c3dfa52a8e",
+      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "ts": 1797235200,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "8e1358f9d8a0",
+      "title": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZGRqT0RwNDhIdzJYcEN1XzdPa3VfRzlGcmI0OGlhOHk3aVJjdUU5aDE3NUVJS0g5aUdHR3dCaTQtSW9xeVFLUFZCcHVNVkRY?oc=5",
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "ts": 1797235200,
       "tags": [
         "CÉRÉALES"
       ]
@@ -398,7 +389,7 @@
     {
       "id": "d8d89d8ea6c1",
       "title": "Marché des oléagineux du 11 décembre 2026 : La baisse du pétrole et des huiles végétales fait reculer les cours du soja sur le Cbot et sur Euronext",
-      "source": "Réussir",
+      "source": "reussir.fr",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZTl4bjlZM0d1UVVBTk53bXp4NFVZYlRzMmdJWjhkVm1sbFhMLS1EY0YwcDJoZ0k4UzZKdlV3dE42WVFTQ3dQTWVUeS1jLUVSWkxkbGFtT21TOGlpc0FrbFFXbUw3ZHhPRWhpbUdvVHoxRWdqQ1cxaHZUclo5UGVmZ3VwSGZnbTcyaDQ2dm9qSldreGJmYzdkRldkRHlGZVg3aXRzT1d2NlktTklwN054ak1TUllabXh6d1E?oc=5",
       "published_at": "2026-12-11T08:00:00+00:00",
       "ts": 1796976000,
@@ -462,18 +453,6 @@
       "ts": 1796853601,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "3b8a0581a837",
-      "title": "August WASDE Report Analysis: Corn Leads Market Shifting Trends as Wheat and Soybeans Face Dynamic Demand",
-      "source": "Oklahoma Farm Report",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40aWpsWUc2LTYzNkdJM09SeGVhd2xkcFRCQWpVNHFmS2FtN3o5alhiYUFlekpBMENYNjBuRjg4a1gtcjQ0bkR4eXp1dnJLdl9ldnAtOEtabVhuNTZqMXk0?oc=5",
-      "published_at": "2026-12-09T10:28:13+00:00",
-      "ts": 1796812093,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
       ]
     },
     {
@@ -676,6 +655,28 @@
       "ts": 1787036400,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "e60a3fc77204",
+      "title": "Drought and heat: Twin woes punishing Europe’s economy",
+      "source": "The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd2o2M2hETkZpcENJRndHVk9YdlRFc3d5NnYxeE1VUVo4YlBHbXNSbTVhNTFwQ0xPNFl4OUhvMVpGTzFJQXp5d3NVUmh2b2tNR25uTGF6RlJReXdXX1FBSy1ZS0pjdmNwaHNfMnBLeU9Ha1NIeUl2S0E1MVNlaHRzZUFybGJqekl0RkI4cnh6ek1xTlZYV0NnZV91UGhRY2lxNXBFNVFZSXhMNlJvU0ZaS1ZWUFY5NGxz?oc=5",
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "ts": 1787036400,
+      "tags": [
+        "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "b7fb1990bfe7",
+      "title": "Canola Futures Chart & Price — ICEUS:RS1!",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTGVFRW9uRFZCcy1PR2IwTUZxdUJ2NlBxM3Jmb1NFQlhza0xNZk1ocFRHcWVDOGtnTmp2MmJWRlJ4T25SZnZyeU1iUUpJcTNEYnRwMHZub3VOOUU?oc=5",
+      "published_at": "2026-08-17T07:00:00+00:00",
+      "ts": 1786950000,
+      "tags": [
+        "COLZA"
       ]
     }
   ]
