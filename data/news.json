@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T06:05:11.917613+00:00",
+  "updated_at": "2026-12-17T07:02:11.286051+00:00",
   "count": 60,
   "items": [
     {
@@ -14,12 +14,23 @@
       ]
     },
     {
-      "id": "9ac884f50fb8",
-      "title": "CARREFOUR Cours Action CA, Cotation Bourse Euronext Paris",
+      "id": "59c3dfa52a8e",
+      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtZU5uaUhjMk1BUEU2R21SZlNmWVV0QV9MZ0hYZWNaR0VaOGNrWkxpMmNXYWtTYlB2OVlMSTMzZUk1UTV6QkpERFRrVnphQ3Bk?oc=5",
-      "published_at": "2026-12-17T02:35:35+00:00",
-      "ts": 1797474935,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
+      "published_at": "2026-12-17T03:31:39+00:00",
+      "ts": 1797478299,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "e0ae423d11a3",
+      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
+      "published_at": "2026-12-17T03:30:17+00:00",
+      "ts": 1797478217,
       "tags": [
         "CÉRÉALES"
       ]
@@ -284,18 +295,6 @@
       ]
     },
     {
-      "id": "951fddb2116e",
-      "title": "Le colza Euronext tente de rebondir au-dessus des 500 €/t - Terre-net",
-      "source": "Terre-net",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaUhncHdxcl9MTzZacW4wTzhzdEJieU4wQzlyTEFzXzNzWTZTSHZMZllzVTVTeDdWRFFTaXJmS3UtZW01bjRlS2R5enkxWFZQWkJkeXRBVzkzTkppWEF6WlFBN0xwXzQxMUwwMTFBTlZ4dkl0SFpGZTNPVHVwOXlpREJUaFR4QlpEVGNYcExWZXNwNmFfRGp0azRJYVNJSTMydW03VXRONkLSAa4BQVVfeXFMTk0yWGlqTzBYa3drSTZ2VzBXVW9ETkhsRTZ5NWFvME5NSmxKTk54ajNHanFNWV90ckJ0c0t6Y1h3V1N6WU1JampQQU1VUlNCM29EMEt4OGtDbmVMdmJUNk4tS00yQk4yT28yeWRBRTV2UWtoY1QtR1hRbTJBYWJQNThENElDNjBEekl4S2JLX0k1bDY2aHc3UkpxUzNVU1B2XzNVbV9mVWx4VlJBZ29n?oc=5",
-      "published_at": "2026-12-14T23:11:30+00:00",
-      "ts": 1797289890,
-      "tags": [
-        "COLZA",
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "bb7483de046a",
       "title": "Le blé Euronext plie face à la concurrence - Terre-net",
       "source": "Terre-net",
@@ -330,6 +329,17 @@
       ]
     },
     {
+      "id": "da52795e035e",
+      "title": "ING relève son objectif de cours sur Euronext",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORmlqSzVlSWhES0ZrSS1fRTYyYWJIYlJLRS00Z2pjTzBlXzRTYmtzSGxkTTg4YllSWFNGSzVtRHQzR0lSRDR4NmdINVQ4RUZFWWpIZk1uZEdSSDBTUHhPX0FpdHQ2ZGxTRHBPczNHYi1RV0Y3d1ZDQVp3QWVuUkRhNEgzYkprR1kwZUtTdm5fdUFtTjhVS0NVeHFQM3Itd1R6Mk04WTI1cHJDVUl2Yy1aY2dXZER0ZElKRVJSTkhxUUxTanRJTThoSTRtVnlmNjdUT0NlNGlOSmw4R29DanhHdk41akdXTmtSNEhYREFmQUE?oc=5",
+      "published_at": "2026-12-14T10:50:00+00:00",
+      "ts": 1797245400,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "c92e89126458",
       "title": "Les céréales hésitent sur Euronext",
       "source": "La France Agricole",
@@ -345,17 +355,6 @@
       "title": "Euronext, Cours Action ENX, Bourse Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSaWVWMldtQ0xvTW9uMTZqclBVTkFia2RybHhVUEV3dVlpR082Y1JqN0lhUl9UT3doVzZaU09KTGVJUjMzcnFfM01aQ3JQLTNzUkE?oc=5",
-      "published_at": "2026-12-14T08:00:00+00:00",
-      "ts": 1797235200,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "1fbed069ecda",
-      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
       "published_at": "2026-12-14T08:00:00+00:00",
       "ts": 1797235200,
       "tags": [
@@ -455,17 +454,6 @@
       ]
     },
     {
-      "id": "b5c15ddd2549",
-      "title": "Rapeseed Prices Fall in Europe, 9 Dec 2026: EUR 0.55/kg FOB",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUlAyZU1kOU0tbzE4eGtRRDNEMFdqQXB6MzIzS0g0RDBWOGtQSVk0QXNNQ3ZLSEtWNERqQWZkMVQycnNnU0FwWEVyZWN3UVFsaFJFblROZkNudlFQMlhXUTBkaXRDSGJzN1htdjlhbjdDNnY3NG0tZ0N1aEcyWlV5dm85SG5leUhRLThKbXZGOXNuakRxM1JlODltbw?oc=5",
-      "published_at": "2026-12-09T07:54:35+00:00",
-      "ts": 1796802875,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "f76093330529",
       "title": "USDA Reports Leave Grain Markets Moving Sideways as Oklahoma Growers Weigh Wheat and ARC/PLC Decisions",
       "source": "Oklahoma Farm Report",
@@ -521,6 +509,17 @@
       "tags": [
         "BIODIESEL",
         "MACRO"
+      ]
+    },
+    {
+      "id": "f6dd073549af",
+      "title": "How a Self-Described ‘Junkie’ Rode Synthetic Drugs to Oblivion — and Fame",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTXlzRkwwOTZrNFB1d2NQazBwUmc1a1l4Q1haOTQzWFFUOWNza3pXTEFkMlMtNXlQQ09la2hQLU16dm1LSFBpT2twRDcxc1N6c1B6RU1SWWYyS2hOVXBNa3ZzaHJoclpuSGhxV0hJQlhBTHJYVVduOEowWEtaNFBrWVNVdlE?oc=5",
+      "published_at": "2026-10-29T07:00:00+00:00",
+      "ts": 1793257200,
+      "tags": [
+        "BIODIESEL"
       ]
     },
     {
