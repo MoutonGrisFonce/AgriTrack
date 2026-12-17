@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-17T00:37:25.841492+00:00",
+  "updated_at": "2026-12-17T01:38:50.374687+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "1f4a6fc6b214",
+      "title": "Daily Market Wire 17 December 2026",
+      "source": "Grain Central",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BWDJiU3ZyM0duWlBuUnhaZGF6Z0QwXzdHWGk4M3lZVVRiV1N4Q0pHZF9mdG9QS3NuX2dyRnB0NTlvYlpQYVFhak1sajFtZFNWNkdlRS0zaThxOGx0VDdFak9ibFVoWGdkWWtabHJnTkQzeUY5SEQ1bk5pdHU?oc=5",
+      "published_at": "2026-12-17T01:37:12+00:00",
+      "ts": 1797471432,
+      "tags": [
+        "COLZA"
+      ]
+    },
     {
       "id": "ee2357890ab6",
       "title": "ICE Canada Weekly Outlook : Canola Futures Fall, but Fundamentals Still Bullish",
@@ -36,23 +47,12 @@
       ]
     },
     {
-      "id": "1f30fbca3060",
-      "title": "ICE canola rebounds - Manitoba Co-operator",
-      "source": "Manitoba Co-operator",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2ZFVyX3FKOGZGbTN0b3VySHAtMGpXOVRGekNwNnoyTHRrX2ZiaHpHRlN2OW9xT0hNVXdSMmpZUkVoTFNVZlhGa2FvMU9XakUzTFZHaWdtM01OS3VfT2hzUXhucFdxNWNwdFFjazhFODRJNVdGQjdWRDRB?oc=5",
-      "published_at": "2026-12-16T14:33:15+00:00",
-      "ts": 1797431595,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "f5d9e1388ed4",
-      "title": "ICE Canadian Canola Board Margin Index Close – Dec. 15",
+      "id": "765d18c04791",
+      "title": "ICE canola rebounds",
       "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMmp1VGNMRXNBZTZnSEtDRC1URU9tWXZNbi1QMWdiWmxtSGtubFFVRlFUYldqdnctZ2FIQUlTZGV4a2R2c1RsaE1CcW8yZi1JdmdKRHNMTHRGUnduME1IbWYydkU4azY4eGNPWnZsQzAzdjJnTUVJUDhFM3pQRnRPTDNaWS1yNUQ4OWp4Y3FVLXNWVVltZmp2ejFCWVF3ejVZ?oc=5",
-      "published_at": "2026-12-16T14:00:13+00:00",
-      "ts": 1797429613,
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FUTZvRE4wMUx2ZnNKQi1sdUZRNWQtWUpzZHRIZHJUcXNhcXdzYjFYcHp5TEhGWmJuT2FhVkFuX2JYVTQ0R0V0UUFUeTNMV3Nvd2JROWVGYVRpNWNTSU1raWs3UkNla1Rpemw2YVh3UWtoOXVDZTVWNQ?oc=5",
+      "published_at": "2026-12-16T14:13:42+00:00",
+      "ts": 1797430422,
       "tags": [
         "COLZA"
       ]
@@ -341,12 +341,12 @@
       ]
     },
     {
-      "id": "9700137cd3b2",
-      "title": "Canola futures correcting lower Friday morning",
+      "id": "10ddeb0da09e",
+      "title": "Reduction in canola production fails to move the market",
       "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQazdRS3U3VlVJWVJtNU96clNIdzA3Z1NiTUZFUWVqQ1NfdXdxbkxfZ1FIYzVFekFtdC1JejRYZzU3OFYzY0pOUGhoU0NDOEI3eGU0SnJhZ0RwNEpCTE00WHJ1b3RXQXhpWEpMY3pTQVNpY1RyX0ItTGRtZi14N09WMHJ0aGJfX1dXRngyc280TQ?oc=5",
-      "published_at": "2026-12-11T13:43:56+00:00",
-      "ts": 1796996636,
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ0VRbWl2NVlxQVVmYjdMc2Q5REhZTk1mdU8ySlVHZEhmUUxDd1kzOVd6NmJoZTh0TkZ2U2szNTdwT1JncG1YWUU3Uk5OYlprR1FwY25kR0pGRlJVeVV1el9mQlJkZlFtU2Fyc2JfU3RzU09ER0FSLVFseDVSdHM1RUFsQnIwU1BlVnJ1a0EwQjFCd0U?oc=5",
+      "published_at": "2026-12-12T17:53:55+00:00",
+      "ts": 1797098035,
       "tags": [
         "COLZA"
       ]
