@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-17T13:40:09.876885+00:00",
+  "updated_at": "2026-12-17T14:27:48.400939+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "e5d03323cf1e",
+      "title": "L'action Euronext signe la plus forte baisse du CAC 40 en cédant 3 %",
+      "source": "Idéal Investisseur",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT2VHWjd1cWtTbTRGWWtldVYyQ0dBTGppbnRfejlqcW9TQTFxeVpiSDlQb2VRZnk0UFpBQldaS24wXy1FQVZRM0tnYWpyRWhyQkZiOE45Z3hBMlJYR3FTOWViOWd0cmktMzBpZXM0dFM2akpRWnVTUENLRDFNNjJvM2d6RXBwSUVVc0czZGJmMThGdGhkUTZJdlVzRGlHLVdLTU1POW02VU9ZTnUtZUduNS01b3hZczM1SWlrVw?oc=5",
+      "published_at": "2026-12-17T13:58:00+00:00",
+      "ts": 1797515880,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "7b7643649d3c",
+      "title": "ICE Canadian Canola Board Margin Index Close – Dec. 16",
+      "source": "Canadian Cattlemen",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONGszSk1MYWxYMkdFbV9NQU9Eb1J0Y25NQ1Y0cmdVSWxWQ3FDNjhvdTRzdTBGUzBQdTZGTEs1Zmo1d1BxcHEwUWV0WXEwbG8yTEE4RTFKUHJ0aVk1RHRwUzVlaWxPQlo2QnF1RU44QWthSUpsZWQ2bUtXU00xUkI0SzdTUU10MWpfZ2RhLU5CSFRHNkh4V2dCRmhwTkFMTk9R?oc=5",
+      "published_at": "2026-12-17T13:54:03+00:00",
+      "ts": 1797515643,
+      "tags": [
+        "COLZA"
+      ]
+    },
     {
       "id": "e3c5af96abe0",
       "title": "Brazil Soybean Oil Basis Pressure Is a Biodiesel Timing Story",
@@ -48,6 +70,17 @@
       ]
     },
     {
+      "id": "173e8cf05c35",
+      "title": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
+      "published_at": "2026-12-17T10:53:14+00:00",
+      "ts": 1797504794,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "09df2ec8b5d1",
       "title": "Marché des oléagineux du 16 décembre 2026 – Des marchés des oléagineux toujours orientés à la baisse",
       "source": "Réussir",
@@ -65,28 +98,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYW1DU2FWTEZLYUM4WkJYZGNjQmozcVhkVDdKdWFOWDhWRlgxUVU2NUFlR1pJLWRjRG1hTG15RXl3Wko2Vkk1QmptbUNhR3NEYnhsV0J3WjRRZ2FnV2xsNXppT2lTZ1UwanlZQTNaclgtRnhPbUNLSW1EamhCTDhGM1U2NHJ2VU9FNmdCaUxCczJDLVR3cDVIRjBmc0lLaUZSU3hjMncxWlZpUQ?oc=5",
       "published_at": "2026-12-17T10:35:52+00:00",
       "ts": 1797503752,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "2723eb4c930b",
-      "title": "GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KMlhiQU9RYjJ2X0RHeE5JS3VXM252aWhLRFdJZzhPR05HSkhLUXhtV2lPRkFXSjNoRkJfOWNBSkMyTWJNZklZLVZRNkJTdWxZLVE?oc=5",
-      "published_at": "2026-12-17T09:58:02+00:00",
-      "ts": 1797501482,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "59c3dfa52a8e",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published_at": "2026-12-17T09:36:01+00:00",
-      "ts": 1797500161,
       "tags": [
         "CÉRÉALES"
       ]
@@ -497,17 +508,6 @@
       "tags": [
         "BIODIESEL",
         "MACRO"
-      ]
-    },
-    {
-      "id": "11ee79624716",
-      "title": "Price certainty is powerful perk for winter canola",
-      "source": "Farm Progress",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSVZyRUItb1hmZ1ZRUXFpMTNiTXR0SDcyWFR2ZUFld3Jfa0c0ODRUS1VOSk5CWEtsb0RiMVpTeW5Gakl4QmZyRllhN1p1RkZYcXZNWFl5c1VmdEhKSE5CVDZaT2F0RXMtOVI0N1RNRi14cDR1aGhlLTBpOGlHQ25LYkEycFZMVEtvWjhSTnVn?oc=5",
-      "published_at": "2026-10-15T07:00:00+00:00",
-      "ts": 1792047600,
-      "tags": [
-        "COLZA"
       ]
     },
     {
