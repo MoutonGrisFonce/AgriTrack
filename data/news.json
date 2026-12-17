@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T15:51:31.753082+00:00",
+  "updated_at": "2026-12-17T16:29:22.664732+00:00",
   "count": 60,
   "items": [
     {
@@ -166,6 +166,17 @@
       "ts": 1797485159,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "42d9d66e9f8a",
+      "title": "Canola claws back ground on Chicago soy strength",
+      "source": "TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWENjVlhVa0Y5NnFtS1VvdUx4cWpNN0dBY1RPNGd3X2NwLUNUNUwyVk83dHdqVFVuWGxVTTVUSG9IWFNrMGRaYUtnN0h3YS1kcklDdklCVFBwcHNaZU5nVzhvN3hyNHhvdDlYWFJicWc4WEdhQzBKRXJ0N3JhUjhaNzhDVkpFb2ZfYlJ3WUVtT0tiOTdrUFhIbA?oc=5",
+      "published_at": "2026-12-16T18:50:12+00:00",
+      "ts": 1797447012,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -519,17 +530,6 @@
       "ts": 1791788400,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "954cd0b92655",
-      "title": "Final Canola Harvest Estimates",
-      "source": "Pullman Radio",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByWExvQ0tuYzc2SmZNdE83Qm5oaGFIMWk2Zzg4Xzc0WDVGd0t0VFJSblpTX1d6bEhfRUMtcWtZdmtlaGxyUWZjZll4TGtRZTg4eDJhdWZVX081Q1dLeEdQR2JIMzRudkU?oc=5",
-      "published_at": "2026-10-09T07:00:00+00:00",
-      "ts": 1791529200,
-      "tags": [
-        "COLZA"
       ]
     },
     {
