@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-17T04:33:19.514316+00:00",
+  "updated_at": "2026-12-17T05:24:20.433928+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "59c3dfa52a8e",
+      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
+      "published_at": "2026-12-17T03:31:39+00:00",
+      "ts": 1797478299,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "9ac884f50fb8",
+      "title": "CARREFOUR Cours Action CA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtZU5uaUhjMk1BUEU2R21SZlNmWVV0QV9MZ0hYZWNaR0VaOGNrWkxpMmNXYWtTYlB2OVlMSTMzZUk1UTV6QkpERFRrVnphQ3Bk?oc=5",
+      "published_at": "2026-12-17T02:35:35+00:00",
+      "ts": 1797474935,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "1f4a6fc6b214",
       "title": "Daily Market Wire 17 December 2026",
@@ -9,6 +31,17 @@
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BWDJiU3ZyM0duWlBuUnhaZGF6Z0QwXzdHWGk4M3lZVVRiV1N4Q0pHZF9mdG9QS3NuX2dyRnB0NTlvYlpQYVFhak1sajFtZFNWNkdlRS0zaThxOGx0VDdFak9ibFVoWGdkWWtabHJnTkQzeUY5SEQ1bk5pdHU?oc=5",
       "published_at": "2026-12-17T01:45:26+00:00",
       "ts": 1797471926,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "e0ff137e34b3",
+      "title": "ICE canola weekly: Futures fall, but fundamentals still bullish",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRU83SWs0d2tWS2lUWTlpRjZYTkJiQ0pQYlcwd3hKcmFSN1Vxck4xQTJtUU9RRDFrTE1zWVc2dFp4VURBNmpIWW9xbk9pMmtJcXJJelp0S284VHlscHo0OGVMcHhSTWNKcHBHQmNwYWxoWlNmTlhmdWR3aVV3NG5fSWdSS3VHZU1saTdERUpycDQwYTVmOFRzNQ?oc=5",
+      "published_at": "2026-12-16T21:47:05+00:00",
+      "ts": 1797457625,
       "tags": [
         "COLZA"
       ]
@@ -308,6 +341,17 @@
       ]
     },
     {
+      "id": "da52795e035e",
+      "title": "ING relève son objectif de cours sur Euronext",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORmlqSzVlSWhES0ZrSS1fRTYyYWJIYlJLRS00Z2pjTzBlXzRTYmtzSGxkTTg4YllSWFNGSzVtRHQzR0lSRDR4NmdINVQ4RUZFWWpIZk1uZEdSSDBTUHhPX0FpdHQ2ZGxTRHBPczNHYi1RV0Y3d1ZDQVp3QWVuUkRhNEgzYkprR1kwZUtTdm5fdUFtTjhVS0NVeHFQM3Itd1R6Mk04WTI1cHJDVUl2Yy1aY2dXZER0ZElKRVJSTkhxUUxTanRJTThoSTRtVnlmNjdUT0NlNGlOSmw4R29DanhHdk41akdXTmtSNEhYREFmQUE?oc=5",
+      "published_at": "2026-12-14T10:50:00+00:00",
+      "ts": 1797245400,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "c92e89126458",
       "title": "Les céréales hésitent sur Euronext",
       "source": "La France Agricole",
@@ -323,28 +367,6 @@
       "title": "Euronext, Cours Action ENX, Bourse Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSaWVWMldtQ0xvTW9uMTZqclBVTkFia2RybHhVUEV3dVlpR082Y1JqN0lhUl9UT3doVzZaU09KTGVJUjMzcnFfM01aQ3JQLTNzUkE?oc=5",
-      "published_at": "2026-12-14T08:00:00+00:00",
-      "ts": 1797235200,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "1fbed069ecda",
-      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
-      "published_at": "2026-12-14T08:00:00+00:00",
-      "ts": 1797235200,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "59c3dfa52a8e",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
       "published_at": "2026-12-14T08:00:00+00:00",
       "ts": 1797235200,
       "tags": [
@@ -371,17 +393,6 @@
       "ts": 1797234571,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "10ddeb0da09e",
-      "title": "Reduction in canola production fails to move the market",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ0VRbWl2NVlxQVVmYjdMc2Q5REhZTk1mdU8ySlVHZEhmUUxDd1kzOVd6NmJoZTh0TkZ2U2szNTdwT1JncG1YWUU3Uk5OYlprR1FwY25kR0pGRlJVeVV1el9mQlJkZlFtU2Fyc2JfU3RzU09ER0FSLVFseDVSdHM1RUFsQnIwU1BlVnJ1a0EwQjFCd0U?oc=5",
-      "published_at": "2026-12-12T17:53:55+00:00",
-      "ts": 1797098035,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -665,17 +676,6 @@
       "ts": 1787036400,
       "tags": [
         "LOGISTIQUE"
-      ]
-    },
-    {
-      "id": "b7fb1990bfe7",
-      "title": "Canola Futures Chart & Price — ICEUS:RS1!",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTGVFRW9uRFZCcy1PR2IwTUZxdUJ2NlBxM3Jmb1NFQlhza0xNZk1ocFRHcWVDOGtnTmp2MmJWRlJ4T25SZnZyeU1iUUpJcTNEYnRwMHZub3VOOUU?oc=5",
-      "published_at": "2026-08-17T07:00:00+00:00",
-      "ts": 1786950000,
-      "tags": [
-        "COLZA"
       ]
     }
   ]
