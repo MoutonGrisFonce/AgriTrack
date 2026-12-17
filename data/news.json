@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-17T05:24:20.433928+00:00",
+  "updated_at": "2026-12-17T06:05:11.917613+00:00",
   "count": 60,
   "items": [
     {
-      "id": "59c3dfa52a8e",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published_at": "2026-12-17T03:31:39+00:00",
-      "ts": 1797478299,
+      "id": "bd55d65779c0",
+      "title": "Euronext : UBS dégrade sa recommandation d'achat à neutre, avec un objectif de cours de 190 EUR.",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRWpFOEVxM0F2ZU1ENVVsUHpKczBlbTA0ODZkdzdsU1VDbTZYb3JsMGhNUk9RWThkeXJXbWMxaTlsaGdUdFh5RVlfaFluTmwxVUhrNE9VNHdlQU10cmxqUk1fMDgzYm5kRFNEMDBRNUw5SUxXeXNUaDdDd21HVnVyekIwRjNNOWIxQlBNNEVDeFZNdXJaWUJ5RmZVdHQ5eEVucVBQMG9neEQ1cVM2ME1QWGNWcHBKX21WaXhFOHVuaGs3VGFKeGJ6ZGx4ZllzQUc2NW4yREFHNUE4UUQ4MDc2UkQta0kzZTA?oc=5",
+      "published_at": "2026-12-17T05:25:59+00:00",
+      "ts": 1797485159,
       "tags": [
         "CÉRÉALES"
       ]
@@ -31,17 +31,6 @@
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BWDJiU3ZyM0duWlBuUnhaZGF6Z0QwXzdHWGk4M3lZVVRiV1N4Q0pHZF9mdG9QS3NuX2dyRnB0NTlvYlpQYVFhak1sajFtZFNWNkdlRS0zaThxOGx0VDdFak9ibFVoWGdkWWtabHJnTkQzeUY5SEQ1bk5pdHU?oc=5",
       "published_at": "2026-12-17T01:45:26+00:00",
       "ts": 1797471926,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "e0ff137e34b3",
-      "title": "ICE canola weekly: Futures fall, but fundamentals still bullish",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRU83SWs0d2tWS2lUWTlpRjZYTkJiQ0pQYlcwd3hKcmFSN1Vxck4xQTJtUU9RRDFrTE1zWVc2dFp4VURBNmpIWW9xbk9pMmtJcXJJelp0S284VHlscHo0OGVMcHhSTWNKcHBHQmNwYWxoWlNmTlhmdWR3aVV3NG5fSWdSS3VHZU1saTdERUpycDQwYTVmOFRzNQ?oc=5",
-      "published_at": "2026-12-16T21:47:05+00:00",
-      "ts": 1797457625,
       "tags": [
         "COLZA"
       ]
@@ -341,17 +330,6 @@
       ]
     },
     {
-      "id": "da52795e035e",
-      "title": "ING relève son objectif de cours sur Euronext",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORmlqSzVlSWhES0ZrSS1fRTYyYWJIYlJLRS00Z2pjTzBlXzRTYmtzSGxkTTg4YllSWFNGSzVtRHQzR0lSRDR4NmdINVQ4RUZFWWpIZk1uZEdSSDBTUHhPX0FpdHQ2ZGxTRHBPczNHYi1RV0Y3d1ZDQVp3QWVuUkRhNEgzYkprR1kwZUtTdm5fdUFtTjhVS0NVeHFQM3Itd1R6Mk04WTI1cHJDVUl2Yy1aY2dXZER0ZElKRVJSTkhxUUxTanRJTThoSTRtVnlmNjdUT0NlNGlOSmw4R29DanhHdk41akdXTmtSNEhYREFmQUE?oc=5",
-      "published_at": "2026-12-14T10:50:00+00:00",
-      "ts": 1797245400,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "c92e89126458",
       "title": "Les céréales hésitent sur Euronext",
       "source": "La France Agricole",
@@ -367,6 +345,17 @@
       "title": "Euronext, Cours Action ENX, Bourse Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSaWVWMldtQ0xvTW9uMTZqclBVTkFia2RybHhVUEV3dVlpR082Y1JqN0lhUl9UT3doVzZaU09KTGVJUjMzcnFfM01aQ3JQLTNzUkE?oc=5",
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "ts": 1797235200,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "1fbed069ecda",
+      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
       "published_at": "2026-12-14T08:00:00+00:00",
       "ts": 1797235200,
       "tags": [
@@ -393,6 +382,17 @@
       "ts": 1797234571,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "9700137cd3b2",
+      "title": "Canola futures correcting lower Friday morning",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQazdRS3U3VlVJWVJtNU96clNIdzA3Z1NiTUZFUWVqQ1NfdXdxbkxfZ1FIYzVFekFtdC1JejRYZzU3OFYzY0pOUGhoU0NDOEI3eGU0SnJhZ0RwNEpCTE00WHJ1b3RXQXhpWEpMY3pTQVNpY1RyX0ItTGRtZi14N09WMHJ0aGJfX1dXRngyc280TQ?oc=5",
+      "published_at": "2026-12-11T13:43:56+00:00",
+      "ts": 1796996636,
+      "tags": [
+        "COLZA"
       ]
     },
     {
