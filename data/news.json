@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:05:40.736980+00:00",
+  "updated_at": "2026-12-17T11:45:40.294422+00:00",
   "count": 60,
   "items": [
     {
@@ -20,17 +20,6 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVmI2VWtUalhwLW5hNWtUSTNla2dwUGx2SGdvd2oydXp1VVNob0Q2TEdCT3Ntb1ZMZ0h3Ym5KeXZOeFRKdC1qdWVseTVRMFhEamlrcHRER3VjWUxhMzVENkdUdUxxODZYYVdrTjNQRXRoODg5d1ZsMWZzTzlxR191ejdYN2V3RlVFYmJrWkFERWhNRDdpQ1pLWjAtTm9sYnU0QS1YRXZPY2JqbWxLUUg4R0VnNDg?oc=5",
       "published_at": "2026-12-17T10:13:17+00:00",
       "ts": 1797502397,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "59c3dfa52a8e",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published_at": "2026-12-17T09:36:01+00:00",
-      "ts": 1797500161,
       "tags": [
         "CÉRÉALES"
       ]
@@ -91,6 +80,17 @@
       ]
     },
     {
+      "id": "59c3dfa52a8e",
+      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
+      "published_at": "2026-12-17T06:33:35+00:00",
+      "ts": 1797489215,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "e0ae423d11a3",
       "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
@@ -102,12 +102,12 @@
       ]
     },
     {
-      "id": "bd55d65779c0",
-      "title": "Euronext : UBS dégrade sa recommandation d'achat à neutre, avec un objectif de cours de 190 EUR.",
-      "source": "Zonebourse Suisse",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRWpFOEVxM0F2ZU1ENVVsUHpKczBlbTA0ODZkdzdsU1VDbTZYb3JsMGhNUk9RWThkeXJXbWMxaTlsaGdUdFh5RVlfaFluTmwxVUhrNE9VNHdlQU10cmxqUk1fMDgzYm5kRFNEMDBRNUw5SUxXeXNUaDdDd21HVnVyekIwRjNNOWIxQlBNNEVDeFZNdXJaWUJ5RmZVdHQ5eEVucVBQMG9neEQ1cVM2ME1QWGNWcHBKX21WaXhFOHVuaGs3VGFKeGJ6ZGx4ZllzQUc2NW4yREFHNUE4UUQ4MDc2UkQta0kzZTA?oc=5",
-      "published_at": "2026-12-17T05:25:59+00:00",
-      "ts": 1797485159,
+      "id": "9b418fe01ab1",
+      "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
+      "published_at": "2026-12-17T06:26:22+00:00",
+      "ts": 1797488782,
       "tags": [
         "CÉRÉALES"
       ]
