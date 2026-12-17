@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-17T17:45:01.982828+00:00",
+  "updated_at": "2026-12-17T18:16:55.686855+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "9b418fe01ab1",
+      "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
+      "published_at": "2026-12-17T16:09:59+00:00",
+      "ts": 1797523799,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "7b7643649d3c",
       "title": "ICE Canadian Canola Board Margin Index Close – Dec. 16",
@@ -31,17 +42,6 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT2VHWjd1cWtTbTRGWWtldVYyQ0dBTGppbnRfejlqcW9TQTFxeVpiSDlQb2VRZnk0UFpBQldaS24wXy1FQVZRM0tnYWpyRWhyQkZiOE45Z3hBMlJYR3FTOWViOWd0cmktMzBpZXM0dFM2akpRWnVTUENLRDFNNjJvM2d6RXBwSUVVc0czZGJmMThGdGhkUTZJdlVzRGlHLVdLTU1POW02VU9ZTnUtZUduNS01b3hZczM1SWlrVw?oc=5",
       "published_at": "2026-12-17T13:58:00+00:00",
       "ts": 1797515880,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "24cdcc93fe53",
-      "title": "UBS n'est plus à l'achat sur Euronext, l'action recule",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQM0hXcjM0SFJrVWFmSTR1b3JZWHVnLXdkZlZYZ09RT3JScVFhVmVrbGxRTnhrMmdzYlFENG80VG15RnhONlF4eTMtNjNqRHp1VExVNlY4aFBLaTlXYXlGaktodkNvY01RVC1hVFE2dVBxcElGTXZ6MlpWaUhKbzBqRUZjYWlQX1VtY19Vb2p3czUzR0VlTF8wazVsTkFiUGM3akJRcGNMc1I3R3hVS1M0Ul9VOUFHV291c0xXV2g1S3V0bTlWWTdyZVE4bHBQRFJ4dFJqeTlTVVJZbnNhcGx2eFR3RDU3eURVRllHU1RuSXR6LXhYT192ZHlaTmZ6WkQ2a3I5NEhRSG9jYmlRb2w5T1JmU1dwVDNhbEdKeg?oc=5",
-      "published_at": "2026-12-17T11:15:00+00:00",
-      "ts": 1797506100,
       "tags": [
         "CÉRÉALES"
       ]
@@ -92,6 +92,17 @@
       ]
     },
     {
+      "id": "24cdcc93fe53",
+      "title": "UBS n'est plus à l'achat sur Euronext, l'action recule",
+      "source": "Option Finance",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ3I1bFdrdHZFVU83S1VCWkduVUhQUFJSYS1tNnl3dGF0ZkVhM21uenVkZDZHZDQzNGR0bzVOck5qMGNMdGs0akd0ZzFJYUZqbEJQSHdXOXdRenF1YVNmTXNCWExFYi1zM1NmYzdIUzNFeFpEeFk2VmZSU1FtOWpoZWtEZDFadXVRY05TTVR1S3VYenItS1AwVUZsbUMwbG9wblJXQjFhMVVqckhrc20zcjRLMlExZDVKMmRqSzliZU01dw?oc=5",
+      "published_at": "2026-12-17T10:11:00+00:00",
+      "ts": 1797502260,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "d793c191babd",
       "title": "Prix du maïs en baisse en Europe et mer Noire, 17 déc. 2026 : EUR 0.16/kg FCA",
       "source": "CMB News",
@@ -133,17 +144,6 @@
       "ts": 1797492849,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "bd55d65779c0",
-      "title": "Euronext : UBS dégrade sa recommandation d'achat à neutre, avec un objectif de cours de 190 EUR.",
-      "source": "Zonebourse Suisse",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRWpFOEVxM0F2ZU1ENVVsUHpKczBlbTA0ODZkdzdsU1VDbTZYb3JsMGhNUk9RWThkeXJXbWMxaTlsaGdUdFh5RVlfaFluTmwxVUhrNE9VNHdlQU10cmxqUk1fMDgzYm5kRFNEMDBRNUw5SUxXeXNUaDdDd21HVnVyekIwRjNNOWIxQlBNNEVDeFZNdXJaWUJ5RmZVdHQ5eEVucVBQMG9neEQ1cVM2ME1QWGNWcHBKX21WaXhFOHVuaGs3VGFKeGJ6ZGx4ZllzQUc2NW4yREFHNUE4UUQ4MDc2UkQta0kzZTA?oc=5",
-      "published_at": "2026-12-17T05:25:59+00:00",
-      "ts": 1797485159,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -235,6 +235,17 @@
       "ts": 1797339600,
       "tags": [
         "MACRO"
+      ]
+    },
+    {
+      "id": "d8c85927e9fc",
+      "title": "Les prix du colza et du tournesol reculent sur un marché attentiste",
+      "source": "Réussir",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR3ZDNnFNSWlBTGx1LWNBVURlVzJiSXpjWWZMWV9nd29TalVoNUE0djB3N29qdHIyclplNGVWaTN6U1ZmYjZRYV9uVFNCcTdyT25qRzVCTXdmbTdhUWota05BWEVmYnVwcFo5YkNPcjFqZHJObGh6TTgzZnl2MXQ5UWIydkVmaDJjWm9jTVV6c3lGMWMwQ0MwT2ExcXpSTjVN?oc=5",
+      "published_at": "2026-12-15T12:58:17+00:00",
+      "ts": 1797339497,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -363,10 +374,10 @@
     {
       "id": "da52795e035e",
       "title": "ING relève son objectif de cours sur Euronext",
-      "source": "Zonebourse",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdHNxN3pXRElFRldGSkRaSFJ4UmhfNzREVDV5dkh1SzMtSVZ1cXdOQWhld0pJQ0xrc3dOOVQ4ckUydFp1eVNDcjBoWlRjQmZKWTFGSm0zNDAwUk9JTXVpQlVDRXpTTzFNVWNJajN0blRVRVFtZWxWLWVweTZ1SkRLemU1V2VhRFhUNFptVE9lUUJaWEpYYUM0aVlZRHZtODF1YXBWSG1PUERPUQ?oc=5",
-      "published_at": "2026-12-14T09:04:19+00:00",
-      "ts": 1797239059,
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORmlqSzVlSWhES0ZrSS1fRTYyYWJIYlJLRS00Z2pjTzBlXzRTYmtzSGxkTTg4YllSWFNGSzVtRHQzR0lSRDR4NmdINVQ4RUZFWWpIZk1uZEdSSDBTUHhPX0FpdHQ2ZGxTRHBPczNHYi1RV0Y3d1ZDQVp3QWVuUkRhNEgzYkprR1kwZUtTdm5fdUFtTjhVS0NVeHFQM3Itd1R6Mk04WTI1cHJDVUl2Yy1aY2dXZER0ZElKRVJSTkhxUUxTanRJTThoSTRtVnlmNjdUT0NlNGlOSmw4R29DanhHdk41akdXTmtSNEhYREFmQUE?oc=5",
+      "published_at": "2026-12-14T09:02:00+00:00",
+      "ts": 1797238920,
       "tags": [
         "CÉRÉALES"
       ]
@@ -440,17 +451,6 @@
       ]
     },
     {
-      "id": "72bcc525b40c",
-      "title": "Canola futures weaker Monday morning",
-      "source": "Farmtario",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeFc3OWFEQWl4WjlGaFltUy16M1pLTEhWY3JMdWs0ejJDd21YbFpxZlJRMTZsRngzYjRVNnlrSEd4SVNMeFIzOWl5c1AzTUJHaURKaDJvSDNOdzdWSEtvMFEwX2ZpZkd6cW9URmMxSF9ZYTd4YkFxOUZiYkgzUnFYTQ?oc=5",
-      "published_at": "2026-12-07T14:12:51+00:00",
-      "ts": 1796652771,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "f76093330529",
       "title": "USDA Reports Leave Grain Markets Moving Sideways as Oklahoma Growers Weigh Wheat and ARC/PLC Decisions",
       "source": "Oklahoma Farm Report",
@@ -517,6 +517,17 @@
       "ts": 1791788400,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "954cd0b92655",
+      "title": "Final Canola Harvest Estimates",
+      "source": "Pullman Radio",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByWExvQ0tuYzc2SmZNdE83Qm5oaGFIMWk2Zzg4Xzc0WDVGd0t0VFJSblpTX1d6bEhfRUMtcWtZdmtlaGxyUWZjZll4TGtRZTg4eDJhdWZVX081Q1dLeEdQR2JIMzRudkU?oc=5",
+      "published_at": "2026-10-09T07:00:00+00:00",
+      "ts": 1791529200,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -661,18 +672,6 @@
       "ts": 1786518000,
       "tags": [
         "LOGISTIQUE"
-      ]
-    },
-    {
-      "id": "7f0e28949e04",
-      "title": "Grains Explode Higher on WASDE, Black Sea Export Concerns: How High Could Prices Go?",
-      "source": "AgWeb",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOam1ydWxldE5wbHhaN3NXalJ5UGMxZTZ4QWx4V1RCSzQ0d29WS0RoZFBBVk9OX0JiREZjU2dvU1hSWnB3MkxZYVVLckdmZXo0S3gtN3hEbWp5Nzl0Rm93czNaMmtGYmJianNxUVZvYVp5Q19pVXFfY0pZQVo2OGh6MTF4TUxYNU9PNURXOGZ6ZTR1cVBNTmJCZ24tUm5KUnRqMEtfRjlsOVpUSUotRFB4NFdlMzdBVXhJSS1N?oc=5",
-      "published_at": "2026-08-12T07:00:00+00:00",
-      "ts": 1786518000,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
       ]
     }
   ]
