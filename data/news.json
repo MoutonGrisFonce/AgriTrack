@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:45:25.243369+00:00",
+  "updated_at": "2026-12-17T22:16:09.778277+00:00",
   "count": 60,
   "items": [
     {
@@ -11,6 +11,28 @@
       "ts": 1797533637,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "9b418fe01ab1",
+      "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
+      "published_at": "2026-12-17T16:09:59+00:00",
+      "ts": 1797523799,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "0a9991099548",
+      "title": "La France importerait 800 000 tonnes de maïs, un niveau « historiquement haut »",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbklOeEpwR3Zuc1Y0WHpVYXZ3VERDZVk4RjhROE5ieEVUTjJEX2t5LXp2bHFrZmxybEdURWdEbG5BQUxVRWN0OWh2QUpOa0IwQ2hGRjFwN0thOTA3RHIyb3R3eE94NnBRQWxmZTBGa0NFN3c2WjRzYjFtZ0pYMTNodzFDT3lGcTVMbWtOTldtTEFMSEpVNUhmZXVlTzBMOWZtT2xZX1hWTTRaRzZ5M0MwNUp5SXFjbG1JYU5BNmIwbmtYSkpyTmZGeE5FZkZaRVB6R0UtVWVpclFWd9IB3wFBVV95cUxPLVhmblF1eFFSaldGZEdSOEZuQVRNR1hpTC1BS3k4VGRZMlkxVzFtajdPSFZWd2VCU1B1U3dOZ29iblpGYllmMXBGdjQ0bEhMV0R5NzU1d09NRzE0Q0ZpMDNCeVFOX0ViZjdSalplU1dxQl9sZk5nZnlyU0RHRWlOT3U5bFNCcEs2OEJOSE9LOW9oZDVKaENuUnUySEYxSlVtWVd5Zi1zd05OM0Q1NnlIakNWcnVRTFotQWpCVFNha3U0aGZjSlBkRFp1Y0RrSTlsY01WOGNEYUw4T2lIMktZ?oc=5",
+      "published_at": "2026-12-17T15:55:00+00:00",
+      "ts": 1797522900,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -99,17 +121,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYW1DU2FWTEZLYUM4WkJYZGNjQmozcVhkVDdKdWFOWDhWRlgxUVU2NUFlR1pJLWRjRG1hTG15RXl3Wko2Vkk1QmptbUNhR3NEYnhsV0J3WjRRZ2FnV2xsNXppT2lTZ1UwanlZQTNaclgtRnhPbUNLSW1EamhCTDhGM1U2NHJ2VU9FNmdCaUxCczJDLVR3cDVIRjBmc0lLaUZSU3hjMncxWlZpUQ?oc=5",
       "published_at": "2026-12-17T10:35:52+00:00",
       "ts": 1797503752,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "24cdcc93fe53",
-      "title": "UBS n'est plus à l'achat sur Euronext, l'action recule",
-      "source": "Option Finance",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ3I1bFdrdHZFVU83S1VCWkduVUhQUFJSYS1tNnl3dGF0ZkVhM21uenVkZDZHZDQzNGR0bzVOck5qMGNMdGs0akd0ZzFJYUZqbEJQSHdXOXdRenF1YVNmTXNCWExFYi1zM1NmYzdIUzNFeFpEeFk2VmZSU1FtOWpoZWtEZDFadXVRY05TTVR1S3VYenItS1AwVUZsbUMwbG9wblJXQjFhMVVqckhrc20zcjRLMlExZDVKMmRqSzliZU01dw?oc=5",
-      "published_at": "2026-12-17T10:11:00+00:00",
-      "ts": 1797502260,
       "tags": [
         "CÉRÉALES"
       ]
@@ -205,17 +216,6 @@
       ]
     },
     {
-      "id": "59c3dfa52a8e",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published_at": "2026-12-16T08:00:00+00:00",
-      "ts": 1797408000,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "a923dc5bbb1c",
       "title": "Prix du maïs en baisse, pression export du Brésil, 16 Dec 2026",
       "source": "CMB News",
@@ -305,17 +305,6 @@
       ]
     },
     {
-      "id": "1140ceaa896d",
-      "title": "Prix du maïs stables sur les marchés mondiaux, 15 déc. 2026",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRm1rQVNUTDRKOTdTcU9Sdy1zMW5uTnQ3VWFxS281MXF5akcydm1iVGNfT2pWYVR5U1VBX25iQ0pXQ2VOaEhZeHgyZW9FdFhkd2tmNG5sS0lNankyWWlYOVFjOXBfei1nMU1FNnREZDE3STJEQ0ktUkRQeVVLeF9neEhSSDVUNHU4eFhJcWZiQXdheGI3akJ0T1ZmY3g0ellUWlFPSGlKUUNqdm9IUlJFdjFNdmcwdmt1MGc?oc=5",
-      "published_at": "2026-12-15T07:46:30+00:00",
-      "ts": 1797320790,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "c4a7d76e74b9",
       "title": "Marché des céréales de 14 décembre 2026 – Le blé résiste sur Euronext, le maïs sous pression",
       "source": "Réussir",
@@ -386,10 +375,10 @@
     {
       "id": "da52795e035e",
       "title": "ING relève son objectif de cours sur Euronext",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORmlqSzVlSWhES0ZrSS1fRTYyYWJIYlJLRS00Z2pjTzBlXzRTYmtzSGxkTTg4YllSWFNGSzVtRHQzR0lSRDR4NmdINVQ4RUZFWWpIZk1uZEdSSDBTUHhPX0FpdHQ2ZGxTRHBPczNHYi1RV0Y3d1ZDQVp3QWVuUkRhNEgzYkprR1kwZUtTdm5fdUFtTjhVS0NVeHFQM3Itd1R6Mk04WTI1cHJDVUl2Yy1aY2dXZER0ZElKRVJSTkhxUUxTanRJTThoSTRtVnlmNjdUT0NlNGlOSmw4R29DanhHdk41akdXTmtSNEhYREFmQUE?oc=5",
-      "published_at": "2026-12-14T09:02:00+00:00",
-      "ts": 1797238920,
+      "source": "Zonebourse",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdHNxN3pXRElFRldGSkRaSFJ4UmhfNzREVDV5dkh1SzMtSVZ1cXdOQWhld0pJQ0xrc3dOOVQ4ckUydFp1eVNDcjBoWlRjQmZKWTFGSm0zNDAwUk9JTXVpQlVDRXpTTzFNVWNJajN0blRVRVFtZWxWLWVweTZ1SkRLemU1V2VhRFhUNFptVE9lUUJaWEpYYUM0aVlZRHZtODF1YXBWSG1PUERPUQ?oc=5",
+      "published_at": "2026-12-14T09:04:19+00:00",
+      "ts": 1797239059,
       "tags": [
         "CÉRÉALES"
       ]
@@ -673,6 +662,17 @@
       "ts": 1787036400,
       "tags": [
         "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "b7fb1990bfe7",
+      "title": "Canola Futures Chart & Price — ICEUS:RS1!",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTGVFRW9uRFZCcy1PR2IwTUZxdUJ2NlBxM3Jmb1NFQlhza0xNZk1ocFRHcWVDOGtnTmp2MmJWRlJ4T25SZnZyeU1iUUpJcTNEYnRwMHZub3VOOUU?oc=5",
+      "published_at": "2026-08-17T07:00:00+00:00",
+      "ts": 1786950000,
+      "tags": [
+        "COLZA"
       ]
     }
   ]
