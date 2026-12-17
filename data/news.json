@@ -1,14 +1,36 @@
 {
-  "updated_at": "2026-12-17T10:24:13.261890+00:00",
+  "updated_at": "2026-12-17T11:05:40.736980+00:00",
   "count": 60,
   "items": [
     {
+      "id": "3d943f4f000c",
+      "title": "Euronext dégradé à \"neutre\" par UBS, l'objectif maintenu à 190 euros",
+      "source": "ABC Bourse",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYW1DU2FWTEZLYUM4WkJYZGNjQmozcVhkVDdKdWFOWDhWRlgxUVU2NUFlR1pJLWRjRG1hTG15RXl3Wko2Vkk1QmptbUNhR3NEYnhsV0J3WjRRZ2FnV2xsNXppT2lTZ1UwanlZQTNaclgtRnhPbUNLSW1EamhCTDhGM1U2NHJ2VU9FNmdCaUxCczJDLVR3cDVIRjBmc0lLaUZSU3hjMncxWlZpUQ?oc=5",
+      "published_at": "2026-12-17T10:35:52+00:00",
+      "ts": 1797503752,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "24cdcc93fe53",
       "title": "UBS n'est plus à l'achat sur Euronext, l'action recule",
-      "source": "Option Finance",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ3I1bFdrdHZFVU83S1VCWkduVUhQUFJSYS1tNnl3dGF0ZkVhM21uenVkZDZHZDQzNGR0bzVOck5qMGNMdGs0akd0ZzFJYUZqbEJQSHdXOXdRenF1YVNmTXNCWExFYi1zM1NmYzdIUzNFeFpEeFk2VmZSU1FtOWpoZWtEZDFadXVRY05TTVR1S3VYenItS1AwVUZsbUMwbG9wblJXQjFhMVVqckhrc20zcjRLMlExZDVKMmRqSzliZU01dw?oc=5",
-      "published_at": "2026-12-17T10:11:00+00:00",
-      "ts": 1797502260,
+      "source": "Zonebourse",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVmI2VWtUalhwLW5hNWtUSTNla2dwUGx2SGdvd2oydXp1VVNob0Q2TEdCT3Ntb1ZMZ0h3Ym5KeXZOeFRKdC1qdWVseTVRMFhEamlrcHRER3VjWUxhMzVENkdUdUxxODZYYVdrTjNQRXRoODg5d1ZsMWZzTzlxR191ejdYN2V3RlVFYmJrWkFERWhNRDdpQ1pLWjAtTm9sYnU0QS1YRXZPY2JqbWxLUUg4R0VnNDg?oc=5",
+      "published_at": "2026-12-17T10:13:17+00:00",
+      "ts": 1797502397,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "59c3dfa52a8e",
+      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
+      "published_at": "2026-12-17T09:36:01+00:00",
+      "ts": 1797500161,
       "tags": [
         "CÉRÉALES"
       ]
@@ -69,34 +91,12 @@
       ]
     },
     {
-      "id": "59c3dfa52a8e",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published_at": "2026-12-17T06:33:35+00:00",
-      "ts": 1797489215,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "e0ae423d11a3",
       "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
       "published_at": "2026-12-17T06:31:30+00:00",
       "ts": 1797489090,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "9b418fe01ab1",
-      "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
-      "published_at": "2026-12-17T06:26:22+00:00",
-      "ts": 1797488782,
       "tags": [
         "CÉRÉALES"
       ]
@@ -119,17 +119,6 @@
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BWDJiU3ZyM0duWlBuUnhaZGF6Z0QwXzdHWGk4M3lZVVRiV1N4Q0pHZF9mdG9QS3NuX2dyRnB0NTlvYlpQYVFhak1sajFtZFNWNkdlRS0zaThxOGx0VDdFak9ibFVoWGdkWWtabHJnTkQzeUY5SEQ1bk5pdHU?oc=5",
       "published_at": "2026-12-17T01:45:26+00:00",
       "ts": 1797471926,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "ee2357890ab6",
-      "title": "ICE Canada Weekly Outlook : Canola Futures Fall, but Fundamentals Still Bullish",
-      "source": "marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVEVJV2otaDFGRnoyaTNyaG9USmtnV0dhZ0FzT1p2X2ZYZUsyTFBvaEJ6WG1oQ1ZTSkd0QVFaUE9ya3ZiZFZSYW9NektXTHNORk02RmJmNDRKdWJZaGdPVXlaZnpPU1VCTjg0MWtWXzRRMktMbUJRbGlOMlN0dVZPWEZJclZ4LU9hamNITWVzOEY0UDljRWRXdVhhMVVwM2lIMDUycVppVkw3LUl5M0ZoRzdoS0doVUxxUnU3NWZPU1ZNYWNJM0pYQQ?oc=5",
-      "published_at": "2026-12-16T21:42:22+00:00",
-      "ts": 1797457342,
       "tags": [
         "COLZA"
       ]
@@ -674,6 +663,17 @@
       "ts": 1787036400,
       "tags": [
         "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "b7fb1990bfe7",
+      "title": "Canola Futures Chart & Price — ICEUS:RS1!",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTGVFRW9uRFZCcy1PR2IwTUZxdUJ2NlBxM3Jmb1NFQlhza0xNZk1ocFRHcWVDOGtnTmp2MmJWRlJ4T25SZnZyeU1iUUpJcTNEYnRwMHZub3VOOUU?oc=5",
+      "published_at": "2026-08-17T07:00:00+00:00",
+      "ts": 1786950000,
+      "tags": [
+        "COLZA"
       ]
     }
   ]
