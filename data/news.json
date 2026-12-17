@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:29:22.664732+00:00",
+  "updated_at": "2026-12-17T17:12:13.512808+00:00",
   "count": 60,
   "items": [
     {
@@ -59,6 +59,17 @@
       ]
     },
     {
+      "id": "24cdcc93fe53",
+      "title": "UBS n'est plus à l'achat sur Euronext, l'action recule",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQM0hXcjM0SFJrVWFmSTR1b3JZWHVnLXdkZlZYZ09RT3JScVFhVmVrbGxRTnhrMmdzYlFENG80VG15RnhONlF4eTMtNjNqRHp1VExVNlY4aFBLaTlXYXlGaktodkNvY01RVC1hVFE2dVBxcElGTXZ6MlpWaUhKbzBqRUZjYWlQX1VtY19Vb2p3czUzR0VlTF8wazVsTkFiUGM3akJRcGNMc1I3R3hVS1M0Ul9VOUFHV291c0xXV2g1S3V0bTlWWTdyZVE4bHBQRFJ4dFJqeTlTVVJZbnNhcGx2eFR3RDU3eURVRllHU1RuSXR6LXhYT192ZHlaTmZ6WkQ2a3I5NEhRSG9jYmlRb2w5T1JmU1dwVDNhbEdKeg?oc=5",
+      "published_at": "2026-12-17T11:15:00+00:00",
+      "ts": 1797506100,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "f63d7f6c2e6d",
       "title": "Embellie sur le marché du colza",
       "source": "La France Agricole",
@@ -103,12 +114,12 @@
       ]
     },
     {
-      "id": "24cdcc93fe53",
-      "title": "UBS n'est plus à l'achat sur Euronext, l'action recule",
-      "source": "Option Finance",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ3I1bFdrdHZFVU83S1VCWkduVUhQUFJSYS1tNnl3dGF0ZkVhM21uenVkZDZHZDQzNGR0bzVOck5qMGNMdGs0akd0ZzFJYUZqbEJQSHdXOXdRenF1YVNmTXNCWExFYi1zM1NmYzdIUzNFeFpEeFk2VmZSU1FtOWpoZWtEZDFadXVRY05TTVR1S3VYenItS1AwVUZsbUMwbG9wblJXQjFhMVVqckhrc20zcjRLMlExZDVKMmRqSzliZU01dw?oc=5",
-      "published_at": "2026-12-17T10:11:00+00:00",
-      "ts": 1797502260,
+      "id": "e0ae423d11a3",
+      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
+      "published_at": "2026-12-17T09:32:04+00:00",
+      "ts": 1797499924,
       "tags": [
         "CÉRÉALES"
       ]
@@ -127,7 +138,7 @@
     {
       "id": "67482a23b620",
       "title": "UBS revoit sa position sur Euronext et Bernstein passe en revue le secteur du luxe : les recommandations des analystes",
-      "source": "Les Echos",
+      "source": "Investir Les Echos",
       "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPanMzc3JoTWNTYzhGTEpuS2RLQUdrSVEySWxTQllDVHBIaEZBdjR5UXdvdDV3ZzZYNXQ0bWl6ZHlPN0g4WlkzMzdMU2c1SjNXUjVwWHljRTAtMWduWjRJVURHR3lYbXZWU1NIV2ViYTZnUGV0S0RuTlNBQVV0R3ZTdWxEZUp4QlRqc3lkT3RyTDJHcXpfMlVwdmxfdXA5Nnh0MFgtWHdmdXREbjBtTWZWWnBvV21CSzYyZGVUMjYzT3V1UXZCblZLa1E3U0JJU1l4a0xzNFFHRGVjVm1mSmhPOVJ3U3JLa1BFYlNLVmQtdERyRXFKcXpCVWpwZFJjemtBVVJUNFdRbFNFbllWek1KSkt6MjlIdDJvNEhQMFpBUUphbUcxM2N5OEd3?oc=5",
       "published_at": "2026-12-17T07:46:01+00:00",
       "ts": 1797493561,
@@ -158,28 +169,6 @@
       ]
     },
     {
-      "id": "bd55d65779c0",
-      "title": "Euronext : UBS dégrade sa recommandation d'achat à neutre, avec un objectif de cours de 190 EUR.",
-      "source": "Zonebourse Suisse",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRWpFOEVxM0F2ZU1ENVVsUHpKczBlbTA0ODZkdzdsU1VDbTZYb3JsMGhNUk9RWThkeXJXbWMxaTlsaGdUdFh5RVlfaFluTmwxVUhrNE9VNHdlQU10cmxqUk1fMDgzYm5kRFNEMDBRNUw5SUxXeXNUaDdDd21HVnVyekIwRjNNOWIxQlBNNEVDeFZNdXJaWUJ5RmZVdHQ5eEVucVBQMG9neEQ1cVM2ME1QWGNWcHBKX21WaXhFOHVuaGs3VGFKeGJ6ZGx4ZllzQUc2NW4yREFHNUE4UUQ4MDc2UkQta0kzZTA?oc=5",
-      "published_at": "2026-12-17T05:25:59+00:00",
-      "ts": 1797485159,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "42d9d66e9f8a",
-      "title": "Canola claws back ground on Chicago soy strength",
-      "source": "TipRanks",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWENjVlhVa0Y5NnFtS1VvdUx4cWpNN0dBY1RPNGd3X2NwLUNUNUwyVk83dHdqVFVuWGxVTTVUSG9IWFNrMGRaYUtnN0h3YS1kcklDdklCVFBwcHNaZU5nVzhvN3hyNHhvdDlYWFJicWc4WEdhQzBKRXJ0N3JhUjhaNzhDVkpFb2ZfYlJ3WUVtT0tiOTdrUFhIbA?oc=5",
-      "published_at": "2026-12-16T18:50:12+00:00",
-      "ts": 1797447012,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "9291bf6a8383",
       "title": "UK announces update to SAF Mandate",
       "source": "Biodiesel Magazine",
@@ -188,18 +177,6 @@
       "ts": 1797421834,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "553cd7d70217",
-      "title": "Le cours du colza continue de dévisser sur Euronext",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeGtIb3pRdVFqOEI3VlhlSzRTQmdjM1NRc05tTVhTTDA1SGNVbVJzSUd1cTJGX2JabUJWbUpqLXFfRmN5WkFINW5tLTg1eU40QjgzMkRXOUh0VFVEdVRhbElQWTY5ejFybXhGb2Ewd1Iyd3NKM3BLMkVkSTZNTUJCSzBTSEJyWkpqWTJ4QU5fZmtRWnhEcUgyaW9qLVBnWkxwQUZ0OEpoTnd6blkySHJEdzVLUmhkR095UWNz0gHAAUFVX3lxTFBJS21HNDIzeDFyMDZ5eDRBNlVBV3d1ck9FVnFZMEMtaHZsaE9hcUkwcmMxRlZBS3ExY0FBYk5MbTE1d3k4d2QwZmVfNE5aT0trNllnLTlCb3FPZmc5QzZXcVNKOEVOOVBsVTc3TEMxcGhhMHlqN0lzek5lZXlXSkZ2MEkzdUhfWFgyYWxCN3JmTGU0cFh0QUNnUzI1MXJLckRlMmNGbGhzZ3lrSnNTNWdsUGNvX3VQYXNrdUlSZUt4cA?oc=5",
-      "published_at": "2026-12-16T10:32:39+00:00",
-      "ts": 1797417159,
-      "tags": [
-        "COLZA",
-        "CÉRÉALES"
       ]
     },
     {
@@ -267,6 +244,18 @@
       "published_at": "2026-12-15T10:18:00+00:00",
       "ts": 1797329880,
       "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "ecaf5b7c04c9",
+      "title": "Les cours du colza plongent sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUG1tWHd5VXAwTGVDVVBzRHNuX2swcS1fcG5Vc1ltYlowelhDSmN0WXJ3UmRWcnFKR3hYU2J3NnFqb0VieUlTT1g0bnZnbUUwTm5NbVBMMU9CZVltd3lEck5jVmtjNnZrSHAxdHhsN2l1RGJTY0RzVE1Ja3hfckdqaWJiZXViQWRLT19Yb2xvdWdYSElCdWc2Ny1sRzl2TnhyTGk4R1ZBWUFsSERs0gGyAUFVX3lxTE1KLVMwbWpCODVGNk5TcEI0bHBabkttQzhIMnA5aUhadHNyV2pQZTg1djZYTDhFeEhpbklKZVlFZEdKWG5YckpqblVRR0RSYWZRZnQ2MlVhRTZ2MmZ4Qm1TalZUZDZHUmRlaWszajMtWFltaXRKU242RDlsVUJMU3lJand5emVDczlncW9pN04xdklCYTlSbUF5VnFOb0RxVlRnZW0wOTFER3ZIZk5VMlNXeWc?oc=5",
+      "published_at": "2026-12-15T10:14:00+00:00",
+      "ts": 1797329640,
+      "tags": [
+        "COLZA",
         "CÉRÉALES"
       ]
     },
@@ -372,17 +361,6 @@
       ]
     },
     {
-      "id": "da52795e035e",
-      "title": "ING relève son objectif de cours sur Euronext",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORmlqSzVlSWhES0ZrSS1fRTYyYWJIYlJLRS00Z2pjTzBlXzRTYmtzSGxkTTg4YllSWFNGSzVtRHQzR0lSRDR4NmdINVQ4RUZFWWpIZk1uZEdSSDBTUHhPX0FpdHQ2ZGxTRHBPczNHYi1RV0Y3d1ZDQVp3QWVuUkRhNEgzYkprR1kwZUtTdm5fdUFtTjhVS0NVeHFQM3Itd1R6Mk04WTI1cHJDVUl2Yy1aY2dXZER0ZElKRVJSTkhxUUxTanRJTThoSTRtVnlmNjdUT0NlNGlOSmw4R29DanhHdk41akdXTmtSNEhYREFmQUE?oc=5",
-      "published_at": "2026-12-14T09:02:00+00:00",
-      "ts": 1797238920,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "c1e42f8b2b87",
       "title": "Marché des céréales du 15 décembre 2026 – Des cours du blé et du maïs partagés entre rebond technique et pression de l’offre mondiale",
       "source": "Réussir",
@@ -411,6 +389,17 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ0VRbWl2NVlxQVVmYjdMc2Q5REhZTk1mdU8ySlVHZEhmUUxDd1kzOVd6NmJoZTh0TkZ2U2szNTdwT1JncG1YWUU3Uk5OYlprR1FwY25kR0pGRlJVeVV1el9mQlJkZlFtU2Fyc2JfU3RzU09ER0FSLVFseDVSdHM1RUFsQnIwU1BlVnJ1a0EwQjFCd0U?oc=5",
       "published_at": "2026-12-12T17:53:55+00:00",
       "ts": 1797098035,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "9700137cd3b2",
+      "title": "Canola futures correcting lower Friday morning",
+      "source": "Grainews",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWWFVV3NVRENRNjVqRkVndlVoVG8ySnN6S0JiSnh0VG5wcDVLMUJtSDFMNVdKTk9va0dCRjFwMDBDTU5TQi16SkpxMWY4YTU0dmw3TGw1d0dxanZfQTRkNFQ4NTI5b2JpYXF6M2VnYXJ1ZkJrTFI0alVoNjZDUFM5ODd4Y0RVQ3VmbndpMjNn?oc=5",
+      "published_at": "2026-12-11T13:58:37+00:00",
+      "ts": 1796997517,
       "tags": [
         "COLZA"
       ]
@@ -495,6 +484,17 @@
       "ts": 1795852800,
       "tags": [
         "COLZA",
+        "BIODIESEL"
+      ]
+    },
+    {
+      "id": "1a9cfecd77ba",
+      "title": "Europe’s Inland Shipping Models Underprice Green Fuels. Market Prices Favor Battery Swapping.",
+      "source": "CleanTechnica",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWnBQYTJqRGdCWlZyWldFSkZtV2w5N3l5UktpRk16bFlNV2g4T2NINmkxN1VYUFFKRnhzY3VfTTNzTXlyWUJ0QXZCcDVHcjN2ckpMVXNMbW8zYTBCeVRWTzJyYnJONXpycTQ1TXl1M05yd1FkcGQ3R0JiMVl1ZE40dGR4VzlMNmM2?oc=5",
+      "published_at": "2026-11-25T08:00:00+00:00",
+      "ts": 1795593600,
+      "tags": [
         "BIODIESEL"
       ]
     },
