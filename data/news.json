@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T22:16:09.778277+00:00",
+  "updated_at": "2026-12-17T22:55:46.203806+00:00",
   "count": 60,
   "items": [
     {
@@ -11,17 +11,6 @@
       "ts": 1797533637,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "9b418fe01ab1",
-      "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
-      "published_at": "2026-12-17T16:09:59+00:00",
-      "ts": 1797523799,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -69,24 +58,12 @@
       ]
     },
     {
-      "id": "9f477fedbd53",
-      "title": "USDA Reports Pressure Wheat and Oilseeds While Corn and Milo Find Support",
-      "source": "Oklahoma Farm Report",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EaDZUUjJoeE9VOW1keUg3MW5aYVh2OGpTLXk5eS1GWVc4R08xdzJlRS14RGxuc2h5RHJUbzNrVGV5dnd1VUFzZmtMQm0xbF9Uc2JaS2R4RTM2RkZrdUd3?oc=5",
-      "published_at": "2026-12-17T11:06:38+00:00",
-      "ts": 1797505598,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
       "id": "e3c5af96abe0",
       "title": "Brazil Soybean Oil Basis Pressure Is a Biodiesel Timing Story",
-      "source": "www.stonex.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSGdzbWFJVWhoVmduS19URXBHQW5TTnVsRnozUFpPcEJKOGJfcXRsNUJYR3pyMTJGb0FvVWEzYlQxZktEZ0ZqeW9uVEJLdFdQNkNCU1VQR3g2M0NvdkVlN0ctWHBicjlJaHJxR1hyM05CNDlCc3hUUzlxYlNsWUFnNE1BMlhsanhDbkJFYmZvR21HUFBRY0ViMnZIX1ZrWDJra1E?oc=5",
-      "published_at": "2026-12-17T11:05:04+00:00",
-      "ts": 1797505504,
+      "source": "StoneX",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZG9CVWdsLVpxYjFxc0FYYkVLa2ZYRzZuVWFENTFaS1BmdV94eFE4N3JpcGUzbVBTTDdmdmREazlnNEFGQloxeEtuYXBqYTgzRm1NREJLVE9rMF9OMU1weWNscG1Kb253STBRVmI5NzFyd0c4djlzRFJndXhVZ0JRZlFYSUlWWU51eHF3cHhtSGxXV2FiMkJUc0U2b1ZVQQ?oc=5",
+      "published_at": "2026-12-17T13:33:22+00:00",
+      "ts": 1797514402,
       "tags": [
         "BIODIESEL",
         "MACRO"
@@ -121,6 +98,17 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYW1DU2FWTEZLYUM4WkJYZGNjQmozcVhkVDdKdWFOWDhWRlgxUVU2NUFlR1pJLWRjRG1hTG15RXl3Wko2Vkk1QmptbUNhR3NEYnhsV0J3WjRRZ2FnV2xsNXppT2lTZ1UwanlZQTNaclgtRnhPbUNLSW1EamhCTDhGM1U2NHJ2VU9FNmdCaUxCczJDLVR3cDVIRjBmc0lLaUZSU3hjMncxWlZpUQ?oc=5",
       "published_at": "2026-12-17T10:35:52+00:00",
       "ts": 1797503752,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "24cdcc93fe53",
+      "title": "UBS n'est plus à l'achat sur Euronext, l'action recule",
+      "source": "Option Finance",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ3I1bFdrdHZFVU83S1VCWkduVUhQUFJSYS1tNnl3dGF0ZkVhM21uenVkZDZHZDQzNGR0bzVOck5qMGNMdGs0akd0ZzFJYUZqbEJQSHdXOXdRenF1YVNmTXNCWExFYi1zM1NmYzdIUzNFeFpEeFk2VmZSU1FtOWpoZWtEZDFadXVRY05TTVR1S3VYenItS1AwVUZsbUMwbG9wblJXQjFhMVVqckhrc20zcjRLMlExZDVKMmRqSzliZU01dw?oc=5",
+      "published_at": "2026-12-17T10:11:00+00:00",
+      "ts": 1797502260,
       "tags": [
         "CÉRÉALES"
       ]
@@ -216,6 +204,17 @@
       ]
     },
     {
+      "id": "59c3dfa52a8e",
+      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
+      "published_at": "2026-12-16T08:00:00+00:00",
+      "ts": 1797408000,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "a923dc5bbb1c",
       "title": "Prix du maïs en baisse, pression export du Brésil, 16 Dec 2026",
       "source": "CMB News",
@@ -247,17 +246,6 @@
       "ts": 1797339600,
       "tags": [
         "MACRO"
-      ]
-    },
-    {
-      "id": "d8c85927e9fc",
-      "title": "Les prix du colza et du tournesol reculent sur un marché attentiste",
-      "source": "Réussir",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR3ZDNnFNSWlBTGx1LWNBVURlVzJiSXpjWWZMWV9nd29TalVoNUE0djB3N29qdHIyclplNGVWaTN6U1ZmYjZRYV9uVFNCcTdyT25qRzVCTXdmbTdhUWota05BWEVmYnVwcFo5YkNPcjFqZHJObGh6TTgzZnl2MXQ5UWIydkVmaDJjWm9jTVV6c3lGMWMwQ0MwT2ExcXpSTjVN?oc=5",
-      "published_at": "2026-12-15T12:58:17+00:00",
-      "ts": 1797339497,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -417,18 +405,6 @@
       ]
     },
     {
-      "id": "68f1b173d340",
-      "title": "L’USDA revoit à la baisse les exportations américaines de maïs",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYV9wVFVJVklVNURmV0gxVVZfa3FXY1BmMjZaU0Z2bmRKdmlDYmVwRWw5dmxtYU9kWXAtTmxXUGYyM1MyNjNsUWdJUzZKWFdsSlZITjVrdEJ6bHF3T3ZNeGRLWEZQUTZEdWt0cW1FNk5BYi02NXZEbnRGU01EVTdva3VkRXFncHRHYXdWUDRFS3RDS0t5Z1hzdWhweW9uVGd5aHlSbmpqVHZuR1NJZ1ZJb2Z1MnpxSDI5RlIyUDhLRldnQWVyeC13WWNn0gHPAUFVX3lxTE01WFVuVmtZTGtteWhTc1hKa0RDYXk5dzFxTEtYM1ZZVVRZdm5zRzhMdDVWNXRFSUtpSG4zR3Y0c3lsVnZacHE2Z2FPS0o2R3dzcG0yTXcyTllfN1pGcDlGZEQzRy0tMmVTaFJQYWlHb2MyYnJpUy1ETjktVlJjWUR3VWhKSUVQYXJrZjk0ZXVNRXB1ZnNMdmtxOWFvQXVTVEFtX0xCbzhaZm00UFlaRVFLbmdmUXlWcWNnVFptN2UwdzNjeWFtbWFxdnZXcThUMA?oc=5",
-      "published_at": "2026-12-11T08:02:00+00:00",
-      "ts": 1796976120,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
       "id": "68a15d830808",
       "title": "Le maïs subit des pertes à Chicago après un bilan USDA peu favorable - Terre-net",
       "source": "Terre-net",
@@ -449,6 +425,17 @@
       "ts": 1796853601,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "7ada825f24f8",
+      "title": "Les cours du blé et du maïs pris dans un mouvement baissier sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbWh4U1dCYlFta2QxblZqU2hRdF80dEhjTXpqUjNKR1A3bWJqaFgyRVJqeHZNOG1vdGFaSzZfM0ZZVlY4WHNFTFQ3d2NxSVJKMWN1a01KZ1BnTWlJN1JZQkVnV0lVclIxem0zM1R6clVWd1hWazZPZThfNXJwSzhqQ1poTlFfOGx0NjFES2tlT3BRY0NfTFVjSVZxMmRYdlNBVHl4RlFWY2o4WUhlaTVkcmtKV3k5Y2sxOXlnakZxVzNiNlRoWWFVeFdWWXhYZFJGRVVvYtIB2gFBVV95cUxNLUY4UjgtNjdtcUVFS2dsdmNjZEJ4aHF4cWt4VDhibnJaNzdJd3lvM3lUaGdhMk1fWmhhMWJlRlRwSGZJTGYtdjc0X0VsZkNpY1VLRDZKblR5UFlCVy1lSUV4TFBSdGJLUDljS2w1ck9VdG1Mek9QbXZIWlJmV0dpY2VicHhvOXJHSkltcFJTSGhyRU1oZ3huS19xbHloUTA0aFVoVEdnOVRJQm9ISUVPSUh6N3FMWU5wdEtZU215dDhXSEpvRGg5VnJhY2RVdmVnclhxZk9pUkMtUQ?oc=5",
+      "published_at": "2026-12-09T10:50:00+00:00",
+      "ts": 1796813400,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -673,6 +660,17 @@
       "ts": 1786950000,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "a24fcf89b7a4",
+      "title": "This is how the Celts lived and ate 2000 years ago before the Romans arrived: cereals and wild fruits, but no legumes",
+      "source": "La Brújula Verde",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdWdkTU1YSFA5VHZNdHIzb0NrUmp1aTNTZHdINnp0dGxwTE53WjRhb2tsMW90aFBiN01pQzgydEtCX0FTaTFrSjF5NTBVOEtER20xbkg4R3BoZUpJUW1meEVpalpKNGNHWnhXQi1GemVCYzJiTWNGNnpaZEcyRlNiWUZVRkwzZUNkZ1UzZ19uYnBmSVJaWlVmOUsxSV9HWjJzSjVBVUV6dGNDT0puVnczSXQ2bHBrdlRKaE9xN2tObWxJS2xZMnBRRjNjQndaeHJYaG15U3p5X1dxeFV6ZnR4UWpjRUVHb1VOcmd2dG9WUQ?oc=5",
+      "published_at": "2026-08-12T07:00:00+00:00",
+      "ts": 1786518000,
+      "tags": [
+        "LOGISTIQUE"
       ]
     }
   ]
