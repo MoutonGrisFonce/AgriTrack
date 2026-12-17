@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-17T09:38:39.166095+00:00",
+  "updated_at": "2026-12-17T10:24:13.261890+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "24cdcc93fe53",
+      "title": "UBS n'est plus à l'achat sur Euronext, l'action recule",
+      "source": "Option Finance",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ3I1bFdrdHZFVU83S1VCWkduVUhQUFJSYS1tNnl3dGF0ZkVhM21uenVkZDZHZDQzNGR0bzVOck5qMGNMdGs0akd0ZzFJYUZqbEJQSHdXOXdRenF1YVNmTXNCWExFYi1zM1NmYzdIUzNFeFpEeFk2VmZSU1FtOWpoZWtEZDFadXVRY05TTVR1S3VYenItS1AwVUZsbUMwbG9wblJXQjFhMVVqckhrc20zcjRLMlExZDVKMmRqSzliZU01dw?oc=5",
+      "published_at": "2026-12-17T10:11:00+00:00",
+      "ts": 1797502260,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "a89f8b7ffdb1",
+      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
+      "published_at": "2026-12-17T08:31:50+00:00",
+      "ts": 1797496310,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "67482a23b620",
       "title": "UBS revoit sa position sur Euronext et Bernstein passe en revue le secteur du luxe : les recommandations des analystes",
@@ -25,6 +47,17 @@
       ]
     },
     {
+      "id": "1fbed069ecda",
+      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
+      "published_at": "2026-12-17T07:40:09+00:00",
+      "ts": 1797493209,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "a266023b92e7",
       "title": "Rapeseed Prices Firm in Europe, 17 Dec 2026: EUR 0.45/kg FCA",
       "source": "CMB News",
@@ -36,23 +69,12 @@
       ]
     },
     {
-      "id": "bd55d65779c0",
-      "title": "Euronext : UBS dégrade sa recommandation d'achat à neutre, avec un objectif de cours de 190 EUR.",
-      "source": "Zonebourse Suisse",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRWpFOEVxM0F2ZU1ENVVsUHpKczBlbTA0ODZkdzdsU1VDbTZYb3JsMGhNUk9RWThkeXJXbWMxaTlsaGdUdFh5RVlfaFluTmwxVUhrNE9VNHdlQU10cmxqUk1fMDgzYm5kRFNEMDBRNUw5SUxXeXNUaDdDd21HVnVyekIwRjNNOWIxQlBNNEVDeFZNdXJaWUJ5RmZVdHQ5eEVucVBQMG9neEQ1cVM2ME1QWGNWcHBKX21WaXhFOHVuaGs3VGFKeGJ6ZGx4ZllzQUc2NW4yREFHNUE4UUQ4MDc2UkQta0kzZTA?oc=5",
-      "published_at": "2026-12-17T05:25:59+00:00",
-      "ts": 1797485159,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "59c3dfa52a8e",
       "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published_at": "2026-12-17T03:31:39+00:00",
-      "ts": 1797478299,
+      "published_at": "2026-12-17T06:33:35+00:00",
+      "ts": 1797489215,
       "tags": [
         "CÉRÉALES"
       ]
@@ -62,8 +84,30 @@
       "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
-      "published_at": "2026-12-17T03:30:17+00:00",
-      "ts": 1797478217,
+      "published_at": "2026-12-17T06:31:30+00:00",
+      "ts": 1797489090,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "9b418fe01ab1",
+      "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
+      "published_at": "2026-12-17T06:26:22+00:00",
+      "ts": 1797488782,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "bd55d65779c0",
+      "title": "Euronext : UBS dégrade sa recommandation d'achat à neutre, avec un objectif de cours de 190 EUR.",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRWpFOEVxM0F2ZU1ENVVsUHpKczBlbTA0ODZkdzdsU1VDbTZYb3JsMGhNUk9RWThkeXJXbWMxaTlsaGdUdFh5RVlfaFluTmwxVUhrNE9VNHdlQU10cmxqUk1fMDgzYm5kRFNEMDBRNUw5SUxXeXNUaDdDd21HVnVyekIwRjNNOWIxQlBNNEVDeFZNdXJaWUJ5RmZVdHQ5eEVucVBQMG9neEQ1cVM2ME1QWGNWcHBKX21WaXhFOHVuaGs3VGFKeGJ6ZGx4ZllzQUc2NW4yREFHNUE4UUQ4MDc2UkQta0kzZTA?oc=5",
+      "published_at": "2026-12-17T05:25:59+00:00",
+      "ts": 1797485159,
       "tags": [
         "CÉRÉALES"
       ]
@@ -99,17 +143,6 @@
       "ts": 1797447012,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "e7ab4b9cb787",
-      "title": "SMELIIIIA2FRNDEC61 (NL0015000OD4) - Cours Obligation | NL0015000OD4 - Cotation EURONEXT AMSTERDAM",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlpXYmthMXlyS0NQWHF4U19wWS1FY0wxVVByNU5SV2FxUkZIMUZvNWQ4X3c1YmtzNkxZM1dYMEYxR01CZWV4N3A3SjE0NExGUjIwY3lJekhnOHFSbDZRQXNlWjBBaFU4RVBfcC00enBNeG1weHNVajVwUzFMTmRtNzdfVTJLR0xtTUVOcXM1bGYwRGlRSDhOazBOWnFDRFUwbERiQV83VUVtS3NER29LQ21EY0s0QUVm?oc=5",
-      "published_at": "2026-12-16T17:08:59+00:00",
-      "ts": 1797440939,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -317,18 +350,6 @@
       ]
     },
     {
-      "id": "182f7e8d843c",
-      "title": "Le colza Euronext tente de retrouver l'équilibre - Terre-net",
-      "source": "Terre-net",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaVBBOFFkLUYweVdZQXVDREFFdEI5TnpSNTV1Q285V1l3eF9XazEzQWlCVGthT0pTRHloamZBMXN6VlYydnhYdTlfOWh5MTJieUxPNzlHY0JSSS01ZklOU1JBSHFKRi1KNDZLelZ1UTZib0JkWlE0TDh6bWFWR1pEZ3JjbV9JM2dudl9pSUowZnNiaHdqSFR5VFFaclpDQkJZQWtKREJwWdIBrAFBVV95cUxPSmxKX2djQmhxMHd0Q2E5a0NzOV9zbVBSYVdsRWt1eHJjNmEyREVDWU1NQXR6TzhCYjJGTWlKSXVuVmVWaG5hSEZsRkRYNUZ2cTNIWEFTaUczMDFtck1CUkRnZFBFT0labEt5Ym96WGVXbXBlR1AtMU5JdUxyZmotUDZNMmZYejRSWENmNUg4RmJURkM0bkhTdUJtT1dQbXRlTmpGcnRnSlZGZUlf?oc=5",
-      "published_at": "2026-12-14T13:00:00+00:00",
-      "ts": 1797253200,
-      "tags": [
-        "COLZA",
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "f2e1c7586f49",
       "title": "Le blé Euronext essaye de rebondir - Terre-net",
       "source": "Terre-net",
@@ -340,34 +361,12 @@
       ]
     },
     {
-      "id": "da52795e035e",
-      "title": "ING relève son objectif de cours sur Euronext",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORmlqSzVlSWhES0ZrSS1fRTYyYWJIYlJLRS00Z2pjTzBlXzRTYmtzSGxkTTg4YllSWFNGSzVtRHQzR0lSRDR4NmdINVQ4RUZFWWpIZk1uZEdSSDBTUHhPX0FpdHQ2ZGxTRHBPczNHYi1RV0Y3d1ZDQVp3QWVuUkRhNEgzYkprR1kwZUtTdm5fdUFtTjhVS0NVeHFQM3Itd1R6Mk04WTI1cHJDVUl2Yy1aY2dXZER0ZElKRVJSTkhxUUxTanRJTThoSTRtVnlmNjdUT0NlNGlOSmw4R29DanhHdk41akdXTmtSNEhYREFmQUE?oc=5",
-      "published_at": "2026-12-14T10:50:00+00:00",
-      "ts": 1797245400,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "c92e89126458",
       "title": "Les céréales hésitent sur Euronext",
       "source": "La France Agricole",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVXpHZFZPTEJtZ0R5WXBTRXo2X1JRNnVqLVlDMEl1aFBGYnNXaENqRHVMd0VtRDdPUFJHckhkbzZIZGZsSWQ1VmJ0ZnlkcG5FQTQwdHpIMTRSSEZhM3BBekhKVF95c1NZcllrbFlrLUtDV3VjYk5BZURXVVlUUkhOYU9TRzFZSE9yR3BYVHllTzF1LVExQno1X2swOVJYVGduQ2fSAacBQVVfeXFMT3VRMlVRNjRQSWU5Vl9RblA0amJHaElmTEdTa0Q5SDJJX1hIOWVpZlROZzhvOVh6ZnR3QUJqRUZ4QUN6VDFLSFBJVEViTzFNaHZGS1MwaFpudHlxVUNJQm9teXNSOHk1eDRyRThWTHFqV2NuOG55akk4YTNQR2Jqd3VFYmMzbHlDMDBQYlBiYl96dGUyUER6T2lWbTFqRmtpVUNXQnNWNzA?oc=5",
       "published_at": "2026-12-14T10:26:00+00:00",
       "ts": 1797243960,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "d31ebf8a2391",
-      "title": "Euronext, Cours Action ENX, Bourse Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSaWVWMldtQ0xvTW9uMTZqclBVTkFia2RybHhVUEV3dVlpR082Y1JqN0lhUl9UT3doVzZaU09KTGVJUjMzcnFfM01aQ3JQLTNzUkE?oc=5",
-      "published_at": "2026-12-14T08:00:00+00:00",
-      "ts": 1797235200,
       "tags": [
         "CÉRÉALES"
       ]
@@ -500,6 +499,17 @@
       ]
     },
     {
+      "id": "1a9cfecd77ba",
+      "title": "Europe’s Inland Shipping Models Underprice Green Fuels. Market Prices Favor Battery Swapping.",
+      "source": "CleanTechnica",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWnBQYTJqRGdCWlZyWldFSkZtV2w5N3l5UktpRk16bFlNV2g4T2NINmkxN1VYUFFKRnhzY3VfTTNzTXlyWUJ0QXZCcDVHcjN2ckpMVXNMbW8zYTBCeVRWTzJyYnJONXpycTQ1TXl1M05yd1FkcGQ3R0JiMVl1ZE40dGR4VzlMNmM2?oc=5",
+      "published_at": "2026-11-25T08:00:00+00:00",
+      "ts": 1795593600,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
+    {
       "id": "d06964fe63e4",
       "title": "Thailand biodiesel demand set to surge as higher blending mandate boosts consumption",
       "source": "Biofuels International Magazine",
@@ -551,17 +561,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa0ZUTlItRFpnUkwzNDRmQjlzbnNwTmZTd0VlY3dHdXRyek1fWlhjd2lZRTIyMm4zMTBybHpZVEIzY3ZPZUd3ZkRKd0cybHJfYzZkQ2ZwdkRpVE9VTFNKY0kxYW5qXzJIWWlUOHBOV3FMN1hBakRkMWtXS0s2eThXQjRoVjZDNU1ZMEhNbVBSMVRCcTlkZEdpa3NPeGdqUzhEWnlQT2o2X0sybG8?oc=5",
       "published_at": "2026-10-07T07:00:00+00:00",
       "ts": 1791356400,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
-      "id": "3bce1809a2fd",
-      "title": "Three industry leaders shortlisted for Fleet Europe Hall of Fame 2026",
-      "source": "Global Fleet",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa3FLbFBIODlrNGxLcktlcElvTlhpLTJyRWdxY0Z4TDh4N0xoeGxaZmx4aS04WXBYSWlpcnlrNmVJTktjTnE4emxaald1cTJTQVZ3eDhIWHc5LXlFSWlkbmNzdS1NV0JtR2NSc1N1REM3SUdXTVZWZTM4WlU2cnJ3SHAtZzRPY21HS3JyZG1mVGhnc05teUhxMzg4S0RuV19XS3ljUENvUEZSZ2FnQzFzV0FfRmc2LUtjd09V?oc=5",
-      "published_at": "2026-09-24T07:00:00+00:00",
-      "ts": 1790233200,
       "tags": [
         "BIODIESEL"
       ]
