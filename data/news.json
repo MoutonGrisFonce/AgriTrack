@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-17T18:16:55.686855+00:00",
+  "updated_at": "2026-12-17T19:13:47.339210+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "f12d856f2bf8",
+      "title": "CDTINDETCOMM FX DEC36 CALL EUR",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUG0ySTBXMHlTTTRxVzRfLXNQdmEtdlR6MkMtZUFoX3lsSm1LTTBoc0k4YWtjZGRBdEg4anJ4aW1fTHpDczk0d3FuMUY1c2pxYVNEbTVqQ1IxeVppSTNwTmR4bDFET1g5eDB2Xy1pcjN3OElmV3FFMzNEUldlTGZmT3pSaExacUZTaTNjVll1U0djWEpFN1BNV3dHRDJ5UGFseGRTZmdLSUlDa2R0Q0NPOVpXX0JDbkM0RTFJcWJ4MjlQb2s?oc=5",
+      "published_at": "2026-12-17T18:53:57+00:00",
+      "ts": 1797533637,
+      "tags": [
+        "COLZA"
+      ]
+    },
     {
       "id": "9b418fe01ab1",
       "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
@@ -49,10 +60,10 @@
     {
       "id": "e3c5af96abe0",
       "title": "Brazil Soybean Oil Basis Pressure Is a Biodiesel Timing Story",
-      "source": "www.stonex.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSGdzbWFJVWhoVmduS19URXBHQW5TTnVsRnozUFpPcEJKOGJfcXRsNUJYR3pyMTJGb0FvVWEzYlQxZktEZ0ZqeW9uVEJLdFdQNkNCU1VQR3g2M0NvdkVlN0ctWHBicjlJaHJxR1hyM05CNDlCc3hUUzlxYlNsWUFnNE1BMlhsanhDbkJFYmZvR21HUFBRY0ViMnZIX1ZrWDJra1E?oc=5",
-      "published_at": "2026-12-17T11:05:04+00:00",
-      "ts": 1797505504,
+      "source": "StoneX",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZG9CVWdsLVpxYjFxc0FYYkVLa2ZYRzZuVWFENTFaS1BmdV94eFE4N3JpcGUzbVBTTDdmdmREazlnNEFGQloxeEtuYXBqYTgzRm1NREJLVE9rMF9OMU1weWNscG1Kb253STBRVmI5NzFyd0c4djlzRFJndXhVZ0JRZlFYSUlWWU51eHF3cHhtSGxXV2FiMkJUc0U2b1ZVQQ?oc=5",
+      "published_at": "2026-12-17T13:33:22+00:00",
+      "ts": 1797514402,
       "tags": [
         "BIODIESEL",
         "MACRO"
@@ -190,17 +201,6 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
-      ]
-    },
-    {
-      "id": "59c3dfa52a8e",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published_at": "2026-12-16T08:00:00+00:00",
-      "ts": 1797408000,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -361,23 +361,23 @@
       ]
     },
     {
+      "id": "da52795e035e",
+      "title": "ING relève son objectif de cours sur Euronext",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORmlqSzVlSWhES0ZrSS1fRTYyYWJIYlJLRS00Z2pjTzBlXzRTYmtzSGxkTTg4YllSWFNGSzVtRHQzR0lSRDR4NmdINVQ4RUZFWWpIZk1uZEdSSDBTUHhPX0FpdHQ2ZGxTRHBPczNHYi1RV0Y3d1ZDQVp3QWVuUkRhNEgzYkprR1kwZUtTdm5fdUFtTjhVS0NVeHFQM3Itd1R6Mk04WTI1cHJDVUl2Yy1aY2dXZER0ZElKRVJSTkhxUUxTanRJTThoSTRtVnlmNjdUT0NlNGlOSmw4R29DanhHdk41akdXTmtSNEhYREFmQUE?oc=5",
+      "published_at": "2026-12-14T10:50:00+00:00",
+      "ts": 1797245400,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "c92e89126458",
       "title": "Les céréales hésitent sur Euronext",
       "source": "La France Agricole",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVXpHZFZPTEJtZ0R5WXBTRXo2X1JRNnVqLVlDMEl1aFBGYnNXaENqRHVMd0VtRDdPUFJHckhkbzZIZGZsSWQ1VmJ0ZnlkcG5FQTQwdHpIMTRSSEZhM3BBekhKVF95c1NZcllrbFlrLUtDV3VjYk5BZURXVVlUUkhOYU9TRzFZSE9yR3BYVHllTzF1LVExQno1X2swOVJYVGduQ2fSAacBQVVfeXFMT3VRMlVRNjRQSWU5Vl9RblA0amJHaElmTEdTa0Q5SDJJX1hIOWVpZlROZzhvOVh6ZnR3QUJqRUZ4QUN6VDFLSFBJVEViTzFNaHZGS1MwaFpudHlxVUNJQm9teXNSOHk1eDRyRThWTHFqV2NuOG55akk4YTNQR2Jqd3VFYmMzbHlDMDBQYlBiYl96dGUyUER6T2lWbTFqRmtpVUNXQnNWNzA?oc=5",
       "published_at": "2026-12-14T10:26:00+00:00",
       "ts": 1797243960,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "da52795e035e",
-      "title": "ING relève son objectif de cours sur Euronext",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORmlqSzVlSWhES0ZrSS1fRTYyYWJIYlJLRS00Z2pjTzBlXzRTYmtzSGxkTTg4YllSWFNGSzVtRHQzR0lSRDR4NmdINVQ4RUZFWWpIZk1uZEdSSDBTUHhPX0FpdHQ2ZGxTRHBPczNHYi1RV0Y3d1ZDQVp3QWVuUkRhNEgzYkprR1kwZUtTdm5fdUFtTjhVS0NVeHFQM3Itd1R6Mk04WTI1cHJDVUl2Yy1aY2dXZER0ZElKRVJSTkhxUUxTanRJTThoSTRtVnlmNjdUT0NlNGlOSmw4R29DanhHdk41akdXTmtSNEhYREFmQUE?oc=5",
-      "published_at": "2026-12-14T09:02:00+00:00",
-      "ts": 1797238920,
       "tags": [
         "CÉRÉALES"
       ]
@@ -451,6 +451,17 @@
       ]
     },
     {
+      "id": "72bcc525b40c",
+      "title": "Canola futures weaker Monday morning",
+      "source": "Farmtario",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeFc3OWFEQWl4WjlGaFltUy16M1pLTEhWY3JMdWs0ejJDd21YbFpxZlJRMTZsRngzYjRVNnlrSEd4SVNMeFIzOWl5c1AzTUJHaURKaDJvSDNOdzdWSEtvMFEwX2ZpZkd6cW9URmMxSF9ZYTd4YkFxOUZiYkgzUnFYTQ?oc=5",
+      "published_at": "2026-12-07T14:12:51+00:00",
+      "ts": 1796652771,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "f76093330529",
       "title": "USDA Reports Leave Grain Markets Moving Sideways as Oklahoma Growers Weigh Wheat and ARC/PLC Decisions",
       "source": "Oklahoma Farm Report",
@@ -486,6 +497,17 @@
       ]
     },
     {
+      "id": "1a9cfecd77ba",
+      "title": "Europe’s Inland Shipping Models Underprice Green Fuels. Market Prices Favor Battery Swapping.",
+      "source": "CleanTechnica",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWnBQYTJqRGdCWlZyWldFSkZtV2w5N3l5UktpRk16bFlNV2g4T2NINmkxN1VYUFFKRnhzY3VfTTNzTXlyWUJ0QXZCcDVHcjN2ckpMVXNMbW8zYTBCeVRWTzJyYnJONXpycTQ1TXl1M05yd1FkcGQ3R0JiMVl1ZE40dGR4VzlMNmM2?oc=5",
+      "published_at": "2026-11-25T08:00:00+00:00",
+      "ts": 1795593600,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
+    {
       "id": "d06964fe63e4",
       "title": "Thailand biodiesel demand set to surge as higher blending mandate boosts consumption",
       "source": "Biofuels International Magazine",
@@ -517,17 +539,6 @@
       "ts": 1791788400,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "954cd0b92655",
-      "title": "Final Canola Harvest Estimates",
-      "source": "Pullman Radio",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByWExvQ0tuYzc2SmZNdE83Qm5oaGFIMWk2Zzg4Xzc0WDVGd0t0VFJSblpTX1d6bEhfRUMtcWtZdmtlaGxyUWZjZll4TGtRZTg4eDJhdWZVX081Q1dLeEdQR2JIMzRudkU?oc=5",
-      "published_at": "2026-10-09T07:00:00+00:00",
-      "ts": 1791529200,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -661,17 +672,6 @@
       "ts": 1786950000,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "a24fcf89b7a4",
-      "title": "This is how the Celts lived and ate 2000 years ago before the Romans arrived: cereals and wild fruits, but no legumes",
-      "source": "La Brújula Verde",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdWdkTU1YSFA5VHZNdHIzb0NrUmp1aTNTZHdINnp0dGxwTE53WjRhb2tsMW90aFBiN01pQzgydEtCX0FTaTFrSjF5NTBVOEtER20xbkg4R3BoZUpJUW1meEVpalpKNGNHWnhXQi1GemVCYzJiTWNGNnpaZEcyRlNiWUZVRkwzZUNkZ1UzZ19uYnBmSVJaWlVmOUsxSV9HWjJzSjVBVUV6dGNDT0puVnczSXQ2bHBrdlRKaE9xN2tObWxJS2xZMnBRRjNjQndaeHJYaG15U3p5X1dxeFV6ZnR4UWpjRUVHb1VOcmd2dG9WUQ?oc=5",
-      "published_at": "2026-08-12T07:00:00+00:00",
-      "ts": 1786518000,
-      "tags": [
-        "LOGISTIQUE"
       ]
     }
   ]
