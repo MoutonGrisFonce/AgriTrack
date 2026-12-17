@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-17T14:27:48.400939+00:00",
+  "updated_at": "2026-12-17T15:13:57.006530+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "7b7643649d3c",
+      "title": "ICE Canadian Canola Board Margin Index Close – Dec. 16",
+      "source": "Alberta Farmer Express",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONzFTNXZqODlDdVJ1MXY3ZzEzaXRHSGhiYW1TUE1STVNMb0FuQjVfMTRaQV9OSWdMM09yQjBneGZHR18yeEkzcFN2LVduNzJmR20ybVpCamdScFFiRElaaUxnNkNKY2FTb2VNUk9pdVRtdVdCTlZPSm95M3lGandwSmFRNW44OWlWQzZmdXFWXzg1YmxsTWVhZ1AybFFEMEZfcUE?oc=5",
+      "published_at": "2026-12-17T14:25:15+00:00",
+      "ts": 1797517515,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "015133904477",
+      "title": "ICE canola rises with crude oil",
+      "source": "Canadian Cattlemen",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ3B3VXpQd3NnQUpvUTBhLTJtTWxFZXZ5VkxKNDlxaHQtQWF4NG9jQVU5Q3VLTl9KbDdZdEFxa2pEUjN5THpjQzZHMFJtdU5qcVZEaDZEamZVU1ZLNmRPRFVsS3FmWWo3VWphMmV2anpJNS0wTzNJckI1T0VYOXhVWktPaUFta01o?oc=5",
+      "published_at": "2026-12-17T14:17:19+00:00",
+      "ts": 1797517039,
+      "tags": [
+        "COLZA"
+      ]
+    },
     {
       "id": "e5d03323cf1e",
       "title": "L'action Euronext signe la plus forte baisse du CAC 40 en cédant 3 %",
@@ -11,17 +33,6 @@
       "ts": 1797515880,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "7b7643649d3c",
-      "title": "ICE Canadian Canola Board Margin Index Close – Dec. 16",
-      "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONGszSk1MYWxYMkdFbV9NQU9Eb1J0Y25NQ1Y0cmdVSWxWQ3FDNjhvdTRzdTBGUzBQdTZGTEs1Zmo1d1BxcHEwUWV0WXEwbG8yTEE4RTFKUHJ0aVk1RHRwUzVlaWxPQlo2QnF1RU44QWthSUpsZWQ2bUtXU00xUkI0SzdTUU10MWpfZ2RhLU5CSFRHNkh4V2dCRmhwTkFMTk9R?oc=5",
-      "published_at": "2026-12-17T13:54:03+00:00",
-      "ts": 1797515643,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -153,17 +164,6 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ1pOM3ZJOFdlRWt4NWxXZm44NDZHU3JsOW9NRllKeE9td3ZPeEU3ZGFjNkxSVUl6WjFMUU5CUWZyTEhYVXdueDNVLXZJU21zX0dnRElraEpFU0Z3Sm5sYjdOMHpmWEk5UGM5THZNNzBkbk9ic2Noay1LS25lTVBjV09nSTA5RTNvZU5nbXRuRDZPNjNIQkZXeEhsb0E?oc=5",
       "published_at": "2026-12-17T07:34:09+00:00",
       "ts": 1797492849,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "42d9d66e9f8a",
-      "title": "Canola claws back ground on Chicago soy strength",
-      "source": "TipRanks",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWENjVlhVa0Y5NnFtS1VvdUx4cWpNN0dBY1RPNGd3X2NwLUNUNUwyVk83dHdqVFVuWGxVTTVUSG9IWFNrMGRaYUtnN0h3YS1kcklDdklCVFBwcHNaZU5nVzhvN3hyNHhvdDlYWFJicWc4WEdhQzBKRXJ0N3JhUjhaNzhDVkpFb2ZfYlJ3WUVtT0tiOTdrUFhIbA?oc=5",
-      "published_at": "2026-12-16T18:50:12+00:00",
-      "ts": 1797447012,
       "tags": [
         "COLZA"
       ]
@@ -477,17 +477,6 @@
       ]
     },
     {
-      "id": "1a9cfecd77ba",
-      "title": "Europe’s Inland Shipping Models Underprice Green Fuels. Market Prices Favor Battery Swapping.",
-      "source": "CleanTechnica",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWnBQYTJqRGdCWlZyWldFSkZtV2w5N3l5UktpRk16bFlNV2g4T2NINmkxN1VYUFFKRnhzY3VfTTNzTXlyWUJ0QXZCcDVHcjN2ckpMVXNMbW8zYTBCeVRWTzJyYnJONXpycTQ1TXl1M05yd1FkcGQ3R0JiMVl1ZE40dGR4VzlMNmM2?oc=5",
-      "published_at": "2026-11-25T08:00:00+00:00",
-      "ts": 1795593600,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
       "id": "d06964fe63e4",
       "title": "Thailand biodiesel demand set to surge as higher blending mandate boosts consumption",
       "source": "Biofuels International Magazine",
@@ -586,6 +575,17 @@
       "ts": 1788418800,
       "tags": [
         "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "a5c5d41090fa",
+      "title": "Grain prices surge as heat and war risk lift U.S. farm revenues",
+      "source": "AgroLatam",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU3lRaDBXTS1pZnJ2cUJObmNKb0tmbFFNMzhzVTF6cldvc0ZnYzVEcjc5bGh4XzEzb0h6UU51SFhkYi1jU05DN1NBYVdzcEh4Z2dpZ2NxZkVsaTFEWTZ6azlrdHVTbWY4M2t4ZFhLNjZ4ZzAwdGVIMUhENlNWeXJRSXRfbnZzejhEMXJtTXBJeVM0NjQ?oc=5",
+      "published_at": "2026-08-28T07:00:00+00:00",
+      "ts": 1787900400,
+      "tags": [
+        "MACRO"
       ]
     },
     {
