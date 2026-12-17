@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-17T07:02:11.286051+00:00",
+  "updated_at": "2026-12-17T08:04:30.057287+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "67482a23b620",
+      "title": "UBS revoit sa position sur Euronext et Bernstein passe en revue le secteur du luxe : les recommandations des analystes",
+      "source": "Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPanMzc3JoTWNTYzhGTEpuS2RLQUdrSVEySWxTQllDVHBIaEZBdjR5UXdvdDV3ZzZYNXQ0bWl6ZHlPN0g4WlkzMzdMU2c1SjNXUjVwWHljRTAtMWduWjRJVURHR3lYbXZWU1NIV2ViYTZnUGV0S0RuTlNBQVV0R3ZTdWxEZUp4QlRqc3lkT3RyTDJHcXpfMlVwdmxfdXA5Nnh0MFgtWHdmdXREbjBtTWZWWnBvV21CSzYyZGVUMjYzT3V1UXZCblZLa1E3U0JJU1l4a0xzNFFHRGVjVm1mSmhPOVJ3U3JLa1BFYlNLVmQtdERyRXFKcXpCVWpwZFJjemtBVVJUNFdRbFNFbllWek1KSkt6MjlIdDJvNEhQMFpBUUphbUcxM2N5OEd3?oc=5",
+      "published_at": "2026-12-17T07:46:01+00:00",
+      "ts": 1797493561,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "bd55d65779c0",
       "title": "Euronext : UBS dégrade sa recommandation d'achat à neutre, avec un objectif de cours de 190 EUR.",
@@ -14,23 +25,12 @@
       ]
     },
     {
-      "id": "59c3dfa52a8e",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
+      "id": "9ac884f50fb8",
+      "title": "CARREFOUR Cours Action CA, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published_at": "2026-12-17T03:31:39+00:00",
-      "ts": 1797478299,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "e0ae423d11a3",
-      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
-      "published_at": "2026-12-17T03:30:17+00:00",
-      "ts": 1797478217,
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtZU5uaUhjMk1BUEU2R21SZlNmWVV0QV9MZ0hYZWNaR0VaOGNrWkxpMmNXYWtTYlB2OVlMSTMzZUk1UTV6QkpERFRrVnphQ3Bk?oc=5",
+      "published_at": "2026-12-17T02:35:35+00:00",
+      "ts": 1797474935,
       "tags": [
         "CÉRÉALES"
       ]
@@ -295,6 +295,18 @@
       ]
     },
     {
+      "id": "951fddb2116e",
+      "title": "Le colza Euronext tente de rebondir au-dessus des 500 €/t - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaUhncHdxcl9MTzZacW4wTzhzdEJieU4wQzlyTEFzXzNzWTZTSHZMZllzVTVTeDdWRFFTaXJmS3UtZW01bjRlS2R5enkxWFZQWkJkeXRBVzkzTkppWEF6WlFBN0xwXzQxMUwwMTFBTlZ4dkl0SFpGZTNPVHVwOXlpREJUaFR4QlpEVGNYcExWZXNwNmFfRGp0azRJYVNJSTMydW03VXRONkLSAa4BQVVfeXFMTk0yWGlqTzBYa3drSTZ2VzBXVW9ETkhsRTZ5NWFvME5NSmxKTk54ajNHanFNWV90ckJ0c0t6Y1h3V1N6WU1JampQQU1VUlNCM29EMEt4OGtDbmVMdmJUNk4tS00yQk4yT28yeWRBRTV2UWtoY1QtR1hRbTJBYWJQNThENElDNjBEekl4S2JLX0k1bDY2aHc3UkpxUzNVU1B2XzNVbV9mVWx4VlJBZ29n?oc=5",
+      "published_at": "2026-12-14T23:11:30+00:00",
+      "ts": 1797289890,
+      "tags": [
+        "COLZA",
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "bb7483de046a",
       "title": "Le blé Euronext plie face à la concurrence - Terre-net",
       "source": "Terre-net",
@@ -324,17 +336,6 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa1RPenhFcGtqcDNkXzlzRmhLSThidXlJREJJWjdoS25HeTBsS3d3cmhJWWd2dTM0ZHRTVnBGd0hIZTRobmYxVzA3UkYxMkx4Qlp4MXE5SlZZbWlacEpqZ1JfS3VLZFZOYWZ0MGhIaWxDLWlCX19pSGZCYjdvcVFjeVJwUWJlS0FiLUphV0hEMEFWUdIBlwFBVV95cUxPZXBwYTJmS3FIMF9GcDNqbDl5SHV4eHRhbTNVSXRVOEk5NkxWU1VRdThuTVJpMGVuS2U0NHFXeW5IRVlDeFlkaEZyMm10RWdyOHVnal94YUdMd2IxdTZJZ09YbnJRTGx0NnR1OElISU5rdFhkRkhSd0RHWUVKWXFaZHVDU1J4ekczMjhDNkpsX1lRa1F0M3Nn?oc=5",
       "published_at": "2026-12-14T13:00:00+00:00",
       "ts": 1797253200,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "da52795e035e",
-      "title": "ING relève son objectif de cours sur Euronext",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORmlqSzVlSWhES0ZrSS1fRTYyYWJIYlJLRS00Z2pjTzBlXzRTYmtzSGxkTTg4YllSWFNGSzVtRHQzR0lSRDR4NmdINVQ4RUZFWWpIZk1uZEdSSDBTUHhPX0FpdHQ2ZGxTRHBPczNHYi1RV0Y3d1ZDQVp3QWVuUkRhNEgzYkprR1kwZUtTdm5fdUFtTjhVS0NVeHFQM3Itd1R6Mk04WTI1cHJDVUl2Yy1aY2dXZER0ZElKRVJSTkhxUUxTanRJTThoSTRtVnlmNjdUT0NlNGlOSmw4R29DanhHdk41akdXTmtSNEhYREFmQUE?oc=5",
-      "published_at": "2026-12-14T10:50:00+00:00",
-      "ts": 1797245400,
       "tags": [
         "CÉRÉALES"
       ]
@@ -384,12 +385,12 @@
       ]
     },
     {
-      "id": "9700137cd3b2",
-      "title": "Canola futures correcting lower Friday morning",
+      "id": "10ddeb0da09e",
+      "title": "Reduction in canola production fails to move the market",
       "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQazdRS3U3VlVJWVJtNU96clNIdzA3Z1NiTUZFUWVqQ1NfdXdxbkxfZ1FIYzVFekFtdC1JejRYZzU3OFYzY0pOUGhoU0NDOEI3eGU0SnJhZ0RwNEpCTE00WHJ1b3RXQXhpWEpMY3pTQVNpY1RyX0ItTGRtZi14N09WMHJ0aGJfX1dXRngyc280TQ?oc=5",
-      "published_at": "2026-12-11T13:43:56+00:00",
-      "ts": 1796996636,
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ0VRbWl2NVlxQVVmYjdMc2Q5REhZTk1mdU8ySlVHZEhmUUxDd1kzOVd6NmJoZTh0TkZ2U2szNTdwT1JncG1YWUU3Uk5OYlprR1FwY25kR0pGRlJVeVV1el9mQlJkZlFtU2Fyc2JfU3RzU09ER0FSLVFseDVSdHM1RUFsQnIwU1BlVnJ1a0EwQjFCd0U?oc=5",
+      "published_at": "2026-12-12T17:53:55+00:00",
+      "ts": 1797098035,
       "tags": [
         "COLZA"
       ]
