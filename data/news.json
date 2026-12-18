@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T20:59:57.037220+00:00",
+  "updated_at": "2026-12-18T21:30:03.127768+00:00",
   "count": 60,
   "items": [
     {
@@ -36,23 +36,23 @@
       ]
     },
     {
+      "id": "f889c958bdc2",
+      "title": "ICE canola dips lower - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOYVFJN0VOdzlEUXp0T3JPbFYybkJISWpwSXNWZkc0clZSbk1EbHdWSWZXZVdmX3RZN0hTalJ2MC05Y2dDWS1pcmJXaDN4dmlOamN3UDVMUFM0VDBwY0xKR1pYdl9tc21QWGxLeHFJREwzNDROakJnQVNkMEI?oc=5",
+      "published_at": "2026-12-18T14:26:43+00:00",
+      "ts": 1797604003,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "8a12dc1c1b6b",
       "title": "ICE Canadian Canola Board Margin Index Close – Dec. 17",
       "source": "Alberta Farmer Express",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOUY5UXp1Y21iNC1FbjNiWVBXaEFoc21jenVQVzF0ZGlscUx4VHJ0eTdWNWl6UFVnOHRNOVpoTUJCeWxYUFFwZnZqM1Q5WWtrQVVQV0Q2aE1SbGotYUhjTlpiVFYtR21tMTlhQy1vUV9HdFBydC0wNEVZODBFMEwxN0tINkVpRGFjQUZ1clNSdWVwenNER0trXzA2WXZzekE5SlE?oc=5",
       "published_at": "2026-12-18T14:26:23+00:00",
       "ts": 1797603983,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "e66ea68f7158",
-      "title": "ICE canola dips lower",
-      "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vQmdqTDNKYnpBOEV5VXJ2djEyR1lwM1gyX29icVRMTHJCUy0zRW1BNlNPQl9qSXI5Z3JNT1Rtc2tKTXRWUWIzR1Z3S0hQWWxyenhNcC1mdEw5NThSVC1QdWh3dndReGRaN1JIRmExSlJBSGhmMFpKeVc2Yw?oc=5",
-      "published_at": "2026-12-18T14:21:33+00:00",
-      "ts": 1797603693,
       "tags": [
         "COLZA"
       ]
@@ -226,17 +226,6 @@
       ]
     },
     {
-      "id": "42cdabb9528a",
-      "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
-      "published_at": "2026-12-17T08:00:00+00:00",
-      "ts": 1797494400,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "9de2624fad36",
       "title": "Le colza poursuit son rebond sur Euronext - Terre-net",
       "source": "Terre-net",
@@ -361,6 +350,17 @@
       ]
     },
     {
+      "id": "e7e88c0dcb4b",
+      "title": "Euronext Milan : RES devient la 33e société à rejoindre le marché réglementé depuis Growth",
+      "source": "Idéal Investisseur",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaVFsTDdSSHIwVHhLR0daRnVPTktWNUxURnZTbF9MdHYwMm8wRE9oV0V1UDZ5LVpYMnhRTnoySGIyS3VFNmFMMU1teE1BZFhCdTVIbjdUa3BJQV9DVkJaZ0kyN2puZ0w4NWZiM1ZoQlFWVHBQdUlPUWRLNkJPZHlBSW1Sb1lyalRTVENDRHMtdEVRZXptcFBTYk4wVVVidlptLTJvNkVNQk5hSVh0QmZBRDFoWmhHaWNsOWN2R3JNb1A4Ulk0bGJkZzBFdDZaYmVxMWpzbHk4N0JEODQ?oc=5",
+      "published_at": "2026-12-15T08:10:00+00:00",
+      "ts": 1797322200,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "c4a7d76e74b9",
       "title": "Marché des céréales de 14 décembre 2026 – Le blé résiste sur Euronext, le maïs sous pression",
       "source": "Réussir",
@@ -438,12 +438,34 @@
       ]
     },
     {
+      "id": "e3bca93516f3",
+      "title": "ICE Canola Futures Correcting Lower",
+      "source": "marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVHVNczh2emMzTUtWeUFIVEk0YUx6Tmt3UzhNUm9zNkFQUHRvUVFxZzlETkE2eEZkWXlRRTlxSEtNdnNzMmZsMGlSV04xRERJWDVnUVFKeldTaXJJUzFZYkVUOXdnU2FWcl9fM2RVZU9BNzFhVE5sV3pVdHNHNFFXNDhNWTVZTVZYSEdUdEFOTS1IQQ?oc=5",
+      "published_at": "2026-12-11T14:29:17+00:00",
+      "ts": 1796999357,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "9700137cd3b2",
       "title": "Canola futures correcting lower Friday morning",
       "source": "Grainews",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWWFVV3NVRENRNjVqRkVndlVoVG8ySnN6S0JiSnh0VG5wcDVLMUJtSDFMNVdKTk9va0dCRjFwMDBDTU5TQi16SkpxMWY4YTU0dmw3TGw1d0dxanZfQTRkNFQ4NTI5b2JpYXF6M2VnYXJ1ZkJrTFI0alVoNjZDUFM5ODd4Y0RVQ3VmbndpMjNn?oc=5",
       "published_at": "2026-12-11T13:58:37+00:00",
       "ts": 1796997517,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "54b2b5d2668e",
+      "title": "Canola futures correcting higher Tuesday morning",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkxZMGhDWk9KeVJTbWtiOVJUdGo1Z2ZxYWZGYXlXVHlwRm1Da2QyQ2xNajZSeklCNFl1NTZvWU1YV18ySU8yT0RHcnFBRGxJamJPVGFKMnV5cUI2c3F1S09KanpUd1VfWmJqYVJXem4tLW9JR3JWd0RIY29hN0dYQVdTejZCMjJlRkFzZVdYcnRJZw?oc=5",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "ts": 1796716800,
       "tags": [
         "COLZA"
       ]
@@ -480,17 +502,6 @@
       "ts": 1795593600,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "c630e552428e",
-      "title": "ICE canola futures close lower on Friday after flat week",
-      "source": "Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdTZIUzBCTzJmdG1jTnBEcEhQNnRJc3dFSmw2a0VIQ1ZiM1RSZmdZRW9DZFFhWVNpXzljaXZmcEstNW14a0FfTFk5MmdsaG1ReldDYUc2VG1OcmVYRTdDTF9BcVo2cC1pODM2NE93YkNjV01oTVI4WHNUWVVNZmZBVl9QQ2habF9oSjJTZzJjRENLR05zTEQ1N3RJcTVnTmotaWpQcTRBMlJQUFB4X1pBZWNsTjBwNUh6?oc=5",
-      "published_at": "2026-11-20T08:00:00+00:00",
-      "ts": 1795161600,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -658,17 +669,6 @@
       "ts": 1786950000,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "a24fcf89b7a4",
-      "title": "This is how the Celts lived and ate 2000 years ago before the Romans arrived: cereals and wild fruits, but no legumes",
-      "source": "La Brújula Verde",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdWdkTU1YSFA5VHZNdHIzb0NrUmp1aTNTZHdINnp0dGxwTE53WjRhb2tsMW90aFBiN01pQzgydEtCX0FTaTFrSjF5NTBVOEtER20xbkg4R3BoZUpJUW1meEVpalpKNGNHWnhXQi1GemVCYzJiTWNGNnpaZEcyRlNiWUZVRkwzZUNkZ1UzZ19uYnBmSVJaWlVmOUsxSV9HWjJzSjVBVUV6dGNDT0puVnczSXQ2bHBrdlRKaE9xN2tObWxJS2xZMnBRRjNjQndaeHJYaG15U3p5X1dxeFV6ZnR4UWpjRUVHb1VOcmd2dG9WUQ?oc=5",
-      "published_at": "2026-08-12T07:00:00+00:00",
-      "ts": 1786518000,
-      "tags": [
-        "LOGISTIQUE"
       ]
     }
   ]
