@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-18T10:23:28.253608+00:00",
+  "updated_at": "2026-12-18T11:05:30.060042+00:00",
   "count": 60,
   "items": [
     {
-      "id": "a89f8b7ffdb1",
-      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
+      "id": "1fbed069ecda",
+      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
-      "published_at": "2026-12-18T08:44:12+00:00",
-      "ts": 1797583452,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
+      "published_at": "2026-12-18T08:48:13+00:00",
+      "ts": 1797583693,
       "tags": [
         "CÉRÉALES"
       ]
@@ -25,17 +25,6 @@
       ]
     },
     {
-      "id": "c76067d96bb9",
-      "title": "Prix du maïs fermes en Europe, US faibles, 18 déc. 2026: EUR 0.16/kg FCA",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPcEppTS1JSXJDOGJUbG5EaVhxaWE4blN4V3JWMm53NUN0MFU0dzM5MkpYRHFpdXowNGNHMDRzNnFzSU9PbEhrc2pTT29FTnN3c3RnYmViY3BXSU5Sb2lub2dIdUJwamxtOEFIM2N3VG9JREtiRFA5UEtXd2g3TjU5U3pjNVpXTGhhVW4wMGJRb2tzWm5CUkhFSWEwSlUzR0FLRll3dThPZVpqcmdaeG4tV1Y0WW52UklQMFN0TmE5N000UzYyY3RvSFZIQ2RFNGtpYUNsU0hSWEcybTgtYnBNcFBRZklVNHR3ZmdCWl9GNVAxcEQ5aks5VElQcjhIcnJMWEU5MEFlM25OT0VYQkVIS3V5aTFNaHg3UWd0aXYxWQ?oc=5",
-      "published_at": "2026-12-18T07:42:28+00:00",
-      "ts": 1797579748,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "3fac77770ab8",
       "title": "Rapeseed Prices Firm in Ukraine and EU, 18 Dec 2026: EUR 0.43/kg FCA",
       "source": "CMB News",
@@ -44,6 +33,17 @@
       "ts": 1797579284,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "a89f8b7ffdb1",
+      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
+      "published_at": "2026-12-18T07:10:00+00:00",
+      "ts": 1797577800,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -80,23 +80,23 @@
       ]
     },
     {
+      "id": "9ac884f50fb8",
+      "title": "CARREFOUR Cours Action CA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtZU5uaUhjMk1BUEU2R21SZlNmWVV0QV9MZ0hYZWNaR0VaOGNrWkxpMmNXYWtTYlB2OVlMSTMzZUk1UTV6QkpERFRrVnphQ3Bk?oc=5",
+      "published_at": "2026-12-18T06:35:56+00:00",
+      "ts": 1797575756,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "9b418fe01ab1",
       "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
       "published_at": "2026-12-18T05:57:51+00:00",
       "ts": 1797573471,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "1fbed069ecda",
-      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
-      "published_at": "2026-12-18T04:53:15+00:00",
-      "ts": 1797569595,
       "tags": [
         "CÉRÉALES"
       ]
@@ -113,6 +113,17 @@
       ]
     },
     {
+      "id": "da52795e035e",
+      "title": "ING relève son objectif de cours sur Euronext",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVnNmM2hNU1Q3dENEVkVMM0h0eEJOSEtBeVFENXlQTGpVd2lxZkJ3bHdWZE9BVElNbmM3UWlyQ3Nva0s3MHV1M1JPQXMwQmk0RDhHeXJGQzFVTnFoNVNuWUpwMFY5V3AzeFJVT2ZWNVhETlI4c0hFNUYyY1lkZ0dDYXNhcmNJbVBSRi1PeXhvWElsVnBHSzEzNml3WktQMktMTmlwQkR0dG5wNHB2ckV0Tk9JNDhKelRJR2xySDVDQWN5a2EzWndIdXFMX0ozRjZIc2h6MTRoOWV1Z2hyRmFhUUpldWlMR25vdWVJV0cwbng?oc=5",
+      "published_at": "2026-12-17T19:50:00+00:00",
+      "ts": 1797537000,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "f12d856f2bf8",
       "title": "CDTINDETCOMM FX DEC36 CALL EUR",
       "source": "Bourse Direct",
@@ -121,6 +132,17 @@
       "ts": 1797533637,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "0a9991099548",
+      "title": "La France importerait 800 000 tonnes de maïs, un niveau « historiquement haut »",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbklOeEpwR3Zuc1Y0WHpVYXZ3VERDZVk4RjhROE5ieEVUTjJEX2t5LXp2bHFrZmxybEdURWdEbG5BQUxVRWN0OWh2QUpOa0IwQ2hGRjFwN0thOTA3RHIyb3R3eE94NnBRQWxmZTBGa0NFN3c2WjRzYjFtZ0pYMTNodzFDT3lGcTVMbWtOTldtTEFMSEpVNUhmZXVlTzBMOWZtT2xZX1hWTTRaRzZ5M0MwNUp5SXFjbG1JYU5BNmIwbmtYSkpyTmZGeE5FZkZaRVB6R0UtVWVpclFWd9IB3wFBVV95cUxPLVhmblF1eFFSaldGZEdSOEZuQVRNR1hpTC1BS3k4VGRZMlkxVzFtajdPSFZWd2VCU1B1U3dOZ29iblpGYllmMXBGdjQ0bEhMV0R5NzU1d09NRzE0Q0ZpMDNCeVFOX0ViZjdSalplU1dxQl9sZk5nZnlyU0RHRWlOT3U5bFNCcEs2OEJOSE9LOW9oZDVKaENuUnUySEYxSlVtWVd5Zi1zd05OM0Q1NnlIakNWcnVRTFotQWpCVFNha3U0aGZjSlBkRFp1Y0RrSTlsY01WOGNEYUw4T2lIMktZ?oc=5",
+      "published_at": "2026-12-17T15:55:00+00:00",
+      "ts": 1797522900,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -178,28 +200,6 @@
       "ts": 1797505260,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "09df2ec8b5d1",
-      "title": "Marché des oléagineux du 16 décembre 2026 – Des marchés des oléagineux toujours orientés à la baisse",
-      "source": "Réussir",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaFRWTDRoTm4zbDlIOGlKTU9qYm1BNnBRVFlybXNucDFhckN6Wm1DZlJBcktiMDl5MGE1ZDlGOTVFa1VsemhmdndUaDJFMHdTZjFWbGtwOU5sX1FtSER3Vl90NkI2U01xd214RmdNNlhYeEZERUp4bWdzLUpyTU1jRmFOZEg3ODRGVzVCSDhuelZJZUdnMGQ5NlpvTHR4Q0dLTWRuTXRackJWWE5sQXVCTU11R1hpSzhLRXZWekVB?oc=5",
-      "published_at": "2026-12-17T10:41:02+00:00",
-      "ts": 1797504062,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "0a9991099548",
-      "title": "La France importerait 800 000 tonnes de maïs, un niveau « historiquement haut »",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbklOeEpwR3Zuc1Y0WHpVYXZ3VERDZVk4RjhROE5ieEVUTjJEX2t5LXp2bHFrZmxybEdURWdEbG5BQUxVRWN0OWh2QUpOa0IwQ2hGRjFwN0thOTA3RHIyb3R3eE94NnBRQWxmZTBGa0NFN3c2WjRzYjFtZ0pYMTNodzFDT3lGcTVMbWtOTldtTEFMSEpVNUhmZXVlTzBMOWZtT2xZX1hWTTRaRzZ5M0MwNUp5SXFjbG1JYU5BNmIwbmtYSkpyTmZGeE5FZkZaRVB6R0UtVWVpclFWd9IB3wFBVV95cUxPLVhmblF1eFFSaldGZEdSOEZuQVRNR1hpTC1BS3k4VGRZMlkxVzFtajdPSFZWd2VCU1B1U3dOZ29iblpGYllmMXBGdjQ0bEhMV0R5NzU1d09NRzE0Q0ZpMDNCeVFOX0ViZjdSalplU1dxQl9sZk5nZnlyU0RHRWlOT3U5bFNCcEs2OEJOSE9LOW9oZDVKaENuUnUySEYxSlVtWVd5Zi1zd05OM0Q1NnlIakNWcnVRTFotQWpCVFNha3U0aGZjSlBkRFp1Y0RrSTlsY01WOGNEYUw4T2lIMktZ?oc=5",
-      "published_at": "2026-12-17T07:58:25+00:00",
-      "ts": 1797494305,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -328,6 +328,17 @@
       ]
     },
     {
+      "id": "1140ceaa896d",
+      "title": "Prix du maïs stables sur les marchés mondiaux, 15 déc. 2026",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRm1rQVNUTDRKOTdTcU9Sdy1zMW5uTnQ3VWFxS281MXF5akcydm1iVGNfT2pWYVR5U1VBX25iQ0pXQ2VOaEhZeHgyZW9FdFhkd2tmNG5sS0lNankyWWlYOVFjOXBfei1nMU1FNnREZDE3STJEQ0ktUkRQeVVLeF9neEhSSDVUNHU4eFhJcWZiQXdheGI3akJ0T1ZmY3g0ellUWlFPSGlKUUNqdm9IUlJFdjFNdmcwdmt1MGc?oc=5",
+      "published_at": "2026-12-15T07:46:30+00:00",
+      "ts": 1797320790,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "c4a7d76e74b9",
       "title": "Marché des céréales de 14 décembre 2026 – Le blé résiste sur Euronext, le maïs sous pression",
       "source": "Réussir",
@@ -336,19 +347,6 @@
       "ts": 1797320451,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "1fc55b8d88e8",
-      "title": "Marché des oléagineux du 14 décembre 2026 – Les cours des graines oléagineuses et des huiles encore en repli sur le Cbot comme sur Euronext",
-      "source": "Réussir",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYTNYS1FEa0FLOFlUMW1QNDFsTXl0SE9JODMzQjRmb2FZM0owN091ZHl6S2JobHU1ZmIxNGZHM0lWZFZSdmNzMkYxX2ExMG4wT1JTcDJJZC11anNwU21xVTN5MTNOX3BQTWpYd09zOWt6VzRYdE5FUjJyb1RHWHVWS1F2MGRodTMxMExoalhRa2FoR1RGNmNTbzR4R21qczdTUlhzeU1aWnVRTUFHbW1Kc0xUY3FPSzBzU25Kd2FvNA?oc=5",
-      "published_at": "2026-12-15T07:40:31+00:00",
-      "ts": 1797320431,
-      "tags": [
-        "COLZA",
-        "CÉRÉALES",
-        "MACRO"
       ]
     },
     {
@@ -614,8 +612,8 @@
       "title": "Europe at 'breaking point' as extreme summer dries up waterways",
       "source": "ABC News & Headlines – Australian Broadcasting Corporation",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnU5aHNKT1ltaUl1ekxjNXdlSXN3UkVROHplelQydEhYSHdSTmpLeXpYN28tTTdOLXlWYUh6MEF3QmtJVWRPbjM5UEZsUFoxekpQVFFtbDdtVERJVGZ0MEZ3SERwWi1FZi1zcG9fOV9MMnVjNGpkLUIyS29WeTVDYWsyd0Z6bFNFUWJKaHhtRmFxQnU3bmc?oc=5",
-      "published_at": "2026-08-23T07:00:00+00:00",
-      "ts": 1787468400,
+      "published_at": "2026-08-24T07:00:00+00:00",
+      "ts": 1787554800,
       "tags": [
         "LOGISTIQUE"
       ]
