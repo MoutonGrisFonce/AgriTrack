@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:53:41.582681+00:00",
+  "updated_at": "2026-12-18T00:30:35.479115+00:00",
   "count": 60,
   "items": [
     {
@@ -25,17 +25,6 @@
       ]
     },
     {
-      "id": "7b7643649d3c",
-      "title": "ICE Canadian Canola Board Margin Index Close – Dec. 16",
-      "source": "Alberta Farmer Express",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONzFTNXZqODlDdVJ1MXY3ZzEzaXRHSGhiYW1TUE1STVNMb0FuQjVfMTRaQV9OSWdMM09yQjBneGZHR18yeEkzcFN2LVduNzJmR20ybVpCamdScFFiRElaaUxnNkNKY2FTb2VNUk9pdVRtdVdCTlZPSm95M3lGandwSmFRNW44OWlWQzZmdXFWXzg1YmxsTWVhZ1AybFFEMEZfcUE?oc=5",
-      "published_at": "2026-12-17T14:25:15+00:00",
-      "ts": 1797517515,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "23511c98d97f",
       "title": "ICE canola rises with crude oil - Manitoba Co-operator",
       "source": "Manitoba Co-operator",
@@ -58,12 +47,23 @@
       ]
     },
     {
+      "id": "7b7643649d3c",
+      "title": "ICE Canadian Canola Board Margin Index Close – Dec. 16",
+      "source": "Canadian Cattlemen",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONGszSk1MYWxYMkdFbV9NQU9Eb1J0Y25NQ1Y0cmdVSWxWQ3FDNjhvdTRzdTBGUzBQdTZGTEs1Zmo1d1BxcHEwUWV0WXEwbG8yTEE4RTFKUHJ0aVk1RHRwUzVlaWxPQlo2QnF1RU44QWthSUpsZWQ2bUtXU00xUkI0SzdTUU10MWpfZ2RhLU5CSFRHNkh4V2dCRmhwTkFMTk9R?oc=5",
+      "published_at": "2026-12-17T13:54:03+00:00",
+      "ts": 1797515643,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "e3c5af96abe0",
       "title": "Brazil Soybean Oil Basis Pressure Is a Biodiesel Timing Story",
-      "source": "StoneX",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZG9CVWdsLVpxYjFxc0FYYkVLa2ZYRzZuVWFENTFaS1BmdV94eFE4N3JpcGUzbVBTTDdmdmREazlnNEFGQloxeEtuYXBqYTgzRm1NREJLVE9rMF9OMU1weWNscG1Kb253STBRVmI5NzFyd0c4djlzRFJndXhVZ0JRZlFYSUlWWU51eHF3cHhtSGxXV2FiMkJUc0U2b1ZVQQ?oc=5",
-      "published_at": "2026-12-17T13:33:22+00:00",
-      "ts": 1797514402,
+      "source": "www.stonex.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSGdzbWFJVWhoVmduS19URXBHQW5TTnVsRnozUFpPcEJKOGJfcXRsNUJYR3pyMTJGb0FvVWEzYlQxZktEZ0ZqeW9uVEJLdFdQNkNCU1VQR3g2M0NvdkVlN0ctWHBicjlJaHJxR1hyM05CNDlCc3hUUzlxYlNsWUFnNE1BMlhsanhDbkJFYmZvR21HUFBRY0ViMnZIX1ZrWDJra1E?oc=5",
+      "published_at": "2026-12-17T11:05:04+00:00",
+      "ts": 1797505504,
       "tags": [
         "BIODIESEL",
         "MACRO"
