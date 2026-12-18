@@ -1,25 +1,14 @@
 {
-  "updated_at": "2026-12-18T03:54:00.973450+00:00",
+  "updated_at": "2026-12-18T04:35:20.665218+00:00",
   "count": 60,
   "items": [
     {
-      "id": "a89f8b7ffdb1",
-      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
+      "id": "c97a1e0d09f2",
+      "title": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
-      "published_at": "2026-12-18T02:40:57+00:00",
-      "ts": 1797561657,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "59c3dfa52a8e",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published_at": "2026-12-18T00:38:34+00:00",
-      "ts": 1797554314,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
+      "published_at": "2026-12-18T00:18:27+00:00",
+      "ts": 1797553107,
       "tags": [
         "CÉRÉALES"
       ]
@@ -31,6 +20,17 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
       "published_at": "2026-12-17T23:56:20+00:00",
       "ts": 1797551780,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "a89f8b7ffdb1",
+      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
+      "published_at": "2026-12-17T23:38:14+00:00",
+      "ts": 1797550694,
       "tags": [
         "CÉRÉALES"
       ]
@@ -58,12 +58,12 @@
       ]
     },
     {
-      "id": "7b7643649d3c",
-      "title": "ICE Canadian Canola Board Margin Index Close – Dec. 16",
+      "id": "015133904477",
+      "title": "ICE canola rises with crude oil",
       "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONGszSk1MYWxYMkdFbV9NQU9Eb1J0Y25NQ1Y0cmdVSWxWQ3FDNjhvdTRzdTBGUzBQdTZGTEs1Zmo1d1BxcHEwUWV0WXEwbG8yTEE4RTFKUHJ0aVk1RHRwUzVlaWxPQlo2QnF1RU44QWthSUpsZWQ2bUtXU00xUkI0SzdTUU10MWpfZ2RhLU5CSFRHNkh4V2dCRmhwTkFMTk9R?oc=5",
-      "published_at": "2026-12-17T13:54:03+00:00",
-      "ts": 1797515643,
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ3B3VXpQd3NnQUpvUTBhLTJtTWxFZXZ5VkxKNDlxaHQtQWF4NG9jQVU5Q3VLTl9KbDdZdEFxa2pEUjN5THpjQzZHMFJtdU5qcVZEaDZEamZVU1ZLNmRPRFVsS3FmWWo3VWphMmV2anpJNS0wTzNJckI1T0VYOXhVWktPaUFta01o?oc=5",
+      "published_at": "2026-12-17T13:54:18+00:00",
+      "ts": 1797515658,
       "tags": [
         "COLZA"
       ]
@@ -77,6 +77,18 @@
       "ts": 1797514402,
       "tags": [
         "BIODIESEL",
+        "MACRO"
+      ]
+    },
+    {
+      "id": "9f477fedbd53",
+      "title": "USDA Reports Pressure Wheat and Oilseeds While Corn and Milo Find Support",
+      "source": "Oklahoma Farm Report",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EaDZUUjJoeE9VOW1keUg3MW5aYVh2OGpTLXk5eS1GWVc4R08xdzJlRS14RGxuc2h5RHJUbzNrVGV5dnd1VUFzZmtMQm0xbF9Uc2JaS2R4RTM2RkZrdUd3?oc=5",
+      "published_at": "2026-12-17T11:06:38+00:00",
+      "ts": 1797505598,
+      "tags": [
+        "CÉRÉALES",
         "MACRO"
       ]
     },
@@ -122,17 +134,6 @@
       "ts": 1797493561,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "a266023b92e7",
-      "title": "Rapeseed Prices Firm in Europe, 17 Dec 2026: EUR 0.45/kg FCA",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ1pOM3ZJOFdlRWt4NWxXZm44NDZHU3JsOW9NRllKeE9td3ZPeEU3ZGFjNkxSVUl6WjFMUU5CUWZyTEhYVXdueDNVLXZJU21zX0dnRElraEpFU0Z3Sm5sYjdOMHpmWEk5UGM5THZNNzBkbk9ic2Noay1LS25lTVBjV09nSTA5RTNvZU5nbXRuRDZPNjNIQkZXeEhsb0E?oc=5",
-      "published_at": "2026-12-17T07:34:09+00:00",
-      "ts": 1797492849,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -406,6 +407,17 @@
       ]
     },
     {
+      "id": "9700137cd3b2",
+      "title": "Canola futures correcting lower Friday morning",
+      "source": "Grainews",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWWFVV3NVRENRNjVqRkVndlVoVG8ySnN6S0JiSnh0VG5wcDVLMUJtSDFMNVdKTk9va0dCRjFwMDBDTU5TQi16SkpxMWY4YTU0dmw3TGw1d0dxanZfQTRkNFQ4NTI5b2JpYXF6M2VnYXJ1ZkJrTFI0alVoNjZDUFM5ODd4Y0RVQ3VmbndpMjNn?oc=5",
+      "published_at": "2026-12-11T13:58:37+00:00",
+      "ts": 1796997517,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "68a15d830808",
       "title": "Le maïs subit des pertes à Chicago après un bilan USDA peu favorable - Terre-net",
       "source": "Terre-net",
@@ -424,17 +436,6 @@
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNjhpMFJ3OTUwTGdBU09STzNMOUFEa0ZQc0Q5SXlnT3BrRVRvWlY0QVVuZlpEbUxLS05TRDRjOW5OSW5rQnpCZDFTZ1Vnem90YS1tTEpuaVhNREVzeUtpdjRhR0F6cUNacUhLRUdER2UweTNITVAxNHR0WVEzQ3hWejJqbjl4ZUUzekdxWEhTY0xaOEtkcU5QT3NHQ2xrOEJhaTJkczh0SEdoVjdNallTcUQ5eEpsX1p5VHkzUjJvdGdLNk1TS1E?oc=5",
       "published_at": "2026-12-09T22:00:01+00:00",
       "ts": 1796853601,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "54b2b5d2668e",
-      "title": "Canola futures correcting higher Tuesday morning",
-      "source": "Grainews",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVk1JblhEbXM5RERkRUwyWDVWUVd2OVczcTdWSkQ3N2xwVzNvSHJoSEN5bHFMODlNTnl4SERJWVgxUS1vUEgtMk5xeFM0X3dfZnNzdWRzclN2LWNiTG1UeF9adzIxWVRlSi0yRWdwaTNLY2xTTk00N0dvRFFmei00aHBxSUpCZGFjNm9zMlR1Rk8?oc=5",
-      "published_at": "2026-12-08T14:47:58+00:00",
-      "ts": 1796741278,
       "tags": [
         "COLZA"
       ]
@@ -542,17 +543,6 @@
       ]
     },
     {
-      "id": "0dd88863052e",
-      "title": "Indonesia secures its fuel supply at the cost of its food and forests",
-      "source": "East Asia Forum",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa0ZUTlItRFpnUkwzNDRmQjlzbnNwTmZTd0VlY3dHdXRyek1fWlhjd2lZRTIyMm4zMTBybHpZVEIzY3ZPZUd3ZkRKd0cybHJfYzZkQ2ZwdkRpVE9VTFNKY0kxYW5qXzJIWWlUOHBOV3FMN1hBakRkMWtXS0s2eThXQjRoVjZDNU1ZMEhNbVBSMVRCcTlkZEdpa3NPeGdqUzhEWnlQT2o2X0sybG8?oc=5",
-      "published_at": "2026-10-07T07:00:00+00:00",
-      "ts": 1791356400,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
       "id": "7adb3d2e113b",
       "title": "Grains End Lower Post-WASDE: Is the Rally Over?",
       "source": "AgWeb",
@@ -595,6 +585,17 @@
       "ts": 1788418800,
       "tags": [
         "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "a5c5d41090fa",
+      "title": "Grain prices surge as heat and war risk lift U.S. farm revenues",
+      "source": "AgroLatam",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU3lRaDBXTS1pZnJ2cUJObmNKb0tmbFFNMzhzVTF6cldvc0ZnYzVEcjc5bGh4XzEzb0h6UU51SFhkYi1jU05DN1NBYVdzcEh4Z2dpZ2NxZkVsaTFEWTZ6azlrdHVTbWY4M2t4ZFhLNjZ4ZzAwdGVIMUhENlNWeXJRSXRfbnZzejhEMXJtTXBJeVM0NjQ?oc=5",
+      "published_at": "2026-08-28T07:00:00+00:00",
+      "ts": 1787900400,
+      "tags": [
+        "MACRO"
       ]
     },
     {
