@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T17:30:45.628962+00:00",
+  "updated_at": "2026-12-18T18:10:27.062163+00:00",
   "count": 60,
   "items": [
     {
@@ -49,10 +49,10 @@
     {
       "id": "e66ea68f7158",
       "title": "ICE canola dips lower",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93N3FKdE1VMUZtbVE0NVVBSkVXS3IzeHhBNHNxd2YtZGpHUzVHWXg4ZHlhQmJQWWVVdzVHTDZoN0hVSnFrNzhFT1RrZWUxQ3o1dEdwWGlWYmdfeTJ5S3hzWm1vVUltdENJTFFsMFQ4Z18?oc=5",
-      "published_at": "2026-12-18T14:22:57+00:00",
-      "ts": 1797603777,
+      "source": "Canadian Cattlemen",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vQmdqTDNKYnpBOEV5VXJ2djEyR1lwM1gyX29icVRMTHJCUy0zRW1BNlNPQl9qSXI5Z3JNT1Rtc2tKTXRWUWIzR1Z3S0hQWWxyenhNcC1mdEw5NThSVC1QdWh3dndReGRaN1JIRmExSlJBSGhmMFpKeVc2Yw?oc=5",
+      "published_at": "2026-12-18T14:21:33+00:00",
+      "ts": 1797603693,
       "tags": [
         "COLZA"
       ]
@@ -71,10 +71,10 @@
     {
       "id": "35d7aa8265e8",
       "title": "Aemetis India Receives ISCC EU Certification for Biodiesel Sales in Europe",
-      "source": "The Manila Times",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQX0wyd2NPdm1qU0RBRUpHTkczLWlCeGpBWUZ5Y0VOXzNmLVJlXzBqV2oyQlBoUFUzbmkycXdfcDlVd2JIS1Z1Z2dUOFJnSVFvVThpVGZ6cDF0eTdfYW9YUFRhTXprY0V2eGoteUc4YS1lamVUTk16ZmZZWDNveENib1hlMEdXYTZMWi1DR2ladUpsWnJoSG1sbHFZcXJPbGN5TTNhOHVrNlRaWlN0R0ZjOTdLUWZCaVVBRm9yYXdPcDFoZkRNU0pMLUltTkNlc2pBNTIwZ2VNV2UtSEtVZWhjY3Jn0gHnAUFVX3lxTE9Lck5mVlh3UDdhMmVNMEJVM0VILXdIRDRMeHZtdUNHdUptYlN1OGdHZldXcGIwZHVfdE1MS3hQYjNubW44NmRvRlBXbk51NWl6V3pEN29EU1plYVFmVTZBUlh0ajlYOTlrMGVEd0NPRVhnSVZibmJpWU9VWVRIRjFvR1JtNkhiZjVLb1pBUkFqbVJRLTcwLU1qYmIyeTJ2clZaU0FkblFrUW9kdWxVUWF2WjJPZjdsN3Q1VFZwTWgteHNYdTRxck5mdFlXWWlpdFNiaTEyT3p1MUxibWtNMHp3Y1NlVExnaw?oc=5",
-      "published_at": "2026-12-18T13:12:08+00:00",
-      "ts": 1797599528,
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckRfNnQ4UEgtXzBBS1BCQzhxUTBkMjJTTW5vSkVYOWVoSWtUTHgzM1h3TC1nazNKM201Rm42NDk4SG50NUFLWUt2ckxqMFJHVng1RkpDbFZQczd5ZUM2UzlISVVPRlVMV1lOX2ZSbm5Yc3NoNUN0NmxDLWxNbnZaektmREF1RHJMZFBYOGZnS3dxLWh4LWlQZ1hnYnZNc1BwWEJGeG80bWtuemlMTU9RTWJrcmpaSkVMYlJWcFRDNWJYQ2p5czZXUmI0ODRCRWw3cTdTNEUxTG9MNmVJ?oc=5",
+      "published_at": "2026-12-18T13:38:22+00:00",
+      "ts": 1797601102,
       "tags": [
         "BIODIESEL"
       ]
@@ -472,17 +472,6 @@
       ]
     },
     {
-      "id": "1a9cfecd77ba",
-      "title": "Europe’s Inland Shipping Models Underprice Green Fuels. Market Prices Favor Battery Swapping.",
-      "source": "CleanTechnica",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWnBQYTJqRGdCWlZyWldFSkZtV2w5N3l5UktpRk16bFlNV2g4T2NINmkxN1VYUFFKRnhzY3VfTTNzTXlyWUJ0QXZCcDVHcjN2ckpMVXNMbW8zYTBCeVRWTzJyYnJONXpycTQ1TXl1M05yd1FkcGQ3R0JiMVl1ZE40dGR4VzlMNmM2?oc=5",
-      "published_at": "2026-11-25T08:00:00+00:00",
-      "ts": 1795593600,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
       "id": "c630e552428e",
       "title": "ICE canola futures close lower on Friday after flat week",
       "source": "Investing.com",
@@ -669,6 +658,17 @@
       "ts": 1786950000,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "a24fcf89b7a4",
+      "title": "This is how the Celts lived and ate 2000 years ago before the Romans arrived: cereals and wild fruits, but no legumes",
+      "source": "La Brújula Verde",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdWdkTU1YSFA5VHZNdHIzb0NrUmp1aTNTZHdINnp0dGxwTE53WjRhb2tsMW90aFBiN01pQzgydEtCX0FTaTFrSjF5NTBVOEtER20xbkg4R3BoZUpJUW1meEVpalpKNGNHWnhXQi1GemVCYzJiTWNGNnpaZEcyRlNiWUZVRkwzZUNkZ1UzZ19uYnBmSVJaWlVmOUsxSV9HWjJzSjVBVUV6dGNDT0puVnczSXQ2bHBrdlRKaE9xN2tObWxJS2xZMnBRRjNjQndaeHJYaG15U3p5X1dxeFV6ZnR4UWpjRUVHb1VOcmd2dG9WUQ?oc=5",
+      "published_at": "2026-08-12T07:00:00+00:00",
+      "ts": 1786518000,
+      "tags": [
+        "LOGISTIQUE"
       ]
     }
   ]
