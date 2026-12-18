@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:10:27.062163+00:00",
+  "updated_at": "2026-12-18T18:53:03.444508+00:00",
   "count": 60,
   "items": [
     {
@@ -438,6 +438,17 @@
       ]
     },
     {
+      "id": "9700137cd3b2",
+      "title": "Canola futures correcting lower Friday morning",
+      "source": "Grainews",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWWFVV3NVRENRNjVqRkVndlVoVG8ySnN6S0JiSnh0VG5wcDVLMUJtSDFMNVdKTk9va0dCRjFwMDBDTU5TQi16SkpxMWY4YTU0dmw3TGw1d0dxanZfQTRkNFQ4NTI5b2JpYXF6M2VnYXJ1ZkJrTFI0alVoNjZDUFM5ODd4Y0RVQ3VmbndpMjNn?oc=5",
+      "published_at": "2026-12-11T13:58:37+00:00",
+      "ts": 1796997517,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "f76093330529",
       "title": "USDA Reports Leave Grain Markets Moving Sideways as Oklahoma Growers Weigh Wheat and ARC/PLC Decisions",
       "source": "Oklahoma Farm Report",
@@ -503,17 +514,6 @@
       "tags": [
         "BIODIESEL",
         "MACRO"
-      ]
-    },
-    {
-      "id": "bc518884242c",
-      "title": "EU rapeseed import slowdown highlights shifting biofuel feedstock dynamics",
-      "source": "Biofuels International Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHAzNmliODJUR0E5ZUNUYk8tZjJ6dGY5UUtvWDJhQ1NvNTJXNDYxS3hmTUJWQWVqbEtxNjdwWGRGZmRGZXBqR1hQLWRCaGJHSlNmWDdvME16VlpfTENLWGFqTXFqU0daWWVkTDdheHBlU1cxYjMxdk9QbnZHblhfSjdJSmFwdU00VVNtbkhkN1F4RmsxQkE3VVFKOFVDVFpzWFpTTU1HT0JqZw?oc=5",
-      "published_at": "2026-10-19T07:00:00+00:00",
-      "ts": 1792393200,
-      "tags": [
-        "COLZA"
       ]
     },
     {
