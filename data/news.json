@@ -1,14 +1,36 @@
 {
-  "updated_at": "2026-12-18T04:35:20.665218+00:00",
+  "updated_at": "2026-12-18T05:22:53.565240+00:00",
   "count": 60,
   "items": [
     {
-      "id": "c97a1e0d09f2",
-      "title": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris",
+      "id": "e0ae423d11a3",
+      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
-      "published_at": "2026-12-18T00:18:27+00:00",
-      "ts": 1797553107,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
+      "published_at": "2026-12-18T03:29:57+00:00",
+      "ts": 1797564597,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "a89f8b7ffdb1",
+      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
+      "published_at": "2026-12-18T02:40:57+00:00",
+      "ts": 1797561657,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "59c3dfa52a8e",
+      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
+      "published_at": "2026-12-18T00:38:34+00:00",
+      "ts": 1797554314,
       "tags": [
         "CÉRÉALES"
       ]
@@ -20,17 +42,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
       "published_at": "2026-12-17T23:56:20+00:00",
       "ts": 1797551780,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "a89f8b7ffdb1",
-      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
-      "published_at": "2026-12-17T23:38:14+00:00",
-      "ts": 1797550694,
       "tags": [
         "CÉRÉALES"
       ]
@@ -126,12 +137,12 @@
       ]
     },
     {
-      "id": "67482a23b620",
-      "title": "UBS revoit sa position sur Euronext et Bernstein passe en revue le secteur du luxe : les recommandations des analystes",
-      "source": "Investir Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPanMzc3JoTWNTYzhGTEpuS2RLQUdrSVEySWxTQllDVHBIaEZBdjR5UXdvdDV3ZzZYNXQ0bWl6ZHlPN0g4WlkzMzdMU2c1SjNXUjVwWHljRTAtMWduWjRJVURHR3lYbXZWU1NIV2ViYTZnUGV0S0RuTlNBQVV0R3ZTdWxEZUp4QlRqc3lkT3RyTDJHcXpfMlVwdmxfdXA5Nnh0MFgtWHdmdXREbjBtTWZWWnBvV21CSzYyZGVUMjYzT3V1UXZCblZLa1E3U0JJU1l4a0xzNFFHRGVjVm1mSmhPOVJ3U3JLa1BFYlNLVmQtdERyRXFKcXpCVWpwZFJjemtBVVJUNFdRbFNFbllWek1KSkt6MjlIdDJvNEhQMFpBUUphbUcxM2N5OEd3?oc=5",
-      "published_at": "2026-12-17T07:46:01+00:00",
-      "ts": 1797493561,
+      "id": "0a9991099548",
+      "title": "La France importerait 800 000 tonnes de maïs, un niveau « historiquement haut »",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbklOeEpwR3Zuc1Y0WHpVYXZ3VERDZVk4RjhROE5ieEVUTjJEX2t5LXp2bHFrZmxybEdURWdEbG5BQUxVRWN0OWh2QUpOa0IwQ2hGRjFwN0thOTA3RHIyb3R3eE94NnBRQWxmZTBGa0NFN3c2WjRzYjFtZ0pYMTNodzFDT3lGcTVMbWtOTldtTEFMSEpVNUhmZXVlTzBMOWZtT2xZX1hWTTRaRzZ5M0MwNUp5SXFjbG1JYU5BNmIwbmtYSkpyTmZGeE5FZkZaRVB6R0UtVWVpclFWd9IB3wFBVV95cUxPLVhmblF1eFFSaldGZEdSOEZuQVRNR1hpTC1BS3k4VGRZMlkxVzFtajdPSFZWd2VCU1B1U3dOZ29iblpGYllmMXBGdjQ0bEhMV0R5NzU1d09NRzE0Q0ZpMDNCeVFOX0ViZjdSalplU1dxQl9sZk5nZnlyU0RHRWlOT3U5bFNCcEs2OEJOSE9LOW9oZDVKaENuUnUySEYxSlVtWVd5Zi1zd05OM0Q1NnlIakNWcnVRTFotQWpCVFNha3U0aGZjSlBkRFp1Y0RrSTlsY01WOGNEYUw4T2lIMktZ?oc=5",
+      "published_at": "2026-12-17T04:55:52+00:00",
+      "ts": 1797483352,
       "tags": [
         "CÉRÉALES"
       ]
@@ -155,17 +166,6 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQenNqZkdUaE1ranZRd1J4T3VLVjVjZHFfNVlLbzFjaGFEbDM3TW5RNlNDSG8wMmlxRHotUThvM0NvNzk2Wl8tX0FEdURheHFBbmM5ajF4OUdxaXNBX0VoY2xDR2RieFFwdUtxMmJSMkphQXdOV3k1NmZWS0RPR001VWxETVQ5UXFnZUxLcTlnRlhBSko3TkVaa1lGOHlNRnJ2MFpN0gGoAUFVX3lxTE1QRDAycm8zSFNnY2ZoWEVtcmJtUDh6M093aWtWZWtqWkF4LWlob2MtcFVZNld2LVg3d3ozVlBETm5RTlgzNEl2WTZxdkRMemxXNUtNTlBKamdSRzA5QjQ1TlppR2tLenJDTGNOSTNYTFVWa2tWTUExRXpLS0lldGRCQ1otWDh5TG5CZE50Nzdha21NOEhqQzZMT3dza1I5ZncwcTZ1c3p2SQ?oc=5",
       "published_at": "2026-12-17T02:07:19+00:00",
       "ts": 1797473239,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "0a9991099548",
-      "title": "La France importerait 800 000 tonnes de maïs, un niveau « historiquement haut »",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbklOeEpwR3Zuc1Y0WHpVYXZ3VERDZVk4RjhROE5ieEVUTjJEX2t5LXp2bHFrZmxybEdURWdEbG5BQUxVRWN0OWh2QUpOa0IwQ2hGRjFwN0thOTA3RHIyb3R3eE94NnBRQWxmZTBGa0NFN3c2WjRzYjFtZ0pYMTNodzFDT3lGcTVMbWtOTldtTEFMSEpVNUhmZXVlTzBMOWZtT2xZX1hWTTRaRzZ5M0MwNUp5SXFjbG1JYU5BNmIwbmtYSkpyTmZGeE5FZkZaRVB6R0UtVWVpclFWd9IB3wFBVV95cUxPLVhmblF1eFFSaldGZEdSOEZuQVRNR1hpTC1BS3k4VGRZMlkxVzFtajdPSFZWd2VCU1B1U3dOZ29iblpGYllmMXBGdjQ0bEhMV0R5NzU1d09NRzE0Q0ZpMDNCeVFOX0ViZjdSalplU1dxQl9sZk5nZnlyU0RHRWlOT3U5bFNCcEs2OEJOSE9LOW9oZDVKaENuUnUySEYxSlVtWVd5Zi1zd05OM0Q1NnlIakNWcnVRTFotQWpCVFNha3U0aGZjSlBkRFp1Y0RrSTlsY01WOGNEYUw4T2lIMktZ?oc=5",
-      "published_at": "2026-12-17T01:53:18+00:00",
-      "ts": 1797472398,
       "tags": [
         "CÉRÉALES"
       ]
@@ -430,17 +430,6 @@
       ]
     },
     {
-      "id": "5be3bf5e02f0",
-      "title": "ICE canola futures edge up as weaker Canadian dollar lends support",
-      "source": "Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNjhpMFJ3OTUwTGdBU09STzNMOUFEa0ZQc0Q5SXlnT3BrRVRvWlY0QVVuZlpEbUxLS05TRDRjOW5OSW5rQnpCZDFTZ1Vnem90YS1tTEpuaVhNREVzeUtpdjRhR0F6cUNacUhLRUdER2UweTNITVAxNHR0WVEzQ3hWejJqbjl4ZUUzekdxWEhTY0xaOEtkcU5QT3NHQ2xrOEJhaTJkczh0SEdoVjdNallTcUQ5eEpsX1p5VHkzUjJvdGdLNk1TS1E?oc=5",
-      "published_at": "2026-12-09T22:00:01+00:00",
-      "ts": 1796853601,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "f76093330529",
       "title": "USDA Reports Leave Grain Markets Moving Sideways as Oklahoma Growers Weigh Wheat and ARC/PLC Decisions",
       "source": "Oklahoma Farm Report",
@@ -487,6 +476,17 @@
       ]
     },
     {
+      "id": "c630e552428e",
+      "title": "ICE canola futures close lower on Friday after flat week",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdTZIUzBCTzJmdG1jTnBEcEhQNnRJc3dFSmw2a0VIQ1ZiM1RSZmdZRW9DZFFhWVNpXzljaXZmcEstNW14a0FfTFk5MmdsaG1ReldDYUc2VG1OcmVYRTdDTF9BcVo2cC1pODM2NE93YkNjV01oTVI4WHNUWVVNZmZBVl9QQ2habF9oSjJTZzJjRENLR05zTEQ1N3RJcTVnTmotaWpQcTRBMlJQUFB4X1pBZWNsTjBwNUh6?oc=5",
+      "published_at": "2026-11-20T08:00:00+00:00",
+      "ts": 1795161600,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "d06964fe63e4",
       "title": "Thailand biodiesel demand set to surge as higher blending mandate boosts consumption",
       "source": "Biofuels International Magazine",
@@ -507,6 +507,17 @@
       "tags": [
         "BIODIESEL",
         "MACRO"
+      ]
+    },
+    {
+      "id": "bc518884242c",
+      "title": "EU rapeseed import slowdown highlights shifting biofuel feedstock dynamics",
+      "source": "Biofuels International Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHAzNmliODJUR0E5ZUNUYk8tZjJ6dGY5UUtvWDJhQ1NvNTJXNDYxS3hmTUJWQWVqbEtxNjdwWGRGZmRGZXBqR1hQLWRCaGJHSlNmWDdvME16VlpfTENLWGFqTXFqU0daWWVkTDdheHBlU1cxYjMxdk9QbnZHblhfSjdJSmFwdU00VVNtbkhkN1F4RmsxQkE3VVFKOFVDVFpzWFpTTU1HT0JqZw?oc=5",
+      "published_at": "2026-10-19T07:00:00+00:00",
+      "ts": 1792393200,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -662,17 +673,6 @@
       "ts": 1786950000,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "a24fcf89b7a4",
-      "title": "This is how the Celts lived and ate 2000 years ago before the Romans arrived: cereals and wild fruits, but no legumes",
-      "source": "La Brújula Verde",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdWdkTU1YSFA5VHZNdHIzb0NrUmp1aTNTZHdINnp0dGxwTE53WjRhb2tsMW90aFBiN01pQzgydEtCX0FTaTFrSjF5NTBVOEtER20xbkg4R3BoZUpJUW1meEVpalpKNGNHWnhXQi1GemVCYzJiTWNGNnpaZEcyRlNiWUZVRkwzZUNkZ1UzZ19uYnBmSVJaWlVmOUsxSV9HWjJzSjVBVUV6dGNDT0puVnczSXQ2bHBrdlRKaE9xN2tObWxJS2xZMnBRRjNjQndaeHJYaG15U3p5X1dxeFV6ZnR4UWpjRUVHb1VOcmd2dG9WUQ?oc=5",
-      "published_at": "2026-08-12T07:00:00+00:00",
-      "ts": 1786518000,
-      "tags": [
-        "LOGISTIQUE"
       ]
     }
   ]
