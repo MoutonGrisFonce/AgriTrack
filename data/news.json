@@ -1,18 +1,7 @@
 {
-  "updated_at": "2026-12-19T19:26:45.961445+00:00",
+  "updated_at": "2026-12-19T19:55:27.245132+00:00",
   "count": 60,
   "items": [
-    {
-      "id": "6ba162f24bf2",
-      "title": "TRIGANO Cours Action TRI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sVmxBNURjelhaeHZSMzJwRlYzVEs3ZU9yU1hITFJLdHhZZGY5MVpGV25ERm8wdlhyc01VN0dWQzBYSmpEcThCWkVUOE5qdFJxWFE?oc=5",
-      "published_at": "2026-12-19T11:30:21+00:00",
-      "ts": 1797679821,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
     {
       "id": "f6b12af26a69",
       "title": "Rapeseed Prices Firm in Canada, 19 Dec 2026",
@@ -33,17 +22,6 @@
       "ts": 1797678723,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "fa2584bd7518",
-      "title": "NEXANS Cours Action NEX, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82djB1RmVXWUNtdjFXVlVMVzFrdWlPUldOUnY5bnc1UWNHZ3VYTmNaM3lLdkIxTFFzNG4tWjZ6Q0p3dzZxZUFiUDdidHh1Rmpkc0E?oc=5",
-      "published_at": "2026-12-19T11:10:14+00:00",
-      "ts": 1797678614,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -161,6 +139,28 @@
       "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "ts": 1797580800,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "59c3dfa52a8e",
+      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "ts": 1797580800,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "42cdabb9528a",
+      "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
       "published_at": "2026-12-18T08:00:00+00:00",
       "ts": 1797580800,
       "tags": [
@@ -405,6 +405,17 @@
       ]
     },
     {
+      "id": "929383c819cb",
+      "title": "Global grain markets face pressure amid peak export season",
+      "source": "Agriland",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdDFFeEdDZmxTVjRPUG1mR19VM0ZpZEoySVNhOG4zbDl2Y3NZVW11MGxZbnRpSUpGT293ZktZRzQ1WGV0czdhdjNmZGd3Y3dlVWlEZnR5ZnJadHlnUXRoRUlvRDVhLUpreUpyZTZycmRFaFRRUnd4X3p1dWQ2OEhyQjVYOGlFT3hGY2RJbDZudmpoaUE1Q1BoanZpZDY?oc=5",
+      "published_at": "2026-12-15T13:00:00+00:00",
+      "ts": 1797339600,
+      "tags": [
+        "MACRO"
+      ]
+    },
+    {
       "id": "744917a4e77d",
       "title": "Sur Euronext, les cours du blé et du maïs subissent la pression du marché américain",
       "source": "La France Agricole",
@@ -569,17 +580,6 @@
       "ts": 1791529200,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "7e1914f2cbfe",
-      "title": "Grain Markets Mixed as Traders Await USDA Stocks Report",
-      "source": "Farms.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT1JUWWNwWlhpYkNORFVONVBWMzVUdWdQeHJaal9ZWmFxSXFYMkVZYTNCVk9wbENla3pVQ1JQalhBTjZNYU9NeG00Zmpfdk44ZElZbTdJUXQyRG53U1kwbm9Zb1ZjTXVtSl93blVvR3AzNllpR1B6dmVsUnR4cXBJcTBDN29jVGk2QW1oWVhzYi1yZUl6Y3lhWmdmVFVnY013Z3U0?oc=5",
-      "published_at": "2026-09-28T07:00:00+00:00",
-      "ts": 1790578800,
-      "tags": [
-        "MACRO"
       ]
     },
     {
