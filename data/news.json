@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T20:18:28.788790+00:00",
+  "updated_at": "2026-12-19T20:56:22.997115+00:00",
   "count": 60,
   "items": [
     {
@@ -22,17 +22,6 @@
       "ts": 1797678723,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "64ecbc07a0b3",
-      "title": "SPIE Cours Action SPIE, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50ZFV1eTg5ZHI2TEllWU5KY3d4ZVBQUnF6aG5iaGxSQkdmUXU2azBRUVQ0MFFreVhYR1VSbkhCX3B6a2lka3NLcWlIX1E5LVRmOFlv?oc=5",
-      "published_at": "2026-12-19T10:28:04+00:00",
-      "ts": 1797676084,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -168,6 +157,17 @@
       ]
     },
     {
+      "id": "de820d00e3f7",
+      "title": "CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xWm5HTWQ2S2xzeU5QS00xVTdHdWxMTDBESEltN2t5eUdxVzlfZnJTbUlnSUQ2ZC1mV3RuTW1FMGY5d3Fnb1pyWFZNLUx4RklvLVE?oc=5",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "ts": 1797580800,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "4a25b96a13e0",
       "title": "Marché des oléagineux du 17 décembre 2026 – Les prix du complexe oléagineux se redressent à la faveur du net raffermissement des marchés pétroliers",
       "source": "Réussir",
@@ -209,6 +209,17 @@
       "ts": 1797562837,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "c3d91a1ecd4f",
+      "title": "European FOB Dutch Mill Rapeseed Oil (Argus)",
+      "source": "CME Group",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVm56RWZwNlg0YVZKNzdXM1ptVU44QlVGanhXMktVVS1Jcnl3UDYzRnN2WmV6RFVwZVhtOVQ4UWgydHJVTWRnYTFIZHJLUGdoRzV0Rlg0cmx2a0hpTVZqcldsQ2szcVlJWV9kSXU2Nl9nNTBxdFpfLTEtNXpjVWNKSXZXelQyTUFrcVY2NHd6ai1ELXhGeHJpM2Qwa3U?oc=5",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "ts": 1797552000,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -286,28 +297,6 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaFRWTDRoTm4zbDlIOGlKTU9qYm1BNnBRVFlybXNucDFhckN6Wm1DZlJBcktiMDl5MGE1ZDlGOTVFa1VsemhmdndUaDJFMHdTZjFWbGtwOU5sX1FtSER3Vl90NkI2U01xd214RmdNNlhYeEZERUp4bWdzLUpyTU1jRmFOZEg3ODRGVzVCSDhuelZJZUdnMGQ5NlpvTHR4Q0dLTWRuTXRackJWWE5sQXVCTU11R1hpSzhLRXZWekVB?oc=5",
       "published_at": "2026-12-17T10:41:02+00:00",
       "ts": 1797504062,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "d793c191babd",
-      "title": "Prix du maïs en baisse en Europe et mer Noire, 17 déc. 2026 : EUR 0.16/kg FCA",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQcTk0ZkRGUWV2b2M0b0xoUHVscXNyVGRvM1gyNzUzaTl4STk5YlhxazlLdVJVcGgzZlg2ck4tT3BtYWU1a2NDS21VQWdSNEI1U0VOZTZiSS1QalNGUWNkNkpUdFMzTmY3Z21vWFV0UVlrVjhIaGNPYk5fdjRmd0lxWUU2S2FwaG9GLUtsUXp6Xy1YX2NNWHlfN1Q2UVF0NHFhM0V0ZWQzd3pTeEtPUnZMbkdzN0U0RkhoZGt3elVtLXNmWDV5ZGhrdjlwTG8xYTdSMDF1QWRvWExFWkNvUGVPMjFZLUxfMkRlckNoVEdudGhnWnE5M1pmNHJqeldnVl8zb3UxbWwtYTBxTGZ4X0ZmWHhXbDdQa0MxWWRoWXEyMWg?oc=5",
-      "published_at": "2026-12-17T07:49:47+00:00",
-      "ts": 1797493787,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "c3d91a1ecd4f",
-      "title": "European FOB Dutch Mill Rapeseed Oil (Argus)",
-      "source": "CME Group",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVm56RWZwNlg0YVZKNzdXM1ptVU44QlVGanhXMktVVS1Jcnl3UDYzRnN2WmV6RFVwZVhtOVQ4UWgydHJVTWRnYTFIZHJLUGdoRzV0Rlg0cmx2a0hpTVZqcldsQ2szcVlJWV9kSXU2Nl9nNTBxdFpfLTEtNXpjVWNKSXZXelQyTUFrcVY2NHd6ai1ELXhGeHJpM2Qwa3U?oc=5",
-      "published_at": "2026-12-17T02:11:48+00:00",
-      "ts": 1797473508,
       "tags": [
         "COLZA"
       ]
@@ -446,6 +435,17 @@
       "ts": 1797292058,
       "tags": [
         "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "f2e1c7586f49",
+      "title": "Le blé Euronext essaye de rebondir - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa1RPenhFcGtqcDNkXzlzRmhLSThidXlJREJJWjdoS25HeTBsS3d3cmhJWWd2dTM0ZHRTVnBGd0hIZTRobmYxVzA3UkYxMkx4Qlp4MXE5SlZZbWlacEpqZ1JfS3VLZFZOYWZ0MGhIaWxDLWlCX19pSGZCYjdvcVFjeVJwUWJlS0FiLUphV0hEMEFWUdIBlwFBVV95cUxPZXBwYTJmS3FIMF9GcDNqbDl5SHV4eHRhbTNVSXRVOEk5NkxWU1VRdThuTVJpMGVuS2U0NHFXeW5IRVlDeFlkaEZyMm10RWdyOHVnal94YUdMd2IxdTZJZ09YbnJRTGx0NnR1OElISU5rdFhkRkhSd0RHWUVKWXFaZHVDU1J4ekczMjhDNkpsX1lRa1F0M3Nn?oc=5",
+      "published_at": "2026-12-14T13:00:00+00:00",
+      "ts": 1797253200,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
