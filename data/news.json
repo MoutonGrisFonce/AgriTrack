@@ -1,7 +1,40 @@
 {
-  "updated_at": "2026-12-19T06:35:00.298463+00:00",
+  "updated_at": "2026-12-19T07:30:35.173475+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "be60a0561e66",
+      "title": "VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81dFRQMXV6RUpQQmtqcGVSTFhJa2dsVVlfdElHcXlkOXZraS12QlFTYmY5NkVqYVBuTFRtLW0wbU1jbUdOOF9TY1FFSm0xTjJp?oc=5",
+      "published_at": "2026-12-19T06:08:09+00:00",
+      "ts": 1797660489,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "4d4ab44df43b",
+      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
+      "published_at": "2026-12-19T06:00:35+00:00",
+      "ts": 1797660035,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "e0ae423d11a3",
+      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
+      "published_at": "2026-12-19T05:56:35+00:00",
+      "ts": 1797659795,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "a89f8b7ffdb1",
       "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
@@ -9,6 +42,17 @@
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
       "published_at": "2026-12-19T05:50:34+00:00",
       "ts": 1797659434,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "de820d00e3f7",
+      "title": "CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xWm5HTWQ2S2xzeU5QS00xVTdHdWxMTDBESEltN2t5eUdxVzlfZnJTbUlnSUQ2ZC1mV3RuTW1FMGY5d3Fnb1pyWFZNLUx4RklvLVE?oc=5",
+      "published_at": "2026-12-19T05:33:19+00:00",
+      "ts": 1797658399,
       "tags": [
         "CÉRÉALES"
       ]
@@ -91,17 +135,6 @@
       ]
     },
     {
-      "id": "2830c4153b06",
-      "title": "Les prix des céréales sont sous pression, ceux du colza peinent à se redresser",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWm5vaHVicG95U2Z0cGNqc1dvY0JrVEVMeTVjXzEzeklic3F1U21zOXpuazBqUzFLVlVKNXBIZncyWlU3SVV3VjZvMno3NUNMTGg0Z0M4dmJmT01HdE5COGNBMlk1alpxTnRfdTFORW9DbGMyVVpZRHdOOVVCNDNCYk43WkxZLTRqMlBZcXJ1MUd5UHNsaHA1ZzV3eUlTSDd1c1lLdk1Oa3dLTzZEanJQbTB3NW5EZ2dMdkFDenA2Nl9yc2c1QnByS1NiRFk4cWxjTUpuZXhlbURxYUxpdlHSAeMBQVVfeXFMTUdCV1NUV3h4eWdpZVFpT2pBOXlwVUM5eUNmZXFDdXktc3lkSTBmT2RRNi1hNlhzNkZTSXFrQ2tCU3JDVjZ5UG9CSW8tSDhOVFlPYjlfVEpjd0tjd1RSY04zZGpCVHhsUkRSYXVGbU1MR1UxODFHRjF1dHhkak1qbUZqZFdXNkdURzFSTzlBS1hlRDZYMHh1dGdYWEh1bWhuTVloZkpmdkJHMTdZTFpvZTV4cjJfLWtxZXFlUDdTWnBqRWR3bDhUVWJCVVBETDhEZG5VSUJFRUc0a3E4di1VcnZBcnc?oc=5",
-      "published_at": "2026-12-18T14:53:00+00:00",
-      "ts": 1797605580,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "e66ea68f7158",
       "title": "ICE canola dips lower",
       "source": "Canadian Cattlemen",
@@ -135,18 +168,6 @@
       ]
     },
     {
-      "id": "6f6c883f69a7",
-      "title": "Le colza tente de maintenir son cap haussier sur Euronext - Terre-net",
-      "source": "Terre-net",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQWxLUXdLOEVuaUFvWjFWUmdKcHJUTjl2T0tUdTVUU196eHk3bjhKUlRsLUhtM2phajZtaVpid1dHSFlZVTNxNlA1R3V6Qm9IdGdjcWE4TkFGbDg1anBZU29lQlMxSi1yLXlDbnRqSWtlU2p3UDZNYUY0aHA1cE41dFl4MkVkRk02MHJocWZOdW1OUXQyc3pacXg0QWRtVm94WTVCNGxLdUZQZ9IBrwFBVV95cUxPT293Y3RhSTJiaVZQWHZMYXFoRHB3aFFzaXhvMHlHNmJqR0RoeTNDZEdJZUUwTzE1cmNyQXROZ0ZyRUtDS243aGhwN21VS2dITUx0RmU5WTNueEpQUExrZlYyeVgzLWk5MExXUTUzODk3NUNKazllWWxNRDU0a1NUNm1iSldndnM2OTdrOGdERm5oWnpic0RKV2lxQThWa1g5OThyNG5Rb0ZjM3dBMlFV?oc=5",
-      "published_at": "2026-12-18T13:05:00+00:00",
-      "ts": 1797599100,
-      "tags": [
-        "COLZA",
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "5850d478ba96",
       "title": "Les céréales s'offrent des gains sur Euronext - Terre-net",
       "source": "Terre-net",
@@ -169,18 +190,6 @@
       ]
     },
     {
-      "id": "88b22c96c0c6",
-      "title": "Le colza rechute sur Euronext",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOGNxdFpuSjBUbTZYYmhmOU9uenRSSndIeWlXck1FQ3RwX2stS0MzcklScWh6eVYyc2lNbkcxTFN6R0pPZWpNd1FsUU95TnhaSHFaRHBMdjJNRVZNdXM2YllvSU5hNUx4WHFiQ2lwU0lPOWJnXzI5bFpPZmhjb2lRNTc5WDZraTNMdGJRQksxbllmVURCUWN2OXZ5US1lUdIBowFBVV95cUxQYlJaaUhlck5JY2ZOaUZzamstaXVQX0IzZXB4UkMzVGFOOEtMdzRGUFkyNWlYRnBvRy1zN1c1bXpQTkVpZzBwUE9GaWxvalZrTDYyalNPSnVmNWJwdlBMSmoySUdlQ0hDeFlFNHZuajVQd0VOcHl5V0UzVXVmN3B2dFNoNEZ2MjljU1B4LUFRNzFrTjBhZWprU242cUliYmRLbUUw?oc=5",
-      "published_at": "2026-12-18T10:20:00+00:00",
-      "ts": 1797589200,
-      "tags": [
-        "COLZA",
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "d7e9c104f8b4",
       "title": "Blé : l'UE aurait déjà exporté 18 à 19 Mt depuis juillet - Terre-net",
       "source": "Terre-net",
@@ -200,17 +209,6 @@
       "ts": 1797580915,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "4a25b96a13e0",
-      "title": "Marché des oléagineux du 17 décembre 2026 – Les prix du complexe oléagineux se redressent à la faveur du net raffermissement des marchés pétroliers",
-      "source": "Réussir",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZHpISXZtZVhQODJRTTI5aThldm52Zm9VZGpvRVI5Ukh1UW5nVlB3NmJBbzhrMS1sTGZudy10WS1Yd3dnTHhEYXdGNkxpQnQza3l5VV8xdGdnMVZKNlg1S1hRRUhpNkJfaEZCUnN6dGN1aVNOaFktWEFneUtKTWNtU3RQdDlUbnJXTllNeV9sMUJxMVNMU0JNbmV2UFRIeTBVYU5yX0x6Vm9mNVZnN3BybE9VaEZBQm4tS3duandpTQ?oc=5",
-      "published_at": "2026-12-18T07:59:05+00:00",
-      "ts": 1797580745,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -483,23 +481,23 @@
       ]
     },
     {
+      "id": "9700137cd3b2",
+      "title": "Canola futures correcting lower Friday morning",
+      "source": "Grainews",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWWFVV3NVRENRNjVqRkVndlVoVG8ySnN6S0JiSnh0VG5wcDVLMUJtSDFMNVdKTk9va0dCRjFwMDBDTU5TQi16SkpxMWY4YTU0dmw3TGw1d0dxanZfQTRkNFQ4NTI5b2JpYXF6M2VnYXJ1ZkJrTFI0alVoNjZDUFM5ODd4Y0RVQ3VmbndpMjNn?oc=5",
+      "published_at": "2026-12-11T13:58:37+00:00",
+      "ts": 1796997517,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "54b2b5d2668e",
       "title": "Canola futures correcting higher Tuesday morning",
       "source": "The Western Producer",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkxZMGhDWk9KeVJTbWtiOVJUdGo1Z2ZxYWZGYXlXVHlwRm1Da2QyQ2xNajZSeklCNFl1NTZvWU1YV18ySU8yT0RHcnFBRGxJamJPVGFKMnV5cUI2c3F1S09KanpUd1VfWmJqYVJXem4tLW9JR3JWd0RIY29hN0dYQVdTejZCMjJlRkFzZVdYcnRJZw?oc=5",
       "published_at": "2026-12-08T08:00:00+00:00",
       "ts": 1796716800,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "72bcc525b40c",
-      "title": "Canola futures weaker Monday morning",
-      "source": "Grainews",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcE40RlZxbnJmSDRhTlJ6bS1kZ0N6OTR6VHExeTltZW9XVlhSTVRVcmVsTVN5eG04M1pDd2hKOW1Mbl81YmhyYlFQYTFFM0owaC1tMk5qa1BMZFZtMlNKZnNMaHJqM2RSWGRhLTRZbDU0MHNEZF9ZSUlieWdTQjNFcER1QQ?oc=5",
-      "published_at": "2026-12-07T14:40:51+00:00",
-      "ts": 1796654451,
       "tags": [
         "COLZA"
       ]
@@ -523,17 +521,6 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOUt2c0h4bXU4cVBpNm5OMFdMR0xqTm5PaTQwZVZ1ME1XM2VoQXFZY3pmX2cyekRiMlZlbWJla0hXZ1k4ZERZbkVNdVMyaFVPeG1FZlJvZU8zT2c4WUJMUEVIaUwtdUFfT2lxRko4b0IzOTc0YmRwZUN1bWZ0bjZEb3JJNUtjZw?oc=5",
       "published_at": "2026-12-03T08:00:00+00:00",
       "ts": 1796284800,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "c630e552428e",
-      "title": "ICE canola futures close lower on Friday after flat week",
-      "source": "Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdTZIUzBCTzJmdG1jTnBEcEhQNnRJc3dFSmw2a0VIQ1ZiM1RSZmdZRW9DZFFhWVNpXzljaXZmcEstNW14a0FfTFk5MmdsaG1ReldDYUc2VG1OcmVYRTdDTF9BcVo2cC1pODM2NE93YkNjV01oTVI4WHNUWVVNZmZBVl9QQ2habF9oSjJTZzJjRENLR05zTEQ1N3RJcTVnTmotaWpQcTRBMlJQUFB4X1pBZWNsTjBwNUh6?oc=5",
-      "published_at": "2026-11-20T08:00:00+00:00",
-      "ts": 1795161600,
       "tags": [
         "COLZA"
       ]
@@ -637,6 +624,17 @@
       "ts": 1788418800,
       "tags": [
         "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "a5c5d41090fa",
+      "title": "Grain prices surge as heat and war risk lift U.S. farm revenues",
+      "source": "AgroLatam",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU3lRaDBXTS1pZnJ2cUJObmNKb0tmbFFNMzhzVTF6cldvc0ZnYzVEcjc5bGh4XzEzb0h6UU51SFhkYi1jU05DN1NBYVdzcEh4Z2dpZ2NxZkVsaTFEWTZ6azlrdHVTbWY4M2t4ZFhLNjZ4ZzAwdGVIMUhENlNWeXJRSXRfbnZzejhEMXJtTXBJeVM0NjQ?oc=5",
+      "published_at": "2026-08-28T07:00:00+00:00",
+      "ts": 1787900400,
+      "tags": [
+        "MACRO"
       ]
     },
     {
