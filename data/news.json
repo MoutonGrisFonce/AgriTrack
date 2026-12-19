@@ -1,29 +1,7 @@
 {
-  "updated_at": "2026-12-19T03:17:04.725510+00:00",
+  "updated_at": "2026-12-19T04:05:43.453041+00:00",
   "count": 60,
   "items": [
-    {
-      "id": "4d4ab44df43b",
-      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
-      "published_at": "2026-12-19T02:05:55+00:00",
-      "ts": 1797645955,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "59c3dfa52a8e",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published_at": "2026-12-19T00:49:43+00:00",
-      "ts": 1797641383,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
     {
       "id": "1fbed069ecda",
       "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
@@ -31,28 +9,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
       "published_at": "2026-12-18T23:55:31+00:00",
       "ts": 1797638131,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "a89f8b7ffdb1",
-      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
-      "published_at": "2026-12-18T23:49:28+00:00",
-      "ts": 1797637768,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "42cdabb9528a",
-      "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
-      "published_at": "2026-12-18T23:27:19+00:00",
-      "ts": 1797636439,
       "tags": [
         "CÉRÉALES"
       ]
@@ -80,12 +36,12 @@
       ]
     },
     {
-      "id": "f889c958bdc2",
-      "title": "ICE canola dips lower - Manitoba Co-operator",
-      "source": "Manitoba Co-operator",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOYVFJN0VOdzlEUXp0T3JPbFYybkJISWpwSXNWZkc0clZSbk1EbHdWSWZXZVdmX3RZN0hTalJ2MC05Y2dDWS1pcmJXaDN4dmlOamN3UDVMUFM0VDBwY0xKR1pYdl9tc21QWGxLeHFJREwzNDROakJnQVNkMEI?oc=5",
-      "published_at": "2026-12-18T14:26:43+00:00",
-      "ts": 1797604003,
+      "id": "e66ea68f7158",
+      "title": "ICE canola dips lower",
+      "source": "Canadian Cattlemen",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vQmdqTDNKYnpBOEV5VXJ2djEyR1lwM1gyX29icVRMTHJCUy0zRW1BNlNPQl9qSXI5Z3JNT1Rtc2tKTXRWUWIzR1Z3S0hQWWxyenhNcC1mdEw5NThSVC1QdWh3dndReGRaN1JIRmExSlJBSGhmMFpKeVc2Yw?oc=5",
+      "published_at": "2026-12-18T14:06:04+00:00",
+      "ts": 1797602764,
       "tags": [
         "COLZA"
       ]
@@ -144,17 +100,6 @@
       "ts": 1797590760,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "9e8e1eca2a1a",
-      "title": "Les céréales évoluent peu sur Euronext",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdk12b2dtai1nT0MxYS1XdXVwdWF0bk91OS1EaUZZMVZRWHFfX3ZkRjlSUHYwN2wyd2VGcjhtV3hoSXBNVEFzcGZnczZST2ZCNjEtbE9wS1JpMFo3VFpoNU1JckdpS0RFSHNSTDc1dDVyWjBUMzhvbF9KcUFENUV3bnJTYy1wWDZIdTRQNndLNkJyMDRBTGtzdWd2NXlEb0M1Tmo4S0d1WdIBrAFBVV95cUxPTzhBQ3hpNmhZWEZLM0Q1UWdwZVJHcTdRSWlaazRQQXdXdlZaaDFNMFJDcVBVMHItZERaMTJpSVI1SGlZOGR5X0ZELTVMZll5Z29VQy1ySi1QaWFrMzBoeWxBakZQekkzbEVrbXh0VlpUR3BpN3NpdzJ0Sy1WZVlRN2RnMU1Fek1MMEkxS011azdKWEQzM2h6T1VBQnV2VXJuTXVxcnFTZERvS1pL?oc=5",
-      "published_at": "2026-12-18T10:24:00+00:00",
-      "ts": 1797589440,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -247,6 +192,17 @@
       ]
     },
     {
+      "id": "e5d03323cf1e",
+      "title": "L'action Euronext signe la plus forte baisse du CAC 40 en cédant 3 %",
+      "source": "Idéal Investisseur",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT2VHWjd1cWtTbTRGWWtldVYyQ0dBTGppbnRfejlqcW9TQTFxeVpiSDlQb2VRZnk0UFpBQldaS24wXy1FQVZRM0tnYWpyRWhyQkZiOE45Z3hBMlJYR3FTOWViOWd0cmktMzBpZXM0dFM2akpRWnVTUENLRDFNNjJvM2d6RXBwSUVVc0czZGJmMThGdGhkUTZJdlVzRGlHLVdLTU1POW02VU9ZTnUtZUduNS01b3hZczM1SWlrVw?oc=5",
+      "published_at": "2026-12-17T13:58:00+00:00",
+      "ts": 1797515880,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "e3c5af96abe0",
       "title": "Brazil Soybean Oil Basis Pressure Is a Biodiesel Timing Story",
       "source": "StoneX",
@@ -282,6 +238,28 @@
       ]
     },
     {
+      "id": "09df2ec8b5d1",
+      "title": "Marché des oléagineux du 16 décembre 2026 – Des marchés des oléagineux toujours orientés à la baisse",
+      "source": "Réussir",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaFRWTDRoTm4zbDlIOGlKTU9qYm1BNnBRVFlybXNucDFhckN6Wm1DZlJBcktiMDl5MGE1ZDlGOTVFa1VsemhmdndUaDJFMHdTZjFWbGtwOU5sX1FtSER3Vl90NkI2U01xd214RmdNNlhYeEZERUp4bWdzLUpyTU1jRmFOZEg3ODRGVzVCSDhuelZJZUdnMGQ5NlpvTHR4Q0dLTWRuTXRackJWWE5sQXVCTU11R1hpSzhLRXZWekVB?oc=5",
+      "published_at": "2026-12-17T10:41:02+00:00",
+      "ts": 1797504062,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "42cdabb9528a",
+      "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
+      "published_at": "2026-12-17T08:00:00+00:00",
+      "ts": 1797494400,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "c3d91a1ecd4f",
       "title": "European FOB Dutch Mill Rapeseed Oil (Argus)",
       "source": "CME Group",
@@ -290,6 +268,18 @@
       "ts": 1797473508,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "9de2624fad36",
+      "title": "Le colza poursuit son rebond sur Euronext - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMnV2bkNvODVwd2J5S0xfYndiejZhN1pKWGpZVlRwcGlyX0o1ampVaV9UYUVqYnFVMXhQd3JiSHMxVE9PUmlvUXdraHFuNUppTF9yYS1MMzZwaVF1cXpkZUJyRUxLenJLVGNLOHZfbTVxUzlIUGhqQWpkRUE0clBuV1dHdENxQVQ1M2phc2tvbVlEaFh6LVlvUlFiVF9OaFdHd25va1FhbnXSAa4BQVVfeXFMT0pNVnk3bzUxbFV2aTJ2QldPRkFMZHpTSG9MSExBLUVJbl9jdGlkWlZQWjRPQnRuWWtlcHk0YXRuU3JlSGNBOFNndmNOaW1CZlM2ZTNSS3pMc0xRWDZEaVFSM1dhSXhTQUdnQVJkWGF3bUtuTEQzVUw4RGhOdXpFY2VTSjM4dnIwV3lyZjBvOE1GTU4teHB2emtqLUhyMUN3TGpKalQxbWdzd2QtaWhn?oc=5",
+      "published_at": "2026-12-17T02:07:19+00:00",
+      "ts": 1797473239,
+      "tags": [
+        "COLZA",
+        "CÉRÉALES"
       ]
     },
     {
@@ -670,6 +660,17 @@
       "ts": 1787036400,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "deac8d8ce612",
+      "title": "Indonesia’s transition to B50 biodiesel mandate projected to raise…",
+      "source": "Oils & Fats International",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMEZELTJMVElvSzNZbHJ1Q283dllON1ZDbkVlTXhHTXF5MHU1OVdQZTZ6MkwyYVpsa24yYWpsSDBSYTAxS19UWFlCamFZcC1idWljS3dBdEozQkxkdlIyTkdWRXZpMlhLMnlUVzlUeHk2ZTBEaEpHamJiRDg2ZXBRd0Y4a2RoaXJzMlZ1NTdXb0pDNXRZRlY1YnVXUlQ0aUoxZzQ2QXhRSzdsNHAzWjNyNUJpb2RJNE9Jd2E3MWY2SUQ2VVYwM3hETHliQzNCcDlTdFJCTG5lZlNlRzE4YS1wWXVrajZLa1lobUE?oc=5",
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "ts": 1787036400,
+      "tags": [
+        "BIODIESEL"
       ]
     }
   ]
