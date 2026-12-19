@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:54:11.842038+00:00",
+  "updated_at": "2026-12-19T22:18:27.606519+00:00",
   "count": 60,
   "items": [
     {
@@ -121,50 +121,6 @@
       "ts": 1797580915,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "1fbed069ecda",
-      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "ts": 1797580800,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "59c3dfa52a8e",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "ts": 1797580800,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "42cdabb9528a",
-      "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "ts": 1797580800,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "de820d00e3f7",
-      "title": "CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xWm5HTWQ2S2xzeU5QS00xVTdHdWxMTDBESEltN2t5eUdxVzlfZnJTbUlnSUQ2ZC1mV3RuTW1FMGY5d3Fnb1pyWFZNLUx4RklvLVE?oc=5",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "ts": 1797580800,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -464,8 +420,8 @@
       "title": "ICE Canola Futures Correcting Lower",
       "source": "marketscreener.com",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVHVNczh2emMzTUtWeUFIVEk0YUx6Tmt3UzhNUm9zNkFQUHRvUVFxZzlETkE2eEZkWXlRRTlxSEtNdnNzMmZsMGlSV04xRERJWDVnUVFKeldTaXJJUzFZYkVUOXdnU2FWcl9fM2RVZU9BNzFhVE5sV3pVdHNHNFFXNDhNWTVZTVZYSEdUdEFOTS1IQQ?oc=5",
-      "published_at": "2026-12-11T14:29:17+00:00",
-      "ts": 1796999357,
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "ts": 1796976000,
       "tags": [
         "COLZA"
       ]
@@ -669,6 +625,51 @@
       "ts": 1787036400,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "deac8d8ce612",
+      "title": "Indonesia’s transition to B50 biodiesel mandate projected to raise…",
+      "source": "Oils & Fats International",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMEZELTJMVElvSzNZbHJ1Q283dllON1ZDbkVlTXhHTXF5MHU1OVdQZTZ6MkwyYVpsa24yYWpsSDBSYTAxS19UWFlCamFZcC1idWljS3dBdEozQkxkdlIyTkdWRXZpMlhLMnlUVzlUeHk2ZTBEaEpHamJiRDg2ZXBRd0Y4a2RoaXJzMlZ1NTdXb0pDNXRZRlY1YnVXUlQ0aUoxZzQ2QXhRSzdsNHAzWjNyNUJpb2RJNE9Jd2E3MWY2SUQ2VVYwM3hETHliQzNCcDlTdFJCTG5lZlNlRzE4YS1wWXVrajZLa1lobUE?oc=5",
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "ts": 1787036400,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
+    {
+      "id": "e60a3fc77204",
+      "title": "Drought and heat: Twin woes punishing Europe’s economy",
+      "source": "The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd2o2M2hETkZpcENJRndHVk9YdlRFc3d5NnYxeE1VUVo4YlBHbXNSbTVhNTFwQ0xPNFl4OUhvMVpGTzFJQXp5d3NVUmh2b2tNR25uTGF6RlJReXdXX1FBSy1ZS0pjdmNwaHNfMnBLeU9Ha1NIeUl2S0E1MVNlaHRzZUFybGJqekl0RkI4cnh6ek1xTlZYV0NnZV91UGhRY2lxNXBFNVFZSXhMNlJvU0ZaS1ZWUFY5NGxz?oc=5",
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "ts": 1787036400,
+      "tags": [
+        "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "b7fb1990bfe7",
+      "title": "Canola Futures Chart & Price — ICEUS:RS1!",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTGVFRW9uRFZCcy1PR2IwTUZxdUJ2NlBxM3Jmb1NFQlhza0xNZk1ocFRHcWVDOGtnTmp2MmJWRlJ4T25SZnZyeU1iUUpJcTNEYnRwMHZub3VOOUU?oc=5",
+      "published_at": "2026-08-17T07:00:00+00:00",
+      "ts": 1786950000,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "7f0e28949e04",
+      "title": "Grains Explode Higher on WASDE, Black Sea Export Concerns: How High Could Prices Go?",
+      "source": "AgWeb",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOam1ydWxldE5wbHhaN3NXalJ5UGMxZTZ4QWx4V1RCSzQ0d29WS0RoZFBBVk9OX0JiREZjU2dvU1hSWnB3MkxZYVVLckdmZXo0S3gtN3hEbWp5Nzl0Rm93czNaMmtGYmJianNxUVZvYVp5Q19pVXFfY0pZQVo2OGh6MTF4TUxYNU9PNURXOGZ6ZTR1cVBNTmJCZ24tUm5KUnRqMEtfRjlsOVpUSUotRFB4NFdlMzdBVXhJSS1N?oc=5",
+      "published_at": "2026-08-12T07:00:00+00:00",
+      "ts": 1786518000,
+      "tags": [
+        "CÉRÉALES",
+        "MACRO"
       ]
     }
   ]
