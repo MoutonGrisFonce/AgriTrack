@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-19T00:08:45.293817+00:00",
+  "updated_at": "2026-12-19T01:00:36.536725+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "1fbed069ecda",
+      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
+      "published_at": "2026-12-18T23:55:31+00:00",
+      "ts": 1797638131,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "7b28221d63be",
       "title": "L'action Euronext reprend 1,5 % mais reste sous sa clôture du 16 décembre",
@@ -25,23 +36,23 @@
       ]
     },
     {
+      "id": "f889c958bdc2",
+      "title": "ICE canola dips lower - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOYVFJN0VOdzlEUXp0T3JPbFYybkJISWpwSXNWZkc0clZSbk1EbHdWSWZXZVdmX3RZN0hTalJ2MC05Y2dDWS1pcmJXaDN4dmlOamN3UDVMUFM0VDBwY0xKR1pYdl9tc21QWGxLeHFJREwzNDROakJnQVNkMEI?oc=5",
+      "published_at": "2026-12-18T14:26:43+00:00",
+      "ts": 1797604003,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "8a12dc1c1b6b",
       "title": "ICE Canadian Canola Board Margin Index Close – Dec. 17",
       "source": "Alberta Farmer Express",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOUY5UXp1Y21iNC1FbjNiWVBXaEFoc21jenVQVzF0ZGlscUx4VHJ0eTdWNWl6UFVnOHRNOVpoTUJCeWxYUFFwZnZqM1Q5WWtrQVVQV0Q2aE1SbGotYUhjTlpiVFYtR21tMTlhQy1vUV9HdFBydC0wNEVZODBFMEwxN0tINkVpRGFjQUZ1clNSdWVwenNER0trXzA2WXZzekE5SlE?oc=5",
       "published_at": "2026-12-18T14:26:23+00:00",
       "ts": 1797603983,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "e66ea68f7158",
-      "title": "ICE canola dips lower",
-      "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vQmdqTDNKYnpBOEV5VXJ2djEyR1lwM1gyX29icVRMTHJCUy0zRW1BNlNPQl9qSXI5Z3JNT1Rtc2tKTXRWUWIzR1Z3S0hQWWxyenhNcC1mdEw5NThSVC1QdWh3dndReGRaN1JIRmExSlJBSGhmMFpKeVc2Yw?oc=5",
-      "published_at": "2026-12-18T14:06:03+00:00",
-      "ts": 1797602763,
       "tags": [
         "COLZA"
       ]
@@ -122,18 +133,6 @@
       "ts": 1797580915,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "dc2a7f67ddbe",
-      "title": "Marché des céréales du 17 décembre 2026 – Belle hausse des céréales sur le CBOT, tandis que la dynamique est plus mitigée sur Euronext",
-      "source": "Réussir",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYktfNXMwempUR2ZQYmMxQTUzSVRkemN2X2VXbE85bTBMOUpiODRIQndUek9lSGkzZHgxTGxMSTNFM1NFZ3NoLW1GQkhkbUNEQy1TUTNfdmk3MW1oRl9RSVRXNGVPNFlhZFlkeHNDWGRFVWNTYjJUeU9vaVBGWmlWNkc4VlY0b0hpamxKSl85a3c3TlNEZFdXNkdjSk5Zb1FPdzk2NVdIb3BQUkdhZ19GUURSMVdqaVk1d2Vxbg?oc=5",
-      "published_at": "2026-12-18T07:59:09+00:00",
-      "ts": 1797580749,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
       ]
     },
     {
@@ -238,14 +237,14 @@
       ]
     },
     {
-      "id": "1fbed069ecda",
-      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
-      "published_at": "2026-12-17T08:00:00+00:00",
-      "ts": 1797494400,
+      "id": "09df2ec8b5d1",
+      "title": "Marché des oléagineux du 16 décembre 2026 – Des marchés des oléagineux toujours orientés à la baisse",
+      "source": "Réussir",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaFRWTDRoTm4zbDlIOGlKTU9qYm1BNnBRVFlybXNucDFhckN6Wm1DZlJBcktiMDl5MGE1ZDlGOTVFa1VsemhmdndUaDJFMHdTZjFWbGtwOU5sX1FtSER3Vl90NkI2U01xd214RmdNNlhYeEZERUp4bWdzLUpyTU1jRmFOZEg3ODRGVzVCSDhuelZJZUdnMGQ5NlpvTHR4Q0dLTWRuTXRackJWWE5sQXVCTU11R1hpSzhLRXZWekVB?oc=5",
+      "published_at": "2026-12-17T10:41:02+00:00",
+      "ts": 1797504062,
       "tags": [
-        "CÉRÉALES"
+        "COLZA"
       ]
     },
     {
@@ -428,28 +427,6 @@
       ]
     },
     {
-      "id": "10ddeb0da09e",
-      "title": "Reduction in canola production fails to move the market",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ0VRbWl2NVlxQVVmYjdMc2Q5REhZTk1mdU8ySlVHZEhmUUxDd1kzOVd6NmJoZTh0TkZ2U2szNTdwT1JncG1YWUU3Uk5OYlprR1FwY25kR0pGRlJVeVV1el9mQlJkZlFtU2Fyc2JfU3RzU09ER0FSLVFseDVSdHM1RUFsQnIwU1BlVnJ1a0EwQjFCd0U?oc=5",
-      "published_at": "2026-12-12T17:53:55+00:00",
-      "ts": 1797098035,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "e3bca93516f3",
-      "title": "ICE Canola Futures Correcting Lower",
-      "source": "marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVHVNczh2emMzTUtWeUFIVEk0YUx6Tmt3UzhNUm9zNkFQUHRvUVFxZzlETkE2eEZkWXlRRTlxSEtNdnNzMmZsMGlSV04xRERJWDVnUVFKeldTaXJJUzFZYkVUOXdnU2FWcl9fM2RVZU9BNzFhVE5sV3pVdHNHNFFXNDhNWTVZTVZYSEdUdEFOTS1IQQ?oc=5",
-      "published_at": "2026-12-11T14:29:17+00:00",
-      "ts": 1796999357,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "9700137cd3b2",
       "title": "Canola futures correcting lower Friday morning",
       "source": "Grainews",
@@ -495,6 +472,17 @@
       ]
     },
     {
+      "id": "c630e552428e",
+      "title": "ICE canola futures close lower on Friday after flat week",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdTZIUzBCTzJmdG1jTnBEcEhQNnRJc3dFSmw2a0VIQ1ZiM1RSZmdZRW9DZFFhWVNpXzljaXZmcEstNW14a0FfTFk5MmdsaG1ReldDYUc2VG1OcmVYRTdDTF9BcVo2cC1pODM2NE93YkNjV01oTVI4WHNUWVVNZmZBVl9QQ2habF9oSjJTZzJjRENLR05zTEQ1N3RJcTVnTmotaWpQcTRBMlJQUFB4X1pBZWNsTjBwNUh6?oc=5",
+      "published_at": "2026-11-20T08:00:00+00:00",
+      "ts": 1795161600,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "d06964fe63e4",
       "title": "Thailand biodiesel demand set to surge as higher blending mandate boosts consumption",
       "source": "Biofuels International Magazine",
@@ -515,6 +503,17 @@
       "tags": [
         "BIODIESEL",
         "MACRO"
+      ]
+    },
+    {
+      "id": "bc518884242c",
+      "title": "EU rapeseed import slowdown highlights shifting biofuel feedstock dynamics",
+      "source": "Biofuels International Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHAzNmliODJUR0E5ZUNUYk8tZjJ6dGY5UUtvWDJhQ1NvNTJXNDYxS3hmTUJWQWVqbEtxNjdwWGRGZmRGZXBqR1hQLWRCaGJHSlNmWDdvME16VlpfTENLWGFqTXFqU0daWWVkTDdheHBlU1cxYjMxdk9QbnZHblhfSjdJSmFwdU00VVNtbkhkN1F4RmsxQkE3VVFKOFVDVFpzWFpTTU1HT0JqZw?oc=5",
+      "published_at": "2026-10-19T07:00:00+00:00",
+      "ts": 1792393200,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -596,14 +595,14 @@
       ]
     },
     {
-      "id": "30e157bb08e3",
-      "title": "The hidden bill: How Europe's scorching summers are reshaping budgets",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQblR6WXNlZGJJdDY5d0owNFU0YVdGb05RWTRWZFBWZU1wUjNiRTFtZWNfMGZoMEEyNkZyLVFtNENpZkoxVkZYcTdmbmg0R0xQb2xPeE5zRk1KNUxCTWFvYXBFUUFaN3dOZENBdmdWdVU1QVZkQjFHY1JCQk9VWmRXZHZ3ci1idzhMYnVQSmgzNldOR2lYaGhoclZlTGRZSFZGTFpSeU5PNW9hdjlIQkM3NnZB?oc=5",
-      "published_at": "2026-08-31T07:00:00+00:00",
-      "ts": 1788159600,
+      "id": "a5c5d41090fa",
+      "title": "Grain prices surge as heat and war risk lift U.S. farm revenues",
+      "source": "AgroLatam",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU3lRaDBXTS1pZnJ2cUJObmNKb0tmbFFNMzhzVTF6cldvc0ZnYzVEcjc5bGh4XzEzb0h6UU51SFhkYi1jU05DN1NBYVdzcEh4Z2dpZ2NxZkVsaTFEWTZ6azlrdHVTbWY4M2t4ZFhLNjZ4ZzAwdGVIMUhENlNWeXJRSXRfbnZzejhEMXJtTXBJeVM0NjQ?oc=5",
+      "published_at": "2026-08-28T07:00:00+00:00",
+      "ts": 1787900400,
       "tags": [
-        "LOGISTIQUE"
+        "MACRO"
       ]
     },
     {
@@ -662,14 +661,14 @@
       ]
     },
     {
-      "id": "b7fb1990bfe7",
-      "title": "Canola Futures Chart & Price — ICEUS:RS1!",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTGVFRW9uRFZCcy1PR2IwTUZxdUJ2NlBxM3Jmb1NFQlhza0xNZk1ocFRHcWVDOGtnTmp2MmJWRlJ4T25SZnZyeU1iUUpJcTNEYnRwMHZub3VOOUU?oc=5",
-      "published_at": "2026-08-17T07:00:00+00:00",
-      "ts": 1786950000,
+      "id": "e60a3fc77204",
+      "title": "Drought and heat: Twin woes punishing Europe’s economy",
+      "source": "The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd2o2M2hETkZpcENJRndHVk9YdlRFc3d5NnYxeE1VUVo4YlBHbXNSbTVhNTFwQ0xPNFl4OUhvMVpGTzFJQXp5d3NVUmh2b2tNR25uTGF6RlJReXdXX1FBSy1ZS0pjdmNwaHNfMnBLeU9Ha1NIeUl2S0E1MVNlaHRzZUFybGJqekl0RkI4cnh6ek1xTlZYV0NnZV91UGhRY2lxNXBFNVFZSXhMNlJvU0ZaS1ZWUFY5NGxz?oc=5",
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "ts": 1787036400,
       "tags": [
-        "COLZA"
+        "LOGISTIQUE"
       ]
     }
   ]
