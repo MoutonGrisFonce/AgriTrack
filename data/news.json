@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T14:40:25.321439+00:00",
+  "updated_at": "2026-12-19T15:09:52.642523+00:00",
   "count": 60,
   "items": [
     {
@@ -69,12 +69,12 @@
       ]
     },
     {
-      "id": "1fbed069ecda",
-      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
+      "id": "e0ae423d11a3",
+      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
-      "published_at": "2026-12-19T09:21:16+00:00",
-      "ts": 1797672076,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
+      "published_at": "2026-12-19T09:55:54+00:00",
+      "ts": 1797674154,
       "tags": [
         "CÉRÉALES"
       ]
@@ -198,6 +198,17 @@
       "ts": 1797579748,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "2830c4153b06",
+      "title": "Les prix des céréales sont sous pression, ceux du colza peinent à se redresser",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWm5vaHVicG95U2Z0cGNqc1dvY0JrVEVMeTVjXzEzeklic3F1U21zOXpuazBqUzFLVlVKNXBIZncyWlU3SVV3VjZvMno3NUNMTGg0Z0M4dmJmT01HdE5COGNBMlk1alpxTnRfdTFORW9DbGMyVVpZRHdOOVVCNDNCYk43WkxZLTRqMlBZcXJ1MUd5UHNsaHA1ZzV3eUlTSDd1c1lLdk1Oa3dLTzZEanJQbTB3NW5EZ2dMdkFDenA2Nl9yc2c1QnByS1NiRFk4cWxjTUpuZXhlbURxYUxpdlHSAeMBQVVfeXFMTUdCV1NUV3h4eWdpZVFpT2pBOXlwVUM5eUNmZXFDdXktc3lkSTBmT2RRNi1hNlhzNkZTSXFrQ2tCU3JDVjZ5UG9CSW8tSDhOVFlPYjlfVEpjd0tjd1RSY04zZGpCVHhsUkRSYXVGbU1MR1UxODFHRjF1dHhkak1qbUZqZFdXNkdURzFSTzlBS1hlRDZYMHh1dGdYWEh1bWhuTVloZkpmdkJHMTdZTFpvZTV4cjJfLWtxZXFlUDdTWnBqRWR3bDhUVWJCVVBETDhEZG5VSUJFRUc0a3E4di1VcnZBcnc?oc=5",
+      "published_at": "2026-12-18T07:02:24+00:00",
+      "ts": 1797577344,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -405,18 +416,6 @@
       ]
     },
     {
-      "id": "ecaf5b7c04c9",
-      "title": "Les cours du colza plongent sur Euronext",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUG1tWHd5VXAwTGVDVVBzRHNuX2swcS1fcG5Vc1ltYlowelhDSmN0WXJ3UmRWcnFKR3hYU2J3NnFqb0VieUlTT1g0bnZnbUUwTm5NbVBMMU9CZVltd3lEck5jVmtjNnZrSHAxdHhsN2l1RGJTY0RzVE1Ja3hfckdqaWJiZXViQWRLT19Yb2xvdWdYSElCdWc2Ny1sRzl2TnhyTGk4R1ZBWUFsSERs0gGyAUFVX3lxTE1KLVMwbWpCODVGNk5TcEI0bHBabkttQzhIMnA5aUhadHNyV2pQZTg1djZYTDhFeEhpbklKZVlFZEdKWG5YckpqblVRR0RSYWZRZnQ2MlVhRTZ2MmZ4Qm1TalZUZDZHUmRlaWszajMtWFltaXRKU242RDlsVUJMU3lJand5emVDczlncW9pN04xdklCYTlSbUF5VnFOb0RxVlRnZW0wOTFER3ZIZk5VMlNXeWc?oc=5",
-      "published_at": "2026-12-15T10:14:00+00:00",
-      "ts": 1797329640,
-      "tags": [
-        "COLZA",
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "94feafd78d80",
       "title": "OSU Crop Marketing Specialist Todd Hubbs talks December WASDE, Global Grain Supplies, and 2027 Outlook",
       "source": "Oklahoma Farm Report",
@@ -424,18 +423,6 @@
       "published_at": "2026-12-15T10:07:47+00:00",
       "ts": 1797329267,
       "tags": [
-        "MACRO"
-      ]
-    },
-    {
-      "id": "fb7f1a35e611",
-      "title": "COMMODITIES 2027: Brazil biodiesel industry eyes higher blend mandate for relief",
-      "source": "S&P Global",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQjlkdG4yRnZSRVBwcmdKQWFqb3ptbHFwNDVQYktROGtoS2tUMjNTbkRfWFNDSFdMeFVrYWVrdHQyckRaM01ZOW0yQXBrVTlhNkhZSjBJdjNBNWNveS1iTEkwT1VDdEZwV3NTOEN0MldBVHdTZlg0ZWwtdkpaQjQzN1hidGNsVjRvMlFQUWFOY0o4SW45SHZ0bGJVY2NPME9HYmhocVlBVUFNMURuamdwbnNUQlhvM0dqSXQyZjRCbTRZTjUyejR4VmRJOFZFeFdVUHRVUU9XYnJVMFVmVFhJUWttQWhXSE9yWEFfOUxOOS0?oc=5",
-      "published_at": "2026-12-15T08:00:00+00:00",
-      "ts": 1797321600,
-      "tags": [
-        "BIODIESEL",
         "MACRO"
       ]
     },
@@ -559,6 +546,18 @@
       "ts": 1795075200,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "c7b6ac25c394",
+      "title": "Brazil Biodiesel Outlook: B16 Mandate Likely Delayed Until August 2027 as Diesel Subsidies and El Niño Raise I",
+      "source": "AgroLatam",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYTR4RTUzeFhEQVJVVzBpdkZac290bHZ5WG1yQU5EbDI3ZGpCNmcxZ0w1eV9VZnhqWUZ0SUszLTBVdC1GT3FNYlo4ZnFWODFqR29VdHZLcl8zdEVZNF9uekR6c08wYzkwd2RBcHpoU2RzaWUxNUNCOXJHUWloQ1RJSTN3Uk5nakoxUnNlNkF3N1FqaEc4ZzdTR0dmVUltVHVWaENTLXhRVFNjcG0xZmd5ektuOUFmMDRKQTVtdWFaeHZtTmRXMzU3N2w0ZFoyOW9LQ29uMWgyQzVlUlRLYmJuOWo2VlhHSmEwV2hV0gHqAUFVX3lxTE5XamtXdFgwTVlCNEtwMnQxaGlsdkhnUUZ4U2Y2bW5EYlBxQ3VDbFJ1MGJnRUpLZEtXTlhnQmdqczB4NzhsR2c5MGlid3BKNGtXdUMyNko2dXl1TEdkWkVXWDlkLVZOb1ZPeUtSMEpSUVhKS2JwaHVfTkh4Xy1YaWk2VlBfQ0tSTzhrV05OTFhERThYTGxKbzJlWXBYZENlVW9iSEVZZXZIZjZpejVQT1ZydUhmbVFwdEZvb1NMMFpNYzNfRHFlRjlfRHZhcC15Rmo2R1R4X0VKR0U5RmpSVjI5RU9mXzhOV3ZqQQ?oc=5",
+      "published_at": "2026-11-04T08:00:00+00:00",
+      "ts": 1793779200,
+      "tags": [
+        "BIODIESEL",
+        "MACRO"
       ]
     },
     {
