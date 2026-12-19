@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-19T02:34:24.350630+00:00",
+  "updated_at": "2026-12-19T03:17:04.725510+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "4d4ab44df43b",
+      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
+      "published_at": "2026-12-19T02:05:55+00:00",
+      "ts": 1797645955,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "59c3dfa52a8e",
+      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
+      "published_at": "2026-12-19T00:49:43+00:00",
+      "ts": 1797641383,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "1fbed069ecda",
       "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
@@ -9,6 +31,28 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
       "published_at": "2026-12-18T23:55:31+00:00",
       "ts": 1797638131,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "a89f8b7ffdb1",
+      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
+      "published_at": "2026-12-18T23:49:28+00:00",
+      "ts": 1797637768,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "42cdabb9528a",
+      "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
+      "published_at": "2026-12-18T23:27:19+00:00",
+      "ts": 1797636439,
       "tags": [
         "CÉRÉALES"
       ]
@@ -203,17 +247,6 @@
       ]
     },
     {
-      "id": "e5d03323cf1e",
-      "title": "L'action Euronext signe la plus forte baisse du CAC 40 en cédant 3 %",
-      "source": "Idéal Investisseur",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT2VHWjd1cWtTbTRGWWtldVYyQ0dBTGppbnRfejlqcW9TQTFxeVpiSDlQb2VRZnk0UFpBQldaS24wXy1FQVZRM0tnYWpyRWhyQkZiOE45Z3hBMlJYR3FTOWViOWd0cmktMzBpZXM0dFM2akpRWnVTUENLRDFNNjJvM2d6RXBwSUVVc0czZGJmMThGdGhkUTZJdlVzRGlHLVdLTU1POW02VU9ZTnUtZUduNS01b3hZczM1SWlrVw?oc=5",
-      "published_at": "2026-12-17T13:58:00+00:00",
-      "ts": 1797515880,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "e3c5af96abe0",
       "title": "Brazil Soybean Oil Basis Pressure Is a Biodiesel Timing Story",
       "source": "StoneX",
@@ -249,17 +282,6 @@
       ]
     },
     {
-      "id": "09df2ec8b5d1",
-      "title": "Marché des oléagineux du 16 décembre 2026 – Des marchés des oléagineux toujours orientés à la baisse",
-      "source": "Réussir",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaFRWTDRoTm4zbDlIOGlKTU9qYm1BNnBRVFlybXNucDFhckN6Wm1DZlJBcktiMDl5MGE1ZDlGOTVFa1VsemhmdndUaDJFMHdTZjFWbGtwOU5sX1FtSER3Vl90NkI2U01xd214RmdNNlhYeEZERUp4bWdzLUpyTU1jRmFOZEg3ODRGVzVCSDhuelZJZUdnMGQ5NlpvTHR4Q0dLTWRuTXRackJWWE5sQXVCTU11R1hpSzhLRXZWekVB?oc=5",
-      "published_at": "2026-12-17T10:41:02+00:00",
-      "ts": 1797504062,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "c3d91a1ecd4f",
       "title": "European FOB Dutch Mill Rapeseed Oil (Argus)",
       "source": "CME Group",
@@ -268,18 +290,6 @@
       "ts": 1797473508,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "9de2624fad36",
-      "title": "Le colza poursuit son rebond sur Euronext - Terre-net",
-      "source": "Terre-net",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMnV2bkNvODVwd2J5S0xfYndiejZhN1pKWGpZVlRwcGlyX0o1ampVaV9UYUVqYnFVMXhQd3JiSHMxVE9PUmlvUXdraHFuNUppTF9yYS1MMzZwaVF1cXpkZUJyRUxLenJLVGNLOHZfbTVxUzlIUGhqQWpkRUE0clBuV1dHdENxQVQ1M2phc2tvbVlEaFh6LVlvUlFiVF9OaFdHd25va1FhbnXSAa4BQVVfeXFMT0pNVnk3bzUxbFV2aTJ2QldPRkFMZHpTSG9MSExBLUVJbl9jdGlkWlZQWjRPQnRuWWtlcHk0YXRuU3JlSGNBOFNndmNOaW1CZlM2ZTNSS3pMc0xRWDZEaVFSM1dhSXhTQUdnQVJkWGF3bUtuTEQzVUw4RGhOdXpFY2VTSjM4dnIwV3lyZjBvOE1GTU4teHB2emtqLUhyMUN3TGpKalQxbWdzd2QtaWhn?oc=5",
-      "published_at": "2026-12-17T02:07:19+00:00",
-      "ts": 1797473239,
-      "tags": [
-        "COLZA",
-        "CÉRÉALES"
       ]
     },
     {
@@ -404,19 +414,6 @@
       "ts": 1797320451,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "1fc55b8d88e8",
-      "title": "Marché des oléagineux du 14 décembre 2026 – Les cours des graines oléagineuses et des huiles encore en repli sur le Cbot comme sur Euronext",
-      "source": "Réussir",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYTNYS1FEa0FLOFlUMW1QNDFsTXl0SE9JODMzQjRmb2FZM0owN091ZHl6S2JobHU1ZmIxNGZHM0lWZFZSdmNzMkYxX2ExMG4wT1JTcDJJZC11anNwU21xVTN5MTNOX3BQTWpYd09zOWt6VzRYdE5FUjJyb1RHWHVWS1F2MGRodTMxMExoalhRa2FoR1RGNmNTbzR4R21qczdTUlhzeU1aWnVRTUFHbW1Kc0xUY3FPSzBzU25Kd2FvNA?oc=5",
-      "published_at": "2026-12-15T07:40:31+00:00",
-      "ts": 1797320431,
-      "tags": [
-        "COLZA",
-        "CÉRÉALES",
-        "MACRO"
       ]
     },
     {
@@ -621,17 +618,6 @@
       ]
     },
     {
-      "id": "30e157bb08e3",
-      "title": "The hidden bill: How Europe's scorching summers are reshaping budgets",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQblR6WXNlZGJJdDY5d0owNFU0YVdGb05RWTRWZFBWZU1wUjNiRTFtZWNfMGZoMEEyNkZyLVFtNENpZkoxVkZYcTdmbmg0R0xQb2xPeE5zRk1KNUxCTWFvYXBFUUFaN3dOZENBdmdWdVU1QVZkQjFHY1JCQk9VWmRXZHZ3ci1idzhMYnVQSmgzNldOR2lYaGhoclZlTGRZSFZGTFpSeU5PNW9hdjlIQkM3NnZB?oc=5",
-      "published_at": "2026-08-31T07:00:00+00:00",
-      "ts": 1788159600,
-      "tags": [
-        "LOGISTIQUE"
-      ]
-    },
-    {
       "id": "a5c5d41090fa",
       "title": "Grain prices surge as heat and war risk lift U.S. farm revenues",
       "source": "AgroLatam",
@@ -673,6 +659,17 @@
       "ts": 1787122800,
       "tags": [
         "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "70a21e139cef",
+      "title": "Canola harvest begins in North Dakota",
+      "source": "AgUpdate",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlkwckl6dHRKdTVrNjRVeTFFVnJqNTJ3bDZWWHR2NGpleWk0VnhMVFdmc2V6dDJOcWx2blJLNjZ3YnhwM0lnTnJwWFF2WGMtQ2FOSGFMMUZqdFpLWWVDb1gtTHFFNXNCakRlakdfR09lc2k2OUJjZXVGMElYX2lZWWxYTWMzdXM0VW5RVUJUaWRoNTZkV2hGVnphcUZmUUNUOHRz?oc=5",
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "ts": 1787036400,
+      "tags": [
+        "COLZA"
       ]
     }
   ]
