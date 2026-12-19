@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T15:39:13.656552+00:00",
+  "updated_at": "2026-12-19T16:10:24.783754+00:00",
   "count": 60,
   "items": [
     {
@@ -9,6 +9,17 @@
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
       "published_at": "2026-12-19T11:50:27+00:00",
       "ts": 1797681027,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "6ba162f24bf2",
+      "title": "TRIGANO Cours Action TRI, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sVmxBNURjelhaeHZSMzJwRlYzVEs3ZU9yU1hITFJLdHhZZGY5MVpGV25ERm8wdlhyc01VN0dWQzBYSmpEcThCWkVUOE5qdFJxWFE?oc=5",
+      "published_at": "2026-12-19T11:30:21+00:00",
+      "ts": 1797679821,
       "tags": [
         "CÉRÉALES"
       ]
@@ -47,34 +58,12 @@
       ]
     },
     {
-      "id": "de820d00e3f7",
-      "title": "CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xWm5HTWQ2S2xzeU5QS00xVTdHdWxMTDBESEltN2t5eUdxVzlfZnJTbUlnSUQ2ZC1mV3RuTW1FMGY5d3Fnb1pyWFZNLUx4RklvLVE?oc=5",
-      "published_at": "2026-12-19T10:46:07+00:00",
-      "ts": 1797677167,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "64ecbc07a0b3",
       "title": "SPIE Cours Action SPIE, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50ZFV1eTg5ZHI2TEllWU5KY3d4ZVBQUnF6aG5iaGxSQkdmUXU2azBRUVQ0MFFreVhYR1VSbkhCX3B6a2lka3NLcWlIX1E5LVRmOFlv?oc=5",
       "published_at": "2026-12-19T10:28:04+00:00",
       "ts": 1797676084,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "1fbed069ecda",
-      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
-      "published_at": "2026-12-19T09:21:16+00:00",
-      "ts": 1797672076,
       "tags": [
         "CÉRÉALES"
       ]
@@ -240,6 +229,17 @@
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbklOeEpwR3Zuc1Y0WHpVYXZ3VERDZVk4RjhROE5ieEVUTjJEX2t5LXp2bHFrZmxybEdURWdEbG5BQUxVRWN0OWh2QUpOa0IwQ2hGRjFwN0thOTA3RHIyb3R3eE94NnBRQWxmZTBGa0NFN3c2WjRzYjFtZ0pYMTNodzFDT3lGcTVMbWtOTldtTEFMSEpVNUhmZXVlTzBMOWZtT2xZX1hWTTRaRzZ5M0MwNUp5SXFjbG1JYU5BNmIwbmtYSkpyTmZGeE5FZkZaRVB6R0UtVWVpclFWd9IB3wFBVV95cUxPLVhmblF1eFFSaldGZEdSOEZuQVRNR1hpTC1BS3k4VGRZMlkxVzFtajdPSFZWd2VCU1B1U3dOZ29iblpGYllmMXBGdjQ0bEhMV0R5NzU1d09NRzE0Q0ZpMDNCeVFOX0ViZjdSalplU1dxQl9sZk5nZnlyU0RHRWlOT3U5bFNCcEs2OEJOSE9LOW9oZDVKaENuUnUySEYxSlVtWVd5Zi1zd05OM0Q1NnlIakNWcnVRTFotQWpCVFNha3U0aGZjSlBkRFp1Y0RrSTlsY01WOGNEYUw4T2lIMktZ?oc=5",
       "published_at": "2026-12-17T15:55:00+00:00",
       "ts": 1797522900,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "e5d03323cf1e",
+      "title": "L'action Euronext signe la plus forte baisse du CAC 40 en cédant 3 %",
+      "source": "Idéal Investisseur",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT2VHWjd1cWtTbTRGWWtldVYyQ0dBTGppbnRfejlqcW9TQTFxeVpiSDlQb2VRZnk0UFpBQldaS24wXy1FQVZRM0tnYWpyRWhyQkZiOE45Z3hBMlJYR3FTOWViOWd0cmktMzBpZXM0dFM2akpRWnVTUENLRDFNNjJvM2d6RXBwSUVVc0czZGJmMThGdGhkUTZJdlVzRGlHLVdLTU1POW02VU9ZTnUtZUduNS01b3hZczM1SWlrVw?oc=5",
+      "published_at": "2026-12-17T13:58:00+00:00",
+      "ts": 1797515880,
       "tags": [
         "CÉRÉALES"
       ]
