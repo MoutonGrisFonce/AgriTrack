@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:16:13.145623+00:00",
+  "updated_at": "2026-12-19T23:49:16.368667+00:00",
   "count": 60,
   "items": [
     {
@@ -139,17 +139,6 @@
       "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "ts": 1797580800,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "42cdabb9528a",
-      "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
       "published_at": "2026-12-18T08:00:00+00:00",
       "ts": 1797580800,
       "tags": [
@@ -371,18 +360,6 @@
       ]
     },
     {
-      "id": "a923dc5bbb1c",
-      "title": "Prix du maïs en baisse, pression export du Brésil, 16 Dec 2026",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRmFLQVFCSjlub1RsUFM5bURPX1dEcGk1YXdhVlg0SmFsN1NMOHY2V0JidEt5X0w4dHVTRnowankzSVZUelRrRklick8xN1pFbVBDaktRbW5LaTRsMTE0TVJ0d2FUX1JSOTJOMmNhdFZyR1R3a3RsMk9mWkRFMVRGeXV1ZXI2Y1FhQ2wxdm5VNDY4bnRPX3FJclBJZDNuYnc1REh3bVRqM0w5VWtGR2dUeW5HSkVpNHUyUnlrQXRNRVYyNlNPd2xKOTY4R0xIZw?oc=5",
-      "published_at": "2026-12-16T06:18:50+00:00",
-      "ts": 1797401930,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
       "id": "fab366ccfd71",
       "title": "Les cours du blé cèdent encore face à la concurrence argentine - Terre-net",
       "source": "Terre-net",
@@ -427,6 +404,19 @@
       ]
     },
     {
+      "id": "1fc55b8d88e8",
+      "title": "Marché des oléagineux du 14 décembre 2026 – Les cours des graines oléagineuses et des huiles encore en repli sur le Cbot comme sur Euronext",
+      "source": "Réussir",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYTNYS1FEa0FLOFlUMW1QNDFsTXl0SE9JODMzQjRmb2FZM0owN091ZHl6S2JobHU1ZmIxNGZHM0lWZFZSdmNzMkYxX2ExMG4wT1JTcDJJZC11anNwU21xVTN5MTNOX3BQTWpYd09zOWt6VzRYdE5FUjJyb1RHWHVWS1F2MGRodTMxMExoalhRa2FoR1RGNmNTbzR4R21qczdTUlhzeU1aWnVRTUFHbW1Kc0xUY3FPSzBzU25Kd2FvNA?oc=5",
+      "published_at": "2026-12-15T07:40:31+00:00",
+      "ts": 1797320431,
+      "tags": [
+        "COLZA",
+        "CÉRÉALES",
+        "MACRO"
+      ]
+    },
+    {
       "id": "f9861ea39806",
       "title": "Crop Market Update: Todd Hubbs Digs Into Acreage Shifts, Drought Impacts, and Global Grain Markets",
       "source": "Oklahoma Farm Report",
@@ -444,6 +434,17 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa1RPenhFcGtqcDNkXzlzRmhLSThidXlJREJJWjdoS25HeTBsS3d3cmhJWWd2dTM0ZHRTVnBGd0hIZTRobmYxVzA3UkYxMkx4Qlp4MXE5SlZZbWlacEpqZ1JfS3VLZFZOYWZ0MGhIaWxDLWlCX19pSGZCYjdvcVFjeVJwUWJlS0FiLUphV0hEMEFWUdIBlwFBVV95cUxPZXBwYTJmS3FIMF9GcDNqbDl5SHV4eHRhbTNVSXRVOEk5NkxWU1VRdThuTVJpMGVuS2U0NHFXeW5IRVlDeFlkaEZyMm10RWdyOHVnal94YUdMd2IxdTZJZ09YbnJRTGx0NnR1OElISU5rdFhkRkhSd0RHWUVKWXFaZHVDU1J4ekczMjhDNkpsX1lRa1F0M3Nn?oc=5",
       "published_at": "2026-12-14T13:00:00+00:00",
       "ts": 1797253200,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "c92e89126458",
+      "title": "Les céréales hésitent sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVXpHZFZPTEJtZ0R5WXBTRXo2X1JRNnVqLVlDMEl1aFBGYnNXaENqRHVMd0VtRDdPUFJHckhkbzZIZGZsSWQ1VmJ0ZnlkcG5FQTQwdHpIMTRSSEZhM3BBekhKVF95c1NZcllrbFlrLUtDV3VjYk5BZURXVVlUUkhOYU9TRzFZSE9yR3BYVHllTzF1LVExQno1X2swOVJYVGduQ2fSAacBQVVfeXFMT3VRMlVRNjRQSWU5Vl9RblA0amJHaElmTEdTa0Q5SDJJX1hIOWVpZlROZzhvOVh6ZnR3QUJqRUZ4QUN6VDFLSFBJVEViTzFNaHZGS1MwaFpudHlxVUNJQm9teXNSOHk1eDRyRThWTHFqV2NuOG55akk4YTNQR2Jqd3VFYmMzbHlDMDBQYlBiYl96dGUyUER6T2lWbTFqRmtpVUNXQnNWNzA?oc=5",
+      "published_at": "2026-12-14T10:26:00+00:00",
+      "ts": 1797243960,
       "tags": [
         "CÉRÉALES"
       ]
