@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T01:57:38.478942+00:00",
+  "updated_at": "2026-12-19T02:34:24.350630+00:00",
   "count": 60,
   "items": [
     {
@@ -9,28 +9,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
       "published_at": "2026-12-18T23:55:31+00:00",
       "ts": 1797638131,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "42cdabb9528a",
-      "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
-      "published_at": "2026-12-18T23:27:19+00:00",
-      "ts": 1797636439,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "4d4ab44df43b",
-      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
-      "published_at": "2026-12-18T23:11:16+00:00",
-      "ts": 1797635476,
       "tags": [
         "CÉRÉALES"
       ]
@@ -58,23 +36,12 @@
       ]
     },
     {
-      "id": "8a12dc1c1b6b",
-      "title": "ICE Canadian Canola Board Margin Index Close – Dec. 17",
-      "source": "Alberta Farmer Express",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOUY5UXp1Y21iNC1FbjNiWVBXaEFoc21jenVQVzF0ZGlscUx4VHJ0eTdWNWl6UFVnOHRNOVpoTUJCeWxYUFFwZnZqM1Q5WWtrQVVQV0Q2aE1SbGotYUhjTlpiVFYtR21tMTlhQy1vUV9HdFBydC0wNEVZODBFMEwxN0tINkVpRGFjQUZ1clNSdWVwenNER0trXzA2WXZzekE5SlE?oc=5",
-      "published_at": "2026-12-18T14:26:23+00:00",
-      "ts": 1797603983,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "e66ea68f7158",
-      "title": "ICE canola dips lower",
-      "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vQmdqTDNKYnpBOEV5VXJ2djEyR1lwM1gyX29icVRMTHJCUy0zRW1BNlNPQl9qSXI5Z3JNT1Rtc2tKTXRWUWIzR1Z3S0hQWWxyenhNcC1mdEw5NThSVC1QdWh3dndReGRaN1JIRmExSlJBSGhmMFpKeVc2Yw?oc=5",
-      "published_at": "2026-12-18T14:06:03+00:00",
-      "ts": 1797602763,
+      "id": "f889c958bdc2",
+      "title": "ICE canola dips lower - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOYVFJN0VOdzlEUXp0T3JPbFYybkJISWpwSXNWZkc0clZSbk1EbHdWSWZXZVdmX3RZN0hTalJ2MC05Y2dDWS1pcmJXaDN4dmlOamN3UDVMUFM0VDBwY0xKR1pYdl9tc21QWGxLeHFJREwzNDROakJnQVNkMEI?oc=5",
+      "published_at": "2026-12-18T14:26:43+00:00",
+      "ts": 1797604003,
       "tags": [
         "COLZA"
       ]
@@ -271,6 +238,17 @@
       ]
     },
     {
+      "id": "f63d7f6c2e6d",
+      "title": "Embellie sur le marché du colza",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUWNyTGZFcjhiVXBBRmpfRnZfeTczcDVWbG16NVdMU20xZUs4NnBLUVpENzNMLVZJcjdlN2pzZGVJYmFXVzVLVDNtT2hGeENRd3FQQmxELV9xcTM2dmw1dDlOcDdaSFNrcTdvazZXeTFrYTRoWlhtN2hVbGVoYmxOZk1kaFZDS3RRSVFtTWhpN3RrSjFSdmh2TlhSWG1nNUV20gGmAUFVX3lxTE9tZklJZmE3dG9aS1E3QUpDbzJwRUZ3YXVMNnY4clo1MzZkZ0pzTUdMTzBwbS1Ob3RfVUczOG9WeTZYczRJRi1fTlJvMXRCYWNQVWhiWEN6bEFrTmVkdnI0YmNXNy1jZENTb1lvQ0ZJRHNaX01mclJfdGJhdmlEV0hKNGN2UlRDU1FTSS1JYjBvZ2RJMUZJbU5UcVQxMUdacHZ6eGZZa1E?oc=5",
+      "published_at": "2026-12-17T11:01:00+00:00",
+      "ts": 1797505260,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "09df2ec8b5d1",
       "title": "Marché des oléagineux du 16 décembre 2026 – Des marchés des oléagineux toujours orientés à la baisse",
       "source": "Réussir",
@@ -429,6 +407,19 @@
       ]
     },
     {
+      "id": "1fc55b8d88e8",
+      "title": "Marché des oléagineux du 14 décembre 2026 – Les cours des graines oléagineuses et des huiles encore en repli sur le Cbot comme sur Euronext",
+      "source": "Réussir",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYTNYS1FEa0FLOFlUMW1QNDFsTXl0SE9JODMzQjRmb2FZM0owN091ZHl6S2JobHU1ZmIxNGZHM0lWZFZSdmNzMkYxX2ExMG4wT1JTcDJJZC11anNwU21xVTN5MTNOX3BQTWpYd09zOWt6VzRYdE5FUjJyb1RHWHVWS1F2MGRodTMxMExoalhRa2FoR1RGNmNTbzR4R21qczdTUlhzeU1aWnVRTUFHbW1Kc0xUY3FPSzBzU25Kd2FvNA?oc=5",
+      "published_at": "2026-12-15T07:40:31+00:00",
+      "ts": 1797320431,
+      "tags": [
+        "COLZA",
+        "CÉRÉALES",
+        "MACRO"
+      ]
+    },
+    {
       "id": "f9861ea39806",
       "title": "Crop Market Update: Todd Hubbs Digs Into Acreage Shifts, Drought Impacts, and Global Grain Markets",
       "source": "Oklahoma Farm Report",
@@ -473,12 +464,12 @@
       ]
     },
     {
-      "id": "10ddeb0da09e",
-      "title": "Reduction in canola production fails to move the market",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ0VRbWl2NVlxQVVmYjdMc2Q5REhZTk1mdU8ySlVHZEhmUUxDd1kzOVd6NmJoZTh0TkZ2U2szNTdwT1JncG1YWUU3Uk5OYlprR1FwY25kR0pGRlJVeVV1el9mQlJkZlFtU2Fyc2JfU3RzU09ER0FSLVFseDVSdHM1RUFsQnIwU1BlVnJ1a0EwQjFCd0U?oc=5",
-      "published_at": "2026-12-12T17:54:48+00:00",
-      "ts": 1797098088,
+      "id": "e3bca93516f3",
+      "title": "ICE Canola Futures Correcting Lower",
+      "source": "marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVHVNczh2emMzTUtWeUFIVEk0YUx6Tmt3UzhNUm9zNkFQUHRvUVFxZzlETkE2eEZkWXlRRTlxSEtNdnNzMmZsMGlSV04xRERJWDVnUVFKeldTaXJJUzFZYkVUOXdnU2FWcl9fM2RVZU9BNzFhVE5sV3pVdHNHNFFXNDhNWTVZTVZYSEdUdEFOTS1IQQ?oc=5",
+      "published_at": "2026-12-11T14:29:17+00:00",
+      "ts": 1796999357,
       "tags": [
         "COLZA"
       ]
@@ -524,17 +515,6 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOUt2c0h4bXU4cVBpNm5OMFdMR0xqTm5PaTQwZVZ1ME1XM2VoQXFZY3pmX2cyekRiMlZlbWJla0hXZ1k4ZERZbkVNdVMyaFVPeG1FZlJvZU8zT2c4WUJMUEVIaUwtdUFfT2lxRko4b0IzOTc0YmRwZUN1bWZ0bjZEb3JJNUtjZw?oc=5",
       "published_at": "2026-12-03T08:00:00+00:00",
       "ts": 1796284800,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "c630e552428e",
-      "title": "ICE canola futures close lower on Friday after flat week",
-      "source": "Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdTZIUzBCTzJmdG1jTnBEcEhQNnRJc3dFSmw2a0VIQ1ZiM1RSZmdZRW9DZFFhWVNpXzljaXZmcEstNW14a0FfTFk5MmdsaG1ReldDYUc2VG1OcmVYRTdDTF9BcVo2cC1pODM2NE93YkNjV01oTVI4WHNUWVVNZmZBVl9QQ2habF9oSjJTZzJjRENLR05zTEQ1N3RJcTVnTmotaWpQcTRBMlJQUFB4X1pBZWNsTjBwNUh6?oc=5",
-      "published_at": "2026-11-20T08:00:00+00:00",
-      "ts": 1795161600,
       "tags": [
         "COLZA"
       ]
@@ -641,6 +621,17 @@
       ]
     },
     {
+      "id": "30e157bb08e3",
+      "title": "The hidden bill: How Europe's scorching summers are reshaping budgets",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQblR6WXNlZGJJdDY5d0owNFU0YVdGb05RWTRWZFBWZU1wUjNiRTFtZWNfMGZoMEEyNkZyLVFtNENpZkoxVkZYcTdmbmg0R0xQb2xPeE5zRk1KNUxCTWFvYXBFUUFaN3dOZENBdmdWdVU1QVZkQjFHY1JCQk9VWmRXZHZ3ci1idzhMYnVQSmgzNldOR2lYaGhoclZlTGRZSFZGTFpSeU5PNW9hdjlIQkM3NnZB?oc=5",
+      "published_at": "2026-08-31T07:00:00+00:00",
+      "ts": 1788159600,
+      "tags": [
+        "LOGISTIQUE"
+      ]
+    },
+    {
       "id": "a5c5d41090fa",
       "title": "Grain prices surge as heat and war risk lift U.S. farm revenues",
       "source": "AgroLatam",
@@ -669,6 +660,17 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnU5aHNKT1ltaUl1ekxjNXdlSXN3UkVROHplelQydEhYSHdSTmpLeXpYN28tTTdOLXlWYUh6MEF3QmtJVWRPbjM5UEZsUFoxekpQVFFtbDdtVERJVGZ0MEZ3SERwWi1FZi1zcG9fOV9MMnVjNGpkLUIyS29WeTVDYWsyd0Z6bFNFUWJKaHhtRmFxQnU3bmc?oc=5",
       "published_at": "2026-08-23T07:00:00+00:00",
       "ts": 1787468400,
+      "tags": [
+        "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "f813b97252b3",
+      "title": "The great drought devours the heart of Europe: Record-low harvests, historic restrictions and a stalled economy",
+      "source": "EL PAÍS English",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPLXZLYmN0eXhSek1WM0lXSjdqdmppSTloeTNoWmRjbVBLbGVESm4xRTFSbnZBd1Z5UEVEclhZNGdZVHIzR19fYWJzVG9uVkR5WmJ0TElsMW93VVFwVXROQmdaRmtvZ2R5SzB5TDVBbEwxMzdabnlyTllCcG9TWlRoUzhmUzhjZXFRV1J3UWRTaUh6WVhQTVJHb3RNU1QzOGlTVnpPN2xGenhVclhsNFFMNDI5ZWVDX1hlUDNpUDY5TXVjdkliVkNwdzVRd3BYRExWU1dTTEFWd0NzT3RyYkdVSnFXUXgtb2N2bU54NDB6Sy15QdIBhgJBVV95cUxPeGw4UkhRQThyeWpLZUZQR2xWS1pPRGs3Tmw3ZkkxNG9CMGctbXVfQlZzRG1tSWw0M0t5eHpsS0FmNHJBaXVOZG92RENrZXUzUmhWZTI0M0g2Yzc2ZWdjbTVGYUk4V1FMSVN4RDVRX011X2xnZXBrcjVsTGdTaDRreUNHVlhGZVBuQk04MnJiblZnRWZVQnJKS2N4eE81cThvR2VOdGhPRHVHdHQ1YXBMdU1lWXU1bVpsM2tvdk4wTXROcHpCclZ1LXhMYzhHUGRiNXRGcWR0WmhQNGNjaVNWYWp3YWN4Zk85VGNVbW5TRFhEaHI0OWM5aHgzT3BmdlBVLTFwdDZB?oc=5",
+      "published_at": "2026-08-19T07:00:00+00:00",
+      "ts": 1787122800,
       "tags": [
         "LOGISTIQUE"
       ]
