@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:12:08.061686+00:00",
+  "updated_at": "2026-12-20T19:46:12.535147+00:00",
   "count": 60,
   "items": [
     {
@@ -291,17 +291,6 @@
       ]
     },
     {
-      "id": "d793c191babd",
-      "title": "Prix du maïs en baisse en Europe et mer Noire, 17 déc. 2026 : EUR 0.16/kg FCA",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQcTk0ZkRGUWV2b2M0b0xoUHVscXNyVGRvM1gyNzUzaTl4STk5YlhxazlLdVJVcGgzZlg2ck4tT3BtYWU1a2NDS21VQWdSNEI1U0VOZTZiSS1QalNGUWNkNkpUdFMzTmY3Z21vWFV0UVlrVjhIaGNPYk5fdjRmd0lxWUU2S2FwaG9GLUtsUXp6Xy1YX2NNWHlfN1Q2UVF0NHFhM0V0ZWQzd3pTeEtPUnZMbkdzN0U0RkhoZGt3elVtLXNmWDV5ZGhrdjlwTG8xYTdSMDF1QWRvWExFWkNvUGVPMjFZLUxfMkRlckNoVEdudGhnWnE5M1pmNHJqeldnVl8zb3UxbWwtYTBxTGZ4X0ZmWHhXbDdQa0MxWWRoWXEyMWg?oc=5",
-      "published_at": "2026-12-17T07:49:47+00:00",
-      "ts": 1797493787,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "9de2624fad36",
       "title": "Le colza poursuit son rebond sur Euronext - Terre-net",
       "source": "Terre-net",
@@ -491,6 +480,17 @@
       "ts": 1796853601,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "7ada825f24f8",
+      "title": "Les cours du blé et du maïs pris dans un mouvement baissier sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbWh4U1dCYlFta2QxblZqU2hRdF80dEhjTXpqUjNKR1A3bWJqaFgyRVJqeHZNOG1vdGFaSzZfM0ZZVlY4WHNFTFQ3d2NxSVJKMWN1a01KZ1BnTWlJN1JZQkVnV0lVclIxem0zM1R6clVWd1hWazZPZThfNXJwSzhqQ1poTlFfOGx0NjFES2tlT3BRY0NfTFVjSVZxMmRYdlNBVHl4RlFWY2o4WUhlaTVkcmtKV3k5Y2sxOXlnakZxVzNiNlRoWWFVeFdWWXhYZFJGRVVvYtIB2gFBVV95cUxNLUY4UjgtNjdtcUVFS2dsdmNjZEJ4aHF4cWt4VDhibnJaNzdJd3lvM3lUaGdhMk1fWmhhMWJlRlRwSGZJTGYtdjc0X0VsZkNpY1VLRDZKblR5UFlCVy1lSUV4TFBSdGJLUDljS2w1ck9VdG1Mek9QbXZIWlJmV0dpY2VicHhvOXJHSkltcFJTSGhyRU1oZ3huS19xbHloUTA0aFVoVEdnOVRJQm9ISUVPSUh6N3FMWU5wdEtZU215dDhXSEpvRGg5VnJhY2RVdmVnclhxZk9pUkMtUQ?oc=5",
+      "published_at": "2026-12-09T10:50:00+00:00",
+      "ts": 1796813400,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
