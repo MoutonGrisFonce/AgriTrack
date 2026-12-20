@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T14:31:10.323007+00:00",
-  "count": 58,
+  "updated_at": "2026-12-20T15:19:00.604345+00:00",
+  "count": 60,
   "items": [
     {
       "id": "da52795e035e",
@@ -25,17 +25,6 @@
       ]
     },
     {
-      "id": "173e8cf05c35",
-      "title": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
-      "published_at": "2026-12-20T05:03:56+00:00",
-      "ts": 1797743036,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "2723eb4c930b",
       "title": "GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
@@ -44,6 +33,17 @@
       "ts": 1797729484,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "f6b12af26a69",
+      "title": "Rapeseed Prices Firm in Canada, 19 Dec 2026",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS1YycG9pbzZTVS1QSzctWExyMFh4cmdlbURLQlNNS1NOZHNSSlJVUG1yNWNmbjZhQVNoNFBIN0F4NFVkZndpWEhsZ3h3MFVhcU5sVmV1aWdGWGpTV2liN1Q5RE9PZFlnTGktQnp2UXNVMEZWQ0dYVVN5MWR0OHlYQTg4LUhuVGRiMVFEeEtSblZoaGph?oc=5",
+      "published_at": "2026-12-19T11:13:02+00:00",
+      "ts": 1797678782,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -80,6 +80,17 @@
       ]
     },
     {
+      "id": "8e1358f9d8a0",
+      "title": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZGRqT0RwNDhIdzJYcEN1XzdPa3VfRzlGcmI0OGlhOHk3aVJjdUU5aDE3NUVJS0g5aUdHR3dCaTQtSW9xeVFLUFZCcHVNVkRY?oc=5",
+      "published_at": "2026-12-18T16:35:11+00:00",
+      "ts": 1797611711,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "d31ebf8a2391",
       "title": "Euronext, Cours Action ENX, Bourse Paris",
       "source": "Boursorama",
@@ -97,6 +108,17 @@
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWm5vaHVicG95U2Z0cGNqc1dvY0JrVEVMeTVjXzEzeklic3F1U21zOXpuazBqUzFLVlVKNXBIZncyWlU3SVV3VjZvMno3NUNMTGg0Z0M4dmJmT01HdE5COGNBMlk1alpxTnRfdTFORW9DbGMyVVpZRHdOOVVCNDNCYk43WkxZLTRqMlBZcXJ1MUd5UHNsaHA1ZzV3eUlTSDd1c1lLdk1Oa3dLTzZEanJQbTB3NW5EZ2dMdkFDenA2Nl9yc2c1QnByS1NiRFk4cWxjTUpuZXhlbURxYUxpdlHSAeMBQVVfeXFMTUdCV1NUV3h4eWdpZVFpT2pBOXlwVUM5eUNmZXFDdXktc3lkSTBmT2RRNi1hNlhzNkZTSXFrQ2tCU3JDVjZ5UG9CSW8tSDhOVFlPYjlfVEpjd0tjd1RSY04zZGpCVHhsUkRSYXVGbU1MR1UxODFHRjF1dHhkak1qbUZqZFdXNkdURzFSTzlBS1hlRDZYMHh1dGdYWEh1bWhuTVloZkpmdkJHMTdZTFpvZTV4cjJfLWtxZXFlUDdTWnBqRWR3bDhUVWJCVVBETDhEZG5VSUJFRUc0a3E4di1VcnZBcnc?oc=5",
       "published_at": "2026-12-18T14:53:00+00:00",
       "ts": 1797605580,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "e66ea68f7158",
+      "title": "ICE canola dips lower",
+      "source": "Canadian Cattlemen",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vQmdqTDNKYnpBOEV5VXJ2djEyR1lwM1gyX29icVRMTHJCUy0zRW1BNlNPQl9qSXI5Z3JNT1Rtc2tKTXRWUWIzR1Z3S0hQWWxyenhNcC1mdEw5NThSVC1QdWh3dndReGRaN1JIRmExSlJBSGhmMFpKeVc2Yw?oc=5",
+      "published_at": "2026-12-18T14:06:04+00:00",
+      "ts": 1797602764,
       "tags": [
         "COLZA"
       ]
@@ -187,6 +209,17 @@
       "ts": 1797562837,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "c3d91a1ecd4f",
+      "title": "European FOB Dutch Mill Rapeseed Oil (Argus)",
+      "source": "CME Group",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVm56RWZwNlg0YVZKNzdXM1ptVU44QlVGanhXMktVVS1Jcnl3UDYzRnN2WmV6RFVwZVhtOVQ4UWgydHJVTWRnYTFIZHJLUGdoRzV0Rlg0cmx2a0hpTVZqcldsQ2szcVlJWV9kSXU2Nl9nNTBxdFpfLTEtNXpjVWNKSXZXelQyTUFrcVY2NHd6ai1ELXhGeHJpM2Qwa3U?oc=5",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "ts": 1797552000,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -394,6 +427,17 @@
       ]
     },
     {
+      "id": "e3bca93516f3",
+      "title": "ICE Canola Futures Correcting Lower",
+      "source": "marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVHVNczh2emMzTUtWeUFIVEk0YUx6Tmt3UzhNUm9zNkFQUHRvUVFxZzlETkE2eEZkWXlRRTlxSEtNdnNzMmZsMGlSV04xRERJWDVnUVFKeldTaXJJUzFZYkVUOXdnU2FWcl9fM2RVZU9BNzFhVE5sV3pVdHNHNFFXNDhNWTVZTVZYSEdUdEFOTS1IQQ?oc=5",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "ts": 1796976000,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "68a15d830808",
       "title": "Le maïs subit des pertes à Chicago après un bilan USDA peu favorable - Terre-net",
       "source": "Terre-net",
@@ -417,6 +461,39 @@
       ]
     },
     {
+      "id": "5be3bf5e02f0",
+      "title": "ICE canola futures edge up as weaker Canadian dollar lends support",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNjhpMFJ3OTUwTGdBU09STzNMOUFEa0ZQc0Q5SXlnT3BrRVRvWlY0QVVuZlpEbUxLS05TRDRjOW5OSW5rQnpCZDFTZ1Vnem90YS1tTEpuaVhNREVzeUtpdjRhR0F6cUNacUhLRUdER2UweTNITVAxNHR0WVEzQ3hWejJqbjl4ZUUzekdxWEhTY0xaOEtkcU5QT3NHQ2xrOEJhaTJkczh0SEdoVjdNallTcUQ5eEpsX1p5VHkzUjJvdGdLNk1TS1E?oc=5",
+      "published_at": "2026-12-09T22:00:01+00:00",
+      "ts": 1796853601,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "54b2b5d2668e",
+      "title": "Canola futures correcting higher Tuesday morning",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkxZMGhDWk9KeVJTbWtiOVJUdGo1Z2ZxYWZGYXlXVHlwRm1Da2QyQ2xNajZSeklCNFl1NTZvWU1YV18ySU8yT0RHcnFBRGxJamJPVGFKMnV5cUI2c3F1S09KanpUd1VfWmJqYVJXem4tLW9JR3JWd0RIY29hN0dYQVdTejZCMjJlRkFzZVdYcnRJZw?oc=5",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "ts": 1796716800,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "72bcc525b40c",
+      "title": "Canola futures weaker Monday morning",
+      "source": "Grainews",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcE40RlZxbnJmSDRhTlJ6bS1kZ0N6OTR6VHExeTltZW9XVlhSTVRVcmVsTVN5eG04M1pDd2hKOW1Mbl81YmhyYlFQYTFFM0owaC1tMk5qa1BMZFZtMlNKZnNMaHJqM2RSWGRhLTRZbDU0MHNEZF9ZSUlieWdTQjNFcER1QQ?oc=5",
+      "published_at": "2026-12-07T14:40:51+00:00",
+      "ts": 1796654451,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "f76093330529",
       "title": "USDA Reports Leave Grain Markets Moving Sideways as Oklahoma Growers Weigh Wheat and ARC/PLC Decisions",
       "source": "Oklahoma Farm Report",
@@ -426,6 +503,17 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
+      ]
+    },
+    {
+      "id": "47a8a847d238",
+      "title": "Record canola acreage in Pacific Northwest",
+      "source": "Capital Press",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOUt2c0h4bXU4cVBpNm5OMFdMR0xqTm5PaTQwZVZ1ME1XM2VoQXFZY3pmX2cyekRiMlZlbWJla0hXZ1k4ZERZbkVNdVMyaFVPeG1FZlJvZU8zT2c4WUJMUEVIaUwtdUFfT2lxRko4b0IzOTc0YmRwZUN1bWZ0bjZEb3JJNUtjZw?oc=5",
+      "published_at": "2026-12-03T08:00:00+00:00",
+      "ts": 1796284800,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -449,6 +537,28 @@
       "tags": [
         "BIODIESEL",
         "MACRO"
+      ]
+    },
+    {
+      "id": "11ee79624716",
+      "title": "Price certainty is powerful perk for winter canola",
+      "source": "Farm Progress",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSVZyRUItb1hmZ1ZRUXFpMTNiTXR0SDcyWFR2ZUFld3Jfa0c0ODRUS1VOSk5CWEtsb0RiMVpTeW5Gakl4QmZyRllhN1p1RkZYcXZNWFl5c1VmdEhKSE5CVDZaT2F0RXMtOVI0N1RNRi14cDR1aGhlLTBpOGlHQ25LYkEycFZMVEtvWjhSTnVn?oc=5",
+      "published_at": "2026-10-15T07:00:00+00:00",
+      "ts": 1792047600,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "954cd0b92655",
+      "title": "Final Canola Harvest Estimates",
+      "source": "Pullman Radio",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByWExvQ0tuYzc2SmZNdE83Qm5oaGFIMWk2Zzg4Xzc0WDVGd0t0VFJSblpTX1d6bEhfRUMtcWtZdmtlaGxyUWZjZll4TGtRZTg4eDJhdWZVX081Q1dLeEdQR2JIMzRudkU?oc=5",
+      "published_at": "2026-10-09T07:00:00+00:00",
+      "ts": 1791529200,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -497,6 +607,17 @@
       ]
     },
     {
+      "id": "56bb8cb043af",
+      "title": "Historic Drought Leaves Europe's Supply Chains High and Dry",
+      "source": "SupplyChainBrain",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNlhnbDdrOGdpMW5wNXJFRElyMTJfT0RURVNZd0VKX0ZzMDMwNE92ck5SR0hnWTZvcVZJdFVnblh3TzREallEOUhnZ0R5R3VMdHhyeFRmRU92ZTJ2akJrVFRtcWJ4ck9FOUIwckF6NnVlV1BQckJnN24xOE5zQzJCdHpsUDMzQUdWbUVERE1fVUdNMHYxeEtTbzJ5cjhmZld0Tk5TaTVqNTk1NjdvcHd3OHZHazZBbHJnVG85SzVmRHpmYVNwaUZEWXNoZDdFV00?oc=5",
+      "published_at": "2026-09-03T07:00:00+00:00",
+      "ts": 1788418800,
+      "tags": [
+        "LOGISTIQUE"
+      ]
+    },
+    {
       "id": "a5c5d41090fa",
       "title": "Grain prices surge as heat and war risk lift U.S. farm revenues",
       "source": "AgroLatam",
@@ -519,138 +640,36 @@
       ]
     },
     {
-      "id": "deac8d8ce612",
-      "title": "Indonesia’s transition to B50 biodiesel mandate projected to raise…",
-      "source": "Oils & Fats International",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMEZELTJMVElvSzNZbHJ1Q283dllON1ZDbkVlTXhHTXF5MHU1OVdQZTZ6MkwyYVpsa24yYWpsSDBSYTAxS19UWFlCamFZcC1idWljS3dBdEozQkxkdlIyTkdWRXZpMlhLMnlUVzlUeHk2ZTBEaEpHamJiRDg2ZXBRd0Y4a2RoaXJzMlZ1NTdXb0pDNXRZRlY1YnVXUlQ0aUoxZzQ2QXhRSzdsNHAzWjNyNUJpb2RJNE9Jd2E3MWY2SUQ2VVYwM3hETHliQzNCcDlTdFJCTG5lZlNlRzE4YS1wWXVrajZLa1lobUE?oc=5",
+      "id": "b61e97db821d",
+      "title": "Europe at 'breaking point' as extreme summer dries up waterways",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnU5aHNKT1ltaUl1ekxjNXdlSXN3UkVROHplelQydEhYSHdSTmpLeXpYN28tTTdOLXlWYUh6MEF3QmtJVWRPbjM5UEZsUFoxekpQVFFtbDdtVERJVGZ0MEZ3SERwWi1FZi1zcG9fOV9MMnVjNGpkLUIyS29WeTVDYWsyd0Z6bFNFUWJKaHhtRmFxQnU3bmc?oc=5",
+      "published_at": "2026-08-23T07:00:00+00:00",
+      "ts": 1787468400,
+      "tags": [
+        "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "f813b97252b3",
+      "title": "The great drought devours the heart of Europe: Record-low harvests, historic restrictions and a stalled economy",
+      "source": "EL PAÍS English",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPLXZLYmN0eXhSek1WM0lXSjdqdmppSTloeTNoWmRjbVBLbGVESm4xRTFSbnZBd1Z5UEVEclhZNGdZVHIzR19fYWJzVG9uVkR5WmJ0TElsMW93VVFwVXROQmdaRmtvZ2R5SzB5TDVBbEwxMzdabnlyTllCcG9TWlRoUzhmUzhjZXFRV1J3UWRTaUh6WVhQTVJHb3RNU1QzOGlTVnpPN2xGenhVclhsNFFMNDI5ZWVDX1hlUDNpUDY5TXVjdkliVkNwdzVRd3BYRExWU1dTTEFWd0NzT3RyYkdVSnFXUXgtb2N2bU54NDB6Sy15QdIBhgJBVV95cUxPeGw4UkhRQThyeWpLZUZQR2xWS1pPRGs3Tmw3ZkkxNG9CMGctbXVfQlZzRG1tSWw0M0t5eHpsS0FmNHJBaXVOZG92RENrZXUzUmhWZTI0M0g2Yzc2ZWdjbTVGYUk4V1FMSVN4RDVRX011X2xnZXBrcjVsTGdTaDRreUNHVlhGZVBuQk04MnJiblZnRWZVQnJKS2N4eE81cThvR2VOdGhPRHVHdHQ1YXBMdU1lWXU1bVpsM2tvdk4wTXROcHpCclZ1LXhMYzhHUGRiNXRGcWR0WmhQNGNjaVNWYWp3YWN4Zk85VGNVbW5TRFhEaHI0OWM5aHgzT3BmdlBVLTFwdDZB?oc=5",
+      "published_at": "2026-08-19T07:00:00+00:00",
+      "ts": 1787122800,
+      "tags": [
+        "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "70a21e139cef",
+      "title": "Canola harvest begins in North Dakota",
+      "source": "AgUpdate",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlkwckl6dHRKdTVrNjRVeTFFVnJqNTJ3bDZWWHR2NGpleWk0VnhMVFdmc2V6dDJOcWx2blJLNjZ3YnhwM0lnTnJwWFF2WGMtQ2FOSGFMMUZqdFpLWWVDb1gtTHFFNXNCakRlakdfR09lc2k2OUJjZXVGMElYX2lZWWxYTWMzdXM0VW5RVUJUaWRoNTZkV2hGVnphcUZmUUNUOHRz?oc=5",
       "published_at": "2026-08-18T07:00:00+00:00",
       "ts": 1787036400,
       "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
-      "id": "7f0e28949e04",
-      "title": "Grains Explode Higher on WASDE, Black Sea Export Concerns: How High Could Prices Go?",
-      "source": "AgWeb",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOam1ydWxldE5wbHhaN3NXalJ5UGMxZTZ4QWx4V1RCSzQ0d29WS0RoZFBBVk9OX0JiREZjU2dvU1hSWnB3MkxZYVVLckdmZXo0S3gtN3hEbWp5Nzl0Rm93czNaMmtGYmJianNxUVZvYVp5Q19pVXFfY0pZQVo2OGh6MTF4TUxYNU9PNURXOGZ6ZTR1cVBNTmJCZ24tUm5KUnRqMEtfRjlsOVpUSUotRFB4NFdlMzdBVXhJSS1N?oc=5",
-      "published_at": "2026-08-12T07:00:00+00:00",
-      "ts": 1786518000,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
-      "id": "3476523b66ff",
-      "title": "USDA Report Looms as Grain Markets Brace for a Volatile Yield Surprise",
-      "source": "AgroLatam",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGxXbng4RDg3bUFYQW9nLXhONFNKbzY2NDBmTUdNYUFHSjA2TVV3U2pIS0l6OW5TU3d6TmRsWWZOWkRfZFlQS3BLakJIQWYxcTc3TXNRdnBnM0dfeGFqa05oVzFfSF94Q0NTNHdVY2FxZTdQbWZmd1BiVVY2VE5yLVAzdnNzVktBLW1hc2V4c0o?oc=5",
-      "published_at": "2026-08-12T07:00:00+00:00",
-      "ts": 1786518000,
-      "tags": [
-        "MACRO"
-      ]
-    },
-    {
-      "id": "3a6e644c5525",
-      "title": "First Thing Today | Wheat leads grains higher ahead of WASDE",
-      "source": "Pro Farmer",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNVRiNFpGejlfQnpDckhmU0ZqU2lSeUM3ekxXYkxMWlF5b01JS05HeUdWQXdERkRFUFNQN09oZjNYR003ZmVxR01zV0xKaVdyUUdPLXgwOFpwcmhiZ1lfUzJMbnI1OG05Wkx6RG1TbTR3RUdRT25qMm5DYXZSY2l6WVpLclNnM3M5RG9nZUEzMzRkZmEwLXBrOXptQXY4U29kY3JjNHFtTQ?oc=5",
-      "published_at": "2026-08-12T07:00:00+00:00",
-      "ts": 1786518000,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
-      "id": "c79cf8343bfd",
-      "title": "WASDE Surprise Looms as Trade War, Weather and China Reshape Grain Markets",
-      "source": "AgroLatam",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaElxWXNONnV1UUZYU1NvdmQzM0t4NnRGb3E2SDRkUGVQbWhjTUxvTXZQcXZxbTlyQnFLNkxvMmxtY1pqSWhQQURyaWFjR2hWU0FKN01FaU92ZE1kWWp4ek9pVlg5ZkJadnlPNTFWaFIyOUtTNGtUZWI5LTZpREFISENDV1F3dWt4bW1RN0hFNHgtekU?oc=5",
-      "published_at": "2026-08-11T07:00:00+00:00",
-      "ts": 1786431600,
-      "tags": [
-        "MACRO"
-      ]
-    },
-    {
-      "id": "63badca46521",
-      "title": "Grain prices sink before WASDE, putting U.S. farm margins under fresh pressure",
-      "source": "AgroLatam",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNEJsM25iWmlUQjhGbFhINTBxT1lyVUZMSm5wOUY5aWRCZVY3MHVOdm9DaHlLb2ZRTnR1NkNxMGZSeFh6Wi1LVW9VWHROeF9ZRVRXbHdXNnJmaVJ3Y3VURVYwcFdxaC10cFdTX1hJY1hYUnpObmZDb0pwUnd2VE5iYVJGMkpZRzRFTnZSNQ?oc=5",
-      "published_at": "2026-08-11T07:00:00+00:00",
-      "ts": 1786431600,
-      "tags": [
-        "MACRO"
-      ]
-    },
-    {
-      "id": "0d956df14f68",
-      "title": "Grains Trade War, Weather and WASDE: What’s the Most Likely Report Surprise?",
-      "source": "AgWeb",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQek12MHJRVTdQYy1Dc01HNF9ybUJxZjJOVnVqdlFyLXcyU3VRQXo2dzFQelpzbGVfeVZWTVdRLTllUm5EdlM5aWtoR21QVTZGYzRabHAxTE5DU0Q0UGRBaXdiS3UzV1FNbFpNWGxyZFZ2ZTR1RTBTVHN6c0RkbUE5aTBwUFJaUlFoUmJVdE1UMURNVlZQcEF2cE1NdFZMa3dDcU9JUVJFa29LY0ZTTDRyUmp1RVE5Unc?oc=5",
-      "published_at": "2026-08-10T07:00:00+00:00",
-      "ts": 1786345200,
-      "tags": [
-        "MACRO"
-      ]
-    },
-    {
-      "id": "d3681650ba9e",
-      "title": "Higher mandates, stricter feedstock requirements weigh on EU biodiesel imports; HVO demand rises",
-      "source": "Fastmarkets",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUks1TU5xS1F0OEVWWWpWR3RkODVmUDRFdUl3bERMd2JXdVZXdlN3eFZpcUtZY3lNbWJmWThBbVFpalRxQ3p3c3BuTVUxZF9hU1RFcXhoc1FEV3NDeEZud0pJYnlOSTN2ZWlJTVhoR3hZdkpURGpSQVdFbWJ6UTlfeG92cEtlNDBKYk1CUFd2V2M0TVl1Q1BfVDhFUnkxTFJFZlY0ak5BS0xxdG8?oc=5",
-      "published_at": "2026-07-16T07:00:00+00:00",
-      "ts": 1784185200,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
-      "id": "4c64031ca950",
-      "title": "Grain Markets Surge as Black Sea Tensions, USDA Supply Cuts Ignite Price Rally",
-      "source": "Hoosier Ag Today",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41bS0zVFJpcTdJWmp1RHZnQ0N2SU9QLXBZQXRJSHBMcFAzczlXc0NXY3RCQTRyWnhfRGE2Njk5ZmdtWWU3WGdYOXdoVHdGd2ZRNFhKUW5jLXdjc2ZoeWU5TXUzVmJlZ1R1OTQyemt6QQ?oc=5",
-      "published_at": "2026-07-10T07:00:00+00:00",
-      "ts": 1783666800,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
-      "id": "2b731151b025",
-      "title": "Indonesia Launches 50% Biodiesel Mandate in Energy Security Push",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTXN2VEJvai1kZm9EWmRzN3JRa0gzZDhOV1YtM3ZxUGNRV2ZGdW94QXNkZkNUQnJacWhoMjNBUE0yNzBZSG1VR0FEVGJhQmVZXzBJNkJuTWVkenhuVmtXODdoZ3k1cGlXbWVickRDZS1fSndaVUZmNi0tSk5aV3pGVnNDQVNNbVdSMVRxZjRBc080MG13Y3BkUlJqSmRrbHJEQTFDcC1CRnQtWVpHZG9kWnpoNkw?oc=5",
-      "published_at": "2026-07-09T07:00:00+00:00",
-      "ts": 1783580400,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
-      "id": "03979b77fdda",
-      "title": "Indonesia says B50 biodiesel plan to boost palm oil use, cut fuel imports",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWhRcmd6ZXhyYkhVcEFDOG5yb3BEZ2pXMks2d1Z5WWt3XzEzVE1qVmhyckI4dVFZRGNianp0MnVpZE9IN0R3TXhtUUtIT0d6MnZZU2cwMGJmemtGOW1pVEZVeHpic2lRWmd0X0huQlp0TjZWTDctTkUzZTR6LVBvMF8zVXRSd0RZWFlTUTFhQ0FwT2JBWTFoVm1OeVJIdEJpMnpvQmlfWF9DWXJ6Sk5neTlVM0tOZnRKRW9ZdjRB?oc=5",
-      "published_at": "2026-07-09T07:00:00+00:00",
-      "ts": 1783580400,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
-      "id": "b00d00016355",
-      "title": "U.S. biofuel firms gear up to meet new mandates",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeVVjTlFoek5WY1NuRWN5MV8xN1p3ZFotSjVmVjNvaEVyOFJiNXZWV3U1QWFnR2JZUm16VVFPTTdRZk9ncENvdkNQUkgzblZTVlRpdzFsX3hIbTBLQUhrWTFjNkRhVTFpRkJNZ2Vhb3kyY3JtRERkRkotR0M2aFVVbnJRQQ?oc=5",
-      "published_at": "2026-05-29T07:00:00+00:00",
-      "ts": 1780038000,
-      "tags": [
-        "BIODIESEL"
+        "COLZA"
       ]
     }
   ]
