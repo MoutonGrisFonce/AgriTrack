@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T00:21:17.111088+00:00",
+  "updated_at": "2026-12-20T01:24:21.815153+00:00",
   "count": 60,
   "items": [
     {
@@ -44,6 +44,17 @@
       "ts": 1797610680,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "2830c4153b06",
+      "title": "Les prix des céréales sont sous pression, ceux du colza peinent à se redresser",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWm5vaHVicG95U2Z0cGNqc1dvY0JrVEVMeTVjXzEzeklic3F1U21zOXpuazBqUzFLVlVKNXBIZncyWlU3SVV3VjZvMno3NUNMTGg0Z0M4dmJmT01HdE5COGNBMlk1alpxTnRfdTFORW9DbGMyVVpZRHdOOVVCNDNCYk43WkxZLTRqMlBZcXJ1MUd5UHNsaHA1ZzV3eUlTSDd1c1lLdk1Oa3dLTzZEanJQbTB3NW5EZ2dMdkFDenA2Nl9yc2c1QnByS1NiRFk4cWxjTUpuZXhlbURxYUxpdlHSAeMBQVVfeXFMTUdCV1NUV3h4eWdpZVFpT2pBOXlwVUM5eUNmZXFDdXktc3lkSTBmT2RRNi1hNlhzNkZTSXFrQ2tCU3JDVjZ5UG9CSW8tSDhOVFlPYjlfVEpjd0tjd1RSY04zZGpCVHhsUkRSYXVGbU1MR1UxODFHRjF1dHhkak1qbUZqZFdXNkdURzFSTzlBS1hlRDZYMHh1dGdYWEh1bWhuTVloZkpmdkJHMTdZTFpvZTV4cjJfLWtxZXFlUDdTWnBqRWR3bDhUVWJCVVBETDhEZG5VSUJFRUc0a3E4di1VcnZBcnc?oc=5",
+      "published_at": "2026-12-18T14:53:00+00:00",
+      "ts": 1797605580,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -146,10 +157,10 @@
       ]
     },
     {
-      "id": "42cdabb9528a",
-      "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
+      "id": "de820d00e3f7",
+      "title": "CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xWm5HTWQ2S2xzeU5QS00xVTdHdWxMTDBESEltN2t5eUdxVzlfZnJTbUlnSUQ2ZC1mV3RuTW1FMGY5d3Fnb1pyWFZNLUx4RklvLVE?oc=5",
       "published_at": "2026-12-18T08:00:00+00:00",
       "ts": 1797580800,
       "tags": [
@@ -157,10 +168,10 @@
       ]
     },
     {
-      "id": "de820d00e3f7",
-      "title": "CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris",
+      "id": "e0ae423d11a3",
+      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xWm5HTWQ2S2xzeU5QS00xVTdHdWxMTDBESEltN2t5eUdxVzlfZnJTbUlnSUQ2ZC1mV3RuTW1FMGY5d3Fnb1pyWFZNLUx4RklvLVE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
       "published_at": "2026-12-18T08:00:00+00:00",
       "ts": 1797580800,
       "tags": [
@@ -187,17 +198,6 @@
       "ts": 1797579748,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "2830c4153b06",
-      "title": "Les prix des céréales sont sous pression, ceux du colza peinent à se redresser",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWm5vaHVicG95U2Z0cGNqc1dvY0JrVEVMeTVjXzEzeklic3F1U21zOXpuazBqUzFLVlVKNXBIZncyWlU3SVV3VjZvMno3NUNMTGg0Z0M4dmJmT01HdE5COGNBMlk1alpxTnRfdTFORW9DbGMyVVpZRHdOOVVCNDNCYk43WkxZLTRqMlBZcXJ1MUd5UHNsaHA1ZzV3eUlTSDd1c1lLdk1Oa3dLTzZEanJQbTB3NW5EZ2dMdkFDenA2Nl9yc2c1QnByS1NiRFk4cWxjTUpuZXhlbURxYUxpdlHSAeMBQVVfeXFMTUdCV1NUV3h4eWdpZVFpT2pBOXlwVUM5eUNmZXFDdXktc3lkSTBmT2RRNi1hNlhzNkZTSXFrQ2tCU3JDVjZ5UG9CSW8tSDhOVFlPYjlfVEpjd0tjd1RSY04zZGpCVHhsUkRSYXVGbU1MR1UxODFHRjF1dHhkak1qbUZqZFdXNkdURzFSTzlBS1hlRDZYMHh1dGdYWEh1bWhuTVloZkpmdkJHMTdZTFpvZTV4cjJfLWtxZXFlUDdTWnBqRWR3bDhUVWJCVVBETDhEZG5VSUJFRUc0a3E4di1VcnZBcnc?oc=5",
-      "published_at": "2026-12-18T07:02:24+00:00",
-      "ts": 1797577344,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -471,6 +471,17 @@
       ]
     },
     {
+      "id": "5be3bf5e02f0",
+      "title": "ICE canola futures edge up as weaker Canadian dollar lends support",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNjhpMFJ3OTUwTGdBU09STzNMOUFEa0ZQc0Q5SXlnT3BrRVRvWlY0QVVuZlpEbUxLS05TRDRjOW5OSW5rQnpCZDFTZ1Vnem90YS1tTEpuaVhNREVzeUtpdjRhR0F6cUNacUhLRUdER2UweTNITVAxNHR0WVEzQ3hWejJqbjl4ZUUzekdxWEhTY0xaOEtkcU5QT3NHQ2xrOEJhaTJkczh0SEdoVjdNallTcUQ5eEpsX1p5VHkzUjJvdGdLNk1TS1E?oc=5",
+      "published_at": "2026-12-09T22:00:01+00:00",
+      "ts": 1796853601,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "7ada825f24f8",
       "title": "Les cours du blé et du maïs pris dans un mouvement baissier sur Euronext",
       "source": "La France Agricole",
@@ -488,17 +499,6 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkxZMGhDWk9KeVJTbWtiOVJUdGo1Z2ZxYWZGYXlXVHlwRm1Da2QyQ2xNajZSeklCNFl1NTZvWU1YV18ySU8yT0RHcnFBRGxJamJPVGFKMnV5cUI2c3F1S09KanpUd1VfWmJqYVJXem4tLW9JR3JWd0RIY29hN0dYQVdTejZCMjJlRkFzZVdYcnRJZw?oc=5",
       "published_at": "2026-12-08T08:00:00+00:00",
       "ts": 1796716800,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "72bcc525b40c",
-      "title": "Canola futures weaker Monday morning",
-      "source": "Grainews",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcE40RlZxbnJmSDRhTlJ6bS1kZ0N6OTR6VHExeTltZW9XVlhSTVRVcmVsTVN5eG04M1pDd2hKOW1Mbl81YmhyYlFQYTFFM0owaC1tMk5qa1BMZFZtMlNKZnNMaHJqM2RSWGRhLTRZbDU0MHNEZF9ZSUlieWdTQjNFcER1QQ?oc=5",
-      "published_at": "2026-12-07T14:40:51+00:00",
-      "ts": 1796654451,
       "tags": [
         "COLZA"
       ]
@@ -572,17 +572,6 @@
       ]
     },
     {
-      "id": "7e1914f2cbfe",
-      "title": "Grain Markets Mixed as Traders Await USDA Stocks Report",
-      "source": "Farms.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT1JUWWNwWlhpYkNORFVONVBWMzVUdWdQeHJaal9ZWmFxSXFYMkVZYTNCVk9wbENla3pVQ1JQalhBTjZNYU9NeG00Zmpfdk44ZElZbTdJUXQyRG53U1kwbm9Zb1ZjTXVtSl93blVvR3AzNllpR1B6dmVsUnR4cXBJcTBDN29jVGk2QW1oWVhzYi1yZUl6Y3lhWmdmVFVnY013Z3U0?oc=5",
-      "published_at": "2026-09-28T07:00:00+00:00",
-      "ts": 1790578800,
-      "tags": [
-        "MACRO"
-      ]
-    },
-    {
       "id": "7adb3d2e113b",
       "title": "Grains End Lower Post-WASDE: Is the Rally Over?",
       "source": "AgWeb",
@@ -625,6 +614,17 @@
       "ts": 1788418800,
       "tags": [
         "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "a5c5d41090fa",
+      "title": "Grain prices surge as heat and war risk lift U.S. farm revenues",
+      "source": "AgroLatam",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU3lRaDBXTS1pZnJ2cUJObmNKb0tmbFFNMzhzVTF6cldvc0ZnYzVEcjc5bGh4XzEzb0h6UU51SFhkYi1jU05DN1NBYVdzcEh4Z2dpZ2NxZkVsaTFEWTZ6azlrdHVTbWY4M2t4ZFhLNjZ4ZzAwdGVIMUhENlNWeXJRSXRfbnZzejhEMXJtTXBJeVM0NjQ?oc=5",
+      "published_at": "2026-08-28T07:00:00+00:00",
+      "ts": 1787900400,
+      "tags": [
+        "MACRO"
       ]
     },
     {
