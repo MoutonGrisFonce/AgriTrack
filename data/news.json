@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T20:32:39.397821+00:00",
+  "updated_at": "2026-12-20T21:27:03.002236+00:00",
   "count": 60,
   "items": [
     {
@@ -9,17 +9,6 @@
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVnNmM2hNU1Q3dENEVkVMM0h0eEJOSEtBeVFENXlQTGpVd2lxZkJ3bHdWZE9BVElNbmM3UWlyQ3Nva0s3MHV1M1JPQXMwQmk0RDhHeXJGQzFVTnFoNVNuWUpwMFY5V3AzeFJVT2ZWNVhETlI4c0hFNUYyY1lkZ0dDYXNhcmNJbVBSRi1PeXhvWElsVnBHSzEzNml3WktQMktMTmlwQkR0dG5wNHB2ckV0Tk9JNDhKelRJR2xySDVDQWN5a2EzWndIdXFMX0ozRjZIc2h6MTRoOWV1Z2hyRmFhUUpldWlMR25vdWVJV0cwbng?oc=5",
       "published_at": "2026-12-20T09:39:00+00:00",
       "ts": 1797759540,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "c97a1e0d09f2",
-      "title": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
-      "published_at": "2026-12-20T07:06:57+00:00",
-      "ts": 1797750417,
       "tags": [
         "CÉRÉALES"
       ]
@@ -97,6 +86,17 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSaWVWMldtQ0xvTW9uMTZqclBVTkFia2RybHhVUEV3dVlpR082Y1JqN0lhUl9UT3doVzZaU09KTGVJUjMzcnFfM01aQ3JQLTNzUkE?oc=5",
       "published_at": "2026-12-18T16:35:08+00:00",
       "ts": 1797611708,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "42cdabb9528a",
+      "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
+      "published_at": "2026-12-18T16:35:03+00:00",
+      "ts": 1797611703,
       "tags": [
         "CÉRÉALES"
       ]
@@ -494,17 +494,6 @@
       ]
     },
     {
-      "id": "72bcc525b40c",
-      "title": "Canola futures weaker Monday morning",
-      "source": "Grainews",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcE40RlZxbnJmSDRhTlJ6bS1kZ0N6OTR6VHExeTltZW9XVlhSTVRVcmVsTVN5eG04M1pDd2hKOW1Mbl81YmhyYlFQYTFFM0owaC1tMk5qa1BMZFZtMlNKZnNMaHJqM2RSWGRhLTRZbDU0MHNEZF9ZSUlieWdTQjNFcER1QQ?oc=5",
-      "published_at": "2026-12-07T14:40:51+00:00",
-      "ts": 1796654451,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "47a8a847d238",
       "title": "Record canola acreage in Pacific Northwest",
       "source": "Capital Press",
@@ -558,6 +547,18 @@
       "ts": 1791529200,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "df1865817d56",
+      "title": "Big Harvest Day! Wheat and Canola Harvest 2026",
+      "source": "Farms.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMjhuRktmMmJGY1R5NDAyT29XVDl1SFh2WUdtOHN0T251SDl3ekRBc19Wc01XS0RHbW5jLVY3b1UyckR4X1VMZ2pYU0x4T1lfYjZrZHZ6MVFLbzVkT29PeGdBX2llbXpGMTJTd0swcWN1RV96bzNzNXBPNzROMmtneGtpN3FmT2swRHhRZ2pNRm9reThJNEt5aDRsNWhQLXdiUGJrTg?oc=5",
+      "published_at": "2026-09-29T07:00:00+00:00",
+      "ts": 1790665200,
+      "tags": [
+        "COLZA",
+        "CÉRÉALES"
       ]
     },
     {
