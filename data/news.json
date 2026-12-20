@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:46:12.535147+00:00",
+  "updated_at": "2026-12-20T20:32:39.397821+00:00",
   "count": 60,
   "items": [
     {
@@ -33,17 +33,6 @@
       "ts": 1797729484,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "f6b12af26a69",
-      "title": "Rapeseed Prices Firm in Canada, 19 Dec 2026",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS1YycG9pbzZTVS1QSzctWExyMFh4cmdlbURLQlNNS1NOZHNSSlJVUG1yNWNmbjZhQVNoNFBIN0F4NFVkZndpWEhsZ3h3MFVhcU5sVmV1aWdGWGpTV2liN1Q5RE9PZFlnTGktQnp2UXNVMEZWQ0dYVVN5MWR0OHlYQTg4LUhuVGRiMVFEeEtSblZoaGph?oc=5",
-      "published_at": "2026-12-19T11:13:02+00:00",
-      "ts": 1797678782,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -669,6 +658,17 @@
       "ts": 1787036400,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "e60a3fc77204",
+      "title": "Drought and heat: Twin woes punishing Europe’s economy",
+      "source": "The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd2o2M2hETkZpcENJRndHVk9YdlRFc3d5NnYxeE1VUVo4YlBHbXNSbTVhNTFwQ0xPNFl4OUhvMVpGTzFJQXp5d3NVUmh2b2tNR25uTGF6RlJReXdXX1FBSy1ZS0pjdmNwaHNfMnBLeU9Ha1NIeUl2S0E1MVNlaHRzZUFybGJqekl0RkI4cnh6ek1xTlZYV0NnZV91UGhRY2lxNXBFNVFZSXhMNlJvU0ZaS1ZWUFY5NGxz?oc=5",
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "ts": 1787036400,
+      "tags": [
+        "LOGISTIQUE"
       ]
     }
   ]
