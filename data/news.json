@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T03:17:03.381359+00:00",
+  "updated_at": "2026-12-20T04:06:08.830918+00:00",
   "count": 60,
   "items": [
     {
@@ -33,17 +33,6 @@
       "ts": 1797645600,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "7b28221d63be",
-      "title": "L'action Euronext reprend 1,5 % mais reste sous sa clôture du 16 décembre",
-      "source": "Idéal Investisseur",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOekg3N3RlaWpSYklybUplVjlvcHd0bmVEQUl3WjEteE5KMmtSdnZBVGxVbVpTS0swRW1YZklYaThuelVaQjZhaDA5MmE4bzdLUkctUUhhNkpDQmxwT1ROSVRCX1dja0I3RUozX2g4Y2gweUNlV2V0Q25QanJEYkVIOHdTNEtTNVlGaUV2YVUzN0FtN0F4ZEpMQjdYTmJKUlRrT0tvSmp5eUlXSlQyb181OWpKVVY3bnpxc3NkUDFwbDVsQQ?oc=5",
-      "published_at": "2026-12-18T16:18:00+00:00",
-      "ts": 1797610680,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -245,17 +234,6 @@
       ]
     },
     {
-      "id": "e5d03323cf1e",
-      "title": "L'action Euronext signe la plus forte baisse du CAC 40 en cédant 3 %",
-      "source": "Idéal Investisseur",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT2VHWjd1cWtTbTRGWWtldVYyQ0dBTGppbnRfejlqcW9TQTFxeVpiSDlQb2VRZnk0UFpBQldaS24wXy1FQVZRM0tnYWpyRWhyQkZiOE45Z3hBMlJYR3FTOWViOWd0cmktMzBpZXM0dFM2akpRWnVTUENLRDFNNjJvM2d6RXBwSUVVc0czZGJmMThGdGhkUTZJdlVzRGlHLVdLTU1POW02VU9ZTnUtZUduNS01b3hZczM1SWlrVw?oc=5",
-      "published_at": "2026-12-17T13:58:00+00:00",
-      "ts": 1797515880,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "e3c5af96abe0",
       "title": "Brazil Soybean Oil Basis Pressure Is a Biodiesel Timing Story",
       "source": "StoneX",
@@ -405,6 +383,18 @@
       ]
     },
     {
+      "id": "ecaf5b7c04c9",
+      "title": "Les cours du colza plongent sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUG1tWHd5VXAwTGVDVVBzRHNuX2swcS1fcG5Vc1ltYlowelhDSmN0WXJ3UmRWcnFKR3hYU2J3NnFqb0VieUlTT1g0bnZnbUUwTm5NbVBMMU9CZVltd3lEck5jVmtjNnZrSHAxdHhsN2l1RGJTY0RzVE1Ja3hfckdqaWJiZXViQWRLT19Yb2xvdWdYSElCdWc2Ny1sRzl2TnhyTGk4R1ZBWUFsSERs0gGyAUFVX3lxTE1KLVMwbWpCODVGNk5TcEI0bHBabkttQzhIMnA5aUhadHNyV2pQZTg1djZYTDhFeEhpbklKZVlFZEdKWG5YckpqblVRR0RSYWZRZnQ2MlVhRTZ2MmZ4Qm1TalZUZDZHUmRlaWszajMtWFltaXRKU242RDlsVUJMU3lJand5emVDczlncW9pN04xdklCYTlSbUF5VnFOb0RxVlRnZW0wOTFER3ZIZk5VMlNXeWc?oc=5",
+      "published_at": "2026-12-15T10:14:00+00:00",
+      "ts": 1797329640,
+      "tags": [
+        "COLZA",
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "94feafd78d80",
       "title": "OSU Crop Marketing Specialist Todd Hubbs talks December WASDE, Global Grain Supplies, and 2027 Outlook",
       "source": "Oklahoma Farm Report",
@@ -424,6 +414,19 @@
       "ts": 1797320451,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "1fc55b8d88e8",
+      "title": "Marché des oléagineux du 14 décembre 2026 – Les cours des graines oléagineuses et des huiles encore en repli sur le Cbot comme sur Euronext",
+      "source": "Réussir",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYTNYS1FEa0FLOFlUMW1QNDFsTXl0SE9JODMzQjRmb2FZM0owN091ZHl6S2JobHU1ZmIxNGZHM0lWZFZSdmNzMkYxX2ExMG4wT1JTcDJJZC11anNwU21xVTN5MTNOX3BQTWpYd09zOWt6VzRYdE5FUjJyb1RHWHVWS1F2MGRodTMxMExoalhRa2FoR1RGNmNTbzR4R21qczdTUlhzeU1aWnVRTUFHbW1Kc0xUY3FPSzBzU25Kd2FvNA?oc=5",
+      "published_at": "2026-12-15T07:40:31+00:00",
+      "ts": 1797320431,
+      "tags": [
+        "COLZA",
+        "CÉRÉALES",
+        "MACRO"
       ]
     },
     {
@@ -572,6 +575,17 @@
       ]
     },
     {
+      "id": "7e1914f2cbfe",
+      "title": "Grain Markets Mixed as Traders Await USDA Stocks Report",
+      "source": "Farms.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT1JUWWNwWlhpYkNORFVONVBWMzVUdWdQeHJaal9ZWmFxSXFYMkVZYTNCVk9wbENla3pVQ1JQalhBTjZNYU9NeG00Zmpfdk44ZElZbTdJUXQyRG53U1kwbm9Zb1ZjTXVtSl93blVvR3AzNllpR1B6dmVsUnR4cXBJcTBDN29jVGk2QW1oWVhzYi1yZUl6Y3lhWmdmVFVnY013Z3U0?oc=5",
+      "published_at": "2026-09-28T07:00:00+00:00",
+      "ts": 1790578800,
+      "tags": [
+        "MACRO"
+      ]
+    },
+    {
       "id": "7adb3d2e113b",
       "title": "Grains End Lower Post-WASDE: Is the Rally Over?",
       "source": "AgWeb",
@@ -614,17 +628,6 @@
       "ts": 1788418800,
       "tags": [
         "LOGISTIQUE"
-      ]
-    },
-    {
-      "id": "a5c5d41090fa",
-      "title": "Grain prices surge as heat and war risk lift U.S. farm revenues",
-      "source": "AgroLatam",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU3lRaDBXTS1pZnJ2cUJObmNKb0tmbFFNMzhzVTF6cldvc0ZnYzVEcjc5bGh4XzEzb0h6UU51SFhkYi1jU05DN1NBYVdzcEh4Z2dpZ2NxZkVsaTFEWTZ6azlrdHVTbWY4M2t4ZFhLNjZ4ZzAwdGVIMUhENlNWeXJRSXRfbnZzejhEMXJtTXBJeVM0NjQ?oc=5",
-      "published_at": "2026-08-28T07:00:00+00:00",
-      "ts": 1787900400,
-      "tags": [
-        "MACRO"
       ]
     },
     {
