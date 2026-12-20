@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:54:50.208190+00:00",
+  "updated_at": "2026-12-20T13:41:40.094743+00:00",
   "count": 60,
   "items": [
     {
@@ -427,17 +427,6 @@
       ]
     },
     {
-      "id": "f2e1c7586f49",
-      "title": "Le blé Euronext essaye de rebondir - Terre-net",
-      "source": "Terre-net",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa1RPenhFcGtqcDNkXzlzRmhLSThidXlJREJJWjdoS25HeTBsS3d3cmhJWWd2dTM0ZHRTVnBGd0hIZTRobmYxVzA3UkYxMkx4Qlp4MXE5SlZZbWlacEpqZ1JfS3VLZFZOYWZ0MGhIaWxDLWlCX19pSGZCYjdvcVFjeVJwUWJlS0FiLUphV0hEMEFWUdIBlwFBVV95cUxPZXBwYTJmS3FIMF9GcDNqbDl5SHV4eHRhbTNVSXRVOEk5NkxWU1VRdThuTVJpMGVuS2U0NHFXeW5IRVlDeFlkaEZyMm10RWdyOHVnal94YUdMd2IxdTZJZ09YbnJRTGx0NnR1OElISU5rdFhkRkhSd0RHWUVKWXFaZHVDU1J4ekczMjhDNkpsX1lRa1F0M3Nn?oc=5",
-      "published_at": "2026-12-14T13:00:00+00:00",
-      "ts": 1797253200,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "e3bca93516f3",
       "title": "ICE Canola Futures Correcting Lower",
       "source": "marketscreener.com",
@@ -449,14 +438,26 @@
       ]
     },
     {
-      "id": "2926c0ec61c0",
-      "title": "Les cours du blé et du maïs à contrecourant sur Euronext",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSG1PRXR4SVdqY2c0dmpRUmlzSGl1WVlneUdHd2d3OVE2eXhFY0tFTms3MC1Hd2w2VkR4cDQ0VzlSU1N2X3FjQjlHNERHUFo0eEFQNHpfWVU2cnZQOU1oLTNpNmpwakx3Wm5CbjVlZE9LZTBCU3RwRS03NUo0VWo4SUlDZGNJZTc2ZlJ3SFpkMVVSY0VpT2YwdUYxVnpualdYUk9pNHJuS3pjWjNYTl9UX2dyTDlFVDF3NHZBcHVGSdIBxAFBVV95cUxOQ1hTWnRXVFBuSEpIMU1xcXFVM18yS1ZyM09PWXplckZUVnBTTzdoRUZiQWFtS3pJU3lGWHJXZGtXeTV5dVN4djgxTnRkT0t3UTJZRERhMk9VRkdLS1pOU0Z2Slk4OVBsRG5ETDNqeTkyaTJZYjhlclduS2NSV2wtWHNsS0FERHlScFpfVFVtZ1lSN0hJS05DRTh6YXFTamVwVk5vbjJzaU9uYkZFNlI3R2pjTEd4SmN5SmZid290bWN4Q2VW?oc=5",
-      "published_at": "2026-12-10T10:49:00+00:00",
-      "ts": 1796899740,
+      "id": "68a15d830808",
+      "title": "Le maïs subit des pertes à Chicago après un bilan USDA peu favorable - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcmp0Q3VLZl9hc3Y1dHV5bGpBdXp6NmpWaVRsOGs4S1p1QW5tYUNCTXBWaWJfSlVWZlNPZGgtZnduQ2x2dXoyb0hLcWt0bGZIa05VMnBXb3FvTWpBTjAtMWw1czZlN3daV2ZwdWlYU2lZMXMweldBZm1zWmhSVFpGZC1xLW40UE91d1B1RHJZMm5uM0VzTnNOM0tqNGs2bl8yTGxyZWFLU0hJdEQzLUHSAbMBQVVfeXFMUFZTajlEbnB5SS1nUjJCYnBGTUlzeXp2bjAtNk1fUkw2Y2pDbW96MWhILTFaNG5LWVIyMXgzZjlKeHFkX1BqSTl5Rm9CVDVVX0JEaUFuRXhIM0cxS05LeHZwd0FjQkpHT1dlMDJ1THVFQl9lSW9WeDlZN3dXZEdNaFplYVlEMFVpTHpkLTFiNUhSS01YczlEb3p4dVNqbW1zZWlzMEY0anAtM0tqaTh4TWtFR2c?oc=5",
+      "published_at": "2026-12-11T07:30:00+00:00",
+      "ts": 1796974200,
       "tags": [
-        "CÉRÉALES"
+        "CÉRÉALES",
+        "MACRO"
+      ]
+    },
+    {
+      "id": "5be3bf5e02f0",
+      "title": "ICE canola futures edge up as weaker Canadian dollar lends support",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNjhpMFJ3OTUwTGdBU09STzNMOUFEa0ZQc0Q5SXlnT3BrRVRvWlY0QVVuZlpEbUxLS05TRDRjOW5OSW5rQnpCZDFTZ1Vnem90YS1tTEpuaVhNREVzeUtpdjRhR0F6cUNacUhLRUdER2UweTNITVAxNHR0WVEzQ3hWejJqbjl4ZUUzekdxWEhTY0xaOEtkcU5QT3NHQ2xrOEJhaTJkczh0SEdoVjdNallTcUQ5eEpsX1p5VHkzUjJvdGdLNk1TS1E?oc=5",
+      "published_at": "2026-12-09T22:00:01+00:00",
+      "ts": 1796853601,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -502,6 +503,17 @@
       "ts": 1796284800,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "3af63012c1cb",
+      "title": "Les cours du blé et du maïs perdent du terrain sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYThPWlVDTzF0bUtxNVV1S3Y1LTZiNnVRanB6c2M1SmRaS3ZqSTlCZThBZUtzcFRyMFVJOTBBb1dZc2RieE9xYUNJeXVEcWZ2RUgybDNlVUpOaWFra2hNWEdMWWpldmVrdkUwcFdLVFRCZGFucko2Q3JUODVSZEE1UUVDRlVoUS1XcE9VZFVVaWtyWmprdjZuWGU3QlNTaFM1bjExdnpQcVoteU50ZjFmTTVXOVRwSFpqZXVvbnE0RkZnc2vSAcgBQVVfeXFMTzRkcVZ4TEN0b280Nzd0elh3YmRSUHJtZ1FLZURfelp4Y045X2hOQS1UdUxHME1JcEgxYi03bEczUDREZHlHd0hLUy1kMmE5dUVSVDhxdElXaG81SEJSOFJ0aml5bDktbGZfbWxnSllKZnlUQjNKRXVpSnF0d2xfRUd1MGhDV1BVb3BZRVJCSGYySGdwek5mcHF0Z1QzdEUtOXl6QWZ6eUE3VzZHNkcyTDBuVWlXZlc2aVhjWTRhQnhqREo3SHBvRFo?oc=5",
+      "published_at": "2026-12-03T08:00:00+00:00",
+      "ts": 1796284800,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -658,17 +670,6 @@
       "ts": 1787036400,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "deac8d8ce612",
-      "title": "Indonesia’s transition to B50 biodiesel mandate projected to raise…",
-      "source": "Oils & Fats International",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMEZELTJMVElvSzNZbHJ1Q283dllON1ZDbkVlTXhHTXF5MHU1OVdQZTZ6MkwyYVpsa24yYWpsSDBSYTAxS19UWFlCamFZcC1idWljS3dBdEozQkxkdlIyTkdWRXZpMlhLMnlUVzlUeHk2ZTBEaEpHamJiRDg2ZXBRd0Y4a2RoaXJzMlZ1NTdXb0pDNXRZRlY1YnVXUlQ0aUoxZzQ2QXhRSzdsNHAzWjNyNUJpb2RJNE9Jd2E3MWY2SUQ2VVYwM3hETHliQzNCcDlTdFJCTG5lZlNlRzE4YS1wWXVrajZLa1lobUE?oc=5",
-      "published_at": "2026-08-18T07:00:00+00:00",
-      "ts": 1787036400,
-      "tags": [
-        "BIODIESEL"
       ]
     }
   ]
