@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-21T06:37:25.581337+00:00",
+  "updated_at": "2026-12-21T08:00:22.731487+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "323574fce431",
+      "title": "Rapeseed Prices Firm in Europe, 21 Dec 2026: EUR 0.51/kg FOB",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRnh1cUMtNTEzSGxoVExsaEtVTWlsNG03eGJoR1hTcnd1c28zaTlqVGRiUjRGRkplZVVKTGZIc0l6YWZsYnhrb2otdS1INHVES0FoSnBtRGhOXzRvSmFTU01aMTNyMmk3RlQyRTQwWXcwVm15M2ZSYzl6aGtKR0hUcDg4SEU3blRVdlVNVVZsTTdxbmlkUXB3Yw?oc=5",
+      "published_at": "2026-12-21T07:41:22+00:00",
+      "ts": 1797838882,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "b4f359450c50",
+      "title": "Palm Oil Prices Firm in Europe, 21 Dec 2026",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMjZZUlBkMHZrYW1yZG0tck5mcGJfX29JRFNpU1dDZDlJTTAzZmdSdm5ZU0pCY0xqcnBWOG9rdklmNU9iZGVTWUgweGNSWWhySmhEZEFleHlvaDN4dWNoaVJWZHFUVkFaRkJpTW0ycGNiUWZ2UVFGMzJPdHhfdXhnTTFMTXVNcXd2d19Wcg?oc=5",
+      "published_at": "2026-12-21T06:54:26+00:00",
+      "ts": 1797836066,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
     {
       "id": "da52795e035e",
       "title": "ING relève son objectif de cours sur Euronext",
@@ -11,17 +33,6 @@
       "ts": 1797759540,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "87d46eb2100c",
-      "title": "Palm Oil Prices Firm in Indonesia, 19 Dec 2026",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTnNFTEVTWEtBRXR5ZzFIRGo5aFFaX21QSVF5RnRYUGpBVGRUOVFoZXlQUDR5LUxzellBT2JUdEMxM1BMUGk1VjludTFlV1NTNlh1UWhPdkdIYWU3a2tFc0tXUndxd3p3TXVSbm44aHlfeFJFN3h3UWp0eUZxV0g0WWhSci1fV3FPWUctM19zWFFCbUU?oc=5",
-      "published_at": "2026-12-19T11:12:03+00:00",
-      "ts": 1797678723,
-      "tags": [
-        "BIODIESEL"
       ]
     },
     {
@@ -42,17 +53,6 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmYmktMHd5WnRfMUR4LWVKQlRWLUNyTE5DWFE2NkFWY1c5b2lnY1d2WFYyUUNtYUhDUjZwekhkeE9aLWNsTEljbnM4TG9fVTN4aEZUWnY5QTN3NEVuMmJhbUtIY3p5bVRqUUg1Q3NHOA?oc=5",
       "published_at": "2026-12-18T16:55:00+00:00",
       "ts": 1797612900,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "e0ae423d11a3",
-      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
-      "published_at": "2026-12-18T16:36:44+00:00",
-      "ts": 1797611804,
       "tags": [
         "CÉRÉALES"
       ]
@@ -102,17 +102,6 @@
       ]
     },
     {
-      "id": "de820d00e3f7",
-      "title": "CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xWm5HTWQ2S2xzeU5QS00xVTdHdWxMTDBESEltN2t5eUdxVzlfZnJTbUlnSUQ2ZC1mV3RuTW1FMGY5d3Fnb1pyWFZNLUx4RklvLVE?oc=5",
-      "published_at": "2026-12-18T16:35:00+00:00",
-      "ts": 1797611700,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "2830c4153b06",
       "title": "Les prix des céréales sont sous pression, ceux du colza peinent à se redresser",
       "source": "La France Agricole",
@@ -154,6 +143,18 @@
       "ts": 1797601102,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "6f6c883f69a7",
+      "title": "Le colza tente de maintenir son cap haussier sur Euronext - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQWxLUXdLOEVuaUFvWjFWUmdKcHJUTjl2T0tUdTVUU196eHk3bjhKUlRsLUhtM2phajZtaVpid1dHSFlZVTNxNlA1R3V6Qm9IdGdjcWE4TkFGbDg1anBZU29lQlMxSi1yLXlDbnRqSWtlU2p3UDZNYUY0aHA1cE41dFl4MkVkRk02MHJocWZOdW1OUXQyc3pacXg0QWRtVm94WTVCNGxLdUZQZ9IBrwFBVV95cUxPT293Y3RhSTJiaVZQWHZMYXFoRHB3aFFzaXhvMHlHNmJqR0RoeTNDZEdJZUUwTzE1cmNyQXROZ0ZyRUtDS243aGhwN21VS2dITUx0RmU5WTNueEpQUExrZlYyeVgzLWk5MExXUTUzODk3NUNKazllWWxNRDU0a1NUNm1iSldndnM2OTdrOGdERm5oWnpic0RKV2lxQThWa1g5OThyNG5Rb0ZjM3dBMlFV?oc=5",
+      "published_at": "2026-12-18T13:05:00+00:00",
+      "ts": 1797599100,
+      "tags": [
+        "COLZA",
+        "CÉRÉALES"
       ]
     },
     {
@@ -269,9 +270,20 @@
       ]
     },
     {
+      "id": "f63d7f6c2e6d",
+      "title": "Embellie sur le marché du colza",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUWNyTGZFcjhiVXBBRmpfRnZfeTczcDVWbG16NVdMU20xZUs4NnBLUVpENzNMLVZJcjdlN2pzZGVJYmFXVzVLVDNtT2hGeENRd3FQQmxELV9xcTM2dmw1dDlOcDdaSFNrcTdvazZXeTFrYTRoWlhtN2hVbGVoYmxOZk1kaFZDS3RRSVFtTWhpN3RrSjFSdmh2TlhSWG1nNUV20gGmAUFVX3lxTE9tZklJZmE3dG9aS1E3QUpDbzJwRUZ3YXVMNnY4clo1MzZkZ0pzTUdMTzBwbS1Ob3RfVUczOG9WeTZYczRJRi1fTlJvMXRCYWNQVWhiWEN6bEFrTmVkdnI0YmNXNy1jZENTb1lvQ0ZJRHNaX01mclJfdGJhdmlEV0hKNGN2UlRDU1FTSS1JYjBvZ2RJMUZJbU5UcVQxMUdacHZ6eGZZa1E?oc=5",
+      "published_at": "2026-12-17T11:01:00+00:00",
+      "ts": 1797505260,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "09df2ec8b5d1",
       "title": "Marché des oléagineux du 16 décembre 2026 – Des marchés des oléagineux toujours orientés à la baisse",
-      "source": "reussir.fr",
+      "source": "Réussir",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaFRWTDRoTm4zbDlIOGlKTU9qYm1BNnBRVFlybXNucDFhckN6Wm1DZlJBcktiMDl5MGE1ZDlGOTVFa1VsemhmdndUaDJFMHdTZjFWbGtwOU5sX1FtSER3Vl90NkI2U01xd214RmdNNlhYeEZERUp4bWdzLUpyTU1jRmFOZEg3ODRGVzVCSDhuelZJZUdnMGQ5NlpvTHR4Q0dLTWRuTXRackJWWE5sQXVCTU11R1hpSzhLRXZWekVB?oc=5",
       "published_at": "2026-12-17T10:41:02+00:00",
       "ts": 1797504062,
@@ -472,18 +484,6 @@
       ]
     },
     {
-      "id": "f76093330529",
-      "title": "USDA Reports Leave Grain Markets Moving Sideways as Oklahoma Growers Weigh Wheat and ARC/PLC Decisions",
-      "source": "Oklahoma Farm Report",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByOUdEelJXSjMxeFJpektNUkZJRVQxR1FLbW1adXhtLWlseV9TREVuT2c3cjJiaVVWMkhEWW5Ua2paOEwtdk9qMlNYX2hEVmJKOWJnZFVVX3dQTXAyNnpZ?oc=5",
-      "published_at": "2026-12-04T18:50:54+00:00",
-      "ts": 1796410254,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
       "id": "47a8a847d238",
       "title": "Record canola acreage in Pacific Northwest",
       "source": "Capital Press",
@@ -560,18 +560,6 @@
       "ts": 1791529200,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "df1865817d56",
-      "title": "Big Harvest Day! Wheat and Canola Harvest 2026",
-      "source": "Farms.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMjhuRktmMmJGY1R5NDAyT29XVDl1SFh2WUdtOHN0T251SDl3ekRBc19Wc01XS0RHbW5jLVY3b1UyckR4X1VMZ2pYU0x4T1lfYjZrZHZ6MVFLbzVkT29PeGdBX2llbXpGMTJTd0swcWN1RV96bzNzNXBPNzROMmtneGtpN3FmT2swRHhRZ2pNRm9reThJNEt5aDRsNWhQLXdiUGJrTg?oc=5",
-      "published_at": "2026-09-29T07:00:00+00:00",
-      "ts": 1790665200,
-      "tags": [
-        "COLZA",
-        "CÉRÉALES"
       ]
     },
     {
@@ -672,6 +660,17 @@
       "ts": 1787036400,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "e60a3fc77204",
+      "title": "Drought and heat: Twin woes punishing Europe’s economy",
+      "source": "The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd2o2M2hETkZpcENJRndHVk9YdlRFc3d5NnYxeE1VUVo4YlBHbXNSbTVhNTFwQ0xPNFl4OUhvMVpGTzFJQXp5d3NVUmh2b2tNR25uTGF6RlJReXdXX1FBSy1ZS0pjdmNwaHNfMnBLeU9Ha1NIeUl2S0E1MVNlaHRzZUFybGJqekl0RkI4cnh6ek1xTlZYV0NnZV91UGhRY2lxNXBFNVFZSXhMNlJvU0ZaS1ZWUFY5NGxz?oc=5",
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "ts": 1787036400,
+      "tags": [
+        "LOGISTIQUE"
       ]
     }
   ]
