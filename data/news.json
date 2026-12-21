@@ -1,14 +1,25 @@
 {
-  "updated_at": "2026-12-21T15:54:36.452725+00:00",
+  "updated_at": "2026-12-21T16:34:26.573562+00:00",
   "count": 60,
   "items": [
     {
-      "id": "0a3f27c83c3f",
-      "title": "ICE Canada Morning Comment: Comparable oils underpin canola",
-      "source": "Country Guide",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYlk5dXZ4ekhrNkJvV0hxQlJMNlRGNzVvTGlNS05jSllnWS1hcURDQUZfUFYwdGNWd3JGNnU5Qk9IUmh2Um1QaTV4RllmM0dnX0dHUEdsTlRIeG9FeU5zMFZFRlRZMjQ1UWRvbFU1TF9KR25kWDQyYTJUbHRQVEpBRXhBTm5zZWJVSXRXYTZabDNkb3hLdVZ0NnRPSHpNWHVxUFdyOQ?oc=5",
-      "published_at": "2026-12-21T14:20:15+00:00",
-      "ts": 1797862815,
+      "id": "526684dbe772",
+      "title": "ICE Midday: Canola moving upward to start new week",
+      "source": "Canadian Cattlemen",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOallUdHFNOG14cHExTnNxSXZWX0htQ0tmanhhM05FTEE2S1lGNVhpY2dTSV90VUhKaEFmSWZfMTlnR041dUx2cG5PX3NBUmpVdzgwNXpucDV5OWNYZng1UVVudWNIN1FyalFJN2dRclhreGJSa2FKb0c2TlVLQUZYMzQwdVBMc193VWhtUE5YRnZkZElxV0dXcVFXSlZYdw?oc=5",
+      "published_at": "2026-12-21T16:15:47+00:00",
+      "ts": 1797869747,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "922770ff5177",
+      "title": "ICE Canada Morning Comment: Comparable oils underpin canola - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUmVyUmZ1RkpicDhVY1ZtMWlOdkNWcUo0amh0eGlzbDJSbGI3bjNSU3MxWEY1cUtnZXNHbVEwWXZLYVhkYmRNOG14LVA5dzJoLWJWcDZRemRSMVJLUWdyMC0wdnFCSU5Hb2ZhRGhPdDBhYkhOUkwwVGlTbE5QRnluQWI5NlRQTG83am5RaUZfZ0R0emRTT29pVjBwaUpOYWxRaXRaNFdsZTVFd3M?oc=5",
+      "published_at": "2026-12-21T14:19:56+00:00",
+      "ts": 1797862796,
       "tags": [
         "COLZA"
       ]
@@ -31,6 +42,17 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd0pBVUU2LURPajV0a1QxUldwc0k5SW9nWFo1ckdweVpWeXFiaFZ5cVJJV19hb2dQOUVmdmYzeGQ3NEMtb05yWEwyeTNocm9QOWgxQ1J3YjhQWmhKMDVUUnFmX1FaM3FBWHBYZHVHek5Cc2NKQkJaYWNYbEVpM2o1STNiLXA1MElqNkJRaFBYMU5Vbk52MGc?oc=5",
       "published_at": "2026-12-21T13:40:25+00:00",
       "ts": 1797860425,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "c83d3516b765",
+      "title": "Le colza conserve sa dynamique positive - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTEpzT0IzQjZKOVlvOVVIQW1kTTdMZDR2R21FX3pxSVRhSXYtNVhUZEpqT2lrYUlUdzkzZ0xsMEwzNTl4VDU0ejlUbEwzWUZWTGdkZ0tDbGpfSzR4RjZwS3dXMkFOUHpDQXBndEVrUEM4RTJwU3VleXMxZVk5WGxUc0VjS2haWU5rY2h2c3Z6eUpLdUFSdlpPVlg2bVBlNmx3R2fSAacBQVVfeXFMTmtXdnVkSXl6U2w0M3dmQmhqOS1GenlaZ0tqZFQ1VmRaT2VITjVoZzRMakJiTjY1UmpueU1UeGowWDM0ZXQ2bzQxZlhLeTJlTW1MSGhIcUx4Z1MzaWJ2VTd5RU9UUl84S3Y2emEwbGlfZU9TZ0xoSUJVbUFWcEJHUjUwcVY1V25tNVRjX19PVWpTWEdQUThOdExNQzRwdHlpOGlCYjZzcHM?oc=5",
+      "published_at": "2026-12-21T13:10:00+00:00",
+      "ts": 1797858600,
       "tags": [
         "COLZA"
       ]
@@ -135,23 +157,34 @@
       ]
     },
     {
+      "id": "59c3dfa52a8e",
+      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
+      "published_at": "2026-12-20T08:00:00+00:00",
+      "ts": 1797753600,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "e0ae423d11a3",
+      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
+      "published_at": "2026-12-20T08:00:00+00:00",
+      "ts": 1797753600,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "f2d16cd13f44",
       "title": "Action Euronext N.V. | Cours ENX Bourse Euronext Paris",
       "source": "Zonebourse",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmYmktMHd5WnRfMUR4LWVKQlRWLUNyTE5DWFE2NkFWY1c5b2lnY1d2WFYyUUNtYUhDUjZwekhkeE9aLWNsTEljbnM4TG9fVTN4aEZUWnY5QTN3NEVuMmJhbUtIY3p5bVRqUUg1Q3NHOA?oc=5",
       "published_at": "2026-12-18T16:55:00+00:00",
       "ts": 1797612900,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "d31ebf8a2391",
-      "title": "Euronext, Cours Action ENX, Bourse Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSaWVWMldtQ0xvTW9uMTZqclBVTkFia2RybHhVUEV3dVlpR082Y1JqN0lhUl9UT3doVzZaU09KTGVJUjMzcnFfM01aQ3JQLTNzUkE?oc=5",
-      "published_at": "2026-12-18T16:35:08+00:00",
-      "ts": 1797611708,
       "tags": [
         "CÉRÉALES"
       ]
@@ -174,17 +207,6 @@
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWm5vaHVicG95U2Z0cGNqc1dvY0JrVEVMeTVjXzEzeklic3F1U21zOXpuazBqUzFLVlVKNXBIZncyWlU3SVV3VjZvMno3NUNMTGg0Z0M4dmJmT01HdE5COGNBMlk1alpxTnRfdTFORW9DbGMyVVpZRHdOOVVCNDNCYk43WkxZLTRqMlBZcXJ1MUd5UHNsaHA1ZzV3eUlTSDd1c1lLdk1Oa3dLTzZEanJQbTB3NW5EZ2dMdkFDenA2Nl9yc2c1QnByS1NiRFk4cWxjTUpuZXhlbURxYUxpdlHSAeMBQVVfeXFMTUdCV1NUV3h4eWdpZVFpT2pBOXlwVUM5eUNmZXFDdXktc3lkSTBmT2RRNi1hNlhzNkZTSXFrQ2tCU3JDVjZ5UG9CSW8tSDhOVFlPYjlfVEpjd0tjd1RSY04zZGpCVHhsUkRSYXVGbU1MR1UxODFHRjF1dHhkak1qbUZqZFdXNkdURzFSTzlBS1hlRDZYMHh1dGdYWEh1bWhuTVloZkpmdkJHMTdZTFpvZTV4cjJfLWtxZXFlUDdTWnBqRWR3bDhUVWJCVVBETDhEZG5VSUJFRUc0a3E4di1VcnZBcnc?oc=5",
       "published_at": "2026-12-18T14:53:00+00:00",
       "ts": 1797605580,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "e66ea68f7158",
-      "title": "ICE canola dips lower",
-      "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vQmdqTDNKYnpBOEV5VXJ2djEyR1lwM1gyX29icVRMTHJCUy0zRW1BNlNPQl9qSXI5Z3JNT1Rtc2tKTXRWUWIzR1Z3S0hQWWxyenhNcC1mdEw5NThSVC1QdWh3dndReGRaN1JIRmExSlJBSGhmMFpKeVc2Yw?oc=5",
-      "published_at": "2026-12-18T14:06:04+00:00",
-      "ts": 1797602764,
       "tags": [
         "COLZA"
       ]
@@ -268,10 +290,10 @@
       ]
     },
     {
-      "id": "1fbed069ecda",
-      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
+      "id": "d31ebf8a2391",
+      "title": "Euronext, Cours Action ENX, Bourse Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSaWVWMldtQ0xvTW9uMTZqclBVTkFia2RybHhVUEV3dVlpR082Y1JqN0lhUl9UT3doVzZaU09KTGVJUjMzcnFfM01aQ3JQLTNzUkE?oc=5",
       "published_at": "2026-12-18T08:00:00+00:00",
       "ts": 1797580800,
       "tags": [
@@ -292,32 +314,10 @@
       ]
     },
     {
-      "id": "8e1358f9d8a0",
-      "title": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
+      "id": "1fbed069ecda",
+      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZGRqT0RwNDhIdzJYcEN1XzdPa3VfRzlGcmI0OGlhOHk3aVJjdUU5aDE3NUVJS0g5aUdHR3dCaTQtSW9xeVFLUFZCcHVNVkRY?oc=5",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "ts": 1797580800,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "59c3dfa52a8e",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "ts": 1797580800,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "de820d00e3f7",
-      "title": "CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xWm5HTWQ2S2xzeU5QS00xVTdHdWxMTDBESEltN2t5eUdxVzlfZnJTbUlnSUQ2ZC1mV3RuTW1FMGY5d3Fnb1pyWFZNLUx4RklvLVE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
       "published_at": "2026-12-18T08:00:00+00:00",
       "ts": 1797580800,
       "tags": [
@@ -426,18 +426,6 @@
       ]
     },
     {
-      "id": "553cd7d70217",
-      "title": "Le cours du colza continue de dévisser sur Euronext",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeGtIb3pRdVFqOEI3VlhlSzRTQmdjM1NRc05tTVhTTDA1SGNVbVJzSUd1cTJGX2JabUJWbUpqLXFfRmN5WkFINW5tLTg1eU40QjgzMkRXOUh0VFVEdVRhbElQWTY5ejFybXhGb2Ewd1Iyd3NKM3BLMkVkSTZNTUJCSzBTSEJyWkpqWTJ4QU5fZmtRWnhEcUgyaW9qLVBnWkxwQUZ0OEpoTnd6blkySHJEdzVLUmhkR095UWNz0gHAAUFVX3lxTFBJS21HNDIzeDFyMDZ5eDRBNlVBV3d1ck9FVnFZMEMtaHZsaE9hcUkwcmMxRlZBS3ExY0FBYk5MbTE1d3k4d2QwZmVfNE5aT0trNllnLTlCb3FPZmc5QzZXcVNKOEVOOVBsVTc3TEMxcGhhMHlqN0lzek5lZXlXSkZ2MEkzdUhfWFgyYWxCN3JmTGU0cFh0QUNnUzI1MXJLckRlMmNGbGhzZ3lrSnNTNWdsUGNvX3VQYXNrdUlSZUt4cA?oc=5",
-      "published_at": "2026-12-16T10:32:39+00:00",
-      "ts": 1797417159,
-      "tags": [
-        "COLZA",
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "5ce7b314e952",
       "title": "Les prix du blé et du maïs évoluent peu sur Euronext",
       "source": "La France Agricole",
@@ -538,6 +526,17 @@
       ]
     },
     {
+      "id": "54b2b5d2668e",
+      "title": "Canola futures correcting higher Tuesday morning",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkxZMGhDWk9KeVJTbWtiOVJUdGo1Z2ZxYWZGYXlXVHlwRm1Da2QyQ2xNajZSeklCNFl1NTZvWU1YV18ySU8yT0RHcnFBRGxJamJPVGFKMnV5cUI2c3F1S09KanpUd1VfWmJqYVJXem4tLW9JR3JWd0RIY29hN0dYQVdTejZCMjJlRkFzZVdYcnRJZw?oc=5",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "ts": 1796716800,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "f76093330529",
       "title": "USDA Reports Leave Grain Markets Moving Sideways as Oklahoma Growers Weigh Wheat and ARC/PLC Decisions",
       "source": "Oklahoma Farm Report",
@@ -581,17 +580,6 @@
       "tags": [
         "BIODIESEL",
         "MACRO"
-      ]
-    },
-    {
-      "id": "954cd0b92655",
-      "title": "Final Canola Harvest Estimates",
-      "source": "Pullman Radio",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByWExvQ0tuYzc2SmZNdE83Qm5oaGFIMWk2Zzg4Xzc0WDVGd0t0VFJSblpTX1d6bEhfRUMtcWtZdmtlaGxyUWZjZll4TGtRZTg4eDJhdWZVX081Q1dLeEdQR2JIMzRudkU?oc=5",
-      "published_at": "2026-10-09T07:00:00+00:00",
-      "ts": 1791529200,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -648,6 +636,17 @@
       "ts": 1788418800,
       "tags": [
         "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "a5c5d41090fa",
+      "title": "Grain prices surge as heat and war risk lift U.S. farm revenues",
+      "source": "AgroLatam",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU3lRaDBXTS1pZnJ2cUJObmNKb0tmbFFNMzhzVTF6cldvc0ZnYzVEcjc5bGh4XzEzb0h6UU51SFhkYi1jU05DN1NBYVdzcEh4Z2dpZ2NxZkVsaTFEWTZ6azlrdHVTbWY4M2t4ZFhLNjZ4ZzAwdGVIMUhENlNWeXJRSXRfbnZzejhEMXJtTXBJeVM0NjQ?oc=5",
+      "published_at": "2026-08-28T07:00:00+00:00",
+      "ts": 1787900400,
+      "tags": [
+        "MACRO"
       ]
     },
     {
