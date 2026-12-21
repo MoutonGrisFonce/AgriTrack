@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-21T13:13:43.806800+00:00",
+  "updated_at": "2026-12-21T14:14:03.754361+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "df5985f84527",
+      "title": "ICE Canadian Canola Board Margin Index Close — Dec. 18",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd0pBVUU2LURPajV0a1QxUldwc0k5SW9nWFo1ckdweVpWeXFiaFZ5cVJJV19hb2dQOUVmdmYzeGQ3NEMtb05yWEwyeTNocm9QOWgxQ1J3YjhQWmhKMDVUUnFmX1FaM3FBWHBYZHVHek5Cc2NKQkJaYWNYbEVpM2o1STNiLXA1MElqNkJRaFBYMU5Vbk52MGc?oc=5",
+      "published_at": "2026-12-21T13:40:25+00:00",
+      "ts": 1797860425,
+      "tags": [
+        "COLZA"
+      ]
+    },
     {
       "id": "d8b872398196",
       "title": "Rapeseed Prices Fall in Europe, 21 Dec 2026",
@@ -20,6 +31,17 @@
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3TlNEMmNHX3FoQzJMR1IzUDZGa050VUpyMDhEa1RxeW90ZXlTdWRzakNPZHlTOTNCQ1otR1R3bWp0M1htNENLN3dBdEFQZWRiUDJGcThyWmRGWTUzM1VLbDFibFZlY2lrUlZjQV9zQUlacGRrSE1XR2d0MVA?oc=5",
       "published_at": "2026-12-21T12:04:17+00:00",
       "ts": 1797854657,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "500af7d1099e",
+      "title": "EU could import a record 8.3 mln tons of rapeseed in MY 2027/28",
+      "source": "УкрАгроКонсалт",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNDBaZlUzUjI4aEJ6YWRlNVlveWtKTU5fMzFUVFVSbmhKWGYxcks1ODMybkI5TEdCUnRpcTJKZVh4cmY2dURwdExtd2QwU2ZEc0Z2QzBnSmUzVFlROWFsQkE1M2ttRV9pQmJlOTBYeHdNVmR3eHpKMEpxZFVOcFgzeDJvc2did3hONWp0OTlNS1B1VGFaNDlUMm5WWkdxRHZi?oc=5",
+      "published_at": "2026-12-21T10:16:05+00:00",
+      "ts": 1797848165,
       "tags": [
         "COLZA"
       ]
@@ -97,6 +119,17 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSaWVWMldtQ0xvTW9uMTZqclBVTkFia2RybHhVUEV3dVlpR082Y1JqN0lhUl9UT3doVzZaU09KTGVJUjMzcnFfM01aQ3JQLTNzUkE?oc=5",
       "published_at": "2026-12-18T16:35:08+00:00",
       "ts": 1797611708,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "4cb05ecfa8b0",
+      "title": "Les cours du blé et du maïs progressent sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaFZBUXRJRGxHMHhXRm9ZTVdxYnQ5SWFMZ2VBVE1DX3lyRkNJYzU4ZE51NDJXTmp1cDR2V19odkRVTi1VMGU4UEZlYkljTTkwZHh4Y3N6c0FIR0x4M3JkdmgyWHFGVjhleTNwaXRIeVAwMnRPLVN5bTBpdkc2YkM0M0ZLV01zcUU0Y3l2X08tbXVNdklVYnMxNW5qemNTRlVQZXZrUkdPeVozQnBPcWlPd1ZPTkh1VkxCNEHSAb8BQVVfeXFMT3ctVWJtUWRUbm1ZanNOajNpeXRlWG9Bb19xWFVndElZeEtUSURNQm1LMVRMa0ZSWUVScTRlQVZZYnpMSUpEQ1pxSTdKNEtWbWhicDFBc0R2VXgtTE94bmxyTlN6SElJSDNxcG9PYTFmMjZZYlF5LXh2MlB2OVYxaFA4OGpXVmJjSWtQaVlVQlNUMmhqclFCTlgyOXpoZEUzeV9EUG0wekpreTRSMXI4SzVkZFZEU1Z5LUZwTGpfRXc?oc=5",
+      "published_at": "2026-12-18T15:24:00+00:00",
+      "ts": 1797607440,
       "tags": [
         "CÉRÉALES"
       ]
@@ -461,28 +494,6 @@
       ]
     },
     {
-      "id": "f9861ea39806",
-      "title": "Crop Market Update: Todd Hubbs Digs Into Acreage Shifts, Drought Impacts, and Global Grain Markets",
-      "source": "Oklahoma Farm Report",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNkxKa1NOUDNLaVlISFhsVmd3OHBIelA3R3B1alVsOGg3Yi1iOUI2Wjl2QWpDVHRHZGMwVVZOM1dzWWNjVGI5ZGNMU0hFV181dV8yWk9GV0VZWDdNbGMwb3YzWGh3a3dQUUhNU1B3aU5LNko2LWRqYUVnZ2RXWmZhNlNKbUh5aFByaWdiODlhSVlLWkxfM28wY0lVSzdZZHNGOXF5QV9lN09oUUoxWXp2V2x1S01TYlhIbDZCbkJ5NWhQVGhUR01FSHdFUmdGbWV1OU51bXlzdHdHZTZCOEpJ?oc=5",
-      "published_at": "2026-12-14T23:47:38+00:00",
-      "ts": 1797292058,
-      "tags": [
-        "LOGISTIQUE"
-      ]
-    },
-    {
-      "id": "e3bca93516f3",
-      "title": "ICE Canola Futures Correcting Lower",
-      "source": "marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVHVNczh2emMzTUtWeUFIVEk0YUx6Tmt3UzhNUm9zNkFQUHRvUVFxZzlETkE2eEZkWXlRRTlxSEtNdnNzMmZsMGlSV04xRERJWDVnUVFKeldTaXJJUzFZYkVUOXdnU2FWcl9fM2RVZU9BNzFhVE5sV3pVdHNHNFFXNDhNWTVZTVZYSEdUdEFOTS1IQQ?oc=5",
-      "published_at": "2026-12-11T08:00:00+00:00",
-      "ts": 1796976000,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "68a15d830808",
       "title": "Le maïs subit des pertes à Chicago après un bilan USDA peu favorable - Terre-net",
       "source": "Terre-net",
@@ -492,17 +503,6 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
-      ]
-    },
-    {
-      "id": "2926c0ec61c0",
-      "title": "Les cours du blé et du maïs à contrecourant sur Euronext",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSG1PRXR4SVdqY2c0dmpRUmlzSGl1WVlneUdHd2d3OVE2eXhFY0tFTms3MC1Hd2w2VkR4cDQ0VzlSU1N2X3FjQjlHNERHUFo0eEFQNHpfWVU2cnZQOU1oLTNpNmpwakx3Wm5CbjVlZE9LZTBCU3RwRS03NUo0VWo4SUlDZGNJZTc2ZlJ3SFpkMVVSY0VpT2YwdUYxVnpualdYUk9pNHJuS3pjWjNYTl9UX2dyTDlFVDF3NHZBcHVGSdIBxAFBVV95cUxOQ1hTWnRXVFBuSEpIMU1xcXFVM18yS1ZyM09PWXplckZUVnBTTzdoRUZiQWFtS3pJU3lGWHJXZGtXeTV5dVN4djgxTnRkT0t3UTJZRERhMk9VRkdLS1pOU0Z2Slk4OVBsRG5ETDNqeTkyaTJZYjhlclduS2NSV2wtWHNsS0FERHlScFpfVFVtZ1lSN0hJS05DRTh6YXFTamVwVk5vbjJzaU9uYkZFNlI3R2pjTEd4SmN5SmZid290bWN4Q2VW?oc=5",
-      "published_at": "2026-12-10T10:49:00+00:00",
-      "ts": 1796899740,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -525,17 +525,6 @@
       "ts": 1796813400,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "54b2b5d2668e",
-      "title": "Canola futures correcting higher Tuesday morning",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkxZMGhDWk9KeVJTbWtiOVJUdGo1Z2ZxYWZGYXlXVHlwRm1Da2QyQ2xNajZSeklCNFl1NTZvWU1YV18ySU8yT0RHcnFBRGxJamJPVGFKMnV5cUI2c3F1S09KanpUd1VfWmJqYVJXem4tLW9JR3JWd0RIY29hN0dYQVdTejZCMjJlRkFzZVdYcnRJZw?oc=5",
-      "published_at": "2026-12-08T08:00:00+00:00",
-      "ts": 1796716800,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -670,6 +659,17 @@
       "ts": 1787122800,
       "tags": [
         "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "70a21e139cef",
+      "title": "Canola harvest begins in North Dakota",
+      "source": "AgUpdate",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlkwckl6dHRKdTVrNjRVeTFFVnJqNTJ3bDZWWHR2NGpleWk0VnhMVFdmc2V6dDJOcWx2blJLNjZ3YnhwM0lnTnJwWFF2WGMtQ2FOSGFMMUZqdFpLWWVDb1gtTHFFNXNCakRlakdfR09lc2k2OUJjZXVGMElYX2lZWWxYTWMzdXM0VW5RVUJUaWRoNTZkV2hGVnphcUZmUUNUOHRz?oc=5",
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "ts": 1787036400,
+      "tags": [
+        "COLZA"
       ]
     }
   ]
