@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T00:06:31.813495+00:00",
+  "updated_at": "2026-12-21T01:33:32.863796+00:00",
   "count": 60,
   "items": [
     {
@@ -11,17 +11,6 @@
       "ts": 1797759540,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "87d46eb2100c",
-      "title": "Palm Oil Prices Firm in Indonesia, 19 Dec 2026",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTnNFTEVTWEtBRXR5ZzFIRGo5aFFaX21QSVF5RnRYUGpBVGRUOVFoZXlQUDR5LUxzellBT2JUdEMxM1BMUGk1VjludTFlV1NTNlh1UWhPdkdIYWU3a2tFc0tXUndxd3p3TXVSbm44aHlfeFJFN3h3UWp0eUZxV0g0WWhSci1fV3FPWUctM19zWFFCbUU?oc=5",
-      "published_at": "2026-12-19T11:12:03+00:00",
-      "ts": 1797678723,
-      "tags": [
-        "BIODIESEL"
       ]
     },
     {
@@ -86,17 +75,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
       "published_at": "2026-12-18T16:35:03+00:00",
       "ts": 1797611703,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "de820d00e3f7",
-      "title": "CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xWm5HTWQ2S2xzeU5QS00xVTdHdWxMTDBESEltN2t5eUdxVzlfZnJTbUlnSUQ2ZC1mV3RuTW1FMGY5d3Fnb1pyWFZNLUx4RklvLVE?oc=5",
-      "published_at": "2026-12-18T16:35:00+00:00",
-      "ts": 1797611700,
       "tags": [
         "CÉRÉALES"
       ]
@@ -372,17 +350,6 @@
       ]
     },
     {
-      "id": "929383c819cb",
-      "title": "Global grain markets face pressure amid peak export season",
-      "source": "Agriland",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdDFFeEdDZmxTVjRPUG1mR19VM0ZpZEoySVNhOG4zbDl2Y3NZVW11MGxZbnRpSUpGT293ZktZRzQ1WGV0czdhdjNmZGd3Y3dlVWlEZnR5ZnJadHlnUXRoRUlvRDVhLUpreUpyZTZycmRFaFRRUnd4X3p1dWQ2OEhyQjVYOGlFT3hGY2RJbDZudmpoaUE1Q1BoanZpZDY?oc=5",
-      "published_at": "2026-12-15T13:00:00+00:00",
-      "ts": 1797339600,
-      "tags": [
-        "MACRO"
-      ]
-    },
-    {
       "id": "744917a4e77d",
       "title": "Sur Euronext, les cours du blé et du maïs subissent la pression du marché américain",
       "source": "La France Agricole",
@@ -527,6 +494,18 @@
       ]
     },
     {
+      "id": "06b4f18b7cd1",
+      "title": "Wheat Market: Euronext Above EUR 230/t, Black Sea Talks, WASDE Impact",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMGdvYWR3elgwdExKTXdmbnJNUV9QV200SDlycHd2dGZuc09yVy1MOEZUR3BKN2ItOHh5UkNoaEFzV3NWczkxR0JmbWUzTDV5VkNTcm10VkYzd3FjUmt5WnFoNVBvMmdmdlFEbE01MVNVRkZqdVMzcmdaeDZZby1faks2M3RkWExSMTVNd3J2cHd2SVFSMlZiS1B3Mzg?oc=5",
+      "published_at": "2026-11-11T08:00:00+00:00",
+      "ts": 1794384000,
+      "tags": [
+        "CÉRÉALES",
+        "MACRO"
+      ]
+    },
+    {
       "id": "c7b6ac25c394",
       "title": "Brazil Biodiesel Outlook: B16 Mandate Likely Delayed Until August 2027 as Diesel Subsidies and El Niño Raise I",
       "source": "AgroLatam",
@@ -547,6 +526,17 @@
       "ts": 1792047600,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "f7ae0a8465dd",
+      "title": "Little League® Europe and Africa Region Director, Beata Kaszuba-Baker, Inducted into Arizona State University Athletics Hall of Fame",
+      "source": "Little League",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZ2NnUy1ScElJaEpDOVBZTHRqTEZMVlpGRlRuY2x1cUtzZjdlZWFidDh3cUk3Zkp2UDg5bGdUbzRlUXJEZV80dnRlcW9ZdmJlREFSaExaUF9ZTkJ4REZYSkhRVi1HbzY1NFEwemF3cTQwZGkzMDdaT2lyRjU2N0JtWHNmN2J4VUZHSldIc09uUkJJZF9pdW5pTU8wQ0RFYkhFenBlRnBwZ0VzWHhwdkhrV1dNT3c0UjNIRXVXRmRCN2QzdTY1cTFsZHJqeThXQlR0SkozMUVHX0RUOGd2czZiczdkV3NobG5aeUdDaFJxUXhHZ1BJNXlv?oc=5",
+      "published_at": "2026-10-12T07:00:00+00:00",
+      "ts": 1791788400,
+      "tags": [
+        "BIODIESEL"
       ]
     },
     {
@@ -670,6 +660,17 @@
       "ts": 1787036400,
       "tags": [
         "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "b7fb1990bfe7",
+      "title": "Canola Futures Chart & Price — ICEUS:RS1!",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTGVFRW9uRFZCcy1PR2IwTUZxdUJ2NlBxM3Jmb1NFQlhza0xNZk1ocFRHcWVDOGtnTmp2MmJWRlJ4T25SZnZyeU1iUUpJcTNEYnRwMHZub3VOOUU?oc=5",
+      "published_at": "2026-08-17T07:00:00+00:00",
+      "ts": 1786950000,
+      "tags": [
+        "COLZA"
       ]
     }
   ]
