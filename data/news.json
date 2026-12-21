@@ -1,14 +1,25 @@
 {
-  "updated_at": "2026-12-21T12:13:08.066095+00:00",
+  "updated_at": "2026-12-21T13:13:43.806800+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "d8b872398196",
+      "title": "Rapeseed Prices Fall in Europe, 21 Dec 2026",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd0hpWEVvNHVDdDQ3cVo2WG1KNkg5Vkl0eVhRZDJvaFdBYUNXaU1ETFFKcmRUM3lLZU5lcmphSW96VDhCMWhzSGx3Wk5ka2E4MVVYQlVHV0Jzc0lTTGE5bTRMOFdUalZuOGRqZmd3MEpmUjNHeUluTVZLRWFuRG9JaGFOLWdoSjZzNzNCVw?oc=5",
+      "published_at": "2026-12-21T12:11:58+00:00",
+      "ts": 1797855118,
+      "tags": [
+        "COLZA"
+      ]
+    },
     {
       "id": "d786f2095cdc",
       "title": "Finland clears treated rapeseed for spring 2027 sowing",
       "source": "Grocery Trade News",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3TlNEMmNHX3FoQzJMR1IzUDZGa050VUpyMDhEa1RxeW90ZXlTdWRzakNPZHlTOTNCQ1otR1R3bWp0M1htNENLN3dBdEFQZWRiUDJGcThyWmRGWTUzM1VLbDFibFZlY2lrUlZjQV9zQUlacGRrSE1XR2d0MVA?oc=5",
-      "published_at": "2026-12-21T12:04:45+00:00",
-      "ts": 1797854685,
+      "published_at": "2026-12-21T12:04:17+00:00",
+      "ts": 1797854657,
       "tags": [
         "COLZA"
       ]
@@ -69,45 +80,12 @@
       ]
     },
     {
-      "id": "1fbed069ecda",
-      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
-      "published_at": "2026-12-18T17:20:40+00:00",
-      "ts": 1797614440,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "f2d16cd13f44",
       "title": "Action Euronext N.V. | Cours ENX Bourse Euronext Paris",
       "source": "Zonebourse",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmYmktMHd5WnRfMUR4LWVKQlRWLUNyTE5DWFE2NkFWY1c5b2lnY1d2WFYyUUNtYUhDUjZwekhkeE9aLWNsTEljbnM4TG9fVTN4aEZUWnY5QTN3NEVuMmJhbUtIY3p5bVRqUUg1Q3NHOA?oc=5",
       "published_at": "2026-12-18T16:55:00+00:00",
       "ts": 1797612900,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "59c3dfa52a8e",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published_at": "2026-12-18T16:35:20+00:00",
-      "ts": 1797611720,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "8e1358f9d8a0",
-      "title": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZGRqT0RwNDhIdzJYcEN1XzdPa3VfRzlGcmI0OGlhOHk3aVJjdUU5aDE3NUVJS0g5aUdHR3dCaTQtSW9xeVFLUFZCcHVNVkRY?oc=5",
-      "published_at": "2026-12-18T16:35:11+00:00",
-      "ts": 1797611711,
       "tags": [
         "CÉRÉALES"
       ]
@@ -148,8 +126,8 @@
     {
       "id": "32713c3777cb",
       "title": "L’Union européenne devrait connaître une récolte de blé tendre stable et un rebond du maïs l’an prochain, selon Expana",
-      "source": "Zonebourse",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTFoyMFd1RldpSXVXOVpzUGtPeE9nYW5jTWNoX1RtalRHOE82bWpuSlNXbk1qQ0pnT2U4cTFwemdWNnQwRXJZLXJ2LUhKdzl0c3llSnY0Nm94RXRvNFVPaW9ReGlSVnpCc1VMemdHWVFORW5MZHBsaklieGVwZGJSU3lvZnZ0RjI1cktMZ0RwR2wyclV3N2xnYXpyUWNsa3V1cDR0dFpySkxFWnk2VDlzdHpKMGJDVm41V3BlVXY3eDJlLUROc0Y0dmFVMG1PSC1MLTctVDFNaE1zcDExNWZOVDFvMTV0a2pyM3MtMGRNUkc?oc=5",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMXJtSHJGSEZPNzAwcUE2Zk04UGE2Q0JEQjZtY3lST1FiRGVVbm1VTXhWWVlXWlhCRmxEWTNLbFBxWjJMVTktOXN2TEJfZXBLVEQ1YmE5YXlqbmFfcGVTalJ6ZnhwNFhCQnB1TmdxSXpCY1Eyd3ZadnZtMjRvTGpsdUtpNkswYjVveWJvQnROY3N0bmctdDM0YWxfZjFiNEpiM2dmX3hnT2tOSWdHRVJqYWthckVJOWtwcktZNEs5WERfb1ZPekNoMFBJOVgyQVN3dXd5WjQ3SnhnaVFVcGxTdTJ2QUVCOVdUcjdrSmVWUQ?oc=5",
       "published_at": "2026-12-18T13:53:33+00:00",
       "ts": 1797602013,
       "tags": [
@@ -202,6 +180,17 @@
       ]
     },
     {
+      "id": "d7e9c104f8b4",
+      "title": "Blé : l'UE aurait déjà exporté 18 à 19 Mt depuis juillet - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNTlCZVZBdTh6MVFMRTl3TDM3N3hRbXlJOGRZajBpbDRmM0dIWkNLVFZSRkI1UVh1dWczTk1YRTVCRmlXWlZvNm9KTE1iQzJ1RXpJV21sLWVTNkNmbUhhVGZlQ1NMOXFrbHBWVWJtclRDc3pGMFktY2Y3VU1Eb0dRZ0xhRDdpbEVZTk5JbnBva3ViajVwNnZZc1UyM3lybUhqLWRCaWVyeEoxZmVROWpQWk45Mmo4X1d6VnpkWDRxM1RoZHhRVzZ2bzUwajZVM2FjQ3FuNdIB2gFBVV95cUxQcHJWRXV3dEVtLTZCSnF1NVh6VEJCSGlaOG5VNXFKOFdhVFp5TGwyMHdial9zMVRHUFc2OTh1NDN6N0UycjV2VDFpdzZhczlZblJONU8wZ0Z5aGJJcEJoZ2o4Tkt6RzBGT1BNYVVOMXVTNlhxNUE5Q2lMM3JGakRURUNqLUsxZGppV0J2V1lOQ1JTclNwM25zV19PT1I5VXlTTWpOQjMycnBfekQ4UDhISFpGOFJPUE9OZGlXWG9FMDJHazdqTFJyUFBROFRzaGhlWTNDR1B5S1p6QQ?oc=5",
+      "published_at": "2026-12-18T08:26:00+00:00",
+      "ts": 1797582360,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "a6468bf6a834",
       "title": "Europe still buying ‘land grab’ palm oil as new rules loom",
       "source": "SourceMaterial",
@@ -210,6 +199,17 @@
       "ts": 1797580915,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "1fbed069ecda",
+      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "ts": 1797580800,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -223,6 +223,28 @@
         "COLZA",
         "CÉRÉALES",
         "MACRO"
+      ]
+    },
+    {
+      "id": "8e1358f9d8a0",
+      "title": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZGRqT0RwNDhIdzJYcEN1XzdPa3VfRzlGcmI0OGlhOHk3aVJjdUU5aDE3NUVJS0g5aUdHR3dCaTQtSW9xeVFLUFZCcHVNVkRY?oc=5",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "ts": 1797580800,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "59c3dfa52a8e",
+      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "ts": 1797580800,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -335,17 +357,6 @@
       "ts": 1797504062,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "d793c191babd",
-      "title": "Prix du maïs en baisse en Europe et mer Noire, 17 déc. 2026 : EUR 0.16/kg FCA",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQcTk0ZkRGUWV2b2M0b0xoUHVscXNyVGRvM1gyNzUzaTl4STk5YlhxazlLdVJVcGgzZlg2ck4tT3BtYWU1a2NDS21VQWdSNEI1U0VOZTZiSS1QalNGUWNkNkpUdFMzTmY3Z21vWFV0UVlrVjhIaGNPYk5fdjRmd0lxWUU2S2FwaG9GLUtsUXp6Xy1YX2NNWHlfN1Q2UVF0NHFhM0V0ZWQzd3pTeEtPUnZMbkdzN0U0RkhoZGt3elVtLXNmWDV5ZGhrdjlwTG8xYTdSMDF1QWRvWExFWkNvUGVPMjFZLUxfMkRlckNoVEdudGhnWnE5M1pmNHJqeldnVl8zb3UxbWwtYTBxTGZ4X0ZmWHhXbDdQa0MxWWRoWXEyMWg?oc=5",
-      "published_at": "2026-12-17T07:49:47+00:00",
-      "ts": 1797493787,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -562,29 +573,6 @@
       ]
     },
     {
-      "id": "c7b6ac25c394",
-      "title": "Brazil Biodiesel Outlook: B16 Mandate Likely Delayed Until August 2027 as Diesel Subsidies and El Niño Raise I",
-      "source": "AgroLatam",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYTR4RTUzeFhEQVJVVzBpdkZac290bHZ5WG1yQU5EbDI3ZGpCNmcxZ0w1eV9VZnhqWUZ0SUszLTBVdC1GT3FNYlo4ZnFWODFqR29VdHZLcl8zdEVZNF9uekR6c08wYzkwd2RBcHpoU2RzaWUxNUNCOXJHUWloQ1RJSTN3Uk5nakoxUnNlNkF3N1FqaEc4ZzdTR0dmVUltVHVWaENTLXhRVFNjcG0xZmd5ektuOUFmMDRKQTVtdWFaeHZtTmRXMzU3N2w0ZFoyOW9LQ29uMWgyQzVlUlRLYmJuOWo2VlhHSmEwV2hV0gHqAUFVX3lxTE5XamtXdFgwTVlCNEtwMnQxaGlsdkhnUUZ4U2Y2bW5EYlBxQ3VDbFJ1MGJnRUpLZEtXTlhnQmdqczB4NzhsR2c5MGlid3BKNGtXdUMyNko2dXl1TEdkWkVXWDlkLVZOb1ZPeUtSMEpSUVhKS2JwaHVfTkh4Xy1YaWk2VlBfQ0tSTzhrV05OTFhERThYTGxKbzJlWXBYZENlVW9iSEVZZXZIZjZpejVQT1ZydUhmbVFwdEZvb1NMMFpNYzNfRHFlRjlfRHZhcC15Rmo2R1R4X0VKR0U5RmpSVjI5RU9mXzhOV3ZqQQ?oc=5",
-      "published_at": "2026-11-04T08:00:00+00:00",
-      "ts": 1793779200,
-      "tags": [
-        "BIODIESEL",
-        "MACRO"
-      ]
-    },
-    {
-      "id": "11ee79624716",
-      "title": "Price certainty is powerful perk for winter canola",
-      "source": "Farm Progress",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSVZyRUItb1hmZ1ZRUXFpMTNiTXR0SDcyWFR2ZUFld3Jfa0c0ODRUS1VOSk5CWEtsb0RiMVpTeW5Gakl4QmZyRllhN1p1RkZYcXZNWFl5c1VmdEhKSE5CVDZaT2F0RXMtOVI0N1RNRi14cDR1aGhlLTBpOGlHQ25LYkEycFZMVEtvWjhSTnVn?oc=5",
-      "published_at": "2026-10-15T07:00:00+00:00",
-      "ts": 1792047600,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "954cd0b92655",
       "title": "Final Canola Harvest Estimates",
       "source": "Pullman Radio",
@@ -669,6 +657,17 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnU5aHNKT1ltaUl1ekxjNXdlSXN3UkVROHplelQydEhYSHdSTmpLeXpYN28tTTdOLXlWYUh6MEF3QmtJVWRPbjM5UEZsUFoxekpQVFFtbDdtVERJVGZ0MEZ3SERwWi1FZi1zcG9fOV9MMnVjNGpkLUIyS29WeTVDYWsyd0Z6bFNFUWJKaHhtRmFxQnU3bmc?oc=5",
       "published_at": "2026-08-23T07:00:00+00:00",
       "ts": 1787468400,
+      "tags": [
+        "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "f813b97252b3",
+      "title": "The great drought devours the heart of Europe: Record-low harvests, historic restrictions and a stalled economy",
+      "source": "EL PAÍS English",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPLXZLYmN0eXhSek1WM0lXSjdqdmppSTloeTNoWmRjbVBLbGVESm4xRTFSbnZBd1Z5UEVEclhZNGdZVHIzR19fYWJzVG9uVkR5WmJ0TElsMW93VVFwVXROQmdaRmtvZ2R5SzB5TDVBbEwxMzdabnlyTllCcG9TWlRoUzhmUzhjZXFRV1J3UWRTaUh6WVhQTVJHb3RNU1QzOGlTVnpPN2xGenhVclhsNFFMNDI5ZWVDX1hlUDNpUDY5TXVjdkliVkNwdzVRd3BYRExWU1dTTEFWd0NzT3RyYkdVSnFXUXgtb2N2bU54NDB6Sy15QdIBhgJBVV95cUxPeGw4UkhRQThyeWpLZUZQR2xWS1pPRGs3Tmw3ZkkxNG9CMGctbXVfQlZzRG1tSWw0M0t5eHpsS0FmNHJBaXVOZG92RENrZXUzUmhWZTI0M0g2Yzc2ZWdjbTVGYUk4V1FMSVN4RDVRX011X2xnZXBrcjVsTGdTaDRreUNHVlhGZVBuQk04MnJiblZnRWZVQnJKS2N4eE81cThvR2VOdGhPRHVHdHQ1YXBMdU1lWXU1bVpsM2tvdk4wTXROcHpCclZ1LXhMYzhHUGRiNXRGcWR0WmhQNGNjaVNWYWp3YWN4Zk85VGNVbW5TRFhEaHI0OWM5aHgzT3BmdlBVLTFwdDZB?oc=5",
+      "published_at": "2026-08-19T07:00:00+00:00",
+      "ts": 1787122800,
       "tags": [
         "LOGISTIQUE"
       ]
