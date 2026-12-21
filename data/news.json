@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T17:21:53.997859+00:00",
+  "updated_at": "2026-12-21T18:02:18.321062+00:00",
   "count": 60,
   "items": [
     {
@@ -75,17 +75,6 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd0hpWEVvNHVDdDQ3cVo2WG1KNkg5Vkl0eVhRZDJvaFdBYUNXaU1ETFFKcmRUM3lLZU5lcmphSW96VDhCMWhzSGx3Wk5ka2E4MVVYQlVHV0Jzc0lTTGE5bTRMOFdUalZuOGRqZmd3MEpmUjNHeUluTVZLRWFuRG9JaGFOLWdoSjZzNzNCVw?oc=5",
       "published_at": "2026-12-21T12:11:58+00:00",
       "ts": 1797855118,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "d786f2095cdc",
-      "title": "Finland clears treated rapeseed for spring 2027 sowing",
-      "source": "Grocery Trade News",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3TlNEMmNHX3FoQzJMR1IzUDZGa050VUpyMDhEa1RxeW90ZXlTdWRzakNPZHlTOTNCQ1otR1R3bWp0M1htNENLN3dBdEFQZWRiUDJGcThyWmRGWTUzM1VLbDFibFZlY2lrUlZjQV9zQUlacGRrSE1XR2d0MVA?oc=5",
-      "published_at": "2026-12-21T12:04:17+00:00",
-      "ts": 1797854657,
       "tags": [
         "COLZA"
       ]
@@ -179,6 +168,17 @@
       ]
     },
     {
+      "id": "87d46eb2100c",
+      "title": "Palm Oil Prices Firm in Indonesia, 19 Dec 2026",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTnNFTEVTWEtBRXR5ZzFIRGo5aFFaX21QSVF5RnRYUGpBVGRUOVFoZXlQUDR5LUxzellBT2JUdEMxM1BMUGk1VjludTFlV1NTNlh1UWhPdkdIYWU3a2tFc0tXUndxd3p3TXVSbm44aHlfeFJFN3h3UWp0eUZxV0g0WWhSci1fV3FPWUctM19zWFFCbUU?oc=5",
+      "published_at": "2026-12-19T11:12:03+00:00",
+      "ts": 1797678723,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
+    {
       "id": "1fbed069ecda",
       "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
@@ -187,6 +187,17 @@
       "ts": 1797667200,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "c5b7a84d4ca9",
+      "title": "Rapeseed Prices Fall in France, 19 Dec 2026: EUR 0.51/kg FOB",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR1dwV25FbmxlR2R1SnJ4dVFGcFRRMXpTbkoyUU9BUkpLWmdJcXdhaGdDSFR0Z2ZxWlNsajJjS0NtUmpuekFSNGpkN2lqOVlrUE5zWjJ0SHYzeldobDhQSHJDUkI1NGl1cXA4dllVUExIaWd6S0oxY3pVczFTSjhIQkl5eDdacUVLTW5fcVVR?oc=5",
+      "published_at": "2026-12-19T02:00:00+00:00",
+      "ts": 1797645600,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -234,6 +245,17 @@
       ]
     },
     {
+      "id": "64db3c088dab",
+      "title": "European Biodiesel Board calls for stronger SAF and maritime fuel support under EU ETS",
+      "source": "Biofuels International Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY3daT2tXXzdtUHljQ0s2MTdNT2RfVFR5UXAyTFZScl90TlhYOUxUNmt4TnlUdWRLQ1VrdktoN2p2bl9pQkk5bnlieDVlYmZkamVBcGtybWpmRTl1aHBhSGZrRzNwQWdrcUwwOE5ZOTd3d2NCY2lNdzVrWDhiLXY2c24wLUVWejl3SmFrXzctWnpZV1huTUZHQUlQZXE2NHZyTmtCdzhnVV9nQnhOZWZDUlhnTnl1di1nanc?oc=5",
+      "published_at": "2026-12-18T13:51:09+00:00",
+      "ts": 1797601869,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
+    {
       "id": "35d7aa8265e8",
       "title": "Aemetis India Receives ISCC EU Certification for Biodiesel Sales in Europe",
       "source": "TradingView",
@@ -264,6 +286,17 @@
       "ts": 1797590760,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "986c387a49e0",
+      "title": "European Biodiesel Board calls for stronger EU ETS incentives to boost sustainable aviation, maritime fuels",
+      "source": "BioEnergy Times",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONldmQVRjVnhqS21DdW5PbEREaHY5cHduOEJRT0R1c0haZ1YtQmlRSko1d0tkZjcyZTJRUEhnRXRnVzB5bWRQbFRfa3NSWlJ4cjB6eHBuLWFpTGlkVERxakhrcVJ3OEdyenhHaUc4c0RKQ3JxT2dDbjB0NTZHNEFfV2dGY0hUZjZ4QmF5TkpiSmx5U2E1THJLdGRtWkp6dWtYU29lanJFS0N0djBkNWZoU055SldDd1phNHZTZGw3RXNUU3diTkZwV0p1MEU0OG8?oc=5",
+      "published_at": "2026-12-18T09:15:16+00:00",
+      "ts": 1797585316,
+      "tags": [
+        "BIODIESEL"
       ]
     },
     {
@@ -310,6 +343,17 @@
         "COLZA",
         "CÉRÉALES",
         "MACRO"
+      ]
+    },
+    {
+      "id": "40932078eef9",
+      "title": "Aemetis India secures ISCC EU certification for biodiesel exports",
+      "source": "Quantum Commodity Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObFZpNGl5eFhGaTBwaG5UcWItQldRdDZWbW5UbDlxenVCbE9RNUxMbUdLS2Z1eTZyTkU5UndPSl9zZWt6ZWFkbUczRDFpVHJfXzVzNXBxZWFFZTRqck05WkpERl9mWVdyZjNMWU5JYjJtVVJrMlRiYS1FVzVLZU93WU1xa3lBLWRGTkVWZGVsYnBuMXNEcFlSVVgwRjRMUkZtQTRtaXhQTTNqcFhjbEZLZnV3SDM0Wkg0?oc=5",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "ts": 1797580800,
+      "tags": [
+        "BIODIESEL"
       ]
     },
     {
@@ -493,17 +537,6 @@
       ]
     },
     {
-      "id": "2926c0ec61c0",
-      "title": "Les cours du blé et du maïs à contrecourant sur Euronext",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSG1PRXR4SVdqY2c0dmpRUmlzSGl1WVlneUdHd2d3OVE2eXhFY0tFTms3MC1Hd2w2VkR4cDQ0VzlSU1N2X3FjQjlHNERHUFo0eEFQNHpfWVU2cnZQOU1oLTNpNmpwakx3Wm5CbjVlZE9LZTBCU3RwRS03NUo0VWo4SUlDZGNJZTc2ZlJ3SFpkMVVSY0VpT2YwdUYxVnpualdYUk9pNHJuS3pjWjNYTl9UX2dyTDlFVDF3NHZBcHVGSdIBxAFBVV95cUxOQ1hTWnRXVFBuSEpIMU1xcXFVM18yS1ZyM09PWXplckZUVnBTTzdoRUZiQWFtS3pJU3lGWHJXZGtXeTV5dVN4djgxTnRkT0t3UTJZRERhMk9VRkdLS1pOU0Z2Slk4OVBsRG5ETDNqeTkyaTJZYjhlclduS2NSV2wtWHNsS0FERHlScFpfVFVtZ1lSN0hJS05DRTh6YXFTamVwVk5vbjJzaU9uYkZFNlI3R2pjTEd4SmN5SmZid290bWN4Q2VW?oc=5",
-      "published_at": "2026-12-10T10:49:00+00:00",
-      "ts": 1796899740,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "5be3bf5e02f0",
       "title": "ICE canola futures edge up as weaker Canadian dollar lends support",
       "source": "Investing.com",
@@ -521,6 +554,17 @@
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbWh4U1dCYlFta2QxblZqU2hRdF80dEhjTXpqUjNKR1A3bWJqaFgyRVJqeHZNOG1vdGFaSzZfM0ZZVlY4WHNFTFQ3d2NxSVJKMWN1a01KZ1BnTWlJN1JZQkVnV0lVclIxem0zM1R6clVWd1hWazZPZThfNXJwSzhqQ1poTlFfOGx0NjFES2tlT3BRY0NfTFVjSVZxMmRYdlNBVHl4RlFWY2o4WUhlaTVkcmtKV3k5Y2sxOXlnakZxVzNiNlRoWWFVeFdWWXhYZFJGRVVvYtIB2gFBVV95cUxNLUY4UjgtNjdtcUVFS2dsdmNjZEJ4aHF4cWt4VDhibnJaNzdJd3lvM3lUaGdhMk1fWmhhMWJlRlRwSGZJTGYtdjc0X0VsZkNpY1VLRDZKblR5UFlCVy1lSUV4TFBSdGJLUDljS2w1ck9VdG1Mek9QbXZIWlJmV0dpY2VicHhvOXJHSkltcFJTSGhyRU1oZ3huS19xbHloUTA0aFVoVEdnOVRJQm9ISUVPSUh6N3FMWU5wdEtZU215dDhXSEpvRGg5VnJhY2RVdmVnclhxZk9pUkMtUQ?oc=5",
       "published_at": "2026-12-09T10:50:00+00:00",
       "ts": 1796813400,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "2926c0ec61c0",
+      "title": "Les cours du blé et du maïs à contrecourant sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSG1PRXR4SVdqY2c0dmpRUmlzSGl1WVlneUdHd2d3OVE2eXhFY0tFTms3MC1Hd2w2VkR4cDQ0VzlSU1N2X3FjQjlHNERHUFo0eEFQNHpfWVU2cnZQOU1oLTNpNmpwakx3Wm5CbjVlZE9LZTBCU3RwRS03NUo0VWo4SUlDZGNJZTc2ZlJ3SFpkMVVSY0VpT2YwdUYxVnpualdYUk9pNHJuS3pjWjNYTl9UX2dyTDlFVDF3NHZBcHVGSdIBxAFBVV95cUxOQ1hTWnRXVFBuSEpIMU1xcXFVM18yS1ZyM09PWXplckZUVnBTTzdoRUZiQWFtS3pJU3lGWHJXZGtXeTV5dVN4djgxTnRkT0t3UTJZRERhMk9VRkdLS1pOU0Z2Slk4OVBsRG5ETDNqeTkyaTJZYjhlclduS2NSV2wtWHNsS0FERHlScFpfVFVtZ1lSN0hJS05DRTh6YXFTamVwVk5vbjJzaU9uYkZFNlI3R2pjTEd4SmN5SmZid290bWN4Q2VW?oc=5",
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "ts": 1796803200,
       "tags": [
         "CÉRÉALES"
       ]
@@ -560,23 +604,23 @@
       ]
     },
     {
-      "id": "d06964fe63e4",
-      "title": "Thailand biodiesel demand set to surge as higher blending mandate boosts consumption",
-      "source": "Biofuels International Magazine",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQy1SN1FwUUh1UlF5dWN5UEV2bEVWN3RQUDdQaS1KeEFLazZqREZwU0FLbko4TTZKdDJxdVFXcGdUT1diVDlDdWlaVEVueGJHWXhIaWsxQTRJeUIwVC1RalpvVG9YVW1CT2Q3M3hyMDVWNDJjcURkYmtXZ1BKMlU2TnlIeE9fWjc4ZTFKZHRoVGx1ZEl4dmFoaXBOeTFTUDVyWmZmaXUtV29CRFpERDFqSUVKZV96NzA?oc=5",
-      "published_at": "2026-11-19T08:00:00+00:00",
-      "ts": 1795075200,
+      "id": "022423eab393",
+      "title": "Malaysia and Indonesia: A tale of two palm oil producers",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOODRlRkNXeEhTNW1mbjNFeWNONW9BUklEaWZCb0tSR2t2WVJxQmR2aW9tUnZ3Um56R05RNUVEYnhLZUZwbkV3bGE1SWs3bGcwcFZkX1JJTkZXSFpwcVpsTmtmQzZQZ050U1ViZFZINEtTOWFZQkhFNWdybFlNdTFwRGJrM25GWTNpNk1rM001MXdDV3dTMUJFM24waWpnWE1YZ2NUOHVmZm9TWXVWZ2MzM2RtSWE4VEVFUGxPR3BHcmxBaHZza1RhNQ?oc=5",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "ts": 1796198400,
       "tags": [
         "BIODIESEL"
       ]
     },
     {
-      "id": "c7b6ac25c394",
-      "title": "Brazil Biodiesel Outlook: B16 Mandate Likely Delayed Until August 2027 as Diesel Subsidies and El Niño Raise I",
-      "source": "AgroLatam",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYTR4RTUzeFhEQVJVVzBpdkZac290bHZ5WG1yQU5EbDI3ZGpCNmcxZ0w1eV9VZnhqWUZ0SUszLTBVdC1GT3FNYlo4ZnFWODFqR29VdHZLcl8zdEVZNF9uekR6c08wYzkwd2RBcHpoU2RzaWUxNUNCOXJHUWloQ1RJSTN3Uk5nakoxUnNlNkF3N1FqaEc4ZzdTR0dmVUltVHVWaENTLXhRVFNjcG0xZmd5ektuOUFmMDRKQTVtdWFaeHZtTmRXMzU3N2w0ZFoyOW9LQ29uMWgyQzVlUlRLYmJuOWo2VlhHSmEwV2hV0gHqAUFVX3lxTE5XamtXdFgwTVlCNEtwMnQxaGlsdkhnUUZ4U2Y2bW5EYlBxQ3VDbFJ1MGJnRUpLZEtXTlhnQmdqczB4NzhsR2c5MGlid3BKNGtXdUMyNko2dXl1TEdkWkVXWDlkLVZOb1ZPeUtSMEpSUVhKS2JwaHVfTkh4Xy1YaWk2VlBfQ0tSTzhrV05OTFhERThYTGxKbzJlWXBYZENlVW9iSEVZZXZIZjZpejVQT1ZydUhmbVFwdEZvb1NMMFpNYzNfRHFlRjlfRHZhcC15Rmo2R1R4X0VKR0U5RmpSVjI5RU9mXzhOV3ZqQQ?oc=5",
-      "published_at": "2026-11-04T08:00:00+00:00",
-      "ts": 1793779200,
+      "id": "b01e08329bdd",
+      "title": "European Biodiesel Board welcomes anti-dumping investigation into EU imports of SAF from China and Singapore",
+      "source": "Oils & Fats International",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRVBubm42QkZaYzNuS2doRElhV241b3FPWkVjT0lfY1pJWDAxNU84UTJ0Yzg4ckdZUUJoWElhNWI4T2Z5TzBWWXFUdzdEaVlaZU1iZUNtcC1hWEZkcWVlM1BXN2Q3YnlfdjN1dFppdHZvYXpnVGJQNzlvUEpaUXFKNWs4eDZqOGtjRnpNd1BTVzJfMk1zNmNNSm8xQnNvNGlrcGdpeUk0d0FvWV83dUpEZFBxbWFpZXU4Q1dZWGY4U1NoMlpJcGQ1dkl2YUMxVDRjZzFnWVpmUlo?oc=5",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "ts": 1796198400,
       "tags": [
         "BIODIESEL",
         "MACRO"
@@ -625,50 +669,6 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
-      ]
-    },
-    {
-      "id": "56bb8cb043af",
-      "title": "Historic Drought Leaves Europe's Supply Chains High and Dry",
-      "source": "SupplyChainBrain",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNlhnbDdrOGdpMW5wNXJFRElyMTJfT0RURVNZd0VKX0ZzMDMwNE92ck5SR0hnWTZvcVZJdFVnblh3TzREallEOUhnZ0R5R3VMdHhyeFRmRU92ZTJ2akJrVFRtcWJ4ck9FOUIwckF6NnVlV1BQckJnN24xOE5zQzJCdHpsUDMzQUdWbUVERE1fVUdNMHYxeEtTbzJ5cjhmZld0Tk5TaTVqNTk1NjdvcHd3OHZHazZBbHJnVG85SzVmRHpmYVNwaUZEWXNoZDdFV00?oc=5",
-      "published_at": "2026-09-03T07:00:00+00:00",
-      "ts": 1788418800,
-      "tags": [
-        "LOGISTIQUE"
-      ]
-    },
-    {
-      "id": "a5c5d41090fa",
-      "title": "Grain prices surge as heat and war risk lift U.S. farm revenues",
-      "source": "AgroLatam",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU3lRaDBXTS1pZnJ2cUJObmNKb0tmbFFNMzhzVTF6cldvc0ZnYzVEcjc5bGh4XzEzb0h6UU51SFhkYi1jU05DN1NBYVdzcEh4Z2dpZ2NxZkVsaTFEWTZ6azlrdHVTbWY4M2t4ZFhLNjZ4ZzAwdGVIMUhENlNWeXJRSXRfbnZzejhEMXJtTXBJeVM0NjQ?oc=5",
-      "published_at": "2026-08-28T07:00:00+00:00",
-      "ts": 1787900400,
-      "tags": [
-        "MACRO"
-      ]
-    },
-    {
-      "id": "14e8a0c6c921",
-      "title": "Washington state agencies break biodiesel mandate again",
-      "source": "Capital Press",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcXY1X1duMW1BWFJFVUZOX1NJVUVnZkl6NGk2WTY0djlEelVjTDZvaGgzWDZqNXFzc2s2d2NCWlNpZXNfVnFTNE9ocVpaU2xmMV8ydnZCbFF5RXFoWkVHMjlrVTBXS3ZzTGlNX1JMdGdTc0RIa0htaUhlT1pPbHlwTFB3Q3paY3dMZktMVkdzU1lrdlJIdUNN?oc=5",
-      "published_at": "2026-08-27T07:00:00+00:00",
-      "ts": 1787814000,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
-      "id": "b61e97db821d",
-      "title": "Europe at 'breaking point' as extreme summer dries up waterways",
-      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnU5aHNKT1ltaUl1ekxjNXdlSXN3UkVROHplelQydEhYSHdSTmpLeXpYN28tTTdOLXlWYUh6MEF3QmtJVWRPbjM5UEZsUFoxekpQVFFtbDdtVERJVGZ0MEZ3SERwWi1FZi1zcG9fOV9MMnVjNGpkLUIyS29WeTVDYWsyd0Z6bFNFUWJKaHhtRmFxQnU3bmc?oc=5",
-      "published_at": "2026-08-23T07:00:00+00:00",
-      "ts": 1787468400,
-      "tags": [
-        "LOGISTIQUE"
       ]
     }
   ]
