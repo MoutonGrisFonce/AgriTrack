@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T21:06:27.302588+00:00",
+  "updated_at": "2026-12-21T21:46:57.149515+00:00",
   "count": 60,
   "items": [
     {
@@ -42,17 +42,6 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTFVsUXRmR1l4ZXk2VkF1Wl9fUndReHVYWXFpWTB3NUhDQXR3bUJCMzhSTTdTWHNtWUJOQi1nM1puY2loTU4tSk0zc2ZpQ2pSUjJDU3JiYlNROE92Y0RpTG5sWE96SGs0eEo3RFhJY1FJcFpKNFJEUlY3eGVqeFNtSXN2VEViUmVrYVRtbUlTT2t6Rk9wSXlCdktTYS1aTWM?oc=5",
       "published_at": "2026-12-21T16:16:25+00:00",
       "ts": 1797869785,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "922770ff5177",
-      "title": "ICE Canada Morning Comment: Comparable oils underpin canola - Manitoba Co-operator",
-      "source": "Manitoba Co-operator",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUmVyUmZ1RkpicDhVY1ZtMWlOdkNWcUo0amh0eGlzbDJSbGI3bjNSU3MxWEY1cUtnZXNHbVEwWXZLYVhkYmRNOG14LVA5dzJoLWJWcDZRemRSMVJLUWdyMC0wdnFCSU5Hb2ZhRGhPdDBhYkhOUkwwVGlTbE5QRnluQWI5NlRQTG83am5RaUZfZ0R0emRTT29pVjBwaUpOYWxRaXRaNFdsZTVFd3M?oc=5",
-      "published_at": "2026-12-21T14:19:56+00:00",
-      "ts": 1797862796,
       "tags": [
         "COLZA"
       ]
@@ -234,17 +223,6 @@
       ]
     },
     {
-      "id": "42cdabb9528a",
-      "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
-      "published_at": "2026-12-18T14:19:00+00:00",
-      "ts": 1797603540,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "32713c3777cb",
       "title": "L’Union européenne devrait connaître une récolte de blé tendre stable et un rebond du maïs l’an prochain, selon Expana",
       "source": "Zonebourse Suisse",
@@ -308,6 +286,17 @@
       "ts": 1797580915,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "d31ebf8a2391",
+      "title": "Euronext, Cours Action ENX, Bourse Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSaWVWMldtQ0xvTW9uMTZqclBVTkFia2RybHhVUEV3dVlpR082Y1JqN0lhUl9UT3doVzZaU09KTGVJUjMzcnFfM01aQ3JQLTNzUkE?oc=5",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "ts": 1797580800,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -501,6 +490,17 @@
       "ts": 1797320451,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "51f1577e1237",
+      "title": "Canola futures stronger Friday morning",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ3lrT2JnY3d6WHJmLTliQmMyUmJUbDk2NWFJVHFkWTRYMW1UMzNfYjgwb2cwNkR2VTJPbUtCQWUwRDNvcHhkNXVYUWcwSllGTGdPY1NCbjZUbHhVTTdhTFlsTFRjYVFpTFRmNFN3YTJkVEZaQzFZRXpIcXhEV2VuWGN6cEo?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "ts": 1796889600,
+      "tags": [
+        "COLZA"
       ]
     },
     {
