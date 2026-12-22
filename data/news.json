@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T14:29:28.964230+00:00",
+  "updated_at": "2026-12-22T15:17:36.862874+00:00",
   "count": 60,
   "items": [
     {
@@ -82,45 +82,34 @@
       ]
     },
     {
+      "id": "a89f8b7ffdb1",
+      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
+      "published_at": "2026-12-22T11:39:36+00:00",
+      "ts": 1797939576,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "cc2b4deddfa6",
+      "title": "MERSEN Cours Action MRN, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5ek9pWV9RdTBRTjJ6UENaZFpkbFREM2l2WTBHOGFVaXpXUGZuRFJTUXFLYWZZd2ZWWUo1c2FIRHpxdl9TTXc4WVpVMUcxUXc3TkE?oc=5",
+      "published_at": "2026-12-22T11:29:07+00:00",
+      "ts": 1797938947,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "c97a1e0d09f2",
       "title": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
       "published_at": "2026-12-22T09:43:59+00:00",
       "ts": 1797932639,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "e0ae423d11a3",
-      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
-      "published_at": "2026-12-22T09:13:23+00:00",
-      "ts": 1797930803,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "4d4ab44df43b",
-      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
-      "published_at": "2026-12-22T09:03:20+00:00",
-      "ts": 1797930200,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "a89f8b7ffdb1",
-      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
-      "published_at": "2026-12-22T08:37:13+00:00",
-      "ts": 1797928633,
       "tags": [
         "CÉRÉALES"
       ]
@@ -262,12 +251,12 @@
       ]
     },
     {
-      "id": "526684dbe772",
-      "title": "ICE Midday: Canola moving upward to start new week",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZkY1T2hGRjBlNHhTa1l3YWhUTHo2czJnME42SHNjakZUb3JlTnlQVk1kY29XWWZnUk1rMHh5ai1DWU1hcUpQTGk4M01rLW1OaFp5OG9ralVYRjUxUHNVdEVjM253bC1TRGwtdUJVMFdjcXZ2cHVjcXFuby1TbmNqZFRCcG1CTGFZT2FhQXE1cGt6Q0k?oc=5",
-      "published_at": "2026-12-21T16:14:19+00:00",
-      "ts": 1797869659,
+      "id": "43fb993fa370",
+      "title": "ICE Midday: Canola moving upward to start new week - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTFVsUXRmR1l4ZXk2VkF1Wl9fUndReHVYWXFpWTB3NUhDQXR3bUJCMzhSTTdTWHNtWUJOQi1nM1puY2loTU4tSk0zc2ZpQ2pSUjJDU3JiYlNROE92Y0RpTG5sWE96SGs0eEo3RFhJY1FJcFpKNFJEUlY3eGVqeFNtSXN2VEViUmVrYVRtbUlTT2t6Rk9wSXlCdktTYS1aTWM?oc=5",
+      "published_at": "2026-12-21T16:44:02+00:00",
+      "ts": 1797871442,
       "tags": [
         "COLZA"
       ]
@@ -303,6 +292,17 @@
       "ts": 1797848165,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "59c3dfa52a8e",
+      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
+      "published_at": "2026-12-21T08:00:00+00:00",
+      "ts": 1797840000,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -486,6 +486,17 @@
       ]
     },
     {
+      "id": "0698baaf1309",
+      "title": "Moisson 2026 : une qualité rassurante en blé tendre mais des rendements en retrait et localement catastrophiques",
+      "source": "www.reussir.fr",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVVJsSHdSTElWbEp4U0hXZ1VwMm1za1U0OFFucTVzdk9pRjFkRVd5QVM4ZUtjMk1UWlJVd0tRNmlLS19iNlhrMUZrN3hfaVRGMHVRM25aTzNwR2Zpdkk4MlZSUWdidllUMXJ3NGhnd1RZdy1mbnFUdkVVMFFTUXhSUzh2MkJIR3NKNUIyZ2tRdnY3YmtzTGFxOFFZMlEyMDhPcEhxYVpBdW8tTWJRLVQ5SWZqNWtKdw?oc=5",
+      "published_at": "2026-12-17T08:00:00+00:00",
+      "ts": 1797494400,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "23d7cc92bb16",
       "title": "Le blé Euronext reste stable malgré la tension du bilan français - Terre-net",
       "source": "Terre-net",
@@ -543,12 +554,12 @@
       ]
     },
     {
-      "id": "68a15d830808",
-      "title": "Le maïs subit des pertes à Chicago après un bilan USDA peu favorable - Terre-net",
-      "source": "Terre-net",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcmp0Q3VLZl9hc3Y1dHV5bGpBdXp6NmpWaVRsOGs4S1p1QW5tYUNCTXBWaWJfSlVWZlNPZGgtZnduQ2x2dXoyb0hLcWt0bGZIa05VMnBXb3FvTWpBTjAtMWw1czZlN3daV2ZwdWlYU2lZMXMweldBZm1zWmhSVFpGZC1xLW40UE91d1B1RHJZMm5uM0VzTnNOM0tqNGs2bl8yTGxyZWFLU0hJdEQzLUHSAbMBQVVfeXFMUFZTajlEbnB5SS1nUjJCYnBGTUlzeXp2bjAtNk1fUkw2Y2pDbW96MWhILTFaNG5LWVIyMXgzZjlKeHFkX1BqSTl5Rm9CVDVVX0JEaUFuRXhIM0cxS05LeHZwd0FjQkpHT1dlMDJ1THVFQl9lSW9WeDlZN3dXZEdNaFplYVlEMFVpTHpkLTFiNUhSS01YczlEb3p4dVNqbW1zZWlzMEY0anAtM0tqaTh4TWtFR2c?oc=5",
-      "published_at": "2026-12-11T07:30:00+00:00",
-      "ts": 1796974200,
+      "id": "f76093330529",
+      "title": "USDA Reports Leave Grain Markets Moving Sideways as Oklahoma Growers Weigh Wheat and ARC/PLC Decisions",
+      "source": "Oklahoma Farm Report",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTFMyUUVJdlg4MjRMa1ZKZWNEVy1PM1pobWhOMjQ4OEpmbkp4UGtGZV96QV9PTGlQMTEtak5wdk1LS2FHV05FQmFmZ0ctNV9xc3VOd0xQMjlzOEdKaVhNQ0dFUENwMDFna1d6YTJvSUMzM2lLUml6LUtyc3E2TWYzX3daMlhOQUtGaFNCMXJ6VUQ1RjVoRm1wd3JDZ1BQMzNSb2dQamFxVlZZQUxtbXktb0JXQUlCTWNNb3dmQmdSYi1EdF9DYVRsNkE4X29SVmZfemVOYk1xaWtfazYtTHdvTUk2SEY2QWtO?oc=5",
+      "published_at": "2026-12-15T03:24:56+00:00",
+      "ts": 1797305096,
       "tags": [
         "CÉRÉALES",
         "MACRO"
@@ -588,18 +599,6 @@
       ]
     },
     {
-      "id": "f76093330529",
-      "title": "USDA Reports Leave Grain Markets Moving Sideways as Oklahoma Growers Weigh Wheat and ARC/PLC Decisions",
-      "source": "Oklahoma Farm Report",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByOUdEelJXSjMxeFJpektNUkZJRVQxR1FLbW1adXhtLWlseV9TREVuT2c3cjJiaVVWMkhEWW5Ua2paOEwtdk9qMlNYX2hEVmJKOWJnZFVVX3dQTXAyNnpZ?oc=5",
-      "published_at": "2026-12-04T18:50:54+00:00",
-      "ts": 1796410254,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
       "id": "bcc51eb0bdc7",
       "title": "EU biodiesel demand may boost imports of Canadian canola and rapeseed oil",
       "source": "BioEnergy Times",
@@ -612,23 +611,23 @@
       ]
     },
     {
-      "id": "1a9cfecd77ba",
-      "title": "Europe’s Inland Shipping Models Underprice Green Fuels. Market Prices Favor Battery Swapping.",
-      "source": "CleanTechnica",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWnBQYTJqRGdCWlZyWldFSkZtV2w5N3l5UktpRk16bFlNV2g4T2NINmkxN1VYUFFKRnhzY3VfTTNzTXlyWUJ0QXZCcDVHcjN2ckpMVXNMbW8zYTBCeVRWTzJyYnJONXpycTQ1TXl1M05yd1FkcGQ3R0JiMVl1ZE40dGR4VzlMNmM2?oc=5",
-      "published_at": "2026-11-25T08:00:00+00:00",
-      "ts": 1795593600,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
       "id": "d06964fe63e4",
       "title": "Thailand biodiesel demand set to surge as higher blending mandate boosts consumption",
       "source": "Biofuels International Magazine",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQy1SN1FwUUh1UlF5dWN5UEV2bEVWN3RQUDdQaS1KeEFLazZqREZwU0FLbko4TTZKdDJxdVFXcGdUT1diVDlDdWlaVEVueGJHWXhIaWsxQTRJeUIwVC1RalpvVG9YVW1CT2Q3M3hyMDVWNDJjcURkYmtXZ1BKMlU2TnlIeE9fWjc4ZTFKZHRoVGx1ZEl4dmFoaXBOeTFTUDVyWmZmaXUtV29CRFpERDFqSUVKZV96NzA?oc=5",
       "published_at": "2026-11-19T08:00:00+00:00",
       "ts": 1795075200,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
+    {
+      "id": "05eeda98f984",
+      "title": "Thailand’s 2026 biodiesel production and consumption forecast to increase by 22%",
+      "source": "Oils & Fats International",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVGNsdzRaMHNrT0RoN2ktQnRtNHNLeFowTFpUb3ZxRm1SX1JPZWZfd1d2OTIyRHRxb1J1VVNiVWpwTENoUVJXLXViMklfUlJ1ZGdXX3EtcjJPRk5TZ2JwdDNOUFF3eS1fWGNsUjBjRzd4czd0TzJCY2xGLVV4ZzhORXRWOHdEamRkRjFKSzBHYTE5c3BMYnVkczE5di1GMXJVbmtQbmkxbG1CZXpGWDI1OQ?oc=5",
+      "published_at": "2026-11-10T08:00:00+00:00",
+      "ts": 1794297600,
       "tags": [
         "BIODIESEL"
       ]
