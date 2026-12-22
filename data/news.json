@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-21T23:42:02.792230+00:00",
+  "updated_at": "2026-12-22T00:14:17.823647+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "70270db0a115",
+      "title": "CDTINDETCOMM FX DEC30 EUR (XS3594483763) - Cours Obligation | XS3594483763 - Cotation EURONEXT PARIS",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNXYyaFp3UHVSdFVrZ283TE5KZFNrOXN2ZnM4Zm82Y21sU0ppcUt6YnlrcnFKelI0SmlXb2JraFJtbUdMTTg5OXhRQXRsa0UxT1J4Yl9kSmVhcnBYd0FudmNHOGpoOVhON2M5YVc1M3cxQXp4aFZGX3dLZ1hka3VsRXMzTWV1SjdQamYyVFBTLTZTX1h0MHltTE03Z29zMTVGWmtqdjFpMjB0LWVISGp6enNleHhlcXNySF94Vw?oc=5",
+      "published_at": "2026-12-21T23:49:50+00:00",
+      "ts": 1797896990,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "6e8629d7cc48",
       "title": "Closing Market Update: Canola moves upward, U.S. grains positive | Dec. 21, 2026",
@@ -234,17 +245,6 @@
       ]
     },
     {
-      "id": "42cdabb9528a",
-      "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
-      "published_at": "2026-12-18T14:19:00+00:00",
-      "ts": 1797603540,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "32713c3777cb",
       "title": "L’Union européenne devrait connaître une récolte de blé tendre stable et un rebond du maïs l’an prochain, selon Expana",
       "source": "Zonebourse Suisse",
@@ -414,17 +414,6 @@
       ]
     },
     {
-      "id": "9291bf6a8383",
-      "title": "UK announces update to SAF Mandate",
-      "source": "Biodiesel Magazine",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GM213WERpbW1tcHZ5QmhPWXlDbDZZeDZ5UzRPRWVKVndDVUVqeHdWMjItdGFSaXlfNVN1Y01RZjBuR2N0N2hsZjVZc3Zqenl4andtMTdUbXZBRjlIc0s3NGoyQ1lpLURtdktjX0lFX0xXRmhWVWF4MUNGZmlTQQ?oc=5",
-      "published_at": "2026-12-16T11:50:34+00:00",
-      "ts": 1797421834,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
       "id": "553cd7d70217",
       "title": "Le cours du colza continue de dévisser sur Euronext",
       "source": "La France Agricole",
@@ -526,17 +515,6 @@
       ]
     },
     {
-      "id": "2926c0ec61c0",
-      "title": "Les cours du blé et du maïs à contrecourant sur Euronext",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSG1PRXR4SVdqY2c0dmpRUmlzSGl1WVlneUdHd2d3OVE2eXhFY0tFTms3MC1Hd2w2VkR4cDQ0VzlSU1N2X3FjQjlHNERHUFo0eEFQNHpfWVU2cnZQOU1oLTNpNmpwakx3Wm5CbjVlZE9LZTBCU3RwRS03NUo0VWo4SUlDZGNJZTc2ZlJ3SFpkMVVSY0VpT2YwdUYxVnpualdYUk9pNHJuS3pjWjNYTl9UX2dyTDlFVDF3NHZBcHVGSdIBxAFBVV95cUxOQ1hTWnRXVFBuSEpIMU1xcXFVM18yS1ZyM09PWXplckZUVnBTTzdoRUZiQWFtS3pJU3lGWHJXZGtXeTV5dVN4djgxTnRkT0t3UTJZRERhMk9VRkdLS1pOU0Z2Slk4OVBsRG5ETDNqeTkyaTJZYjhlclduS2NSV2wtWHNsS0FERHlScFpfVFVtZ1lSN0hJS05DRTh6YXFTamVwVk5vbjJzaU9uYkZFNlI3R2pjTEd4SmN5SmZid290bWN4Q2VW?oc=5",
-      "published_at": "2026-12-09T08:00:00+00:00",
-      "ts": 1796803200,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "54b2b5d2668e",
       "title": "Canola futures correcting higher Tuesday morning",
       "source": "The Western Producer",
@@ -571,26 +549,14 @@
       ]
     },
     {
-      "id": "bcc51eb0bdc7",
-      "title": "EU biodiesel demand may boost imports of Canadian canola and rapeseed oil",
-      "source": "BioEnergy Times",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT0hBQUpyWFpRQWp6WW1GSEpsa2lDNnZNeHZBMTl2RUx4T1d2RW9YMUlaOWNNRFU2aFExTHJOZHlDcjY4eHNyZ0NDR2RvS1VrQnl6RlItR1oycnlnTG4zQkRMamU5WE1uUURrdUw1THV1Q3pTV2JpN0c5QTBmU01LSUM1YlZoaXJlWngyVDF0RU1xSlVpRGhqV1RuNXB6RVBtRnZn?oc=5",
-      "published_at": "2026-11-28T08:00:00+00:00",
-      "ts": 1795852800,
+      "id": "3af63012c1cb",
+      "title": "Les cours du blé et du maïs perdent du terrain sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYThPWlVDTzF0bUtxNVV1S3Y1LTZiNnVRanB6c2M1SmRaS3ZqSTlCZThBZUtzcFRyMFVJOTBBb1dZc2RieE9xYUNJeXVEcWZ2RUgybDNlVUpOaWFra2hNWEdMWWpldmVrdkUwcFdLVFRCZGFucko2Q3JUODVSZEE1UUVDRlVoUS1XcE9VZFVVaWtyWmprdjZuWGU3QlNTaFM1bjExdnpQcVoteU50ZjFmTTVXOVRwSFpqZXVvbnE0RkZnc2vSAcgBQVVfeXFMTzRkcVZ4TEN0b280Nzd0elh3YmRSUHJtZ1FLZURfelp4Y045X2hOQS1UdUxHME1JcEgxYi03bEczUDREZHlHd0hLUy1kMmE5dUVSVDhxdElXaG81SEJSOFJ0aml5bDktbGZfbWxnSllKZnlUQjNKRXVpSnF0d2xfRUd1MGhDV1BVb3BZRVJCSGYySGdwek5mcHF0Z1QzdEUtOXl6QWZ6eUE3VzZHNkcyTDBuVWlXZlc2aVhjWTRhQnhqREo3SHBvRFo?oc=5",
+      "published_at": "2026-12-03T08:00:00+00:00",
+      "ts": 1796284800,
       "tags": [
-        "COLZA",
-        "BIODIESEL"
-      ]
-    },
-    {
-      "id": "1a9cfecd77ba",
-      "title": "Europe’s Inland Shipping Models Underprice Green Fuels. Market Prices Favor Battery Swapping.",
-      "source": "CleanTechnica",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWnBQYTJqRGdCWlZyWldFSkZtV2w5N3l5UktpRk16bFlNV2g4T2NINmkxN1VYUFFKRnhzY3VfTTNzTXlyWUJ0QXZCcDVHcjN2ckpMVXNMbW8zYTBCeVRWTzJyYnJONXpycTQ1TXl1M05yd1FkcGQ3R0JiMVl1ZE40dGR4VzlMNmM2?oc=5",
-      "published_at": "2026-11-25T08:00:00+00:00",
-      "ts": 1795593600,
-      "tags": [
-        "BIODIESEL"
+        "CÉRÉALES"
       ]
     },
     {
@@ -668,6 +634,39 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNlhnbDdrOGdpMW5wNXJFRElyMTJfT0RURVNZd0VKX0ZzMDMwNE92ck5SR0hnWTZvcVZJdFVnblh3TzREallEOUhnZ0R5R3VMdHhyeFRmRU92ZTJ2akJrVFRtcWJ4ck9FOUIwckF6NnVlV1BQckJnN24xOE5zQzJCdHpsUDMzQUdWbUVERE1fVUdNMHYxeEtTbzJ5cjhmZld0Tk5TaTVqNTk1NjdvcHd3OHZHazZBbHJnVG85SzVmRHpmYVNwaUZEWXNoZDdFV00?oc=5",
       "published_at": "2026-09-03T07:00:00+00:00",
       "ts": 1788418800,
+      "tags": [
+        "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "14e8a0c6c921",
+      "title": "Washington state agencies break biodiesel mandate again",
+      "source": "Capital Press",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcXY1X1duMW1BWFJFVUZOX1NJVUVnZkl6NGk2WTY0djlEelVjTDZvaGgzWDZqNXFzc2s2d2NCWlNpZXNfVnFTNE9ocVpaU2xmMV8ydnZCbFF5RXFoWkVHMjlrVTBXS3ZzTGlNX1JMdGdTc0RIa0htaUhlT1pPbHlwTFB3Q3paY3dMZktMVkdzU1lrdlJIdUNN?oc=5",
+      "published_at": "2026-08-27T07:00:00+00:00",
+      "ts": 1787814000,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
+    {
+      "id": "b61e97db821d",
+      "title": "Europe at 'breaking point' as extreme summer dries up waterways",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnU5aHNKT1ltaUl1ekxjNXdlSXN3UkVROHplelQydEhYSHdSTmpLeXpYN28tTTdOLXlWYUh6MEF3QmtJVWRPbjM5UEZsUFoxekpQVFFtbDdtVERJVGZ0MEZ3SERwWi1FZi1zcG9fOV9MMnVjNGpkLUIyS29WeTVDYWsyd0Z6bFNFUWJKaHhtRmFxQnU3bmc?oc=5",
+      "published_at": "2026-08-23T07:00:00+00:00",
+      "ts": 1787468400,
+      "tags": [
+        "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "f813b97252b3",
+      "title": "The great drought devours the heart of Europe: Record-low harvests, historic restrictions and a stalled economy",
+      "source": "EL PAÍS English",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPLXZLYmN0eXhSek1WM0lXSjdqdmppSTloeTNoWmRjbVBLbGVESm4xRTFSbnZBd1Z5UEVEclhZNGdZVHIzR19fYWJzVG9uVkR5WmJ0TElsMW93VVFwVXROQmdaRmtvZ2R5SzB5TDVBbEwxMzdabnlyTllCcG9TWlRoUzhmUzhjZXFRV1J3UWRTaUh6WVhQTVJHb3RNU1QzOGlTVnpPN2xGenhVclhsNFFMNDI5ZWVDX1hlUDNpUDY5TXVjdkliVkNwdzVRd3BYRExWU1dTTEFWd0NzT3RyYkdVSnFXUXgtb2N2bU54NDB6Sy15QdIBhgJBVV95cUxPeGw4UkhRQThyeWpLZUZQR2xWS1pPRGs3Tmw3ZkkxNG9CMGctbXVfQlZzRG1tSWw0M0t5eHpsS0FmNHJBaXVOZG92RENrZXUzUmhWZTI0M0g2Yzc2ZWdjbTVGYUk4V1FMSVN4RDVRX011X2xnZXBrcjVsTGdTaDRreUNHVlhGZVBuQk04MnJiblZnRWZVQnJKS2N4eE81cThvR2VOdGhPRHVHdHQ1YXBMdU1lWXU1bVpsM2tvdk4wTXROcHpCclZ1LXhMYzhHUGRiNXRGcWR0WmhQNGNjaVNWYWp3YWN4Zk85VGNVbW5TRFhEaHI0OWM5aHgzT3BmdlBVLTFwdDZB?oc=5",
+      "published_at": "2026-08-19T07:00:00+00:00",
+      "ts": 1787122800,
       "tags": [
         "LOGISTIQUE"
       ]
