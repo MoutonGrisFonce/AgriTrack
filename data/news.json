@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-22T06:27:28.849603+00:00",
+  "updated_at": "2026-12-22T07:40:41.760497+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "7842120efa6c",
+      "title": "Rapeseed Prices Mixed in Europe, 22 Dec 2026: EUR 0.51/kg FOB",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWU5UbEFPTVZhdG9iektEMmN1ZnZBZms2NVhvNkNGeHVwLWhXZFpnVFMzQzFOSU4tMVFXRnNZd3FkU28xeFI5RVloeXAxcUhSN0MyR1ZBbF9WMmFaQnFneUw1b0NlSGk5WGdCdzIzUXM5XzRTMjNQdzRhQnpuck9OUWtLWDlZQWM2LWg4V083ZV81cFJVcXNv?oc=5",
+      "published_at": "2026-12-22T07:23:52+00:00",
+      "ts": 1797924232,
+      "tags": [
+        "COLZA"
+      ]
+    },
     {
       "id": "030f5a668ee3",
       "title": "Action EVS | Cours EVS Bourse Euronext Bruxelles",
@@ -9,17 +20,6 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95dFN4VDhNZ09KbnotaERjVlpxWnVaempGSXlvYkI1UFNjWlR6WjRnRnA0b2F1clg2T0Uxb2t1VmNYd0YyTzRoaWdfTjdFS2tyNjRHY3gzeEp4dF9t?oc=5",
       "published_at": "2026-12-22T05:38:22+00:00",
       "ts": 1797917902,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "fe2ac2e67340",
-      "title": "BNP PARIBAS Cours Action BNP, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uYlMtclJJQjJfa19vbGVCdEZVYzk4akZZbjM0Snpocy1LUnRxWWJPUWdhRG45a0o2YnBuZWxTcHdJazQ2c0owMjFteVI5T0xENWc?oc=5",
-      "published_at": "2026-12-22T04:40:43+00:00",
-      "ts": 1797914443,
       "tags": [
         "CÉRÉALES"
       ]
@@ -36,23 +36,12 @@
       ]
     },
     {
-      "id": "42cdabb9528a",
-      "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
+      "id": "ce7f52629c23",
+      "title": "SOPRA STERIA Cours Action SOP, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
-      "published_at": "2026-12-22T03:22:53+00:00",
-      "ts": 1797909773,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "59c3dfa52a8e",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published_at": "2026-12-22T03:14:24+00:00",
-      "ts": 1797909264,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaVmRvLXo3eUxhY1lXOXBmNlNUaTJNX2xDemVHQXBmY05sbk1wQ3BtaXlMQURSMDNvSUo3N3pJY1N5WFh6bnRlai0ydG9UdjZ6ZUE?oc=5",
+      "published_at": "2026-12-22T03:13:10+00:00",
+      "ts": 1797909190,
       "tags": [
         "CÉRÉALES"
       ]
@@ -220,6 +209,17 @@
       "ts": 1797836066,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "59c3dfa52a8e",
+      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
+      "published_at": "2026-12-19T08:35:00+00:00",
+      "ts": 1797669300,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -403,28 +403,6 @@
       ]
     },
     {
-      "id": "0698baaf1309",
-      "title": "Moisson 2026 : une qualité rassurante en blé tendre mais des rendements en retrait et localement catastrophiques",
-      "source": "www.reussir.fr",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVVJsSHdSTElWbEp4U0hXZ1VwMm1za1U0OFFucTVzdk9pRjFkRVd5QVM4ZUtjMk1UWlJVd0tRNmlLS19iNlhrMUZrN3hfaVRGMHVRM25aTzNwR2Zpdkk4MlZSUWdidllUMXJ3NGhnd1RZdy1mbnFUdkVVMFFTUXhSUzh2MkJIR3NKNUIyZ2tRdnY3YmtzTGFxOFFZMlEyMDhPcEhxYVpBdW8tTWJRLVQ5SWZqNWtKdw?oc=5",
-      "published_at": "2026-12-17T08:00:00+00:00",
-      "ts": 1797494400,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "a266023b92e7",
-      "title": "Rapeseed Prices Firm in Europe, 17 Dec 2026: EUR 0.45/kg FCA",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ1pOM3ZJOFdlRWt4NWxXZm44NDZHU3JsOW9NRllKeE9td3ZPeEU3ZGFjNkxSVUl6WjFMUU5CUWZyTEhYVXdueDNVLXZJU21zX0dnRElraEpFU0Z3Sm5sYjdOMHpmWEk5UGM5THZNNzBkbk9ic2Noay1LS25lTVBjV09nSTA5RTNvZU5nbXRuRDZPNjNIQkZXeEhsb0E?oc=5",
-      "published_at": "2026-12-17T07:34:09+00:00",
-      "ts": 1797492849,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "23d7cc92bb16",
       "title": "Le blé Euronext reste stable malgré la tension du bilan français - Terre-net",
       "source": "Terre-net",
@@ -436,14 +414,15 @@
       ]
     },
     {
-      "id": "9291bf6a8383",
-      "title": "UK announces update to SAF Mandate",
-      "source": "Biodiesel Magazine",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GM213WERpbW1tcHZ5QmhPWXlDbDZZeDZ5UzRPRWVKVndDVUVqeHdWMjItdGFSaXlfNVN1Y01RZjBuR2N0N2hsZjVZc3Zqenl4andtMTdUbXZBRjlIc0s3NGoyQ1lpLURtdktjX0lFX0xXRmhWVWF4MUNGZmlTQQ?oc=5",
-      "published_at": "2026-12-16T11:50:34+00:00",
-      "ts": 1797421834,
+      "id": "553cd7d70217",
+      "title": "Le cours du colza continue de dévisser sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeGtIb3pRdVFqOEI3VlhlSzRTQmdjM1NRc05tTVhTTDA1SGNVbVJzSUd1cTJGX2JabUJWbUpqLXFfRmN5WkFINW5tLTg1eU40QjgzMkRXOUh0VFVEdVRhbElQWTY5ejFybXhGb2Ewd1Iyd3NKM3BLMkVkSTZNTUJCSzBTSEJyWkpqWTJ4QU5fZmtRWnhEcUgyaW9qLVBnWkxwQUZ0OEpoTnd6blkySHJEdzVLUmhkR095UWNz0gHAAUFVX3lxTFBJS21HNDIzeDFyMDZ5eDRBNlVBV3d1ck9FVnFZMEMtaHZsaE9hcUkwcmMxRlZBS3ExY0FBYk5MbTE1d3k4d2QwZmVfNE5aT0trNllnLTlCb3FPZmc5QzZXcVNKOEVOOVBsVTc3TEMxcGhhMHlqN0lzek5lZXlXSkZ2MEkzdUhfWFgyYWxCN3JmTGU0cFh0QUNnUzI1MXJLckRlMmNGbGhzZ3lrSnNTNWdsUGNvX3VQYXNrdUlSZUt4cA?oc=5",
+      "published_at": "2026-12-16T10:32:39+00:00",
+      "ts": 1797417159,
       "tags": [
-        "BIODIESEL"
+        "COLZA",
+        "CÉRÉALES"
       ]
     },
     {
@@ -470,6 +449,17 @@
       ]
     },
     {
+      "id": "fab366ccfd71",
+      "title": "Les cours du blé cèdent encore face à la concurrence argentine - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb1NnTXBxSV81akFZUnlDbWpzekJFcEc4REZYeEpLdzNscTFwcHVuUnhOMldNck55U0tTZTgtd2lWSENCRUxJYW01d2JOUWJMam4tMkVITi1fQXR2MTVXWWgxRmIwaWJ4clVLZmlpbXoteE80Vm9jNk91ZmlKRHY3S1RERGp1UWViSml3TEUwZHZRU2NJUXVFeC1oZkfSAaIBQVVfeXFMTTJSYWl4NmVMRDVMME5WcDJ5U1FVR0ZUVi1tN09ERnNKZDlOZ3pKMjV0VkVnZEF4eUloWTZQelcwdVZLeDJ4M0FuN1oxOWp4ZjNleENaNEtMNEw5S3hCX256YXo4ZHA3V3ZsOTJ5dUNhMDJXaU45dkdSOWM2emNDa1lMa3ZoWDNKcFF2ay1rQXZOek1jUG42bWIxUXRIblZzUGh3?oc=5",
+      "published_at": "2026-12-16T03:48:38+00:00",
+      "ts": 1797392918,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "744917a4e77d",
       "title": "Sur Euronext, les cours du blé et du maïs subissent la pression du marché américain",
       "source": "La France Agricole",
@@ -489,17 +479,6 @@
       "ts": 1797329267,
       "tags": [
         "MACRO"
-      ]
-    },
-    {
-      "id": "c4a7d76e74b9",
-      "title": "Marché des céréales de 14 décembre 2026 – Le blé résiste sur Euronext, le maïs sous pression",
-      "source": "Réussir",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa1RhTGU1c0xobmNaQUxOcG0yWGgtU2JyekhlUTVNWkVaaWlTTXpvOFBzTzBLNElfSXZsVUtFUkFXLS1zNVVnTWxFd1BENjZEaHJnSjBNTHlFUlliQkZfdnBhT2V5cnZBYlZaaGdWY2VJNDkxamVrQjB6YXZucE90SklVVmxmd0VpSW9oQ2h6Q29kWUJ1YmFRWVJ4OXRjNWVFM0JpT2NvVkMzYkJXQWE5LUZQc2xvazg1SEYyMDhB?oc=5",
-      "published_at": "2026-12-15T07:40:51+00:00",
-      "ts": 1797320451,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -532,6 +511,17 @@
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbWh4U1dCYlFta2QxblZqU2hRdF80dEhjTXpqUjNKR1A3bWJqaFgyRVJqeHZNOG1vdGFaSzZfM0ZZVlY4WHNFTFQ3d2NxSVJKMWN1a01KZ1BnTWlJN1JZQkVnV0lVclIxem0zM1R6clVWd1hWazZPZThfNXJwSzhqQ1poTlFfOGx0NjFES2tlT3BRY0NfTFVjSVZxMmRYdlNBVHl4RlFWY2o4WUhlaTVkcmtKV3k5Y2sxOXlnakZxVzNiNlRoWWFVeFdWWXhYZFJGRVVvYtIB2gFBVV95cUxNLUY4UjgtNjdtcUVFS2dsdmNjZEJ4aHF4cWt4VDhibnJaNzdJd3lvM3lUaGdhMk1fWmhhMWJlRlRwSGZJTGYtdjc0X0VsZkNpY1VLRDZKblR5UFlCVy1lSUV4TFBSdGJLUDljS2w1ck9VdG1Mek9QbXZIWlJmV0dpY2VicHhvOXJHSkltcFJTSGhyRU1oZ3huS19xbHloUTA0aFVoVEdnOVRJQm9ISUVPSUh6N3FMWU5wdEtZU215dDhXSEpvRGg5VnJhY2RVdmVnclhxZk9pUkMtUQ?oc=5",
       "published_at": "2026-12-09T10:50:00+00:00",
       "ts": 1796813400,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "2926c0ec61c0",
+      "title": "Les cours du blé et du maïs à contrecourant sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSG1PRXR4SVdqY2c0dmpRUmlzSGl1WVlneUdHd2d3OVE2eXhFY0tFTms3MC1Hd2w2VkR4cDQ0VzlSU1N2X3FjQjlHNERHUFo0eEFQNHpfWVU2cnZQOU1oLTNpNmpwakx3Wm5CbjVlZE9LZTBCU3RwRS03NUo0VWo4SUlDZGNJZTc2ZlJ3SFpkMVVSY0VpT2YwdUYxVnpualdYUk9pNHJuS3pjWjNYTl9UX2dyTDlFVDF3NHZBcHVGSdIBxAFBVV95cUxOQ1hTWnRXVFBuSEpIMU1xcXFVM18yS1ZyM09PWXplckZUVnBTTzdoRUZiQWFtS3pJU3lGWHJXZGtXeTV5dVN4djgxTnRkT0t3UTJZRERhMk9VRkdLS1pOU0Z2Slk4OVBsRG5ETDNqeTkyaTJZYjhlclduS2NSV2wtWHNsS0FERHlScFpfVFVtZ1lSN0hJS05DRTh6YXFTamVwVk5vbjJzaU9uYkZFNlI3R2pjTEd4SmN5SmZid290bWN4Q2VW?oc=5",
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "ts": 1796803200,
       "tags": [
         "CÉRÉALES"
       ]
@@ -668,6 +658,17 @@
       "ts": 1787122800,
       "tags": [
         "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "70a21e139cef",
+      "title": "Canola harvest begins in North Dakota",
+      "source": "AgUpdate",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlkwckl6dHRKdTVrNjRVeTFFVnJqNTJ3bDZWWHR2NGpleWk0VnhMVFdmc2V6dDJOcWx2blJLNjZ3YnhwM0lnTnJwWFF2WGMtQ2FOSGFMMUZqdFpLWWVDb1gtTHFFNXNCakRlakdfR09lc2k2OUJjZXVGMElYX2lZWWxYTWMzdXM0VW5RVUJUaWRoNTZkV2hGVnphcUZmUUNUOHRz?oc=5",
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "ts": 1787036400,
+      "tags": [
+        "COLZA"
       ]
     }
   ]
