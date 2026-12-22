@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T20:24:24.974858+00:00",
+  "updated_at": "2026-12-22T21:08:46.991639+00:00",
   "count": 60,
   "items": [
     {
@@ -9,6 +9,17 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZVI1NWVpUUhRcGlaQklqVXlEcFo2QmZkXzV3dnM3N0NNbTlDdGU3MWRSRFF2eHVvLU4wTjJwSzZuaGRVdzc4VTlGRW1uTjNmbVRYNURNWjVYLW5aTlJWQ0JXNjNuNVhCZkZ3UEJJMlpfSlc2NUlKOUVaSjBHTDlvc096NA?oc=5",
       "published_at": "2026-12-22T16:23:15+00:00",
       "ts": 1797956595,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "78690324b1b7",
+      "title": "ICE Canadian Canola Board Margin Index Close — Dec. 21",
+      "source": "Country Guide",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObm5QY3RRYWRsTHpMZnNhRlBMWWk4WGxQOVUxN2wtWUJRYmxzaWd5SVphY2FuVjhrR1gwTFB3djh0ZnRRU09xejJ2QlJ4bHJGekJYWmNVLVNETDM0THFfNF9CS0MyN1VYbEpnaFIwZDdhZHFHOWhhTW5YWDBUV0Z5NzBITzY5ZElrYnNWclRnLWc4WTZVTUdTS3Fudw?oc=5",
+      "published_at": "2026-12-22T14:10:17+00:00",
+      "ts": 1797948617,
       "tags": [
         "COLZA"
       ]
@@ -34,17 +45,6 @@
       "tags": [
         "COLZA",
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "56e8fb99e5cd",
-      "title": "ICE Canadian Canola Board Margin Index Close — Dec. 21 - Manitoba Co-operator",
-      "source": "Manitoba Co-operator",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWElfYzZzMFJWSGpMT2NGbVJpMXJlV3JhREFLQ19zWENJdWpLMEpITk84ZGJ0Q19wYWZYbkFnbzk5MExRQlBNTEdXR1EwbEVCdG53dmR4SU1CX1JtOXFiMWY1eTd2aUhqek5UWExSaklkRW11VHFxMm13OG5KcWQ2Q2xHdWNOZmR0Yk43SjRKVkZDWGdmeWJqWWRVSVpRNWg2eVE?oc=5",
-      "published_at": "2026-12-22T13:19:39+00:00",
-      "ts": 1797945579,
-      "tags": [
-        "COLZA"
       ]
     },
     {
