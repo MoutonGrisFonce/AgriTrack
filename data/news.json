@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T09:28:33.115764+00:00",
+  "updated_at": "2026-12-22T10:17:29.257589+00:00",
   "count": 60,
   "items": [
     {
@@ -14,6 +14,17 @@
       ]
     },
     {
+      "id": "a89f8b7ffdb1",
+      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
+      "published_at": "2026-12-22T08:37:13+00:00",
+      "ts": 1797928633,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "4651317a49e6",
       "title": "Dotsoft lève 30 M€ et rejoint le marché réglementé d'Euronext Athènes",
       "source": "Idéal Investisseur",
@@ -25,6 +36,19 @@
       ]
     },
     {
+      "id": "0a09c9e49c7b",
+      "title": "Marché des oléagineux du 21 décembre 2026 – Les cours du soja sur le CBOT et du colza sur Euronext en très nette hausse",
+      "source": "Réussir",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORnBXemdQbjJpbGxoVUxrMHdoSU1EYUZKN2IyUFB6RDhUMEFwTnBWbE5LUERBbEJlbFplVUN5ZHJ0NDFVTWZSTWlGNW5DNzZNaF9JcjZzTlFqNzZtd3UwUEVHVUtSQUFOU3Voc3RXTHUzYVNPRkRSenN4MXJDTTIxVGNISkhtZF9NUHlIQlBhbmlOcUF5aWx1U0YwMGdVdWk0TTI4SmtreEZYVVhoM19HQXBvT19FdWFMcWNR?oc=5",
+      "published_at": "2026-12-22T07:52:09+00:00",
+      "ts": 1797925929,
+      "tags": [
+        "COLZA",
+        "CÉRÉALES",
+        "MACRO"
+      ]
+    },
+    {
       "id": "7842120efa6c",
       "title": "Rapeseed Prices Mixed in Europe, 22 Dec 2026: EUR 0.51/kg FOB",
       "source": "CMB News",
@@ -33,17 +57,6 @@
       "ts": 1797924232,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "c97a1e0d09f2",
-      "title": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
-      "published_at": "2026-12-22T06:33:51+00:00",
-      "ts": 1797921231,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -124,17 +137,6 @@
       ]
     },
     {
-      "id": "a89f8b7ffdb1",
-      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
-      "published_at": "2026-12-22T02:37:12+00:00",
-      "ts": 1797907032,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "ab90bbf2a95c",
       "title": "BPCE SFH FX 4.28% NOV47 COVERE",
       "source": "Bourse Direct",
@@ -179,12 +181,12 @@
       ]
     },
     {
-      "id": "526684dbe772",
-      "title": "ICE Midday: Canola moving upward to start new week",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZkY1T2hGRjBlNHhTa1l3YWhUTHo2czJnME42SHNjakZUb3JlTnlQVk1kY29XWWZnUk1rMHh5ai1DWU1hcUpQTGk4M01rLW1OaFp5OG9ralVYRjUxUHNVdEVjM253bC1TRGwtdUJVMFdjcXZ2cHVjcXFuby1TbmNqZFRCcG1CTGFZT2FhQXE1cGt6Q0k?oc=5",
-      "published_at": "2026-12-21T16:36:08+00:00",
-      "ts": 1797870968,
+      "id": "43fb993fa370",
+      "title": "ICE Midday: Canola moving upward to start new week - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTFVsUXRmR1l4ZXk2VkF1Wl9fUndReHVYWXFpWTB3NUhDQXR3bUJCMzhSTTdTWHNtWUJOQi1nM1puY2loTU4tSk0zc2ZpQ2pSUjJDU3JiYlNROE92Y0RpTG5sWE96SGs0eEo3RFhJY1FJcFpKNFJEUlY3eGVqeFNtSXN2VEViUmVrYVRtbUlTT2t6Rk9wSXlCdktTYS1aTWM?oc=5",
+      "published_at": "2026-12-21T16:44:02+00:00",
+      "ts": 1797871442,
       "tags": [
         "COLZA"
       ]
@@ -414,17 +416,6 @@
       ]
     },
     {
-      "id": "0698baaf1309",
-      "title": "Moisson 2026 : une qualité rassurante en blé tendre mais des rendements en retrait et localement catastrophiques",
-      "source": "www.reussir.fr",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVVJsSHdSTElWbEp4U0hXZ1VwMm1za1U0OFFucTVzdk9pRjFkRVd5QVM4ZUtjMk1UWlJVd0tRNmlLS19iNlhrMUZrN3hfaVRGMHVRM25aTzNwR2Zpdkk4MlZSUWdidllUMXJ3NGhnd1RZdy1mbnFUdkVVMFFTUXhSUzh2MkJIR3NKNUIyZ2tRdnY3YmtzTGFxOFFZMlEyMDhPcEhxYVpBdW8tTWJRLVQ5SWZqNWtKdw?oc=5",
-      "published_at": "2026-12-17T08:00:00+00:00",
-      "ts": 1797494400,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "23d7cc92bb16",
       "title": "Le blé Euronext reste stable malgré la tension du bilan français - Terre-net",
       "source": "Terre-net",
@@ -532,6 +523,17 @@
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbWh4U1dCYlFta2QxblZqU2hRdF80dEhjTXpqUjNKR1A3bWJqaFgyRVJqeHZNOG1vdGFaSzZfM0ZZVlY4WHNFTFQ3d2NxSVJKMWN1a01KZ1BnTWlJN1JZQkVnV0lVclIxem0zM1R6clVWd1hWazZPZThfNXJwSzhqQ1poTlFfOGx0NjFES2tlT3BRY0NfTFVjSVZxMmRYdlNBVHl4RlFWY2o4WUhlaTVkcmtKV3k5Y2sxOXlnakZxVzNiNlRoWWFVeFdWWXhYZFJGRVVvYtIB2gFBVV95cUxNLUY4UjgtNjdtcUVFS2dsdmNjZEJ4aHF4cWt4VDhibnJaNzdJd3lvM3lUaGdhMk1fWmhhMWJlRlRwSGZJTGYtdjc0X0VsZkNpY1VLRDZKblR5UFlCVy1lSUV4TFBSdGJLUDljS2w1ck9VdG1Mek9QbXZIWlJmV0dpY2VicHhvOXJHSkltcFJTSGhyRU1oZ3huS19xbHloUTA0aFVoVEdnOVRJQm9ISUVPSUh6N3FMWU5wdEtZU215dDhXSEpvRGg5VnJhY2RVdmVnclhxZk9pUkMtUQ?oc=5",
       "published_at": "2026-12-09T10:50:00+00:00",
       "ts": 1796813400,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "2926c0ec61c0",
+      "title": "Les cours du blé et du maïs à contrecourant sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSG1PRXR4SVdqY2c0dmpRUmlzSGl1WVlneUdHd2d3OVE2eXhFY0tFTms3MC1Hd2w2VkR4cDQ0VzlSU1N2X3FjQjlHNERHUFo0eEFQNHpfWVU2cnZQOU1oLTNpNmpwakx3Wm5CbjVlZE9LZTBCU3RwRS03NUo0VWo4SUlDZGNJZTc2ZlJ3SFpkMVVSY0VpT2YwdUYxVnpualdYUk9pNHJuS3pjWjNYTl9UX2dyTDlFVDF3NHZBcHVGSdIBxAFBVV95cUxOQ1hTWnRXVFBuSEpIMU1xcXFVM18yS1ZyM09PWXplckZUVnBTTzdoRUZiQWFtS3pJU3lGWHJXZGtXeTV5dVN4djgxTnRkT0t3UTJZRERhMk9VRkdLS1pOU0Z2Slk4OVBsRG5ETDNqeTkyaTJZYjhlclduS2NSV2wtWHNsS0FERHlScFpfVFVtZ1lSN0hJS05DRTh6YXFTamVwVk5vbjJzaU9uYkZFNlI3R2pjTEd4SmN5SmZid290bWN4Q2VW?oc=5",
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "ts": 1796803200,
       "tags": [
         "CÉRÉALES"
       ]
