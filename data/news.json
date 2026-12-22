@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T21:43:54.702080+00:00",
+  "updated_at": "2026-12-22T22:21:48.432268+00:00",
   "count": 60,
   "items": [
     {
@@ -137,17 +137,6 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
-      ]
-    },
-    {
-      "id": "7842120efa6c",
-      "title": "Rapeseed Prices Mixed in Europe, 22 Dec 2026: EUR 0.51/kg FOB",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWU5UbEFPTVZhdG9iektEMmN1ZnZBZms2NVhvNkNGeHVwLWhXZFpnVFMzQzFOSU4tMVFXRnNZd3FkU28xeFI5RVloeXAxcUhSN0MyR1ZBbF9WMmFaQnFneUw1b0NlSGk5WGdCdzIzUXM5XzRTMjNQdzRhQnpuck9OUWtLWDlZQWM2LWg4V083ZV81cFJVcXNv?oc=5",
-      "published_at": "2026-12-22T07:23:52+00:00",
-      "ts": 1797924232,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -553,12 +542,12 @@
       ]
     },
     {
-      "id": "54b2b5d2668e",
-      "title": "Canola futures correcting higher Tuesday morning",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkxZMGhDWk9KeVJTbWtiOVJUdGo1Z2ZxYWZGYXlXVHlwRm1Da2QyQ2xNajZSeklCNFl1NTZvWU1YV18ySU8yT0RHcnFBRGxJamJPVGFKMnV5cUI2c3F1S09KanpUd1VfWmJqYVJXem4tLW9JR3JWd0RIY29hN0dYQVdTejZCMjJlRkFzZVdYcnRJZw?oc=5",
-      "published_at": "2026-12-08T08:00:00+00:00",
-      "ts": 1796716800,
+      "id": "08e923f069e7",
+      "title": "Canola Crush Growth Signals Stronger Domestic Processing Demand - RFD-TV",
+      "source": "RFD-TV",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ0JMb0ljbGVtblRXbDBUYXhHWGVsRkd1bEhzeXI3ZVdHZ2ZZQVU2ckgwbnRMWXRrUGoybFV6MGgxbHFoZnkybURjQnNlZ3pRVnNnLVRNRnM3VTRGM0NhVGo5dElYNFgwaVBkblJla19BdFRCRzIzOEg0eXlRMGoxbE5pT2ZPYUlzVEhIUWVR?oc=5",
+      "published_at": "2026-12-07T17:19:19+00:00",
+      "ts": 1796663959,
       "tags": [
         "COLZA"
       ]
@@ -673,6 +662,18 @@
       "published_at": "2026-09-09T07:00:00+00:00",
       "ts": 1788937200,
       "tags": [
+        "MACRO"
+      ]
+    },
+    {
+      "id": "3546b98292a6",
+      "title": "Grain Markets Fall on WASDE Positioning, Black Sea Headlines: Cattle Correct",
+      "source": "AgWeb",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWUtRVk05aVpRdlphQm5YalRPOGVYNi00VUR6M0doVDZjeHlGUnBiT2NmMUNBVDdUNms2SkxvaDgzVkViMTM4RVFrZXlQZlBWUEk2SE9jZFU0NW5tLVFDcTBsU3o5SXYyVGdkc2ZKOURpbnYtTnZYNnRNUVJTU0hzR0JyTlg4UjV4eDVkZGIyMENRNjVIZGxuU3RGX2tuQnQ3WUtqdlFBRkZDMHdxTkZJQjRVbnZOM2l5?oc=5",
+      "published_at": "2026-09-09T07:00:00+00:00",
+      "ts": 1788937200,
+      "tags": [
+        "CÉRÉALES",
         "MACRO"
       ]
     }

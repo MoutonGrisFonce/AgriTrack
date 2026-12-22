@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at": "2026-12-22T21:43:45.488588+00:00",
-    "updated_paris": "22/12/2026 22:43 CET",
+    "updated_at": "2026-12-22T22:21:38.564016+00:00",
+    "updated_paris": "22/12/2026 23:21 CET",
     "euronext_open": false,
     "global_open": true,
     "daily_2y_date": "2026-12-22"
@@ -29950,13 +29950,6 @@
       ],
       "history_15m": [
         {
-          "time": 1797567300,
-          "open": 87.51,
-          "high": 87.53,
-          "low": 87.51,
-          "close": 87.53
-        },
-        {
           "time": 1797568200,
           "open": 87.42,
           "high": 87.42,
@@ -31697,6 +31690,13 @@
           "open": 91.38,
           "high": 91.53,
           "low": 91.38,
+          "close": 91.44
+        },
+        {
+          "time": 1797975900,
+          "open": 91.46,
+          "high": 91.52,
+          "low": 91.41,
           "close": 91.52
         }
       ]
@@ -31707,9 +31707,9 @@
       "name": "Gasoil / ULSD",
       "group": "energy_fx",
       "unit": "$/gal",
-      "last": 3.4283,
+      "last": 3.4282,
       "prev_close": 3.3316,
-      "change": 0.0967,
+      "change": 0.0966,
       "change_pct": 2.9,
       "history_daily": [
         {
@@ -35229,13 +35229,6 @@
       ],
       "history_15m": [
         {
-          "time": 1797570900,
-          "open": 3.3476,
-          "high": 3.35,
-          "low": 3.3444,
-          "close": 3.35
-        },
-        {
           "time": 1797571800,
           "open": 3.3503,
           "high": 3.3576,
@@ -36974,9 +36967,16 @@
         {
           "time": 1797975000,
           "open": 3.4273,
-          "high": 3.4287,
-          "low": 3.4273,
-          "close": 3.4283
+          "high": 3.4288,
+          "low": 3.4232,
+          "close": 3.4256
+        },
+        {
+          "time": 1797975900,
+          "open": 3.4254,
+          "high": 3.4282,
+          "low": 3.4252,
+          "close": 3.4282
         }
       ]
     },
@@ -36986,10 +36986,10 @@
       "name": "EUR / USD",
       "group": "energy_fx",
       "unit": "FX",
-      "last": 1.0703,
+      "last": 1.0702,
       "prev_close": 1.0681,
-      "change": 0.0022,
-      "change_pct": 0.21,
+      "change": 0.0021,
+      "change_pct": 0.2,
       "history_daily": [
         {
           "time": "2024-12-23",
@@ -40613,27 +40613,6 @@
       ],
       "history_15m": [
         {
-          "time": 1797572700,
-          "open": 1.0739,
-          "high": 1.074,
-          "low": 1.0738,
-          "close": 1.0739
-        },
-        {
-          "time": 1797573600,
-          "open": 1.0739,
-          "high": 1.0743,
-          "low": 1.0739,
-          "close": 1.0743
-        },
-        {
-          "time": 1797574500,
-          "open": 1.0743,
-          "high": 1.0748,
-          "low": 1.0743,
-          "close": 1.0745
-        },
-        {
           "time": 1797575400,
           "open": 1.0743,
           "high": 1.0747,
@@ -42361,6 +42340,27 @@
           "high": 1.0703,
           "low": 1.0703,
           "close": 1.0703
+        },
+        {
+          "time": 1797975900,
+          "open": 1.0703,
+          "high": 1.0704,
+          "low": 1.0703,
+          "close": 1.0703
+        },
+        {
+          "time": 1797976800,
+          "open": 1.0707,
+          "high": 1.0707,
+          "low": 1.0702,
+          "close": 1.0707
+        },
+        {
+          "time": 1797977700,
+          "open": 1.0703,
+          "high": 1.0703,
+          "low": 1.0701,
+          "close": 1.0702
         }
       ]
     },
@@ -42370,10 +42370,10 @@
       "name": "EUR / CAD",
       "group": "energy_fx",
       "unit": "FX",
-      "last": 1.5349,
+      "last": 1.5345,
       "prev_close": 1.5402,
-      "change": -0.0053,
-      "change_pct": -0.34,
+      "change": -0.0057,
+      "change_pct": -0.37,
       "history_daily": [
         {
           "time": "2024-12-23",
@@ -45997,27 +45997,6 @@
       ],
       "history_15m": [
         {
-          "time": 1797572700,
-          "open": 1.5473,
-          "high": 1.5477,
-          "low": 1.5469,
-          "close": 1.5477
-        },
-        {
-          "time": 1797573600,
-          "open": 1.5476,
-          "high": 1.5481,
-          "low": 1.547,
-          "close": 1.5481
-        },
-        {
-          "time": 1797574500,
-          "open": 1.548,
-          "high": 1.5484,
-          "low": 1.5475,
-          "close": 1.548
-        },
-        {
           "time": 1797575400,
           "open": 1.548,
           "high": 1.5481,
@@ -47745,6 +47724,27 @@
           "high": 1.535,
           "low": 1.5343,
           "close": 1.5349
+        },
+        {
+          "time": 1797975900,
+          "open": 1.5348,
+          "high": 1.5352,
+          "low": 1.5345,
+          "close": 1.5347
+        },
+        {
+          "time": 1797976800,
+          "open": 1.5345,
+          "high": 1.5349,
+          "low": 1.5337,
+          "close": 1.5345
+        },
+        {
+          "time": 1797977700,
+          "open": 1.5342,
+          "high": 1.5349,
+          "low": 1.534,
+          "close": 1.5345
         }
       ]
     }
@@ -47781,11 +47781,11 @@
   "rhine": [
     {
       "station": "Maxau",
-      "value_cm": 438.0,
+      "value_cm": 437.0,
       "low_threshold": 400,
       "crit_threshold": 350,
       "status": "ok",
-      "timestamp": "2026-12-22T22:30:00+01:00"
+      "timestamp": "2026-12-22T23:15:00+01:00"
     },
     {
       "station": "Kaub",
@@ -47793,7 +47793,7 @@
       "low_threshold": 120,
       "crit_threshold": 78,
       "status": "ok",
-      "timestamp": "2026-12-22T22:30:00+01:00"
+      "timestamp": "2026-12-22T23:15:00+01:00"
     },
     {
       "station": "Köln",
@@ -47801,15 +47801,15 @@
       "low_threshold": 160,
       "crit_threshold": 100,
       "status": "ok",
-      "timestamp": "2026-12-22T22:30:00+01:00"
+      "timestamp": "2026-12-22T23:15:00+01:00"
     },
     {
       "station": "Duisburg-Ruhrort",
-      "value_cm": 331.0,
+      "value_cm": 329.0,
       "low_threshold": 250,
       "crit_threshold": 190,
       "status": "ok",
-      "timestamp": "2026-12-22T22:30:00+01:00"
+      "timestamp": "2026-12-22T23:15:00+01:00"
     }
   ]
 }
