@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T17:14:06.950514+00:00",
+  "updated_at": "2026-12-22T17:53:58.497163+00:00",
   "count": 60,
   "items": [
     {
@@ -79,6 +79,17 @@
       "ts": 1797940707,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "a89f8b7ffdb1",
+      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
+      "published_at": "2026-12-22T11:39:36+00:00",
+      "ts": 1797939576,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -163,17 +174,6 @@
       ]
     },
     {
-      "id": "030f5a668ee3",
-      "title": "Action EVS | Cours EVS Bourse Euronext Bruxelles",
-      "source": "Zonebourse Suisse",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95dFN4VDhNZ09KbnotaERjVlpxWnVaempGSXlvYkI1UFNjWlR6WjRnRnA0b2F1clg2T0Uxb2t1VmNYd0YyTzRoaWdfTjdFS2tyNjRHY3gzeEp4dF9t?oc=5",
-      "published_at": "2026-12-22T05:38:22+00:00",
-      "ts": 1797917902,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "ec59cbec30dd",
       "title": "HLIB bullish on 2027 palm oil outlook despite recent price weakness",
       "source": "KLSE Screener",
@@ -207,17 +207,6 @@
       ]
     },
     {
-      "id": "6e8629d7cc48",
-      "title": "Closing Market Update: Canola moves upward, U.S. grains positive | Dec. 21, 2026",
-      "source": "Country Guide",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZDNIcFdHQ1pMYXUxQ08yQ0gzVUw0VU1UMnVGelNvWlRzeHNYWUF4ZDBxRHBDRlhTYkRTYVlFYmVmaXdqakx6bXJ4MjBnQmNmWDRvTEVJTEd3bVEzTmpJZExBQVpwQzF5VEEyM2NGZ21jTVRfZlRmeHBJdFBJTk53WjF2TUppU1NoTUhsd3N5Tm9aSFE2Wmg4cUFWSjdVTDRSdlUxUmNSamthNWgyT1E?oc=5",
-      "published_at": "2026-12-21T20:53:14+00:00",
-      "ts": 1797886394,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "b4eb9c5fa0e2",
       "title": "ICE Closing Review: Canola positive to begin week",
       "source": "Country Guide",
@@ -237,17 +226,6 @@
       "ts": 1797874680,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "526684dbe772",
-      "title": "ICE Midday: Canola moving upward to start new week",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZkY1T2hGRjBlNHhTa1l3YWhUTHo2czJnME42SHNjakZUb3JlTnlQVk1kY29XWWZnUk1rMHh5ai1DWU1hcUpQTGk4M01rLW1OaFp5OG9ralVYRjUxUHNVdEVjM253bC1TRGwtdUJVMFdjcXZ2cHVjcXFuby1TbmNqZFRCcG1CTGFZT2FhQXE1cGt6Q0k?oc=5",
-      "published_at": "2026-12-21T16:14:19+00:00",
-      "ts": 1797869659,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -299,17 +277,6 @@
       "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
-      "published_at": "2026-12-21T08:00:00+00:00",
-      "ts": 1797840000,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "e0ae423d11a3",
-      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
       "published_at": "2026-12-21T08:00:00+00:00",
       "ts": 1797840000,
       "tags": [
@@ -394,6 +361,19 @@
       ]
     },
     {
+      "id": "96d277185248",
+      "title": "Marché des oléagineux du 18 décembre 2026 – Les cours du soja sur le CBOT et du colza sur Euronext plutôt en hausse",
+      "source": "Réussir",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjh0emRqYmFBd3locGJhN19KLUZKT05UZU1lbzJKcndsazNvcFd1WDUwc2lyeFdRdTJGanlYdlBQNlpDREhZLXJ5aVE0TmtpM2tMVVJWTWV6T2lSRnYtRlJCa3dxTkNZVWp0RXU5ekR6WjBmLXQ4Q003WHM5NHF6YzlRVEdWWXZPOXhMWVU1bFRRaF84VkIyNWJZcVJWNjFiU2Vob0plbmtvbGh6bkJiNmZVT3JBNzZnNUFZ?oc=5",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "ts": 1797580800,
+      "tags": [
+        "COLZA",
+        "CÉRÉALES",
+        "MACRO"
+      ]
+    },
+    {
       "id": "c76067d96bb9",
       "title": "Prix du maïs fermes en Europe, US faibles, 18 déc. 2026: EUR 0.16/kg FCA",
       "source": "CMB News",
@@ -473,6 +453,17 @@
       ]
     },
     {
+      "id": "0698baaf1309",
+      "title": "Moisson 2026 : une qualité rassurante en blé tendre mais des rendements en retrait et localement catastrophiques",
+      "source": "www.reussir.fr",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVVJsSHdSTElWbEp4U0hXZ1VwMm1za1U0OFFucTVzdk9pRjFkRVd5QVM4ZUtjMk1UWlJVd0tRNmlLS19iNlhrMUZrN3hfaVRGMHVRM25aTzNwR2Zpdkk4MlZSUWdidllUMXJ3NGhnd1RZdy1mbnFUdkVVMFFTUXhSUzh2MkJIR3NKNUIyZ2tRdnY3YmtzTGFxOFFZMlEyMDhPcEhxYVpBdW8tTWJRLVQ5SWZqNWtKdw?oc=5",
+      "published_at": "2026-12-17T08:00:00+00:00",
+      "ts": 1797494400,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "23d7cc92bb16",
       "title": "Le blé Euronext reste stable malgré la tension du bilan français - Terre-net",
       "source": "Terre-net",
@@ -518,12 +509,24 @@
       ]
     },
     {
-      "id": "68a15d830808",
-      "title": "Le maïs subit des pertes à Chicago après un bilan USDA peu favorable - Terre-net",
-      "source": "Terre-net",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcmp0Q3VLZl9hc3Y1dHV5bGpBdXp6NmpWaVRsOGs4S1p1QW5tYUNCTXBWaWJfSlVWZlNPZGgtZnduQ2x2dXoyb0hLcWt0bGZIa05VMnBXb3FvTWpBTjAtMWw1czZlN3daV2ZwdWlYU2lZMXMweldBZm1zWmhSVFpGZC1xLW40UE91d1B1RHJZMm5uM0VzTnNOM0tqNGs2bl8yTGxyZWFLU0hJdEQzLUHSAbMBQVVfeXFMUFZTajlEbnB5SS1nUjJCYnBGTUlzeXp2bjAtNk1fUkw2Y2pDbW96MWhILTFaNG5LWVIyMXgzZjlKeHFkX1BqSTl5Rm9CVDVVX0JEaUFuRXhIM0cxS05LeHZwd0FjQkpHT1dlMDJ1THVFQl9lSW9WeDlZN3dXZEdNaFplYVlEMFVpTHpkLTFiNUhSS01YczlEb3p4dVNqbW1zZWlzMEY0anAtM0tqaTh4TWtFR2c?oc=5",
-      "published_at": "2026-12-11T08:00:00+00:00",
-      "ts": 1796976000,
+      "id": "fb7f1a35e611",
+      "title": "COMMODITIES 2027: Brazil biodiesel industry eyes higher blend mandate for relief",
+      "source": "S&P Global",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQjlkdG4yRnZSRVBwcmdKQWFqb3ptbHFwNDVQYktROGtoS2tUMjNTbkRfWFNDSFdMeFVrYWVrdHQyckRaM01ZOW0yQXBrVTlhNkhZSjBJdjNBNWNveS1iTEkwT1VDdEZwV3NTOEN0MldBVHdTZlg0ZWwtdkpaQjQzN1hidGNsVjRvMlFQUWFOY0o4SW45SHZ0bGJVY2NPME9HYmhocVlBVUFNMURuamdwbnNUQlhvM0dqSXQyZjRCbTRZTjUyejR4VmRJOFZFeFdVUHRVUU9XYnJVMFVmVFhJUWttQWhXSE9yWEFfOUxOOS0?oc=5",
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "ts": 1797321600,
+      "tags": [
+        "BIODIESEL",
+        "MACRO"
+      ]
+    },
+    {
+      "id": "f76093330529",
+      "title": "USDA Reports Leave Grain Markets Moving Sideways as Oklahoma Growers Weigh Wheat and ARC/PLC Decisions",
+      "source": "Oklahoma Farm Report",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTFMyUUVJdlg4MjRMa1ZKZWNEVy1PM1pobWhOMjQ4OEpmbkp4UGtGZV96QV9PTGlQMTEtak5wdk1LS2FHV05FQmFmZ0ctNV9xc3VOd0xQMjlzOEdKaVhNQ0dFUENwMDFna1d6YTJvSUMzM2lLUml6LUtyc3E2TWYzX3daMlhOQUtGaFNCMXJ6VUQ1RjVoRm1wd3JDZ1BQMzNSb2dQamFxVlZZQUxtbXktb0JXQUlCTWNNb3dmQmdSYi1EdF9DYVRsNkE4X29SVmZfemVOYk1xaWtfazYtTHdvTUk2SEY2QWtO?oc=5",
+      "published_at": "2026-12-15T03:24:56+00:00",
+      "ts": 1797305096,
       "tags": [
         "CÉRÉALES",
         "MACRO"
@@ -563,15 +566,25 @@
       ]
     },
     {
-      "id": "f76093330529",
-      "title": "USDA Reports Leave Grain Markets Moving Sideways as Oklahoma Growers Weigh Wheat and ARC/PLC Decisions",
-      "source": "Oklahoma Farm Report",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByOUdEelJXSjMxeFJpektNUkZJRVQxR1FLbW1adXhtLWlseV9TREVuT2c3cjJiaVVWMkhEWW5Ua2paOEwtdk9qMlNYX2hEVmJKOWJnZFVVX3dQTXAyNnpZ?oc=5",
-      "published_at": "2026-12-04T18:50:54+00:00",
-      "ts": 1796410254,
+      "id": "54b2b5d2668e",
+      "title": "Canola futures correcting higher Tuesday morning",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkxZMGhDWk9KeVJTbWtiOVJUdGo1Z2ZxYWZGYXlXVHlwRm1Da2QyQ2xNajZSeklCNFl1NTZvWU1YV18ySU8yT0RHcnFBRGxJamJPVGFKMnV5cUI2c3F1S09KanpUd1VfWmJqYVJXem4tLW9JR3JWd0RIY29hN0dYQVdTejZCMjJlRkFzZVdYcnRJZw?oc=5",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "ts": 1796716800,
       "tags": [
-        "CÉRÉALES",
-        "MACRO"
+        "COLZA"
+      ]
+    },
+    {
+      "id": "47a8a847d238",
+      "title": "Record canola acreage in Pacific Northwest",
+      "source": "Capital Press",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOUt2c0h4bXU4cVBpNm5OMFdMR0xqTm5PaTQwZVZ1ME1XM2VoQXFZY3pmX2cyekRiMlZlbWJla0hXZ1k4ZERZbkVNdVMyaFVPeG1FZlJvZU8zT2c4WUJMUEVIaUwtdUFfT2lxRko4b0IzOTc0YmRwZUN1bWZ0bjZEb3JJNUtjZw?oc=5",
+      "published_at": "2026-12-03T08:00:00+00:00",
+      "ts": 1796284800,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -594,17 +607,6 @@
       "ts": 1795852800,
       "tags": [
         "COLZA",
-        "BIODIESEL"
-      ]
-    },
-    {
-      "id": "1a9cfecd77ba",
-      "title": "Europe’s Inland Shipping Models Underprice Green Fuels. Market Prices Favor Battery Swapping.",
-      "source": "CleanTechnica",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWnBQYTJqRGdCWlZyWldFSkZtV2w5N3l5UktpRk16bFlNV2g4T2NINmkxN1VYUFFKRnhzY3VfTTNzTXlyWUJ0QXZCcDVHcjN2ckpMVXNMbW8zYTBCeVRWTzJyYnJONXpycTQ1TXl1M05yd1FkcGQ3R0JiMVl1ZE40dGR4VzlMNmM2?oc=5",
-      "published_at": "2026-11-25T08:00:00+00:00",
-      "ts": 1795593600,
-      "tags": [
         "BIODIESEL"
       ]
     },

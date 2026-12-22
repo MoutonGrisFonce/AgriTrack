@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at": "2026-12-22T17:13:59.625995+00:00",
-    "updated_paris": "22/12/2026 18:13 CET",
+    "updated_at": "2026-12-22T17:53:50.264519+00:00",
+    "updated_paris": "22/12/2026 18:53 CET",
     "euronext_open": true,
     "global_open": true,
     "daily_2y_date": "2026-12-22"
@@ -68,10 +68,10 @@
       "name": "Soja CBOT",
       "group": "cbot",
       "unit": "c$/bu",
-      "last": 1263.0,
+      "last": 1264.5,
       "prev_close": 1271.25,
-      "change": -8.25,
-      "change_pct": -0.65,
+      "change": -6.75,
+      "change_pct": -0.53,
       "history_daily": [
         {
           "time": "2024-12-23",
@@ -3583,20 +3583,6 @@
       ],
       "history_15m": [
         {
-          "time": 1797491700,
-          "open": 1238.75,
-          "high": 1238.75,
-          "low": 1237.75,
-          "close": 1237.75
-        },
-        {
-          "time": 1797492600,
-          "open": 1237.5,
-          "high": 1238.5,
-          "low": 1237.0,
-          "close": 1238.25
-        },
-        {
           "time": 1797493500,
           "open": 1238.25,
           "high": 1238.25,
@@ -5330,7 +5316,21 @@
           "open": 1261.5,
           "high": 1264.0,
           "low": 1261.5,
+          "close": 1262.75
+        },
+        {
+          "time": 1797959700,
+          "open": 1262.75,
+          "high": 1263.5,
+          "low": 1262.0,
           "close": 1263.0
+        },
+        {
+          "time": 1797960600,
+          "open": 1263.25,
+          "high": 1265.25,
+          "low": 1263.0,
+          "close": 1264.5
         }
       ]
     },
@@ -5340,10 +5340,10 @@
       "name": "Huile Soja CBOT",
       "group": "cbot",
       "unit": "c$/lb",
-      "last": 58.59,
+      "last": 58.46,
       "prev_close": 58.44,
-      "change": 0.15,
-      "change_pct": 0.26,
+      "change": 0.02,
+      "change_pct": 0.03,
       "history_daily": [
         {
           "time": "2024-12-23",
@@ -8855,20 +8855,6 @@
       ],
       "history_15m": [
         {
-          "time": 1797491700,
-          "open": 57.13,
-          "high": 57.19,
-          "low": 57.11,
-          "close": 57.12
-        },
-        {
-          "time": 1797492600,
-          "open": 57.13,
-          "high": 57.21,
-          "low": 57.11,
-          "close": 57.18
-        },
-        {
           "time": 1797493500,
           "open": 57.18,
           "high": 57.25,
@@ -10602,7 +10588,21 @@
           "open": 58.63,
           "high": 58.69,
           "low": 58.55,
-          "close": 58.59
+          "close": 58.6
+        },
+        {
+          "time": 1797959700,
+          "open": 58.6,
+          "high": 58.64,
+          "low": 58.49,
+          "close": 58.54
+        },
+        {
+          "time": 1797960600,
+          "open": 58.54,
+          "high": 58.65,
+          "low": 58.42,
+          "close": 58.46
         }
       ]
     },
@@ -10612,10 +10612,10 @@
       "name": "Tourteau Soja CBOT",
       "group": "cbot",
       "unit": "$/st",
-      "last": 340.4,
+      "last": 340.1,
       "prev_close": 337.3,
-      "change": 3.1,
-      "change_pct": 0.92,
+      "change": 2.8,
+      "change_pct": 0.83,
       "history_daily": [
         {
           "time": "2024-12-23",
@@ -14127,20 +14127,6 @@
       ],
       "history_15m": [
         {
-          "time": 1797491700,
-          "open": 334.5,
-          "high": 334.7,
-          "low": 334.4,
-          "close": 334.4
-        },
-        {
-          "time": 1797492600,
-          "open": 334.3,
-          "high": 334.6,
-          "low": 334.2,
-          "close": 334.6
-        },
-        {
           "time": 1797493500,
           "open": 334.6,
           "high": 334.6,
@@ -15874,7 +15860,21 @@
           "open": 339.9,
           "high": 340.6,
           "low": 339.8,
-          "close": 340.4
+          "close": 340.0
+        },
+        {
+          "time": 1797959700,
+          "open": 339.9,
+          "high": 340.0,
+          "low": 339.2,
+          "close": 339.6
+        },
+        {
+          "time": 1797960600,
+          "open": 339.6,
+          "high": 340.3,
+          "low": 339.5,
+          "close": 340.1
         }
       ]
     },
@@ -15884,10 +15884,10 @@
       "name": "Blé CBOT",
       "group": "cbot",
       "unit": "c$/bu",
-      "last": 547.5,
+      "last": 546.25,
       "prev_close": 550.5,
-      "change": -3.0,
-      "change_pct": -0.54,
+      "change": -4.25,
+      "change_pct": -0.77,
       "history_daily": [
         {
           "time": "2024-12-23",
@@ -19399,20 +19399,6 @@
       ],
       "history_15m": [
         {
-          "time": 1797491700,
-          "open": 551.25,
-          "high": 551.5,
-          "low": 550.0,
-          "close": 550.25
-        },
-        {
-          "time": 1797492600,
-          "open": 550.0,
-          "high": 550.0,
-          "low": 549.5,
-          "close": 549.5
-        },
-        {
           "time": 1797493500,
           "open": 549.5,
           "high": 550.0,
@@ -21145,8 +21131,22 @@
           "time": 1797958800,
           "open": 547.5,
           "high": 547.5,
-          "low": 547.25,
-          "close": 547.5
+          "low": 546.25,
+          "close": 546.5
+        },
+        {
+          "time": 1797959700,
+          "open": 546.5,
+          "high": 546.5,
+          "low": 545.5,
+          "close": 546.25
+        },
+        {
+          "time": 1797960600,
+          "open": 546.25,
+          "high": 546.75,
+          "low": 545.75,
+          "close": 546.25
         }
       ]
     },
@@ -21156,10 +21156,10 @@
       "name": "Maïs CBOT",
       "group": "cbot",
       "unit": "c$/bu",
-      "last": 440.5,
+      "last": 440.0,
       "prev_close": 441.25,
-      "change": -0.75,
-      "change_pct": -0.17,
+      "change": -1.25,
+      "change_pct": -0.28,
       "history_daily": [
         {
           "time": "2024-12-23",
@@ -24671,20 +24671,6 @@
       ],
       "history_15m": [
         {
-          "time": 1797491700,
-          "open": 440.0,
-          "high": 440.0,
-          "low": 439.0,
-          "close": 439.25
-        },
-        {
-          "time": 1797492600,
-          "open": 439.0,
-          "high": 439.25,
-          "low": 439.0,
-          "close": 439.25
-        },
-        {
           "time": 1797493500,
           "open": 439.25,
           "high": 439.5,
@@ -26417,8 +26403,22 @@
           "time": 1797958800,
           "open": 440.5,
           "high": 441.0,
-          "low": 440.25,
-          "close": 440.5
+          "low": 440.0,
+          "close": 440.0
+        },
+        {
+          "time": 1797959700,
+          "open": 440.25,
+          "high": 440.25,
+          "low": 439.5,
+          "close": 440.25
+        },
+        {
+          "time": 1797960600,
+          "open": 440.25,
+          "high": 440.75,
+          "low": 440.0,
+          "close": 440.0
         }
       ]
     },
@@ -26428,10 +26428,10 @@
       "name": "Brent ICE",
       "group": "energy_fx",
       "unit": "$/bbl",
-      "last": 90.97,
+      "last": 91.17,
       "prev_close": 90.02,
-      "change": 0.95,
-      "change_pct": 1.06,
+      "change": 1.15,
+      "change_pct": 1.28,
       "history_daily": [
         {
           "time": "2024-12-23",
@@ -29950,20 +29950,6 @@
       ],
       "history_15m": [
         {
-          "time": 1797551100,
-          "open": 87.19,
-          "high": 87.2,
-          "low": 87.19,
-          "close": 87.19
-        },
-        {
-          "time": 1797552000,
-          "open": 87.21,
-          "high": 87.29,
-          "low": 87.19,
-          "close": 87.29
-        },
-        {
           "time": 1797552900,
           "open": 87.3,
           "high": 87.3,
@@ -31696,8 +31682,22 @@
           "time": 1797958800,
           "open": 91.03,
           "high": 91.1,
-          "low": 90.97,
-          "close": 90.97
+          "low": 90.9,
+          "close": 90.93
+        },
+        {
+          "time": 1797959700,
+          "open": 90.93,
+          "high": 91.18,
+          "low": 90.86,
+          "close": 91.06
+        },
+        {
+          "time": 1797960600,
+          "open": 91.07,
+          "high": 91.28,
+          "low": 91.07,
+          "close": 91.17
         }
       ]
     },
@@ -31707,10 +31707,10 @@
       "name": "Gasoil / ULSD",
       "group": "energy_fx",
       "unit": "$/gal",
-      "last": 3.4396,
+      "last": 3.4313,
       "prev_close": 3.3316,
-      "change": 0.108,
-      "change_pct": 3.24,
+      "change": 0.0997,
+      "change_pct": 2.99,
       "history_daily": [
         {
           "time": "2024-12-23",
@@ -35229,20 +35229,6 @@
       ],
       "history_15m": [
         {
-          "time": 1797554700,
-          "open": 3.3408,
-          "high": 3.3414,
-          "low": 3.3403,
-          "close": 3.3414
-        },
-        {
-          "time": 1797555600,
-          "open": 3.3417,
-          "high": 3.3477,
-          "low": 3.3385,
-          "close": 3.3398
-        },
-        {
           "time": 1797556500,
           "open": 3.3415,
           "high": 3.3422,
@@ -36975,8 +36961,22 @@
           "time": 1797958800,
           "open": 3.4471,
           "high": 3.4504,
-          "low": 3.4396,
-          "close": 3.4396
+          "low": 3.4348,
+          "close": 3.4348
+        },
+        {
+          "time": 1797959700,
+          "open": 3.4353,
+          "high": 3.4373,
+          "low": 3.4282,
+          "close": 3.4336
+        },
+        {
+          "time": 1797960600,
+          "open": 3.4337,
+          "high": 3.4391,
+          "low": 3.4313,
+          "close": 3.4313
         }
       ]
     },
@@ -36986,10 +36986,10 @@
       "name": "EUR / USD",
       "group": "energy_fx",
       "unit": "FX",
-      "last": 1.0701,
+      "last": 1.0703,
       "prev_close": 1.0681,
-      "change": 0.002,
-      "change_pct": 0.19,
+      "change": 0.0022,
+      "change_pct": 0.21,
       "history_daily": [
         {
           "time": "2024-12-23",
@@ -40613,27 +40613,6 @@
       ],
       "history_15m": [
         {
-          "time": 1797556500,
-          "open": 1.074,
-          "high": 1.074,
-          "low": 1.0738,
-          "close": 1.0739
-        },
-        {
-          "time": 1797557400,
-          "open": 1.0739,
-          "high": 1.0741,
-          "low": 1.0739,
-          "close": 1.0739
-        },
-        {
-          "time": 1797558300,
-          "open": 1.0739,
-          "high": 1.074,
-          "low": 1.0735,
-          "close": 1.0738
-        },
-        {
           "time": 1797559200,
           "open": 1.074,
           "high": 1.0741,
@@ -42361,6 +42340,27 @@
           "high": 1.0705,
           "low": 1.07,
           "close": 1.0701
+        },
+        {
+          "time": 1797959700,
+          "open": 1.0702,
+          "high": 1.0702,
+          "low": 1.0701,
+          "close": 1.0701
+        },
+        {
+          "time": 1797960600,
+          "open": 1.0702,
+          "high": 1.0702,
+          "low": 1.0699,
+          "close": 1.0701
+        },
+        {
+          "time": 1797961500,
+          "open": 1.0701,
+          "high": 1.0703,
+          "low": 1.07,
+          "close": 1.0703
         }
       ]
     },
@@ -42370,9 +42370,9 @@
       "name": "EUR / CAD",
       "group": "energy_fx",
       "unit": "FX",
-      "last": 1.5353,
+      "last": 1.5352,
       "prev_close": 1.5402,
-      "change": -0.0049,
+      "change": -0.005,
       "change_pct": -0.32,
       "history_daily": [
         {
@@ -45997,27 +45997,6 @@
       ],
       "history_15m": [
         {
-          "time": 1797556500,
-          "open": 1.5484,
-          "high": 1.5486,
-          "low": 1.5479,
-          "close": 1.5484
-        },
-        {
-          "time": 1797557400,
-          "open": 1.5484,
-          "high": 1.5485,
-          "low": 1.5477,
-          "close": 1.548
-        },
-        {
-          "time": 1797558300,
-          "open": 1.548,
-          "high": 1.5483,
-          "low": 1.5476,
-          "close": 1.5482
-        },
-        {
           "time": 1797559200,
           "open": 1.5481,
           "high": 1.5482,
@@ -47744,7 +47723,28 @@
           "open": 1.5354,
           "high": 1.5355,
           "low": 1.5345,
-          "close": 1.5353
+          "close": 1.5354
+        },
+        {
+          "time": 1797959700,
+          "open": 1.5354,
+          "high": 1.5357,
+          "low": 1.535,
+          "close": 1.5357
+        },
+        {
+          "time": 1797960600,
+          "open": 1.5357,
+          "high": 1.5358,
+          "low": 1.5342,
+          "close": 1.5349
+        },
+        {
+          "time": 1797961500,
+          "open": 1.5349,
+          "high": 1.5353,
+          "low": 1.5345,
+          "close": 1.5352
         }
       ]
     }
@@ -47781,27 +47781,27 @@
   "rhine": [
     {
       "station": "Maxau",
-      "value_cm": 442.0,
+      "value_cm": 441.0,
       "low_threshold": 400,
       "crit_threshold": 350,
       "status": "ok",
-      "timestamp": "2026-12-22T18:00:00+01:00"
+      "timestamp": "2026-12-22T18:45:00+01:00"
     },
     {
       "station": "Kaub",
-      "value_cm": 151.0,
+      "value_cm": 150.0,
       "low_threshold": 120,
       "crit_threshold": 78,
       "status": "ok",
-      "timestamp": "2026-12-22T18:00:00+01:00"
+      "timestamp": "2026-12-22T18:45:00+01:00"
     },
     {
       "station": "Köln",
-      "value_cm": 234.0,
+      "value_cm": 233.0,
       "low_threshold": 160,
       "crit_threshold": 100,
       "status": "ok",
-      "timestamp": "2026-12-22T18:00:00+01:00"
+      "timestamp": "2026-12-22T18:45:00+01:00"
     },
     {
       "station": "Duisburg-Ruhrort",
@@ -47809,7 +47809,7 @@
       "low_threshold": 250,
       "crit_threshold": 190,
       "status": "ok",
-      "timestamp": "2026-12-22T18:00:00+01:00"
+      "timestamp": "2026-12-22T18:45:00+01:00"
     }
   ]
 }
