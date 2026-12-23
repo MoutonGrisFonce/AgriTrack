@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T20:17:56.594859+00:00",
+  "updated_at": "2026-12-23T21:05:42.961648+00:00",
   "count": 60,
   "items": [
     {
@@ -205,17 +205,6 @@
       ]
     },
     {
-      "id": "8efe230237f4",
-      "title": "ICE Midday: Canola drops back",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02TkI5emVqUlFFRm9rOS1SOGJSLTktZmRtVTlUMEVoZi1Xb0VrQ2RVaG9uRGYwOUdUVVNaeG95bGU1LUhjcm5lcGpoTGp2cm1vbUNVQkVjM05nTlBUa2VWNlVxOXMyaHkwMnVPSUloTk1fRkNOVHMw?oc=5",
-      "published_at": "2026-12-22T16:01:01+00:00",
-      "ts": 1797955261,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "4651317a49e6",
       "title": "Dotsoft lève 30 M€ et rejoint le marché réglementé d'Euronext Athènes",
       "source": "Idéal Investisseur",
@@ -295,17 +284,6 @@
       ]
     },
     {
-      "id": "d8b872398196",
-      "title": "Rapeseed Prices Fall in Europe, 21 Dec 2026",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd0hpWEVvNHVDdDQ3cVo2WG1KNkg5Vkl0eVhRZDJvaFdBYUNXaU1ETFFKcmRUM3lLZU5lcmphSW96VDhCMWhzSGx3Wk5ka2E4MVVYQlVHV0Jzc0lTTGE5bTRMOFdUalZuOGRqZmd3MEpmUjNHeUluTVZLRWFuRG9JaGFOLWdoSjZzNzNCVw?oc=5",
-      "published_at": "2026-12-21T12:11:58+00:00",
-      "ts": 1797855118,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "500af7d1099e",
       "title": "EU could import a record 8.3 mln tons of rapeseed in MY 2027/28",
       "source": "УкрАгроКонсалт",
@@ -369,17 +347,6 @@
       "ts": 1797839237,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "323574fce431",
-      "title": "Rapeseed Prices Firm in Europe, 21 Dec 2026: EUR 0.51/kg FOB",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRnh1cUMtNTEzSGxoVExsaEtVTWlsNG03eGJoR1hTcnd1c28zaTlqVGRiUjRGRkplZVVKTGZIc0l6YWZsYnhrb2otdS1INHVES0FoSnBtRGhOXzRvSmFTU01aMTNyMmk3RlQyRTQwWXcwVm15M2ZSYzl6aGtKR0hUcDg4SEU3blRVdlVNVVZsTTdxbmlkUXB3Yw?oc=5",
-      "published_at": "2026-12-21T07:41:22+00:00",
-      "ts": 1797838882,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -671,6 +638,39 @@
       "ts": 1787122800,
       "tags": [
         "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "70a21e139cef",
+      "title": "Canola harvest begins in North Dakota",
+      "source": "AgUpdate",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlkwckl6dHRKdTVrNjRVeTFFVnJqNTJ3bDZWWHR2NGpleWk0VnhMVFdmc2V6dDJOcWx2blJLNjZ3YnhwM0lnTnJwWFF2WGMtQ2FOSGFMMUZqdFpLWWVDb1gtTHFFNXNCakRlakdfR09lc2k2OUJjZXVGMElYX2lZWWxYTWMzdXM0VW5RVUJUaWRoNTZkV2hGVnphcUZmUUNUOHRz?oc=5",
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "ts": 1787036400,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "deac8d8ce612",
+      "title": "Indonesia’s transition to B50 biodiesel mandate projected to raise…",
+      "source": "Oils & Fats International",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMEZELTJMVElvSzNZbHJ1Q283dllON1ZDbkVlTXhHTXF5MHU1OVdQZTZ6MkwyYVpsa24yYWpsSDBSYTAxS19UWFlCamFZcC1idWljS3dBdEozQkxkdlIyTkdWRXZpMlhLMnlUVzlUeHk2ZTBEaEpHamJiRDg2ZXBRd0Y4a2RoaXJzMlZ1NTdXb0pDNXRZRlY1YnVXUlQ0aUoxZzQ2QXhRSzdsNHAzWjNyNUJpb2RJNE9Jd2E3MWY2SUQ2VVYwM3hETHliQzNCcDlTdFJCTG5lZlNlRzE4YS1wWXVrajZLa1lobUE?oc=5",
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "ts": 1787036400,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
+    {
+      "id": "b7fb1990bfe7",
+      "title": "Canola Futures Chart & Price — ICEUS:RS1!",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTGVFRW9uRFZCcy1PR2IwTUZxdUJ2NlBxM3Jmb1NFQlhza0xNZk1ocFRHcWVDOGtnTmp2MmJWRlJ4T25SZnZyeU1iUUpJcTNEYnRwMHZub3VOOUU?oc=5",
+      "published_at": "2026-08-17T07:00:00+00:00",
+      "ts": 1786950000,
+      "tags": [
+        "COLZA"
       ]
     }
   ]
