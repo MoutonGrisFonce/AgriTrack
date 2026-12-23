@@ -1,11 +1,33 @@
 {
-  "updated_at": "2026-12-23T14:05:42.652158+00:00",
+  "updated_at": "2026-12-23T14:58:36.018572+00:00",
   "count": 60,
   "items": [
     {
+      "id": "3d765a0ac509",
+      "title": "Maïs: l’abondance américaine pèse sur les cours",
+      "source": "LesEco.ma",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbWNMRm5iS0ZwdFg1NWZWQzI4WTg5dHliMUtnc2wycnU0V0lIRU5QSGpvaWd3U1o4NHh4Y2ZtQVNRM3VKOWxPOTdHbU5nOFVVODNSQ0pHWlRvX3NFcWtDdjYyTDZMMGlJa0s0Z3RFSmFGazJJcUF6NWJCSW5rUExxSEZsTQ?oc=5",
+      "published_at": "2026-12-23T14:52:34+00:00",
+      "ts": 1798037554,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "5dd70285c2a4",
+      "title": "Marché des oléagineux et coproduits du 16 au 22 décembre 2026 - Les prix du colza ont grimpé dans le sillage du complexe oléagineux mondial et du pétrole",
+      "source": "www.reussir.fr",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOVJZOGUyR09KTERpdThHUlh1dEVqV2FLR0RBVVlqX05NeVVNdXdDQ1JGN3d0eXk5UEtfdHUwdFA0S3oxTmduVzVGTTVoMmdvZXh3Qnpkd1lXb3lOaTcwZk80bmVqOEprZjdmZzY2V2NZWVl3Y3dVMFAxMlIwVnctYlN4Ty02SWstUW9SREhPczA2US1KZXpWQThrYVFJc1FVeXR0VFJ2RHZfLWVSLXU5UUZMeVhMZGp5dTRfZWFWcw?oc=5",
+      "published_at": "2026-12-23T13:46:00+00:00",
+      "ts": 1798033560,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "65b591048f71",
       "title": "Marché des oléagineux du 22 décembre 2026 – Très fort recul des cours du soja sur le Cbot, baisse beaucoup plus modérée pour le colza sur Euronext",
-      "source": "www.reussir.fr",
+      "source": "Réussir",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX25OMnR6YUJkc2tJbkJYOTN6UUstcFdWY19ESVV6YXhnbjBUWHZ1NXpFSTcyZ3RCT01JR0RBWWZhTnBlMVpUVnZMemZBa1pTYXFQSTV3cmlVOV9ETC1OR01DYnMzY2RWZzJiMmRMZXg1UEFZMUdtN3hMYmFSMlF1RmxVUUVuNWpST0tMTGxHQ3Fva082MlpUejA0dDExdG9EeFRVRmFYakRVMG5DWUFtVERjaFdyMndrM1dJ?oc=5",
       "published_at": "2026-12-23T08:49:18+00:00",
       "ts": 1798015758,
@@ -72,12 +94,12 @@
       ]
     },
     {
-      "id": "8efe230237f4",
-      "title": "ICE Midday: Canola drops back",
-      "source": "Alberta Farmer Express",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZVI1NWVpUUhRcGlaQklqVXlEcFo2QmZkXzV3dnM3N0NNbTlDdGU3MWRSRFF2eHVvLU4wTjJwSzZuaGRVdzc4VTlGRW1uTjNmbVRYNURNWjVYLW5aTlJWQ0JXNjNuNVhCZkZ3UEJJMlpfSlc2NUlKOUVaSjBHTDlvc096NA?oc=5",
-      "published_at": "2026-12-22T16:23:17+00:00",
-      "ts": 1797956597,
+      "id": "0d82299f9e96",
+      "title": "ICE Canada Morning Comment: Choppy, mixed holiday trading",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMUZZNVY5bUV4MUVkWmN1YkppNGY3NU9lSW11dzUxYjdxelhOTDVEYXJUV0NmV1NIMlpmS1d4WTIxY0c3WlBvT1phSGdjSGxlam40WTJHTmRVVkc4RElUNmxldTBkcmphdy1JMXl3R1BaSXN1cko5XzE1X1E3MlZ4Y05sTEE5bzFJYnh0N2ttanUwMFJMeFBvX0xYQQ?oc=5",
+      "published_at": "2026-12-22T14:30:19+00:00",
+      "ts": 1797949819,
       "tags": [
         "COLZA"
       ]
@@ -91,6 +113,17 @@
       "ts": 1797941189,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "c51672992560",
+      "title": "Trump Biofuel Goals Hit Reality as US Plants Lag",
+      "source": "EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOXdKWlRyZlBnV1lhTE1KSlZDR2x0Vl9mWi1ObXJvNzBHeXZudkpIcVNPM3dvaDJEdHhoTkVpWWI5S2k0NXhjc0hCYzhPT3Vocy05TG5nTDhiQ202WlhnTncxVmgtZHMxTHdiZHN1N01OM0RPQTh1WHZZUUplZVFaS1dVaW0zN1U?oc=5",
+      "published_at": "2026-12-22T09:56:54+00:00",
+      "ts": 1797933414,
+      "tags": [
+        "BIODIESEL"
       ]
     },
     {
@@ -137,6 +170,17 @@
       "ts": 1797896098,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "4857e296571f",
+      "title": "Aemetis wins ISCC EU certification for its Kakinada biodiesel plant",
+      "source": "energynews.pro",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX1lRQmY5VzZSckgwY3phbmYxTUZ4OGRkc0NhT1NwMEF2aDJIdEtIMzZaS3ZRbjNReUZZelB1NHg1dW9hV0pXaDBPVjF1aFcwbVd4WEstT2JQRGJ5a1J0cS01YzFKTWJHNUJSVEhSZUlYZEpxS21zSmZrVUVZM1ZaUml6NENETTR5YWRoNDJ5U0xJQ1hG?oc=5",
+      "published_at": "2026-12-21T19:02:00+00:00",
+      "ts": 1797879720,
+      "tags": [
+        "BIODIESEL"
       ]
     },
     {
@@ -283,17 +327,6 @@
       ]
     },
     {
-      "id": "04cbde0e1503",
-      "title": "SOITEC Cours Action SOI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Bb1F0eERTU2FjdlYzeVZySm1sNkJyUW9PdzhwdThleXZXTTdLUVB6RnpTOFM4QnFfbW5VRDBFQ2NIUzIzM0QzTnExYzNETEF5ZXc?oc=5",
-      "published_at": "2026-12-21T08:00:00+00:00",
-      "ts": 1797840000,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "a89f8b7ffdb1",
       "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
@@ -333,17 +366,6 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMjZZUlBkMHZrYW1yZG0tck5mcGJfX29JRFNpU1dDZDlJTTAzZmdSdm5ZU0pCY0xqcnBWOG9rdklmNU9iZGVTWUgweGNSWWhySmhEZEFleHlvaDN4dWNoaVJWZHFUVkFaRkJpTW0ycGNiUWZ2UVFGMzJPdHhfdXhnTTFMTXVNcXd2d19Wcg?oc=5",
       "published_at": "2026-12-21T06:54:26+00:00",
       "ts": 1797836066,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
-      "id": "87d46eb2100c",
-      "title": "Palm Oil Prices Firm in Indonesia, 19 Dec 2026",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTnNFTEVTWEtBRXR5ZzFIRGo5aFFaX21QSVF5RnRYUGpBVGRUOVFoZXlQUDR5LUxzellBT2JUdEMxM1BMUGk1VjludTFlV1NTNlh1UWhPdkdIYWU3a2tFc0tXUndxd3p3TXVSbm44aHlfeFJFN3h3UWp0eUZxV0g0WWhSci1fV3FPWUctM19zWFFCbUU?oc=5",
-      "published_at": "2026-12-19T11:12:03+00:00",
-      "ts": 1797678723,
       "tags": [
         "BIODIESEL"
       ]
@@ -395,14 +417,25 @@
       ]
     },
     {
-      "id": "c76067d96bb9",
-      "title": "Prix du maïs fermes en Europe, US faibles, 18 déc. 2026: EUR 0.16/kg FCA",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPcEppTS1JSXJDOGJUbG5EaVhxaWE4blN4V3JWMm53NUN0MFU0dzM5MkpYRHFpdXowNGNHMDRzNnFzSU9PbEhrc2pTT29FTnN3c3RnYmViY3BXSU5Sb2lub2dIdUJwamxtOEFIM2N3VG9JREtiRFA5UEtXd2g3TjU5U3pjNVpXTGhhVW4wMGJRb2tzWm5CUkhFSWEwSlUzR0FLRll3dThPZVpqcmdaeG4tV1Y0WW52UklQMFN0TmE5N000UzYyY3RvSFZIQ2RFNGtpYUNsU0hSWEcybTgtYnBNcFBRZklVNHR3ZmdCWl9GNVAxcEQ5aks5VElQcjhIcnJMWEU5MEFlM25OT0VYQkVIS3V5aTFNaHg3UWd0aXYxWQ?oc=5",
-      "published_at": "2026-12-18T07:42:28+00:00",
-      "ts": 1797579748,
+      "id": "64db3c088dab",
+      "title": "European Biodiesel Board calls for stronger SAF and maritime fuel support under EU ETS",
+      "source": "Biofuels International Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY3daT2tXXzdtUHljQ0s2MTdNT2RfVFR5UXAyTFZScl90TlhYOUxUNmt4TnlUdWRLQ1VrdktoN2p2bl9pQkk5bnlieDVlYmZkamVBcGtybWpmRTl1aHBhSGZrRzNwQWdrcUwwOE5ZOTd3d2NCY2lNdzVrWDhiLXY2c24wLUVWejl3SmFrXzctWnpZV1huTUZHQUlQZXE2NHZyTmtCdzhnVV9nQnhOZWZDUlhnTnl1di1nanc?oc=5",
+      "published_at": "2026-12-18T06:23:08+00:00",
+      "ts": 1797574988,
       "tags": [
-        "CÉRÉALES"
+        "BIODIESEL"
+      ]
+    },
+    {
+      "id": "d4e8356fb590",
+      "title": "EU’s palm oil suppliers face human rights and deforestation complaints as new rules loom",
+      "source": "POLITICO.eu",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN2pob1BKQjNVWnQyZF9GSjVDckdIN3pROVpqc2N0OTZEWElTWFQ5SW81QTZRck41NzdHRDhSYUZONDJrSzVwamt3SWVpY3FzVGhaU1lGaUJ2dmNwNFZwd0lPZ1VyUF9PVnp2Q1FiLVRrS0RzWjVEZEhNYUNNaTVCc0FmZEpjMnZReXZWZnM4Uk5IdkxrbVRF?oc=5",
+      "published_at": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000,
+      "tags": [
+        "BIODIESEL"
       ]
     },
     {
@@ -428,18 +461,6 @@
       ]
     },
     {
-      "id": "e3c5af96abe0",
-      "title": "Brazil Soybean Oil Basis Pressure Is a Biodiesel Timing Story",
-      "source": "StoneX",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZG9CVWdsLVpxYjFxc0FYYkVLa2ZYRzZuVWFENTFaS1BmdV94eFE4N3JpcGUzbVBTTDdmdmREazlnNEFGQloxeEtuYXBqYTgzRm1NREJLVE9rMF9OMU1weWNscG1Kb253STBRVmI5NzFyd0c4djlzRFJndXhVZ0JRZlFYSUlWWU51eHF3cHhtSGxXV2FiMkJUc0U2b1ZVQQ?oc=5",
-      "published_at": "2026-12-17T13:33:22+00:00",
-      "ts": 1797514402,
-      "tags": [
-        "BIODIESEL",
-        "MACRO"
-      ]
-    },
-    {
       "id": "9f477fedbd53",
       "title": "USDA Reports Pressure Wheat and Oilseeds While Corn and Milo Find Support",
       "source": "Oklahoma Farm Report",
@@ -448,6 +469,18 @@
       "ts": 1797505598,
       "tags": [
         "CÉRÉALES",
+        "MACRO"
+      ]
+    },
+    {
+      "id": "e3c5af96abe0",
+      "title": "Brazil Soybean Oil Basis Pressure Is a Biodiesel Timing Story",
+      "source": "stonex.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSGdzbWFJVWhoVmduS19URXBHQW5TTnVsRnozUFpPcEJKOGJfcXRsNUJYR3pyMTJGb0FvVWEzYlQxZktEZ0ZqeW9uVEJLdFdQNkNCU1VQR3g2M0NvdkVlN0ctWHBicjlJaHJxR1hyM05CNDlCc3hUUzlxYlNsWUFnNE1BMlhsanhDbkJFYmZvR21HUFBRY0ViMnZIX1ZrWDJra1E?oc=5",
+      "published_at": "2026-12-17T11:05:04+00:00",
+      "ts": 1797505504,
+      "tags": [
+        "BIODIESEL",
         "MACRO"
       ]
     },
@@ -494,17 +527,6 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
-      ]
-    },
-    {
-      "id": "9700137cd3b2",
-      "title": "Canola futures correcting lower Friday morning",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQazdRS3U3VlVJWVJtNU96clNIdzA3Z1NiTUZFUWVqQ1NfdXdxbkxfZ1FIYzVFekFtdC1JejRYZzU3OFYzY0pOUGhoU0NDOEI3eGU0SnJhZ0RwNEpCTE00WHJ1b3RXQXhpWEpMY3pTQVNpY1RyX0ItTGRtZi14N09WMHJ0aGJfX1dXRngyc280TQ?oc=5",
-      "published_at": "2026-12-11T13:43:56+00:00",
-      "ts": 1796996636,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -572,17 +594,6 @@
       "ts": 1796284800,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "d06964fe63e4",
-      "title": "Thailand biodiesel demand set to surge as higher blending mandate boosts consumption",
-      "source": "Biofuels International Magazine",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQy1SN1FwUUh1UlF5dWN5UEV2bEVWN3RQUDdQaS1KeEFLazZqREZwU0FLbko4TTZKdDJxdVFXcGdUT1diVDlDdWlaVEVueGJHWXhIaWsxQTRJeUIwVC1RalpvVG9YVW1CT2Q3M3hyMDVWNDJjcURkYmtXZ1BKMlU2TnlIeE9fWjc4ZTFKZHRoVGx1ZEl4dmFoaXBOeTFTUDVyWmZmaXUtV29CRFpERDFqSUVKZV96NzA?oc=5",
-      "published_at": "2026-11-19T08:00:00+00:00",
-      "ts": 1795075200,
-      "tags": [
-        "BIODIESEL"
       ]
     },
     {
@@ -662,17 +673,6 @@
       "ts": 1787814000,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "b61e97db821d",
-      "title": "Europe at 'breaking point' as extreme summer dries up waterways",
-      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnU5aHNKT1ltaUl1ekxjNXdlSXN3UkVROHplelQydEhYSHdSTmpLeXpYN28tTTdOLXlWYUh6MEF3QmtJVWRPbjM5UEZsUFoxekpQVFFtbDdtVERJVGZ0MEZ3SERwWi1FZi1zcG9fOV9MMnVjNGpkLUIyS29WeTVDYWsyd0Z6bFNFUWJKaHhtRmFxQnU3bmc?oc=5",
-      "published_at": "2026-08-23T07:00:00+00:00",
-      "ts": 1787468400,
-      "tags": [
-        "LOGISTIQUE"
       ]
     }
   ]
