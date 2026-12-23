@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T23:59:26.373089+00:00",
+  "updated_at": "2026-12-23T00:47:39.986283+00:00",
   "count": 60,
   "items": [
     {
@@ -29,8 +29,8 @@
       "title": "ICE Midday: Canola drops back",
       "source": "Alberta Farmer Express",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZVI1NWVpUUhRcGlaQklqVXlEcFo2QmZkXzV3dnM3N0NNbTlDdGU3MWRSRFF2eHVvLU4wTjJwSzZuaGRVdzc4VTlGRW1uTjNmbVRYNURNWjVYLW5aTlJWQ0JXNjNuNVhCZkZ3UEJJMlpfSlc2NUlKOUVaSjBHTDlvc096NA?oc=5",
-      "published_at": "2026-12-22T16:23:15+00:00",
-      "ts": 1797956595,
+      "published_at": "2026-12-22T16:23:16+00:00",
+      "ts": 1797956596,
       "tags": [
         "COLZA"
       ]
@@ -162,17 +162,6 @@
       ]
     },
     {
-      "id": "7842120efa6c",
-      "title": "Rapeseed Prices Mixed in Europe, 22 Dec 2026: EUR 0.51/kg FOB",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWU5UbEFPTVZhdG9iektEMmN1ZnZBZms2NVhvNkNGeHVwLWhXZFpnVFMzQzFOSU4tMVFXRnNZd3FkU28xeFI5RVloeXAxcUhSN0MyR1ZBbF9WMmFaQnFneUw1b0NlSGk5WGdCdzIzUXM5XzRTMjNQdzRhQnpuck9OUWtLWDlZQWM2LWg4V083ZV81cFJVcXNv?oc=5",
-      "published_at": "2026-12-22T07:23:52+00:00",
-      "ts": 1797924232,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "8f0e25c21afa",
       "title": "Prix du maïs en hausse, perspectives du Brésil, 22 déc. 2026",
       "source": "CMB News",
@@ -237,6 +226,17 @@
       "ts": 1797874680,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "526684dbe772",
+      "title": "ICE Midday: Canola moving upward to start new week",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZkY1T2hGRjBlNHhTa1l3YWhUTHo2czJnME42SHNjakZUb3JlTnlQVk1kY29XWWZnUk1rMHh5ai1DWU1hcUpQTGk4M01rLW1OaFp5OG9ralVYRjUxUHNVdEVjM253bC1TRGwtdUJVMFdjcXZ2cHVjcXFuby1TbmNqZFRCcG1CTGFZT2FhQXE1cGt6Q0k?oc=5",
+      "published_at": "2026-12-21T16:14:19+00:00",
+      "ts": 1797869659,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -486,17 +486,6 @@
       ]
     },
     {
-      "id": "23d7cc92bb16",
-      "title": "Le blé Euronext reste stable malgré la tension du bilan français - Terre-net",
-      "source": "Terre-net",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQenNqZkdUaE1ranZRd1J4T3VLVjVjZHFfNVlLbzFjaGFEbDM3TW5RNlNDSG8wMmlxRHotUThvM0NvNzk2Wl8tX0FEdURheHFBbmM5ajF4OUdxaXNBX0VoY2xDR2RieFFwdUtxMmJSMkphQXdOV3k1NmZWS0RPR001VWxETVQ5UXFnZUxLcTlnRlhBSko3TkVaa1lGOHlNRnJ2MFpN0gGoAUFVX3lxTE1QRDAycm8zSFNnY2ZoWEVtcmJtUDh6M093aWtWZWtqWkF4LWlob2MtcFVZNld2LVg3d3ozVlBETm5RTlgzNEl2WTZxdkRMemxXNUtNTlBKamdSRzA5QjQ1TlppR2tLenJDTGNOSTNYTFVWa2tWTUExRXpLS0lldGRCQ1otWDh5TG5CZE50Nzdha21NOEhqQzZMT3dza1I5ZncwcTZ1c3p2SQ?oc=5",
-      "published_at": "2026-12-17T02:07:19+00:00",
-      "ts": 1797473239,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "5ce7b314e952",
       "title": "Les prix du blé et du maïs évoluent peu sur Euronext",
       "source": "La France Agricole",
@@ -527,6 +516,30 @@
       "published_at": "2026-12-15T10:07:47+00:00",
       "ts": 1797329267,
       "tags": [
+        "MACRO"
+      ]
+    },
+    {
+      "id": "f76093330529",
+      "title": "USDA Reports Leave Grain Markets Moving Sideways as Oklahoma Growers Weigh Wheat and ARC/PLC Decisions",
+      "source": "Oklahoma Farm Report",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTFMyUUVJdlg4MjRMa1ZKZWNEVy1PM1pobWhOMjQ4OEpmbkp4UGtGZV96QV9PTGlQMTEtak5wdk1LS2FHV05FQmFmZ0ctNV9xc3VOd0xQMjlzOEdKaVhNQ0dFUENwMDFna1d6YTJvSUMzM2lLUml6LUtyc3E2TWYzX3daMlhOQUtGaFNCMXJ6VUQ1RjVoRm1wd3JDZ1BQMzNSb2dQamFxVlZZQUxtbXktb0JXQUlCTWNNb3dmQmdSYi1EdF9DYVRsNkE4X29SVmZfemVOYk1xaWtfazYtTHdvTUk2SEY2QWtO?oc=5",
+      "published_at": "2026-12-15T03:24:56+00:00",
+      "ts": 1797305096,
+      "tags": [
+        "CÉRÉALES",
+        "MACRO"
+      ]
+    },
+    {
+      "id": "68a15d830808",
+      "title": "Le maïs subit des pertes à Chicago après un bilan USDA peu favorable - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcmp0Q3VLZl9hc3Y1dHV5bGpBdXp6NmpWaVRsOGs4S1p1QW5tYUNCTXBWaWJfSlVWZlNPZGgtZnduQ2x2dXoyb0hLcWt0bGZIa05VMnBXb3FvTWpBTjAtMWw1czZlN3daV2ZwdWlYU2lZMXMweldBZm1zWmhSVFpGZC1xLW40UE91d1B1RHJZMm5uM0VzTnNOM0tqNGs2bl8yTGxyZWFLU0hJdEQzLUHSAbMBQVVfeXFMUFZTajlEbnB5SS1nUjJCYnBGTUlzeXp2bjAtNk1fUkw2Y2pDbW96MWhILTFaNG5LWVIyMXgzZjlKeHFkX1BqSTl5Rm9CVDVVX0JEaUFuRXhIM0cxS05LeHZwd0FjQkpHT1dlMDJ1THVFQl9lSW9WeDlZN3dXZEdNaFplYVlEMFVpTHpkLTFiNUhSS01YczlEb3p4dVNqbW1zZWlzMEY0anAtM0tqaTh4TWtFR2c?oc=5",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "ts": 1796976000,
+      "tags": [
+        "CÉRÉALES",
         "MACRO"
       ]
     },
@@ -564,15 +577,14 @@
       ]
     },
     {
-      "id": "f76093330529",
-      "title": "USDA Reports Leave Grain Markets Moving Sideways as Oklahoma Growers Weigh Wheat and ARC/PLC Decisions",
-      "source": "Oklahoma Farm Report",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByOUdEelJXSjMxeFJpektNUkZJRVQxR1FLbW1adXhtLWlseV9TREVuT2c3cjJiaVVWMkhEWW5Ua2paOEwtdk9qMlNYX2hEVmJKOWJnZFVVX3dQTXAyNnpZ?oc=5",
-      "published_at": "2026-12-04T18:50:54+00:00",
-      "ts": 1796410254,
+      "id": "47a8a847d238",
+      "title": "Record canola acreage in Pacific Northwest",
+      "source": "Capital Press",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOUt2c0h4bXU4cVBpNm5OMFdMR0xqTm5PaTQwZVZ1ME1XM2VoQXFZY3pmX2cyekRiMlZlbWJla0hXZ1k4ZERZbkVNdVMyaFVPeG1FZlJvZU8zT2c4WUJMUEVIaUwtdUFfT2lxRko4b0IzOTc0YmRwZUN1bWZ0bjZEb3JJNUtjZw?oc=5",
+      "published_at": "2026-12-03T08:00:00+00:00",
+      "ts": 1796284800,
       "tags": [
-        "CÉRÉALES",
-        "MACRO"
+        "COLZA"
       ]
     },
     {
@@ -662,18 +674,6 @@
       "published_at": "2026-09-09T07:00:00+00:00",
       "ts": 1788937200,
       "tags": [
-        "MACRO"
-      ]
-    },
-    {
-      "id": "3546b98292a6",
-      "title": "Grain Markets Fall on WASDE Positioning, Black Sea Headlines: Cattle Correct",
-      "source": "AgWeb",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWUtRVk05aVpRdlphQm5YalRPOGVYNi00VUR6M0doVDZjeHlGUnBiT2NmMUNBVDdUNms2SkxvaDgzVkViMTM4RVFrZXlQZlBWUEk2SE9jZFU0NW5tLVFDcTBsU3o5SXYyVGdkc2ZKOURpbnYtTnZYNnRNUVJTU0hzR0JyTlg4UjV4eDVkZGIyMENRNjVIZGxuU3RGX2tuQnQ3WUtqdlFBRkZDMHdxTkZJQjRVbnZOM2l5?oc=5",
-      "published_at": "2026-09-09T07:00:00+00:00",
-      "ts": 1788937200,
-      "tags": [
-        "CÉRÉALES",
         "MACRO"
       ]
     }
