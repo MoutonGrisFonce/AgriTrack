@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-23T21:05:42.961648+00:00",
+  "updated_at": "2026-12-23T21:45:12.600261+00:00",
   "count": 60,
   "items": [
     {
       "id": "bda379302738",
       "title": "ICE Closing Review: Canola turns positive",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUXdlMjdITTBfYThPM3lYWWhHT0xxaHMweXdzY1d2QnpUZ0Z0Z2pkX3U4RW5RdDFmNE1BWGpuQjlMSWFLLUhtaFl5RGZoWEc1ZlpTRU5kMDlTMnNjYlZIVWptbHlnZnBjdVBBT1FMZkJwdTAyX0dMaXBhUkVibHctSXFTT2pPNVU?oc=5",
-      "published_at": "2026-12-23T19:54:27+00:00",
-      "ts": 1798055667,
+      "source": "Grainews",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYllNbm9RY25oZTVTYjc1eE9vekRDaTVxbE95OEstM0NTYUpwdE8tSGpHZ0RSVVlnLVpOQTRCR29Hdk41VGJ1a3M0ajluY1Z5S0Q1OHhXTkpUSUtTSUMyRzRNNzRrcUJnRzN0S3FqNHhpanZMUzllUUUxNUtGNzhhbEZLWkJFZw?oc=5",
+      "published_at": "2026-12-23T19:53:45+00:00",
+      "ts": 1798055625,
       "tags": [
         "COLZA"
       ]
@@ -172,17 +172,6 @@
       ]
     },
     {
-      "id": "d1c378e84924",
-      "title": "Rapeseed Prices Mixed in India and Europe, 23 Dec 2026",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVU1ReUNyZ0xVajRpN2YtWFkwZnk3QXpLcjN4aEdWZTlWNDV0UWlsMkNTMGI1ejBOTl9JUFlZbEdPdmZyUTNfM3pSTU9RRnVSQU9neWdtenRwQU5VX01uVFBjV0NzTktlOWZvRWdCZDBuUWRRd3kwSzlDUkVJOTlITFNkMTlBdk9hLXlhWVY1bDJLX092TEJzNjJaNHlxdVdY?oc=5",
-      "published_at": "2026-12-23T06:36:47+00:00",
-      "ts": 1798007807,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "35d7aa8265e8",
       "title": "Aemetis India receives ISCC EU certification for biodiesel sales in Europe",
       "source": "Biodiesel Magazine",
@@ -194,12 +183,23 @@
       ]
     },
     {
-      "id": "5739f198d77c",
-      "title": "ICE Closing Review: Canola’s rally comes to an end",
-      "source": "Grainews",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMEU4a1VvM1VGcU56bk5jQ25TMjdoQnI4RzFSQUVseTZaSEZaTHRkTlJBX2loY19QTTNMQ3V6MEh1aGZPbkZXR3Qtc0ZCUGp5d0RRNHlOYkRIcXl2cWFTc3VTUUFlZFZKZ2NhWHl1YmoxWmlWVFBGWnlvQmlxRElCWnItZm9iNVdGRi14NE1xTlo?oc=5",
-      "published_at": "2026-12-22T19:34:06+00:00",
-      "ts": 1797968046,
+      "id": "8efe230237f4",
+      "title": "ICE Midday: Canola drops back",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02TkI5emVqUlFFRm9rOS1SOGJSLTktZmRtVTlUMEVoZi1Xb0VrQ2RVaG9uRGYwOUdUVVNaeG95bGU1LUhjcm5lcGpoTGp2cm1vbUNVQkVjM05nTlBUa2VWNlVxOXMyaHkwMnVPSUloTk1fRkNOVHMw?oc=5",
+      "published_at": "2026-12-22T16:01:01+00:00",
+      "ts": 1797955261,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "f48210441d28",
+      "title": "Rapeseed Prices Rise in Ukraine, 22 Dec 2026",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeGpBaHdaWU1oRzgyWDVaLUZRa1NHUEhrVS1VbTJGU1JrSmZnakVPc3JLRGRHQVpvRm42R3R1aG5ZUURzWnhHdnFsWXA1R1pDS2xQb0FSeXdkcFJJMEU5V2hfcVdlcW52U2hXWEpYSmZOYXNLVmo2UGNOUEM3OFpORWR2NlV1TVF6X0wzQ3JQOGpaMThz?oc=5",
+      "published_at": "2026-12-22T12:06:29+00:00",
+      "ts": 1797941189,
       "tags": [
         "COLZA"
       ]
@@ -248,6 +248,17 @@
       "ts": 1797896098,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "b4eb9c5fa0e2",
+      "title": "ICE Closing Review: Canola positive to begin week",
+      "source": "Canadian Cattlemen",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYXVycHhYaEw0MnBZMHJKUVY5cm5Ea1ZGRWg3bFkxbEtveEkzdFFpSVJVcW54dURCOWQ4QW43OF9TelNOYlBEZXdidHdrby1pb2ExeXdCazVxMWZ6eVh5aTJucnBCaWZHZXFYek5kVVdkeVkwQkJLUF8wUUVFczJ2YnNwdVZxbkVqeU5IVFhoaW5qcEc2ZS1odE1Dbk4?oc=5",
+      "published_at": "2026-12-21T19:37:54+00:00",
+      "ts": 1797881874,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -660,17 +671,6 @@
       "ts": 1787036400,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "b7fb1990bfe7",
-      "title": "Canola Futures Chart & Price — ICEUS:RS1!",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTGVFRW9uRFZCcy1PR2IwTUZxdUJ2NlBxM3Jmb1NFQlhza0xNZk1ocFRHcWVDOGtnTmp2MmJWRlJ4T25SZnZyeU1iUUpJcTNEYnRwMHZub3VOOUU?oc=5",
-      "published_at": "2026-08-17T07:00:00+00:00",
-      "ts": 1786950000,
-      "tags": [
-        "COLZA"
       ]
     }
   ]
