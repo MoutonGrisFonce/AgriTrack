@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T18:56:42.219444+00:00",
+  "updated_at": "2026-12-23T19:39:11.120195+00:00",
   "count": 60,
   "items": [
     {
@@ -306,6 +306,17 @@
       ]
     },
     {
+      "id": "500af7d1099e",
+      "title": "EU could import a record 8.3 mln tons of rapeseed in MY 2027/28",
+      "source": "УкрАгроКонсалт",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNDBaZlUzUjI4aEJ6YWRlNVlveWtKTU5fMzFUVFVSbmhKWGYxcks1ODMybkI5TEdCUnRpcTJKZVh4cmY2dURwdExtd2QwU2ZEc0Z2QzBnSmUzVFlROWFsQkE1M2ttRV9pQmJlOTBYeHdNVmR3eHpKMEpxZFVOcFgzeDJvc2did3hONWp0OTlNS1B1VGFaNDlUMm5WWkdxRHZi?oc=5",
+      "published_at": "2026-12-21T10:16:05+00:00",
+      "ts": 1797848165,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "d31ebf8a2391",
       "title": "Euronext, Cours Action ENX, Bourse Paris",
       "source": "Boursorama",
@@ -378,6 +389,17 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMjZZUlBkMHZrYW1yZG0tck5mcGJfX29JRFNpU1dDZDlJTTAzZmdSdm5ZU0pCY0xqcnBWOG9rdklmNU9iZGVTWUgweGNSWWhySmhEZEFleHlvaDN4dWNoaVJWZHFUVkFaRkJpTW0ycGNiUWZ2UVFGMzJPdHhfdXhnTTFMTXVNcXd2d19Wcg?oc=5",
       "published_at": "2026-12-21T06:54:26+00:00",
       "ts": 1797836066,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
+    {
+      "id": "87d46eb2100c",
+      "title": "Palm Oil Prices Firm in Indonesia, 19 Dec 2026",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTnNFTEVTWEtBRXR5ZzFIRGo5aFFaX21QSVF5RnRYUGpBVGRUOVFoZXlQUDR5LUxzellBT2JUdEMxM1BMUGk1VjludTFlV1NTNlh1UWhPdkdIYWU3a2tFc0tXUndxd3p3TXVSbm44aHlfeFJFN3h3UWp0eUZxV0g0WWhSci1fV3FPWUctM19zWFFCbUU?oc=5",
+      "published_at": "2026-12-19T11:12:03+00:00",
+      "ts": 1797678723,
       "tags": [
         "BIODIESEL"
       ]
@@ -649,28 +671,6 @@
       "ts": 1787122800,
       "tags": [
         "LOGISTIQUE"
-      ]
-    },
-    {
-      "id": "deac8d8ce612",
-      "title": "Indonesia’s transition to B50 biodiesel mandate projected to raise…",
-      "source": "Oils & Fats International",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMEZELTJMVElvSzNZbHJ1Q283dllON1ZDbkVlTXhHTXF5MHU1OVdQZTZ6MkwyYVpsa24yYWpsSDBSYTAxS19UWFlCamFZcC1idWljS3dBdEozQkxkdlIyTkdWRXZpMlhLMnlUVzlUeHk2ZTBEaEpHamJiRDg2ZXBRd0Y4a2RoaXJzMlZ1NTdXb0pDNXRZRlY1YnVXUlQ0aUoxZzQ2QXhRSzdsNHAzWjNyNUJpb2RJNE9Jd2E3MWY2SUQ2VVYwM3hETHliQzNCcDlTdFJCTG5lZlNlRzE4YS1wWXVrajZLa1lobUE?oc=5",
-      "published_at": "2026-08-18T07:00:00+00:00",
-      "ts": 1787036400,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
-      "id": "b7fb1990bfe7",
-      "title": "Canola Futures Chart & Price — ICEUS:RS1!",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTGVFRW9uRFZCcy1PR2IwTUZxdUJ2NlBxM3Jmb1NFQlhza0xNZk1ocFRHcWVDOGtnTmp2MmJWRlJ4T25SZnZyeU1iUUpJcTNEYnRwMHZub3VOOUU?oc=5",
-      "published_at": "2026-08-17T07:00:00+00:00",
-      "ts": 1786950000,
-      "tags": [
-        "COLZA"
       ]
     }
   ]
