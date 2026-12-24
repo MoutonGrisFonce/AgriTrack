@@ -1,14 +1,25 @@
 {
-  "updated_at": "2026-12-24T07:18:52.788503+00:00",
+  "updated_at": "2026-12-24T08:28:53.634891+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "2723eb4c930b",
+      "title": "GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KMlhiQU9RYjJ2X0RHeE5JS3VXM252aWhLRFdJZzhPR05HSkhLUXhtV2lPRkFXSjNoRkJfOWNBSkMyTWJNZklZLVZRNkJTdWxZLVE?oc=5",
+      "published_at": "2026-12-24T06:50:13+00:00",
+      "ts": 1798095013,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "a89f8b7ffdb1",
       "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
-      "published_at": "2026-12-24T05:42:43+00:00",
-      "ts": 1798090963,
+      "published_at": "2026-12-24T05:58:28+00:00",
+      "ts": 1798091908,
       "tags": [
         "CÉRÉALES"
       ]
@@ -25,17 +36,6 @@
       ]
     },
     {
-      "id": "173e8cf05c35",
-      "title": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
-      "published_at": "2026-12-24T03:34:56+00:00",
-      "ts": 1798083296,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "bcfe45a2f3ed",
       "title": "PERNOD RICARD Cours Action RI, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
@@ -47,12 +47,12 @@
       ]
     },
     {
-      "id": "f37a78478f19",
-      "title": "ICE Closing Review: Canola turns positive - Manitoba Co-operator",
-      "source": "Manitoba Co-operator",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVUVabURRQTJDLTJLT01oM2JKSzVSdG0tZWpiTGxkeFNsb29QNzEwVWVLYWp1MVU2MU5oNk4wcXNpOGFPbHNJTUVUTmhSS2V3bkF4YXdYYmFuRTF6a3ItUXFaNmgwQVRSTEdXQVhlRDdjbVo0d3dVRFpNRmRHbmVRV1d4VS15dXVSZC1TY2RCemJlaWM?oc=5",
-      "published_at": "2026-12-23T20:16:38+00:00",
-      "ts": 1798056998,
+      "id": "bda379302738",
+      "title": "ICE Closing Review: Canola turns positive",
+      "source": "Grainews",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYllNbm9RY25oZTVTYjc1eE9vekRDaTVxbE95OEstM0NTYUpwdE8tSGpHZ0RSVVlnLVpOQTRCR29Hdk41VGJ1a3M0ajluY1Z5S0Q1OHhXTkpUSUtTSUMyRzRNNzRrcUJnRzN0S3FqNHhpanZMUzllUUUxNUtGNzhhbEZLWkJFZw?oc=5",
+      "published_at": "2026-12-23T20:12:51+00:00",
+      "ts": 1798056771,
       "tags": [
         "COLZA"
       ]
@@ -93,21 +93,21 @@
     {
       "id": "f64219fbccfe",
       "title": "ICE Midday: Canola now lower",
-      "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSDJFTDdHSWo5dzRRVndlellZeE5WX0x5WVZ6d3pTQ1R3dnk4UkVjUkZIT2NxUjlvOEI1QmVIQm9NWkdEN1JzSV9NS3NsaTQyZ1ozVVI4cWhuUGs1OUxfSC1NMGJCVHdTZ3VXTUdEUHNYZDBvXzNCM3lvV2kyUnYzVQ?oc=5",
-      "published_at": "2026-12-23T16:49:26+00:00",
-      "ts": 1798044566,
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84NFRvOFF6cjNqa09BZWt6OGZuUU9CNTl0dkpnc0VDdG5Cd0F2Qk44ZlFlRGdMRVJsTDMwNklpLTh5WmNHWFV5VmdNRVlKU0UxaWR6QmZpZ2kwV0tiWUlmZXVaeWtfRVVFdXRPVExZMWFCYlpIMmc?oc=5",
+      "published_at": "2026-12-23T16:11:08+00:00",
+      "ts": 1798042268,
       "tags": [
         "COLZA"
       ]
     },
     {
-      "id": "00c1b1728faa",
-      "title": "ICE Canada Morning Comment: Canola nudges up",
-      "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWWtaZXlxODFJTXRwZlNpSmJlbXZ0RTUwY1R2eWR6RDVDTHdWd25ra2laWFh3U2JUbl9tUWY2VzZsMEF5cGdrUGNjNDhXU0hKTzc1RE1vcGJwc19HQno2bzRieE9JY2M4aVgzSUM0dVUyeHF1UGo3THZ3c2tjdU1tYjF0aGpuOE9HbUE2NWw2ZF9hWXpmTHM0Yg?oc=5",
-      "published_at": "2026-12-23T13:49:13+00:00",
-      "ts": 1798033753,
+      "id": "a1ba10526ff8",
+      "title": "ICE Canada Morning Comment: Canola nudges up - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb0g3VkVRYTE2Q2FqVThBMnV0M1l6SVVBeVlUQTBTNGRHWEFGdS1PdzlFUFZLaTUtRWlkVDQ0OUlQcERUeWp0bVdKNl9jRU1yN0tTbERfTVhDbGl2bkJaSnMyeUVkN3dSLTR0VlZvUXFHLTVlUHlDTzFKZENXbWE3TUlrS2NLcTNEc1I5dEx6MktsQXVCaWw4bFV3?oc=5",
+      "published_at": "2026-12-23T14:18:35+00:00",
+      "ts": 1798035515,
       "tags": [
         "COLZA"
       ]
@@ -133,6 +133,17 @@
       "tags": [
         "COLZA",
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "707cde00b28d",
+      "title": "ICE Canadian Canola Board Margin Index Close — Dec. 22 - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX2E4RTdwaGdPODE2QkdCdXhPTnU3OUJ0Sm1tQldtNnBwaURPN1NHWU5xRHhMSmNEOFZHLV9rZ0FmRG1FaWs1SVlES3U4SzdxV0dPWFFyYzRaN2RpcXpzdmdaSTZ3UFBhQmgyR1AzMkRqbklmWWRqcll0Z1JwQWpoUkM1blR0MllEWHE3QjRiYUYzdDFjbHNVQjdFaU9ENENJWFE?oc=5",
+      "published_at": "2026-12-23T13:16:38+00:00",
+      "ts": 1798031798,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -194,6 +205,17 @@
       ]
     },
     {
+      "id": "c9cfaefc12d4",
+      "title": "Prix du maïs en baisse, offre sud-américaine, 23 déc. 2026",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTWVOMlFDekpRTnZrS2RqZVZsYUJfVFJEWGlqN21NOXJwX0dHRGoxTTNGd2NLMVpFRXpqNVJsYXdnelZXa21pSEkxVEllYkE0QTZSTVRpcFpWZUdIWFZzOTVXVVNpZUU0aFNvV0dJTkVQQmttVTZ4RmJaTVJmWV9pcDFyd1kwLXp4cnFJSFIxVDdzSUZKSlZhZzNfRXdtc0UwMEZKMGl1WW15Und1WTROeXpzS2o?oc=5",
+      "published_at": "2026-12-23T06:55:17+00:00",
+      "ts": 1798008917,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "03e844f6b190",
       "title": "Le prix du colza est tiraillé sur Euronext",
       "source": "La France Agricole",
@@ -226,6 +248,17 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
+      ]
+    },
+    {
+      "id": "f48210441d28",
+      "title": "Rapeseed Prices Rise in Ukraine, 22 Dec 2026",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeGpBaHdaWU1oRzgyWDVaLUZRa1NHUEhrVS1VbTJGU1JrSmZnakVPc3JLRGRHQVpvRm42R3R1aG5ZUURzWnhHdnFsWXA1R1pDS2xQb0FSeXdkcFJJMEU5V2hfcVdlcW52U2hXWEpYSmZOYXNLVmo2UGNOUEM3OFpORWR2NlV1TVF6X0wzQ3JQOGpaMThz?oc=5",
+      "published_at": "2026-12-22T12:06:29+00:00",
+      "ts": 1797941189,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -272,6 +305,17 @@
       "ts": 1797896098,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "b4eb9c5fa0e2",
+      "title": "ICE Closing Review: Canola positive to begin week",
+      "source": "Canadian Cattlemen",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYXVycHhYaEw0MnBZMHJKUVY5cm5Ea1ZGRWg3bFkxbEtveEkzdFFpSVJVcW54dURCOWQ4QW43OF9TelNOYlBEZXdidHdrby1pb2ExeXdCazVxMWZ6eVh5aTJucnBCaWZHZXFYek5kVVdkeVkwQkJLUF8wUUVFczJ2YnNwdVZxbkVqeU5IVFhoaW5qcEc2ZS1odE1Dbk4?oc=5",
+      "published_at": "2026-12-21T19:37:54+00:00",
+      "ts": 1797881874,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -431,18 +475,6 @@
       ]
     },
     {
-      "id": "7809c3cbef2c",
-      "title": "Prix du maïs : baisse au CBOT, fermeté en Europe, 16 déc. 2026",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeDljdzN6MzQ1bjM5bVZNSG1acnJRVFFlV1JuOUxaYlA0bGJHSTZENURfTnBLQ0N0azAtNjRlMlhteUVqbjlnV2pnM2RaM3g4Sk8tQVpERWNFTnU3Q0xqOGpIcGJEVVdIWGUwWmt1ODQ3M1ZfZGdHeXV6cGxYMnZ0VlBhV3M1QzRzbXlMZDFQaUw1eXZxM19CMjRvTWF5bS0wRkhYM2JFUQ?oc=5",
-      "published_at": "2026-12-16T08:03:15+00:00",
-      "ts": 1797408195,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
       "id": "94feafd78d80",
       "title": "OSU Crop Marketing Specialist Todd Hubbs talks December WASDE, Global Grain Supplies, and 2027 Outlook",
       "source": "Oklahoma Farm Report",
@@ -466,12 +498,12 @@
       ]
     },
     {
-      "id": "5be3bf5e02f0",
-      "title": "ICE canola futures edge up as weaker Canadian dollar lends support",
-      "source": "Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNjhpMFJ3OTUwTGdBU09STzNMOUFEa0ZQc0Q5SXlnT3BrRVRvWlY0QVVuZlpEbUxLS05TRDRjOW5OSW5rQnpCZDFTZ1Vnem90YS1tTEpuaVhNREVzeUtpdjRhR0F6cUNacUhLRUdER2UweTNITVAxNHR0WVEzQ3hWejJqbjl4ZUUzekdxWEhTY0xaOEtkcU5QT3NHQ2xrOEJhaTJkczh0SEdoVjdNallTcUQ5eEpsX1p5VHkzUjJvdGdLNk1TS1E?oc=5",
-      "published_at": "2026-12-09T22:00:01+00:00",
-      "ts": 1796853601,
+      "id": "9700137cd3b2",
+      "title": "Canola futures correcting lower Friday morning",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQazdRS3U3VlVJWVJtNU96clNIdzA3Z1NiTUZFUWVqQ1NfdXdxbkxfZ1FIYzVFekFtdC1JejRYZzU3OFYzY0pOUGhoU0NDOEI3eGU0SnJhZ0RwNEpCTE00WHJ1b3RXQXhpWEpMY3pTQVNpY1RyX0ItTGRtZi14N09WMHJ0aGJfX1dXRngyc280TQ?oc=5",
+      "published_at": "2026-12-11T13:43:56+00:00",
+      "ts": 1796996636,
       "tags": [
         "COLZA"
       ]
@@ -499,17 +531,6 @@
       ]
     },
     {
-      "id": "54b2b5d2668e",
-      "title": "Canola futures correcting higher Tuesday morning",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkxZMGhDWk9KeVJTbWtiOVJUdGo1Z2ZxYWZGYXlXVHlwRm1Da2QyQ2xNajZSeklCNFl1NTZvWU1YV18ySU8yT0RHcnFBRGxJamJPVGFKMnV5cUI2c3F1S09KanpUd1VfWmJqYVJXem4tLW9JR3JWd0RIY29hN0dYQVdTejZCMjJlRkFzZVdYcnRJZw?oc=5",
-      "published_at": "2026-12-08T08:00:00+00:00",
-      "ts": 1796716800,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "d06964fe63e4",
       "title": "Thailand biodiesel demand set to surge as higher blending mandate boosts consumption",
       "source": "Biofuels International Magazine",
@@ -530,17 +551,6 @@
       "tags": [
         "BIODIESEL",
         "MACRO"
-      ]
-    },
-    {
-      "id": "954cd0b92655",
-      "title": "Final Canola Harvest Estimates",
-      "source": "Pullman Radio",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByWExvQ0tuYzc2SmZNdE83Qm5oaGFIMWk2Zzg4Xzc0WDVGd0t0VFJSblpTX1d6bEhfRUMtcWtZdmtlaGxyUWZjZll4TGtRZTg4eDJhdWZVX081Q1dLeEdQR2JIMzRudkU?oc=5",
-      "published_at": "2026-10-09T07:00:00+00:00",
-      "ts": 1791529200,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -663,17 +673,6 @@
       "ts": 1786950000,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "a24fcf89b7a4",
-      "title": "This is how the Celts lived and ate 2000 years ago before the Romans arrived: cereals and wild fruits, but no legumes",
-      "source": "La Brújula Verde",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdWdkTU1YSFA5VHZNdHIzb0NrUmp1aTNTZHdINnp0dGxwTE53WjRhb2tsMW90aFBiN01pQzgydEtCX0FTaTFrSjF5NTBVOEtER20xbkg4R3BoZUpJUW1meEVpalpKNGNHWnhXQi1GemVCYzJiTWNGNnpaZEcyRlNiWUZVRkwzZUNkZ1UzZ19uYnBmSVJaWlVmOUsxSV9HWjJzSjVBVUV6dGNDT0puVnczSXQ2bHBrdlRKaE9xN2tObWxJS2xZMnBRRjNjQndaeHJYaG15U3p5X1dxeFV6ZnR4UWpjRUVHb1VOcmd2dG9WUQ?oc=5",
-      "published_at": "2026-08-12T07:00:00+00:00",
-      "ts": 1786518000,
-      "tags": [
-        "LOGISTIQUE"
       ]
     }
   ]
