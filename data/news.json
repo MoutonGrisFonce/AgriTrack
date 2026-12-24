@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-24T11:00:39.724864+00:00",
+  "updated_at": "2026-12-24T11:51:29.780226+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "14a38835b3b9",
+      "title": "Marché des oléagineux du 23 décembre 2026 – Nette reprise des cours du soja sur le CBOT, suivie par le colza sur Euronext",
+      "source": "Réussir",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV2pqMFMxaGgySlNUZzJqc2pMTmpuWHZITWNlMUVmSW1BdUQ1VURqdFZFX1ItXzd6cFBmUXpvc0h6NWpkUTdQbThpNVdwZnZrZHN4aGgxOWZyMzBsSTI5dWZNcU1aT2tOSUlBZF9NZUZZTEY4WWNLd2dPM2p3UHlRM0tmQkdia1I1V1d5Yzc3RVFOX3dSNFNlWE14cDZPcWlhaTFPc0NiNTR2R19zR3JROW5vOV94cDNF?oc=5",
+      "published_at": "2026-12-24T09:28:51+00:00",
+      "ts": 1798104531,
+      "tags": [
+        "COLZA",
+        "CÉRÉALES",
+        "MACRO"
+      ]
+    },
     {
       "id": "8e1358f9d8a0",
       "title": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
@@ -75,17 +88,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
       "published_at": "2026-12-24T07:21:07+00:00",
       "ts": 1798096867,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "173e8cf05c35",
-      "title": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
-      "published_at": "2026-12-24T07:09:26+00:00",
-      "ts": 1798096166,
       "tags": [
         "CÉRÉALES"
       ]
@@ -518,12 +520,12 @@
       ]
     },
     {
-      "id": "9700137cd3b2",
-      "title": "Canola futures correcting lower Friday morning",
+      "id": "51f1577e1237",
+      "title": "Canola futures stronger Friday morning",
       "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQazdRS3U3VlVJWVJtNU96clNIdzA3Z1NiTUZFUWVqQ1NfdXdxbkxfZ1FIYzVFekFtdC1JejRYZzU3OFYzY0pOUGhoU0NDOEI3eGU0SnJhZ0RwNEpCTE00WHJ1b3RXQXhpWEpMY3pTQVNpY1RyX0ItTGRtZi14N09WMHJ0aGJfX1dXRngyc280TQ?oc=5",
-      "published_at": "2026-12-11T13:43:56+00:00",
-      "ts": 1796996636,
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ3lrT2JnY3d6WHJmLTliQmMyUmJUbDk2NWFJVHFkWTRYMW1UMzNfYjgwb2cwNkR2VTJPbUtCQWUwRDNvcHhkNXVYUWcwSllGTGdPY1NCbjZUbHhVTTdhTFlsTFRjYVFpTFRmNFN3YTJkVEZaQzFZRXpIcXhEV2VuWGN6cEo?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "ts": 1796889600,
       "tags": [
         "COLZA"
       ]
