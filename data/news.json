@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-24T05:19:05.286934+00:00",
+  "updated_at": "2026-12-24T06:13:21.363920+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "173e8cf05c35",
+      "title": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
+      "published_at": "2026-12-24T03:34:56+00:00",
+      "ts": 1798083296,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "bcfe45a2f3ed",
       "title": "PERNOD RICARD Cours Action RI, Cotation Bourse Euronext Paris",
@@ -9,6 +20,17 @@
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4ta1FZdnY5UVUzYUVtX2hTeFJrVEtVcjlFVTl4MVVwQjA0REFoWk9GdjQwQi1vOXRBVTVLSDZXOW12d1RXR0Z3WXNEV0c0WUxO?oc=5",
       "published_at": "2026-12-24T03:34:43+00:00",
       "ts": 1798083283,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "fa2584bd7518",
+      "title": "NEXANS Cours Action NEX, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82djB1RmVXWUNtdjFXVlVMVzFrdWlPUldOUnY5bnc1UWNHZ3VYTmNaM3lLdkIxTFFzNG4tWjZ6Q0p3dzZxZUFiUDdidHh1Rmpkc0E?oc=5",
+      "published_at": "2026-12-24T02:57:47+00:00",
+      "ts": 1798081067,
       "tags": [
         "CÉRÉALES"
       ]
@@ -58,17 +80,6 @@
       ]
     },
     {
-      "id": "f64219fbccfe",
-      "title": "ICE Midday: Canola now lower",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84NFRvOFF6cjNqa09BZWt6OGZuUU9CNTl0dkpnc0VDdG5Cd0F2Qk44ZlFlRGdMRVJsTDMwNklpLTh5WmNHWFV5VmdNRVlKU0UxaWR6QmZpZ2kwV0tiWUlmZXVaeWtfRVVFdXRPVExZMWFCYlpIMmc?oc=5",
-      "published_at": "2026-12-23T16:11:07+00:00",
-      "ts": 1798042267,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "00c1b1728faa",
       "title": "ICE Canada Morning Comment: Canola nudges up",
       "source": "Canadian Cattlemen",
@@ -111,17 +122,6 @@
       "ts": 1798031400,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "707cde00b28d",
-      "title": "ICE Canadian Canola Board Margin Index Close — Dec. 22 - Manitoba Co-operator",
-      "source": "Manitoba Co-operator",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX2E4RTdwaGdPODE2QkdCdXhPTnU3OUJ0Sm1tQldtNnBwaURPN1NHWU5xRHhMSmNEOFZHLV9rZ0FmRG1FaWs1SVlES3U4SzdxV0dPWFFyYzRaN2RpcXpzdmdaSTZ3UFBhQmgyR1AzMkRqbklmWWRqcll0Z1JwQWpoUkM1blR0MllEWHE3QjRiYUYzdDFjbHNVQjdFaU9ENENJWFE?oc=5",
-      "published_at": "2026-12-23T13:08:28+00:00",
-      "ts": 1798031308,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -204,6 +204,17 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
+      ]
+    },
+    {
+      "id": "8efe230237f4",
+      "title": "ICE Midday: Canola drops back",
+      "source": "Alberta Farmer Express",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZVI1NWVpUUhRcGlaQklqVXlEcFo2QmZkXzV3dnM3N0NNbTlDdGU3MWRSRFF2eHVvLU4wTjJwSzZuaGRVdzc4VTlGRW1uTjNmbVRYNURNWjVYLW5aTlJWQ0JXNjNuNVhCZkZ3UEJJMlpfSlc2NUlKOUVaSjBHTDlvc096NA?oc=5",
+      "published_at": "2026-12-22T16:23:17+00:00",
+      "ts": 1797956597,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -297,28 +308,6 @@
       ]
     },
     {
-      "id": "59c3dfa52a8e",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published_at": "2026-12-21T08:00:00+00:00",
-      "ts": 1797840000,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "42cdabb9528a",
-      "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
-      "published_at": "2026-12-21T08:00:00+00:00",
-      "ts": 1797840000,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "58b9b3fa3a35",
       "title": "Prix du maïs en hausse, marchés UE, 21 déc. 2026 : EUR 0.272/kg EXW",
       "source": "CMB News",
@@ -336,6 +325,17 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMjZZUlBkMHZrYW1yZG0tck5mcGJfX29JRFNpU1dDZDlJTTAzZmdSdm5ZU0pCY0xqcnBWOG9rdklmNU9iZGVTWUgweGNSWWhySmhEZEFleHlvaDN4dWNoaVJWZHFUVkFaRkJpTW0ycGNiUWZ2UVFGMzJPdHhfdXhnTTFMTXVNcXd2d19Wcg?oc=5",
       "published_at": "2026-12-21T06:54:26+00:00",
       "ts": 1797836066,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
+    {
+      "id": "87d46eb2100c",
+      "title": "Palm Oil Prices Firm in Indonesia, 19 Dec 2026",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTnNFTEVTWEtBRXR5ZzFIRGo5aFFaX21QSVF5RnRYUGpBVGRUOVFoZXlQUDR5LUxzellBT2JUdEMxM1BMUGk1VjludTFlV1NTNlh1UWhPdkdIYWU3a2tFc0tXUndxd3p3TXVSbm44aHlfeFJFN3h3UWp0eUZxV0g0WWhSci1fV3FPWUctM19zWFFCbUU?oc=5",
+      "published_at": "2026-12-19T11:12:03+00:00",
+      "ts": 1797678723,
       "tags": [
         "BIODIESEL"
       ]
@@ -396,6 +396,18 @@
       ]
     },
     {
+      "id": "e3c5af96abe0",
+      "title": "Brazil Soybean Oil Basis Pressure Is a Biodiesel Timing Story",
+      "source": "StoneX",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZG9CVWdsLVpxYjFxc0FYYkVLa2ZYRzZuVWFENTFaS1BmdV94eFE4N3JpcGUzbVBTTDdmdmREazlnNEFGQloxeEtuYXBqYTgzRm1NREJLVE9rMF9OMU1weWNscG1Kb253STBRVmI5NzFyd0c4djlzRFJndXhVZ0JRZlFYSUlWWU51eHF3cHhtSGxXV2FiMkJUc0U2b1ZVQQ?oc=5",
+      "published_at": "2026-12-17T13:33:22+00:00",
+      "ts": 1797514402,
+      "tags": [
+        "BIODIESEL",
+        "MACRO"
+      ]
+    },
+    {
       "id": "9f477fedbd53",
       "title": "USDA Reports Pressure Wheat and Oilseeds While Corn and Milo Find Support",
       "source": "Oklahoma Farm Report",
@@ -408,29 +420,6 @@
       ]
     },
     {
-      "id": "e3c5af96abe0",
-      "title": "Brazil Soybean Oil Basis Pressure Is a Biodiesel Timing Story",
-      "source": "stonex.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSGdzbWFJVWhoVmduS19URXBHQW5TTnVsRnozUFpPcEJKOGJfcXRsNUJYR3pyMTJGb0FvVWEzYlQxZktEZ0ZqeW9uVEJLdFdQNkNCU1VQR3g2M0NvdkVlN0ctWHBicjlJaHJxR1hyM05CNDlCc3hUUzlxYlNsWUFnNE1BMlhsanhDbkJFYmZvR21HUFBRY0ViMnZIX1ZrWDJra1E?oc=5",
-      "published_at": "2026-12-17T11:05:04+00:00",
-      "ts": 1797505504,
-      "tags": [
-        "BIODIESEL",
-        "MACRO"
-      ]
-    },
-    {
-      "id": "0698baaf1309",
-      "title": "Moisson 2026 : une qualité rassurante en blé tendre mais des rendements en retrait et localement catastrophiques",
-      "source": "www.reussir.fr",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVVJsSHdSTElWbEp4U0hXZ1VwMm1za1U0OFFucTVzdk9pRjFkRVd5QVM4ZUtjMk1UWlJVd0tRNmlLS19iNlhrMUZrN3hfaVRGMHVRM25aTzNwR2Zpdkk4MlZSUWdidllUMXJ3NGhnd1RZdy1mbnFUdkVVMFFTUXhSUzh2MkJIR3NKNUIyZ2tRdnY3YmtzTGFxOFFZMlEyMDhPcEhxYVpBdW8tTWJRLVQ5SWZqNWtKdw?oc=5",
-      "published_at": "2026-12-17T08:00:00+00:00",
-      "ts": 1797494400,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "5ce7b314e952",
       "title": "Les prix du blé et du maïs évoluent peu sur Euronext",
       "source": "La France Agricole",
@@ -439,6 +428,18 @@
       "ts": 1797417056,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "7809c3cbef2c",
+      "title": "Prix du maïs : baisse au CBOT, fermeté en Europe, 16 déc. 2026",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeDljdzN6MzQ1bjM5bVZNSG1acnJRVFFlV1JuOUxaYlA0bGJHSTZENURfTnBLQ0N0azAtNjRlMlhteUVqbjlnV2pnM2RaM3g4Sk8tQVpERWNFTnU3Q0xqOGpIcGJEVVdIWGUwWmt1ODQ3M1ZfZGdHeXV6cGxYMnZ0VlBhV3M1QzRzbXlMZDFQaUw1eXZxM19CMjRvTWF5bS0wRkhYM2JFUQ?oc=5",
+      "published_at": "2026-12-16T08:03:15+00:00",
+      "ts": 1797408195,
+      "tags": [
+        "CÉRÉALES",
+        "MACRO"
       ]
     },
     {
@@ -465,12 +466,12 @@
       ]
     },
     {
-      "id": "e3bca93516f3",
-      "title": "ICE Canola Futures Correcting Lower",
-      "source": "marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVHVNczh2emMzTUtWeUFIVEk0YUx6Tmt3UzhNUm9zNkFQUHRvUVFxZzlETkE2eEZkWXlRRTlxSEtNdnNzMmZsMGlSV04xRERJWDVnUVFKeldTaXJJUzFZYkVUOXdnU2FWcl9fM2RVZU9BNzFhVE5sV3pVdHNHNFFXNDhNWTVZTVZYSEdUdEFOTS1IQQ?oc=5",
-      "published_at": "2026-12-11T08:00:00+00:00",
-      "ts": 1796976000,
+      "id": "51f1577e1237",
+      "title": "Canola futures stronger Friday morning",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ3lrT2JnY3d6WHJmLTliQmMyUmJUbDk2NWFJVHFkWTRYMW1UMzNfYjgwb2cwNkR2VTJPbUtCQWUwRDNvcHhkNXVYUWcwSllGTGdPY1NCbjZUbHhVTTdhTFlsTFRjYVFpTFRmNFN3YTJkVEZaQzFZRXpIcXhEV2VuWGN6cEo?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "ts": 1796889600,
       "tags": [
         "COLZA"
       ]
