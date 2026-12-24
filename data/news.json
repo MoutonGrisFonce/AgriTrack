@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T02:28:36.495152+00:00",
+  "updated_at": "2026-12-24T03:18:27.091915+00:00",
   "count": 60,
   "items": [
     {
@@ -264,6 +264,17 @@
       ]
     },
     {
+      "id": "55e4c2cc6b10",
+      "title": "Les prix du colza et du soja en hausse sur un marché plutôt attentiste à l’approche de la fin d’année",
+      "source": "Réussir",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZWJUSEhoUThTRVctaWU2aEw1UUprSV9Sdmx2NWJXYkNWT0xnZGJNYl8yZ0hjWElzaUtueDRGSWh5VDFNMkZiNUh4N1FZM2xOZ1RoVnFxMjliS0VTV2F5dnNUQVBNZGJoLTFEQWowV1RiTlpjYVhDVzdoN01IMTFROXd0b0hWeXBUN3djbUtGZGZQdjBadzJ1WlhwT28xZlBSVUVoVS0xckNLTXZKU0h6YktGRUtTNjJHY3AweUkzWQ?oc=5",
+      "published_at": "2026-12-21T13:45:35+00:00",
+      "ts": 1797860735,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "4f779feadf1a",
       "title": "Le blé Euronext engrange de nouveaux gains - Terre-net",
       "source": "Terre-net",
@@ -354,8 +365,8 @@
     {
       "id": "32713c3777cb",
       "title": "L’Union européenne devrait connaître une récolte de blé tendre stable et un rebond du maïs l’an prochain, selon Expana",
-      "source": "Zonebourse Suisse",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMXJtSHJGSEZPNzAwcUE2Zk04UGE2Q0JEQjZtY3lST1FiRGVVbm1VTXhWWVlXWlhCRmxEWTNLbFBxWjJMVTktOXN2TEJfZXBLVEQ1YmE5YXlqbmFfcGVTalJ6ZnhwNFhCQnB1TmdxSXpCY1Eyd3ZadnZtMjRvTGpsdUtpNkswYjVveWJvQnROY3N0bmctdDM0YWxfZjFiNEpiM2dmX3hnT2tOSWdHRVJqYWthckVJOWtwcktZNEs5WERfb1ZPekNoMFBJOVgyQVN3dXd5WjQ3SnhnaVFVcGxTdTJ2QUVCOVdUcjdrSmVWUQ?oc=5",
+      "source": "Zonebourse",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTFoyMFd1RldpSXVXOVpzUGtPeE9nYW5jTWNoX1RtalRHOE82bWpuSlNXbk1qQ0pnT2U4cTFwemdWNnQwRXJZLXJ2LUhKdzl0c3llSnY0Nm94RXRvNFVPaW9ReGlSVnpCc1VMemdHWVFORW5MZHBsaklieGVwZGJSU3lvZnZ0RjI1cktMZ0RwR2wyclV3N2xnYXpyUWNsa3V1cDR0dFpySkxFWnk2VDlzdHpKMGJDVm41V3BlVXY3eDJlLUROc0Y0dmFVMG1PSC1MLTctVDFNaE1zcDExNWZOVDFvMTV0a2pyM3MtMGRNUkc?oc=5",
       "published_at": "2026-12-18T13:53:33+00:00",
       "ts": 1797602013,
       "tags": [
@@ -663,17 +674,6 @@
       "ts": 1787036400,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "b7fb1990bfe7",
-      "title": "Canola Futures Chart & Price — ICEUS:RS1!",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTGVFRW9uRFZCcy1PR2IwTUZxdUJ2NlBxM3Jmb1NFQlhza0xNZk1ocFRHcWVDOGtnTmp2MmJWRlJ4T25SZnZyeU1iUUpJcTNEYnRwMHZub3VOOUU?oc=5",
-      "published_at": "2026-08-17T07:00:00+00:00",
-      "ts": 1786950000,
-      "tags": [
-        "COLZA"
       ]
     }
   ]
