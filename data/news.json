@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T16:12:35.781411+00:00",
+  "updated_at": "2026-12-24T16:55:48.350584+00:00",
   "count": 60,
   "items": [
     {
@@ -27,23 +27,23 @@
       ]
     },
     {
-      "id": "d29ea7eee722",
-      "title": "ICE canola weekly: Canola pulled in both directions - Manitoba Co-operator",
-      "source": "Manitoba Co-operator",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZUp5R3hmNUlvMHJidHZVYmVNMVZEOTAtVFVvdXdiQXdIOXEwSnV2cV95NEUyNmV6Z3UtbXR4c2ZVd1UwaHJKbENGR05kT1g4eElJOXJsZnRnLVNUZDhyd193d0JDYkxCaEZzSk01bzAxeFhaWnN1dm5OSE9GR284dE9oYXZJeU5KcUljZUNCMkFmR0JSdXc?oc=5",
-      "published_at": "2026-12-23T21:24:18+00:00",
-      "ts": 1798061058,
+      "id": "9ff5b4c53260",
+      "title": "Ukrainian rapeseed limits price growth in Romania",
+      "source": "УкрАгроКонсалт",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQenJLdXJTeGF5N0gtUTN0ZnBnT1VMMElyRWxCd0pKVFVSMm54VGNtSkVrNWdUdlh0dU4wR3BvQlgyTWtDSmxFSnJhM2ZtOUVaU3VqZXlTUWdISS1WbEVwdnpnWmN4T3R5YnFnaktHQ0cta05YS1RqZ0JqQXhHcUcxVzlrem1DWjVaci1jWm9n?oc=5",
+      "published_at": "2026-12-24T09:07:22+00:00",
+      "ts": 1798103242,
       "tags": [
         "COLZA"
       ]
     },
     {
-      "id": "bda379302738",
-      "title": "ICE Closing Review: Canola turns positive",
-      "source": "Grainews",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYllNbm9RY25oZTVTYjc1eE9vekRDaTVxbE95OEstM0NTYUpwdE8tSGpHZ0RSVVlnLVpOQTRCR29Hdk41VGJ1a3M0ajluY1Z5S0Q1OHhXTkpUSUtTSUMyRzRNNzRrcUJnRzN0S3FqNHhpanZMUzllUUUxNUtGNzhhbEZLWkJFZw?oc=5",
-      "published_at": "2026-12-23T20:12:51+00:00",
-      "ts": 1798056771,
+      "id": "f37a78478f19",
+      "title": "ICE Closing Review: Canola turns positive - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVUVabURRQTJDLTJLT01oM2JKSzVSdG0tZWpiTGxkeFNsb29QNzEwVWVLYWp1MVU2MU5oNk4wcXNpOGFPbHNJTUVUTmhSS2V3bkF4YXdYYmFuRTF6a3ItUXFaNmgwQVRSTEdXQVhlRDdjbVo0d3dVRFpNRmRHbmVRV1d4VS15dXVSZC1TY2RCemJlaWM?oc=5",
+      "published_at": "2026-12-23T19:28:42+00:00",
+      "ts": 1798054122,
       "tags": [
         "COLZA"
       ]
@@ -73,21 +73,21 @@
     {
       "id": "f64219fbccfe",
       "title": "ICE Midday: Canola now lower",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84NFRvOFF6cjNqa09BZWt6OGZuUU9CNTl0dkpnc0VDdG5Cd0F2Qk44ZlFlRGdMRVJsTDMwNklpLTh5WmNHWFV5VmdNRVlKU0UxaWR6QmZpZ2kwV0tiWUlmZXVaeWtfRVVFdXRPVExZMWFCYlpIMmc?oc=5",
-      "published_at": "2026-12-23T16:11:08+00:00",
-      "ts": 1798042268,
+      "source": "Canadian Cattlemen",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSDJFTDdHSWo5dzRRVndlellZeE5WX0x5WVZ6d3pTQ1R3dnk4UkVjUkZIT2NxUjlvOEI1QmVIQm9NWkdEN1JzSV9NS3NsaTQyZ1ozVVI4cWhuUGs1OUxfSC1NMGJCVHdTZ3VXTUdEUHNYZDBvXzNCM3lvV2kyUnYzVQ?oc=5",
+      "published_at": "2026-12-23T16:49:26+00:00",
+      "ts": 1798044566,
       "tags": [
         "COLZA"
       ]
     },
     {
-      "id": "a1ba10526ff8",
-      "title": "ICE Canada Morning Comment: Canola nudges up - Manitoba Co-operator",
-      "source": "Manitoba Co-operator",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb0g3VkVRYTE2Q2FqVThBMnV0M1l6SVVBeVlUQTBTNGRHWEFGdS1PdzlFUFZLaTUtRWlkVDQ0OUlQcERUeWp0bVdKNl9jRU1yN0tTbERfTVhDbGl2bkJaSnMyeUVkN3dSLTR0VlZvUXFHLTVlUHlDTzFKZENXbWE3TUlrS2NLcTNEc1I5dEx6MktsQXVCaWw4bFV3?oc=5",
-      "published_at": "2026-12-23T14:18:35+00:00",
-      "ts": 1798035515,
+      "id": "00c1b1728faa",
+      "title": "ICE Canada Morning Comment: Canola nudges up",
+      "source": "Canadian Cattlemen",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWWtaZXlxODFJTXRwZlNpSmJlbXZ0RTUwY1R2eWR6RDVDTHdWd25ra2laWFh3U2JUbl9tUWY2VzZsMEF5cGdrUGNjNDhXU0hKTzc1RE1vcGJwc19HQno2bzRieE9JY2M4aVgzSUM0dVUyeHF1UGo3THZ3c2tjdU1tYjF0aGpuOE9HbUE2NWw2ZF9hWXpmTHM0Yg?oc=5",
+      "published_at": "2026-12-23T13:49:13+00:00",
+      "ts": 1798033753,
       "tags": [
         "COLZA"
       ]
@@ -252,17 +252,6 @@
       ]
     },
     {
-      "id": "f48210441d28",
-      "title": "Rapeseed Prices Rise in Ukraine, 22 Dec 2026",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeGpBaHdaWU1oRzgyWDVaLUZRa1NHUEhrVS1VbTJGU1JrSmZnakVPc3JLRGRHQVpvRm42R3R1aG5ZUURzWnhHdnFsWXA1R1pDS2xQb0FSeXdkcFJJMEU5V2hfcVdlcW52U2hXWEpYSmZOYXNLVmo2UGNOUEM3OFpORWR2NlV1TVF6X0wzQ3JQOGpaMThz?oc=5",
-      "published_at": "2026-12-22T12:06:29+00:00",
-      "ts": 1797941189,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "4651317a49e6",
       "title": "Dotsoft lève 30 M€ et rejoint le marché réglementé d'Euronext Athènes",
       "source": "Idéal Investisseur",
@@ -328,17 +317,6 @@
       "ts": 1797874680,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "0a3f27c83c3f",
-      "title": "ICE Canada Morning Comment: Comparable oils underpin canola",
-      "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeXNmRUxiejZNcXNhYkxEdmdQMmNqR0p0MkpxNFNDRTNBMzV6bUNHbTU0eDhad01pOTc3U2g5VF9ITEx3WmNNVVFGWm5JMnVnWFZhRTNWc09NczNGSW5KbDFHTWxlZHVid3NSbnFXWXJ3dk8tbmlqRlFYT18yaVBjSVZQV3p2SUZieXRBS3RRR3JZTXR3NDZ3bExZTWcteW1UVFBGb0l6bHBvQQ?oc=5",
-      "published_at": "2026-12-21T14:22:44+00:00",
-      "ts": 1797862964,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -452,17 +430,6 @@
       ]
     },
     {
-      "id": "c3d91a1ecd4f",
-      "title": "European FOB Dutch Mill Rapeseed Oil (Argus)",
-      "source": "CME Group",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVm56RWZwNlg0YVZKNzdXM1ptVU44QlVGanhXMktVVS1Jcnl3UDYzRnN2WmV6RFVwZVhtOVQ4UWgydHJVTWRnYTFIZHJLUGdoRzV0Rlg0cmx2a0hpTVZqcldsQ2szcVlJWV9kSXU2Nl9nNTBxdFpfLTEtNXpjVWNKSXZXelQyTUFrcVY2NHd6ai1ELXhGeHJpM2Qwa3U?oc=5",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "ts": 1797552000,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "3b8a0581a837",
       "title": "August WASDE Report Analysis: Corn Leads Market Shifting Trends as Wheat and Soybeans Face Dynamic Demand",
       "source": "Oklahoma Farm Report",
@@ -483,18 +450,6 @@
       "ts": 1797514402,
       "tags": [
         "BIODIESEL",
-        "MACRO"
-      ]
-    },
-    {
-      "id": "9f477fedbd53",
-      "title": "USDA Reports Pressure Wheat and Oilseeds While Corn and Milo Find Support",
-      "source": "Oklahoma Farm Report",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EaDZUUjJoeE9VOW1keUg3MW5aYVh2OGpTLXk5eS1GWVc4R08xdzJlRS14RGxuc2h5RHJUbzNrVGV5dnd1VUFzZmtMQm0xbF9Uc2JaS2R4RTM2RkZrdUd3?oc=5",
-      "published_at": "2026-12-17T11:06:38+00:00",
-      "ts": 1797505598,
-      "tags": [
-        "CÉRÉALES",
         "MACRO"
       ]
     },
@@ -533,17 +488,6 @@
       ]
     },
     {
-      "id": "51f1577e1237",
-      "title": "Canola futures stronger Friday morning",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ3lrT2JnY3d6WHJmLTliQmMyUmJUbDk2NWFJVHFkWTRYMW1UMzNfYjgwb2cwNkR2VTJPbUtCQWUwRDNvcHhkNXVYUWcwSllGTGdPY1NCbjZUbHhVTTdhTFlsTFRjYVFpTFRmNFN3YTJkVEZaQzFZRXpIcXhEV2VuWGN6cEo?oc=5",
-      "published_at": "2026-12-10T08:00:00+00:00",
-      "ts": 1796889600,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "5be3bf5e02f0",
       "title": "ICE canola futures edge up as weaker Canadian dollar lends support",
       "source": "Investing.com",
@@ -563,6 +507,17 @@
       "ts": 1796803200,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "54b2b5d2668e",
+      "title": "Canola futures correcting higher Tuesday morning",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkxZMGhDWk9KeVJTbWtiOVJUdGo1Z2ZxYWZGYXlXVHlwRm1Da2QyQ2xNajZSeklCNFl1NTZvWU1YV18ySU8yT0RHcnFBRGxJamJPVGFKMnV5cUI2c3F1S09KanpUd1VfWmJqYVJXem4tLW9JR3JWd0RIY29hN0dYQVdTejZCMjJlRkFzZVdYcnRJZw?oc=5",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "ts": 1796716800,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -586,6 +541,17 @@
       "tags": [
         "BIODIESEL",
         "MACRO"
+      ]
+    },
+    {
+      "id": "954cd0b92655",
+      "title": "Final Canola Harvest Estimates",
+      "source": "Pullman Radio",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByWExvQ0tuYzc2SmZNdE83Qm5oaGFIMWk2Zzg4Xzc0WDVGd0t0VFJSblpTX1d6bEhfRUMtcWtZdmtlaGxyUWZjZll4TGtRZTg4eDJhdWZVX081Q1dLeEdQR2JIMzRudkU?oc=5",
+      "published_at": "2026-10-09T07:00:00+00:00",
+      "ts": 1791529200,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -673,6 +639,39 @@
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPLXZLYmN0eXhSek1WM0lXSjdqdmppSTloeTNoWmRjbVBLbGVESm4xRTFSbnZBd1Z5UEVEclhZNGdZVHIzR19fYWJzVG9uVkR5WmJ0TElsMW93VVFwVXROQmdaRmtvZ2R5SzB5TDVBbEwxMzdabnlyTllCcG9TWlRoUzhmUzhjZXFRV1J3UWRTaUh6WVhQTVJHb3RNU1QzOGlTVnpPN2xGenhVclhsNFFMNDI5ZWVDX1hlUDNpUDY5TXVjdkliVkNwdzVRd3BYRExWU1dTTEFWd0NzT3RyYkdVSnFXUXgtb2N2bU54NDB6Sy15QdIBhgJBVV95cUxPeGw4UkhRQThyeWpLZUZQR2xWS1pPRGs3Tmw3ZkkxNG9CMGctbXVfQlZzRG1tSWw0M0t5eHpsS0FmNHJBaXVOZG92RENrZXUzUmhWZTI0M0g2Yzc2ZWdjbTVGYUk4V1FMSVN4RDVRX011X2xnZXBrcjVsTGdTaDRreUNHVlhGZVBuQk04MnJiblZnRWZVQnJKS2N4eE81cThvR2VOdGhPRHVHdHQ1YXBMdU1lWXU1bVpsM2tvdk4wTXROcHpCclZ1LXhMYzhHUGRiNXRGcWR0WmhQNGNjaVNWYWp3YWN4Zk85VGNVbW5TRFhEaHI0OWM5aHgzT3BmdlBVLTFwdDZB?oc=5",
       "published_at": "2026-08-19T07:00:00+00:00",
       "ts": 1787122800,
+      "tags": [
+        "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "70a21e139cef",
+      "title": "Canola harvest begins in North Dakota",
+      "source": "AgUpdate",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlkwckl6dHRKdTVrNjRVeTFFVnJqNTJ3bDZWWHR2NGpleWk0VnhMVFdmc2V6dDJOcWx2blJLNjZ3YnhwM0lnTnJwWFF2WGMtQ2FOSGFMMUZqdFpLWWVDb1gtTHFFNXNCakRlakdfR09lc2k2OUJjZXVGMElYX2lZWWxYTWMzdXM0VW5RVUJUaWRoNTZkV2hGVnphcUZmUUNUOHRz?oc=5",
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "ts": 1787036400,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "deac8d8ce612",
+      "title": "Indonesia’s transition to B50 biodiesel mandate projected to raise…",
+      "source": "Oils & Fats International",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMEZELTJMVElvSzNZbHJ1Q283dllON1ZDbkVlTXhHTXF5MHU1OVdQZTZ6MkwyYVpsa24yYWpsSDBSYTAxS19UWFlCamFZcC1idWljS3dBdEozQkxkdlIyTkdWRXZpMlhLMnlUVzlUeHk2ZTBEaEpHamJiRDg2ZXBRd0Y4a2RoaXJzMlZ1NTdXb0pDNXRZRlY1YnVXUlQ0aUoxZzQ2QXhRSzdsNHAzWjNyNUJpb2RJNE9Jd2E3MWY2SUQ2VVYwM3hETHliQzNCcDlTdFJCTG5lZlNlRzE4YS1wWXVrajZLa1lobUE?oc=5",
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "ts": 1787036400,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
+    {
+      "id": "a24fcf89b7a4",
+      "title": "This is how the Celts lived and ate 2000 years ago before the Romans arrived: cereals and wild fruits, but no legumes",
+      "source": "La Brújula Verde",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdWdkTU1YSFA5VHZNdHIzb0NrUmp1aTNTZHdINnp0dGxwTE53WjRhb2tsMW90aFBiN01pQzgydEtCX0FTaTFrSjF5NTBVOEtER20xbkg4R3BoZUpJUW1meEVpalpKNGNHWnhXQi1GemVCYzJiTWNGNnpaZEcyRlNiWUZVRkwzZUNkZ1UzZ19uYnBmSVJaWlVmOUsxSV9HWjJzSjVBVUV6dGNDT0puVnczSXQ2bHBrdlRKaE9xN2tObWxJS2xZMnBRRjNjQndaeHJYaG15U3p5X1dxeFV6ZnR4UWpjRUVHb1VOcmd2dG9WUQ?oc=5",
+      "published_at": "2026-08-12T07:00:00+00:00",
+      "ts": 1786518000,
       "tags": [
         "LOGISTIQUE"
       ]
