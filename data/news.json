@@ -1,25 +1,14 @@
 {
-  "updated_at": "2026-12-24T08:28:53.634891+00:00",
+  "updated_at": "2026-12-24T09:17:00.152007+00:00",
   "count": 60,
   "items": [
-    {
-      "id": "2723eb4c930b",
-      "title": "GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KMlhiQU9RYjJ2X0RHeE5JS3VXM252aWhLRFdJZzhPR05HSkhLUXhtV2lPRkFXSjNoRkJfOWNBSkMyTWJNZklZLVZRNkJTdWxZLVE?oc=5",
-      "published_at": "2026-12-24T06:50:13+00:00",
-      "ts": 1798095013,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
     {
       "id": "a89f8b7ffdb1",
       "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
-      "published_at": "2026-12-24T05:58:28+00:00",
-      "ts": 1798091908,
+      "published_at": "2026-12-24T05:42:43+00:00",
+      "ts": 1798090963,
       "tags": [
         "CÉRÉALES"
       ]
@@ -31,6 +20,17 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
       "published_at": "2026-12-24T05:41:35+00:00",
       "ts": 1798090895,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "173e8cf05c35",
+      "title": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
+      "published_at": "2026-12-24T03:34:56+00:00",
+      "ts": 1798083296,
       "tags": [
         "CÉRÉALES"
       ]
@@ -49,10 +49,10 @@
     {
       "id": "bda379302738",
       "title": "ICE Closing Review: Canola turns positive",
-      "source": "Grainews",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYllNbm9RY25oZTVTYjc1eE9vekRDaTVxbE95OEstM0NTYUpwdE8tSGpHZ0RSVVlnLVpOQTRCR29Hdk41VGJ1a3M0ajluY1Z5S0Q1OHhXTkpUSUtTSUMyRzRNNzRrcUJnRzN0S3FqNHhpanZMUzllUUUxNUtGNzhhbEZLWkJFZw?oc=5",
-      "published_at": "2026-12-23T20:12:51+00:00",
-      "ts": 1798056771,
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUXdlMjdITTBfYThPM3lYWWhHT0xxaHMweXdzY1d2QnpUZ0Z0Z2pkX3U4RW5RdDFmNE1BWGpuQjlMSWFLLUhtaFl5RGZoWEc1ZlpTRU5kMDlTMnNjYlZIVWptbHlnZnBjdVBBT1FMZkJwdTAyX0dMaXBhUkVibHctSXFTT2pPNVU?oc=5",
+      "published_at": "2026-12-23T20:15:57+00:00",
+      "ts": 1798056957,
       "tags": [
         "COLZA"
       ]
@@ -93,10 +93,10 @@
     {
       "id": "f64219fbccfe",
       "title": "ICE Midday: Canola now lower",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84NFRvOFF6cjNqa09BZWt6OGZuUU9CNTl0dkpnc0VDdG5Cd0F2Qk44ZlFlRGdMRVJsTDMwNklpLTh5WmNHWFV5VmdNRVlKU0UxaWR6QmZpZ2kwV0tiWUlmZXVaeWtfRVVFdXRPVExZMWFCYlpIMmc?oc=5",
-      "published_at": "2026-12-23T16:11:08+00:00",
-      "ts": 1798042268,
+      "source": "Canadian Cattlemen",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSDJFTDdHSWo5dzRRVndlellZeE5WX0x5WVZ6d3pTQ1R3dnk4UkVjUkZIT2NxUjlvOEI1QmVIQm9NWkdEN1JzSV9NS3NsaTQyZ1ozVVI4cWhuUGs1OUxfSC1NMGJCVHdTZ3VXTUdEUHNYZDBvXzNCM3lvV2kyUnYzVQ?oc=5",
+      "published_at": "2026-12-23T16:49:26+00:00",
+      "ts": 1798044566,
       "tags": [
         "COLZA"
       ]
@@ -308,17 +308,6 @@
       ]
     },
     {
-      "id": "b4eb9c5fa0e2",
-      "title": "ICE Closing Review: Canola positive to begin week",
-      "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYXVycHhYaEw0MnBZMHJKUVY5cm5Ea1ZGRWg3bFkxbEtveEkzdFFpSVJVcW54dURCOWQ4QW43OF9TelNOYlBEZXdidHdrby1pb2ExeXdCazVxMWZ6eVh5aTJucnBCaWZHZXFYek5kVVdkeVkwQkJLUF8wUUVFczJ2YnNwdVZxbkVqeU5IVFhoaW5qcEc2ZS1odE1Dbk4?oc=5",
-      "published_at": "2026-12-21T19:37:54+00:00",
-      "ts": 1797881874,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "da52795e035e",
       "title": "ING relève son objectif de cours sur Euronext",
       "source": "Bourse Direct",
@@ -382,6 +371,17 @@
       "ts": 1797678723,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "4cb05ecfa8b0",
+      "title": "Les cours du blé et du maïs progressent sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaFZBUXRJRGxHMHhXRm9ZTVdxYnQ5SWFMZ2VBVE1DX3lyRkNJYzU4ZE51NDJXTmp1cDR2V19odkRVTi1VMGU4UEZlYkljTTkwZHh4Y3N6c0FIR0x4M3JkdmgyWHFGVjhleTNwaXRIeVAwMnRPLVN5bTBpdkc2YkM0M0ZLV01zcUU0Y3l2X08tbXVNdklVYnMxNW5qemNTRlVQZXZrUkdPeVozQnBPcWlPd1ZPTkh1VkxCNEHSAb8BQVVfeXFMT3ctVWJtUWRUbm1ZanNOajNpeXRlWG9Bb19xWFVndElZeEtUSURNQm1LMVRMa0ZSWUVScTRlQVZZYnpMSUpEQ1pxSTdKNEtWbWhicDFBc0R2VXgtTE94bmxyTlN6SElJSDNxcG9PYTFmMjZZYlF5LXh2MlB2OVYxaFA4OGpXVmJjSWtQaVlVQlNUMmhqclFCTlgyOXpoZEUzeV9EUG0wekpreTRSMXI4SzVkZFZEU1Z5LUZwTGpfRXc?oc=5",
+      "published_at": "2026-12-18T15:24:00+00:00",
+      "ts": 1797607440,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -509,14 +509,14 @@
       ]
     },
     {
-      "id": "7ada825f24f8",
-      "title": "Les cours du blé et du maïs pris dans un mouvement baissier sur Euronext",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbWh4U1dCYlFta2QxblZqU2hRdF80dEhjTXpqUjNKR1A3bWJqaFgyRVJqeHZNOG1vdGFaSzZfM0ZZVlY4WHNFTFQ3d2NxSVJKMWN1a01KZ1BnTWlJN1JZQkVnV0lVclIxem0zM1R6clVWd1hWazZPZThfNXJwSzhqQ1poTlFfOGx0NjFES2tlT3BRY0NfTFVjSVZxMmRYdlNBVHl4RlFWY2o4WUhlaTVkcmtKV3k5Y2sxOXlnakZxVzNiNlRoWWFVeFdWWXhYZFJGRVVvYtIB2gFBVV95cUxNLUY4UjgtNjdtcUVFS2dsdmNjZEJ4aHF4cWt4VDhibnJaNzdJd3lvM3lUaGdhMk1fWmhhMWJlRlRwSGZJTGYtdjc0X0VsZkNpY1VLRDZKblR5UFlCVy1lSUV4TFBSdGJLUDljS2w1ck9VdG1Mek9QbXZIWlJmV0dpY2VicHhvOXJHSkltcFJTSGhyRU1oZ3huS19xbHloUTA0aFVoVEdnOVRJQm9ISUVPSUh6N3FMWU5wdEtZU215dDhXSEpvRGg5VnJhY2RVdmVnclhxZk9pUkMtUQ?oc=5",
-      "published_at": "2026-12-09T10:50:00+00:00",
-      "ts": 1796813400,
+      "id": "5be3bf5e02f0",
+      "title": "ICE canola futures edge up as weaker Canadian dollar lends support",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNjhpMFJ3OTUwTGdBU09STzNMOUFEa0ZQc0Q5SXlnT3BrRVRvWlY0QVVuZlpEbUxLS05TRDRjOW5OSW5rQnpCZDFTZ1Vnem90YS1tTEpuaVhNREVzeUtpdjRhR0F6cUNacUhLRUdER2UweTNITVAxNHR0WVEzQ3hWejJqbjl4ZUUzekdxWEhTY0xaOEtkcU5QT3NHQ2xrOEJhaTJkczh0SEdoVjdNallTcUQ5eEpsX1p5VHkzUjJvdGdLNk1TS1E?oc=5",
+      "published_at": "2026-12-09T22:00:01+00:00",
+      "ts": 1796853601,
       "tags": [
-        "CÉRÉALES"
+        "COLZA"
       ]
     },
     {
