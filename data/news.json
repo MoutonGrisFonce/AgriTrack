@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-24T10:14:03.769785+00:00",
+  "updated_at": "2026-12-24T11:00:39.724864+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "8e1358f9d8a0",
+      "title": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZGRqT0RwNDhIdzJYcEN1XzdPa3VfRzlGcmI0OGlhOHk3aVJjdUU5aDE3NUVJS0g5aUdHR3dCaTQtSW9xeVFLUFZCcHVNVkRY?oc=5",
+      "published_at": "2026-12-24T09:27:33+00:00",
+      "ts": 1798104453,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "a89f8b7ffdb1",
+      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
+      "published_at": "2026-12-24T08:59:33+00:00",
+      "ts": 1798102773,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "42cdabb9528a",
       "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
@@ -25,34 +47,23 @@
       ]
     },
     {
-      "id": "8e1358f9d8a0",
-      "title": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZGRqT0RwNDhIdzJYcEN1XzdPa3VfRzlGcmI0OGlhOHk3aVJjdUU5aDE3NUVJS0g5aUdHR3dCaTQtSW9xeVFLUFZCcHVNVkRY?oc=5",
-      "published_at": "2026-12-24T07:45:23+00:00",
-      "ts": 1798098323,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "a89f8b7ffdb1",
-      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
-      "published_at": "2026-12-24T07:43:55+00:00",
-      "ts": 1798098235,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "be60a0561e66",
       "title": "VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81dFRQMXV6RUpQQmtqcGVSTFhJa2dsVVlfdElHcXlkOXZraS12QlFTYmY5NkVqYVBuTFRtLW0wbU1jbUdOOF9TY1FFSm0xTjJp?oc=5",
-      "published_at": "2026-12-24T07:31:45+00:00",
-      "ts": 1798097505,
+      "published_at": "2026-12-24T08:35:08+00:00",
+      "ts": 1798101308,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "de820d00e3f7",
+      "title": "CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xWm5HTWQ2S2xzeU5QS00xVTdHdWxMTDBESEltN2t5eUdxVzlfZnJTbUlnSUQ2ZC1mV3RuTW1FMGY5d3Fnb1pyWFZNLUx4RklvLVE?oc=5",
+      "published_at": "2026-12-24T08:18:01+00:00",
+      "ts": 1798100281,
       "tags": [
         "CÉRÉALES"
       ]
@@ -69,34 +80,23 @@
       ]
     },
     {
-      "id": "de820d00e3f7",
-      "title": "CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris",
+      "id": "173e8cf05c35",
+      "title": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xWm5HTWQ2S2xzeU5QS00xVTdHdWxMTDBESEltN2t5eUdxVzlfZnJTbUlnSUQ2ZC1mV3RuTW1FMGY5d3Fnb1pyWFZNLUx4RklvLVE?oc=5",
-      "published_at": "2026-12-24T06:47:13+00:00",
-      "ts": 1798094833,
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
+      "published_at": "2026-12-24T07:09:26+00:00",
+      "ts": 1798096166,
       "tags": [
         "CÉRÉALES"
       ]
     },
     {
-      "id": "4d4ab44df43b",
-      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
+      "id": "2723eb4c930b",
+      "title": "GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
-      "published_at": "2026-12-24T06:22:32+00:00",
-      "ts": 1798093352,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "a0bca8efd5c8",
-      "title": "UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzYVl2bkJhY2piTnlTanhRbW1HdWRCdUlVWEx0QTlZbGdqM2M0dVVkZG5hZUVYdEhWRDRMUGJIdjk1cHdJTUdpd2VTNDBqRkNHV2c?oc=5",
-      "published_at": "2026-12-24T06:07:25+00:00",
-      "ts": 1798092445,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KMlhiQU9RYjJ2X0RHeE5JS3VXM252aWhLRFdJZzhPR05HSkhLUXhtV2lPRkFXSjNoRkJfOWNBSkMyTWJNZklZLVZRNkJTdWxZLVE?oc=5",
+      "published_at": "2026-12-24T06:50:13+00:00",
+      "ts": 1798095013,
       "tags": [
         "CÉRÉALES"
       ]
@@ -460,18 +460,6 @@
       ]
     },
     {
-      "id": "3b8a0581a837",
-      "title": "August WASDE Report Analysis: Corn Leads Market Shifting Trends as Wheat and Soybeans Face Dynamic Demand",
-      "source": "Oklahoma Farm Report",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPam4wVlZIdDNuRExHZXhndnNHVW5rdlVtdFlnTW56RWtZOTJIWmVVNXBISkZHYkpFYlVSVjd1N3JxU0hBRDBDc1hZcXI3cXcybGJzZTlKS19QQ3o1aFQ4a3hkX0ZUT05tUUtCMU1JVnBTVFV2MVBwZ2piRXhTeUNJUllkRFNHSXdiOGxJTE01TGlnQXozNC1VSE1OUC1MbU9ZZUpPX1k0RVRPWHl6dTh3NlV2MWF3R2kzMnY2cmxQNGRKLW9rZnJucXNXN3FtVWdySVlYSmhXdnYzU2J6NkdsRXR0OGd4WndNMDBV?oc=5",
-      "published_at": "2026-12-17T18:49:46+00:00",
-      "ts": 1797533386,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
       "id": "e3c5af96abe0",
       "title": "Brazil Soybean Oil Basis Pressure Is a Biodiesel Timing Story",
       "source": "StoneX",
@@ -527,6 +515,17 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
+      ]
+    },
+    {
+      "id": "9700137cd3b2",
+      "title": "Canola futures correcting lower Friday morning",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQazdRS3U3VlVJWVJtNU96clNIdzA3Z1NiTUZFUWVqQ1NfdXdxbkxfZ1FIYzVFekFtdC1JejRYZzU3OFYzY0pOUGhoU0NDOEI3eGU0SnJhZ0RwNEpCTE00WHJ1b3RXQXhpWEpMY3pTQVNpY1RyX0ItTGRtZi14N09WMHJ0aGJfX1dXRngyc280TQ?oc=5",
+      "published_at": "2026-12-11T13:43:56+00:00",
+      "ts": 1796996636,
+      "tags": [
+        "COLZA"
       ]
     },
     {
