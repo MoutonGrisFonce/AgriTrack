@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-24T01:35:43.875015+00:00",
+  "updated_at": "2026-12-24T02:28:36.495152+00:00",
   "count": 60,
   "items": [
     {
       "id": "bda379302738",
       "title": "ICE Closing Review: Canola turns positive",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUXdlMjdITTBfYThPM3lYWWhHT0xxaHMweXdzY1d2QnpUZ0Z0Z2pkX3U4RW5RdDFmNE1BWGpuQjlMSWFLLUhtaFl5RGZoWEc1ZlpTRU5kMDlTMnNjYlZIVWptbHlnZnBjdVBBT1FMZkJwdTAyX0dMaXBhUkVibHctSXFTT2pPNVU?oc=5",
-      "published_at": "2026-12-23T19:54:27+00:00",
-      "ts": 1798055667,
+      "source": "Grainews",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYllNbm9RY25oZTVTYjc1eE9vekRDaTVxbE95OEstM0NTYUpwdE8tSGpHZ0RSVVlnLVpOQTRCR29Hdk41VGJ1a3M0ajluY1Z5S0Q1OHhXTkpUSUtTSUMyRzRNNzRrcUJnRzN0S3FqNHhpanZMUzllUUUxNUtGNzhhbEZLWkJFZw?oc=5",
+      "published_at": "2026-12-23T20:12:48+00:00",
+      "ts": 1798056768,
       "tags": [
         "COLZA"
       ]
@@ -92,17 +92,6 @@
       ]
     },
     {
-      "id": "264edc06c72e",
-      "title": "Les cours du blé et du maïs en repli sur Euronext",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObHQ2cVVvRU1DamZTR1FZNFFZQUZkdFc0Z2VwUDIyTDNROGNFWGVkNFdxVHdsVW4xRlFJaHg1OU9VZzMtOFExYlhRMG90dEd3UGNGWV9kRnpBWmdhMHFkTW5MU3hiaUZ4QjVsd0huVTFYX1JXazcwV0xiWF96YVh0d3p1MVRkcVN4T2lwTXZHMUx4Vi1hLVhLdkZPS0Y2U1JzbllqTXBmMXhMamNtUDdTYmdUeXAzQdIBuwFBVV95cUxNb1BPQlo3MllLUTg3WWp3Q1F0NU9zUkFlS0JtWVNiR0JMZ21wS29qbXdOTnM4cGN2dnBzQzlkY1ZwdG5wOE1RVkUzOXRjak52NHo4eEp0aDBQdGl1OGxQS1JybkVUbWRvYy1FQUZUVGR5MHF6am1Lb1ZLNUNsMENJMXU0QmgyaVlhTllxY2p5MzFmMXI2b3V3TXYtZlA0dTNtMFRjNHY1S0R3dGpneUpYWkxSeGlKQVJBb0VN?oc=5",
-      "published_at": "2026-12-23T13:24:35+00:00",
-      "ts": 1798032275,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "6d5a287465e0",
       "title": "Le blé Euronext repart à la hausse - Terre-net",
       "source": "Terre-net",
@@ -122,6 +111,17 @@
       "ts": 1798031307,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "264edc06c72e",
+      "title": "Les cours du blé et du maïs en repli sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObHQ2cVVvRU1DamZTR1FZNFFZQUZkdFc0Z2VwUDIyTDNROGNFWGVkNFdxVHdsVW4xRlFJaHg1OU9VZzMtOFExYlhRMG90dEd3UGNGWV9kRnpBWmdhMHFkTW5MU3hiaUZ4QjVsd0huVTFYX1JXazcwV0xiWF96YVh0d3p1MVRkcVN4T2lwTXZHMUx4Vi1hLVhLdkZPS0Y2U1JzbllqTXBmMXhMamNtUDdTYmdUeXAzQdIBuwFBVV95cUxNb1BPQlo3MllLUTg3WWp3Q1F0NU9zUkFlS0JtWVNiR0JMZ21wS29qbXdOTnM4cGN2dnBzQzlkY1ZwdG5wOE1RVkUzOXRjak52NHo4eEp0aDBQdGl1OGxQS1JybkVUbWRvYy1FQUZUVGR5MHF6am1Lb1ZLNUNsMENJMXU0QmgyaVlhTllxY2p5MzFmMXI2b3V3TXYtZlA0dTNtMFRjNHY1S0R3dGpneUpYWkxSeGlKQVJBb0VN?oc=5",
+      "published_at": "2026-12-23T11:54:00+00:00",
+      "ts": 1798026840,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -161,14 +161,15 @@
       ]
     },
     {
-      "id": "5739f198d77c",
-      "title": "ICE Closing Review: Canola’s rally comes to an end",
-      "source": "Grainews",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMEU4a1VvM1VGcU56bk5jQ25TMjdoQnI4RzFSQUVseTZaSEZaTHRkTlJBX2loY19QTTNMQ3V6MEh1aGZPbkZXR3Qtc0ZCUGp5d0RRNHlOYkRIcXl2cWFTc3VTUUFlZFZKZ2NhWHl1YmoxWmlWVFBGWnlvQmlxRElCWnItZm9iNVdGRi14NE1xTlo?oc=5",
-      "published_at": "2026-12-22T22:34:08+00:00",
-      "ts": 1797978848,
+      "id": "03e844f6b190",
+      "title": "Le prix du colza est tiraillé sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOFNWbWU1czdKZjdxMEJnRnd0aXZNMl9XUjZNeXBHM3RWLWRNbEh2SFhvYTRaU2JSUkZ4dDF6Vnd2b3ltbGVBREVwNm9fR211eWJ1OWJvVlNtQmxoOFd6Z3VaYk5jQkUwY0pKQ3hTMFVMLTdYTGQyUHJqb2RwTUZmckY1ZGktVGxHV1RuOWtkR2hVUkc4anFiZE5DMWVmUS11OTBoeFFnai1DUWw1T2k00gG0AUFVX3lxTE9ycVhUTW5kMEdkM0xWZGlETV84SlhnQTZ0UUhubjhGZW1scXVnQXkxREozcGZ2dXBBaWNkVUszZWIxNXBmUWdRYlBfcE9rOVVpUXZqWUFOSlZLUlB0djZxdnVDNVVWSUJkUVdydnJHOXcxaUNVekJmVVlOOEdvUWpJamJCbkVubzFCVVY4X0tvLVdpbkRfRkhYNElVa21aOGZSc0o3RTM5a3lIN05zbWowbVlZQw?oc=5",
+      "published_at": "2026-12-23T02:06:42+00:00",
+      "ts": 1797991602,
       "tags": [
-        "COLZA"
+        "COLZA",
+        "CÉRÉALES"
       ]
     },
     {
@@ -263,28 +264,6 @@
       ]
     },
     {
-      "id": "526684dbe772",
-      "title": "ICE Midday: Canola moving upward to start new week",
-      "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOallUdHFNOG14cHExTnNxSXZWX0htQ0tmanhhM05FTEE2S1lGNVhpY2dTSV90VUhKaEFmSWZfMTlnR041dUx2cG5PX3NBUmpVdzgwNXpucDV5OWNYZng1UVVudWNIN1FyalFJN2dRclhreGJSa2FKb0c2TlVLQUZYMzQwdVBMc193VWhtUE5YRnZkZElxV0dXcVFXSlZYdw?oc=5",
-      "published_at": "2026-12-21T16:27:38+00:00",
-      "ts": 1797870458,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "55e4c2cc6b10",
-      "title": "Les prix du colza et du soja en hausse sur un marché plutôt attentiste à l’approche de la fin d’année",
-      "source": "Réussir",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZWJUSEhoUThTRVctaWU2aEw1UUprSV9Sdmx2NWJXYkNWT0xnZGJNYl8yZ0hjWElzaUtueDRGSWh5VDFNMkZiNUh4N1FZM2xOZ1RoVnFxMjliS0VTV2F5dnNUQVBNZGJoLTFEQWowV1RiTlpjYVhDVzdoN01IMTFROXd0b0hWeXBUN3djbUtGZGZQdjBadzJ1WlhwT28xZlBSVUVoVS0xckNLTXZKU0h6YktGRUtTNjJHY3AweUkzWQ?oc=5",
-      "published_at": "2026-12-21T13:45:35+00:00",
-      "ts": 1797860735,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "4f779feadf1a",
       "title": "Le blé Euronext engrange de nouveaux gains - Terre-net",
       "source": "Terre-net",
@@ -318,10 +297,10 @@
       ]
     },
     {
-      "id": "59c3dfa52a8e",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
+      "id": "8e1358f9d8a0",
+      "title": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZGRqT0RwNDhIdzJYcEN1XzdPa3VfRzlGcmI0OGlhOHk3aVJjdUU5aDE3NUVJS0g5aUdHR3dCaTQtSW9xeVFLUFZCcHVNVkRY?oc=5",
       "published_at": "2026-12-21T08:00:00+00:00",
       "ts": 1797840000,
       "tags": [
@@ -329,10 +308,10 @@
       ]
     },
     {
-      "id": "42cdabb9528a",
-      "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
+      "id": "59c3dfa52a8e",
+      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
       "published_at": "2026-12-21T08:00:00+00:00",
       "ts": 1797840000,
       "tags": [
@@ -428,6 +407,18 @@
       ]
     },
     {
+      "id": "3b8a0581a837",
+      "title": "August WASDE Report Analysis: Corn Leads Market Shifting Trends as Wheat and Soybeans Face Dynamic Demand",
+      "source": "Oklahoma Farm Report",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPam4wVlZIdDNuRExHZXhndnNHVW5rdlVtdFlnTW56RWtZOTJIWmVVNXBISkZHYkpFYlVSVjd1N3JxU0hBRDBDc1hZcXI3cXcybGJzZTlKS19QQ3o1aFQ4a3hkX0ZUT05tUUtCMU1JVnBTVFV2MVBwZ2piRXhTeUNJUllkRFNHSXdiOGxJTE01TGlnQXozNC1VSE1OUC1MbU9ZZUpPX1k0RVRPWHl6dTh3NlV2MWF3R2kzMnY2cmxQNGRKLW9rZnJucXNXN3FtVWdySVlYSmhXdnYzU2J6NkdsRXR0OGd4WndNMDBV?oc=5",
+      "published_at": "2026-12-17T18:49:46+00:00",
+      "ts": 1797533386,
+      "tags": [
+        "CÉRÉALES",
+        "MACRO"
+      ]
+    },
+    {
       "id": "9f477fedbd53",
       "title": "USDA Reports Pressure Wheat and Oilseeds While Corn and Milo Find Support",
       "source": "Oklahoma Farm Report",
@@ -497,6 +488,17 @@
       ]
     },
     {
+      "id": "5be3bf5e02f0",
+      "title": "ICE canola futures edge up as weaker Canadian dollar lends support",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNjhpMFJ3OTUwTGdBU09STzNMOUFEa0ZQc0Q5SXlnT3BrRVRvWlY0QVVuZlpEbUxLS05TRDRjOW5OSW5rQnpCZDFTZ1Vnem90YS1tTEpuaVhNREVzeUtpdjRhR0F6cUNacUhLRUdER2UweTNITVAxNHR0WVEzQ3hWejJqbjl4ZUUzekdxWEhTY0xaOEtkcU5QT3NHQ2xrOEJhaTJkczh0SEdoVjdNallTcUQ5eEpsX1p5VHkzUjJvdGdLNk1TS1E?oc=5",
+      "published_at": "2026-12-09T22:00:01+00:00",
+      "ts": 1796853601,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "7ada825f24f8",
       "title": "Les cours du blé et du maïs pris dans un mouvement baissier sur Euronext",
       "source": "La France Agricole",
@@ -516,6 +518,17 @@
       "ts": 1796803200,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "54b2b5d2668e",
+      "title": "Canola futures correcting higher Tuesday morning",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkxZMGhDWk9KeVJTbWtiOVJUdGo1Z2ZxYWZGYXlXVHlwRm1Da2QyQ2xNajZSeklCNFl1NTZvWU1YV18ySU8yT0RHcnFBRGxJamJPVGFKMnV5cUI2c3F1S09KanpUd1VfWmJqYVJXem4tLW9JR3JWd0RIY29hN0dYQVdTejZCMjJlRkFzZVdYcnRJZw?oc=5",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "ts": 1796716800,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -661,17 +674,6 @@
       "ts": 1786950000,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "a24fcf89b7a4",
-      "title": "This is how the Celts lived and ate 2000 years ago before the Romans arrived: cereals and wild fruits, but no legumes",
-      "source": "La Brújula Verde",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdWdkTU1YSFA5VHZNdHIzb0NrUmp1aTNTZHdINnp0dGxwTE53WjRhb2tsMW90aFBiN01pQzgydEtCX0FTaTFrSjF5NTBVOEtER20xbkg4R3BoZUpJUW1meEVpalpKNGNHWnhXQi1GemVCYzJiTWNGNnpaZEcyRlNiWUZVRkwzZUNkZ1UzZ19uYnBmSVJaWlVmOUsxSV9HWjJzSjVBVUV6dGNDT0puVnczSXQ2bHBrdlRKaE9xN2tObWxJS2xZMnBRRjNjQndaeHJYaG15U3p5X1dxeFV6ZnR4UWpjRUVHb1VOcmd2dG9WUQ?oc=5",
-      "published_at": "2026-08-12T07:00:00+00:00",
-      "ts": 1786518000,
-      "tags": [
-        "LOGISTIQUE"
       ]
     }
   ]
