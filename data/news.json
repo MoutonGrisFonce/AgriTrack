@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T20:20:04.063624+00:00",
+  "updated_at": "2026-12-24T21:04:35.916671+00:00",
   "count": 60,
   "items": [
     {
@@ -11,6 +11,17 @@
       "ts": 1798120372,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "c51672992560",
+      "title": "Trump Biofuel Goals Hit Reality as US Plants Lag",
+      "source": "EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOXdKWlRyZlBnV1lhTE1KSlZDR2x0Vl9mWi1ObXJvNzBHeXZudkpIcVNPM3dvaDJEdHhoTkVpWWI5S2k0NXhjc0hCYzhPT3Vocy05TG5nTDhiQ202WlhnTncxVmgtZHMxTHdiZHN1N01OM0RPQTh1WHZZUUplZVFaS1dVaW0zN1U?oc=5",
+      "published_at": "2026-12-24T11:57:24+00:00",
+      "ts": 1798113444,
+      "tags": [
+        "BIODIESEL"
       ]
     },
     {
@@ -33,17 +44,6 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQenJLdXJTeGF5N0gtUTN0ZnBnT1VMMElyRWxCd0pKVFVSMm54VGNtSkVrNWdUdlh0dU4wR3BvQlgyTWtDSmxFSnJhM2ZtOUVaU3VqZXlTUWdISS1WbEVwdnpnWmN4T3R5YnFnaktHQ0cta05YS1RqZ0JqQXhHcUcxVzlrem1DWjVaci1jWm9n?oc=5",
       "published_at": "2026-12-24T09:07:22+00:00",
       "ts": 1798103242,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "d29ea7eee722",
-      "title": "ICE canola weekly: Canola pulled in both directions - Manitoba Co-operator",
-      "source": "Manitoba Co-operator",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZUp5R3hmNUlvMHJidHZVYmVNMVZEOTAtVFVvdXdiQXdIOXEwSnV2cV95NEUyNmV6Z3UtbXR4c2ZVd1UwaHJKbENGR05kT1g4eElJOXJsZnRnLVNUZDhyd193d0JDYkxCaEZzSk01bzAxeFhaWnN1dm5OSE9GR284dE9oYXZJeU5KcUljZUNCMkFmR0JSdXc?oc=5",
-      "published_at": "2026-12-23T21:24:18+00:00",
-      "ts": 1798061058,
       "tags": [
         "COLZA"
       ]
@@ -110,6 +110,17 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOVJZOGUyR09KTERpdThHUlh1dEVqV2FLR0RBVVlqX05NeVVNdXdDQ1JGN3d0eXk5UEtfdHUwdFA0S3oxTmduVzVGTTVoMmdvZXh3Qnpkd1lXb3lOaTcwZk80bmVqOEprZjdmZzY2V2NZWVl3Y3dVMFAxMlIwVnctYlN4Ty02SWstUW9SREhPczA2US1KZXpWQThrYVFJc1FVeXR0VFJ2RHZfLWVSLXU5UUZMeVhMZGp5dTRfZWFWcw?oc=5",
       "published_at": "2026-12-23T13:46:00+00:00",
       "ts": 1798033560,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "707cde00b28d",
+      "title": "ICE Canadian Canola Board Margin Index Close — Dec. 22 - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX2E4RTdwaGdPODE2QkdCdXhPTnU3OUJ0Sm1tQldtNnBwaURPN1NHWU5xRHhMSmNEOFZHLV9rZ0FmRG1FaWs1SVlES3U4SzdxV0dPWFFyYzRaN2RpcXpzdmdaSTZ3UFBhQmgyR1AzMkRqbklmWWRqcll0Z1JwQWpoUkM1blR0MllEWHE3QjRiYUYzdDFjbHNVQjdFaU9ENENJWFE?oc=5",
+      "published_at": "2026-12-23T13:16:38+00:00",
+      "ts": 1798031798,
       "tags": [
         "COLZA"
       ]
@@ -184,10 +195,10 @@
       ]
     },
     {
-      "id": "de820d00e3f7",
-      "title": "CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris",
+      "id": "42cdabb9528a",
+      "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xWm5HTWQ2S2xzeU5QS00xVTdHdWxMTDBESEltN2t5eUdxVzlfZnJTbUlnSUQ2ZC1mV3RuTW1FMGY5d3Fnb1pyWFZNLUx4RklvLVE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
       "published_at": "2026-12-23T08:00:00+00:00",
       "ts": 1798012800,
       "tags": [
@@ -195,10 +206,10 @@
       ]
     },
     {
-      "id": "a0bca8efd5c8",
-      "title": "UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris",
+      "id": "de820d00e3f7",
+      "title": "CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzYVl2bkJhY2piTnlTanhRbW1HdWRCdUlVWEx0QTlZbGdqM2M0dVVkZG5hZUVYdEhWRDRMUGJIdjk1cHdJTUdpd2VTNDBqRkNHV2c?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xWm5HTWQ2S2xzeU5QS00xVTdHdWxMTDBESEltN2t5eUdxVzlfZnJTbUlnSUQ2ZC1mV3RuTW1FMGY5d3Fnb1pyWFZNLUx4RklvLVE?oc=5",
       "published_at": "2026-12-23T08:00:00+00:00",
       "ts": 1798012800,
       "tags": [
@@ -248,29 +259,6 @@
       "ts": 1797962734,
       "tags": [
         "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
-      "id": "f48210441d28",
-      "title": "Rapeseed Prices Rise in Ukraine, 22 Dec 2026",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeGpBaHdaWU1oRzgyWDVaLUZRa1NHUEhrVS1VbTJGU1JrSmZnakVPc3JLRGRHQVpvRm42R3R1aG5ZUURzWnhHdnFsWXA1R1pDS2xQb0FSeXdkcFJJMEU5V2hfcVdlcW52U2hXWEpYSmZOYXNLVmo2UGNOUEM3OFpORWR2NlV1TVF6X0wzQ3JQOGpaMThz?oc=5",
-      "published_at": "2026-12-22T12:06:29+00:00",
-      "ts": 1797941189,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "3ae908ddc416",
-      "title": "Rapeseed Prices Rise on Canada Export Cut, 22 Dec 2026",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc2dzdmo0UmZnbS1xVTBzTTduWVh4S3R0cnBUYjJkaHhYdVNISGF5azBKSzNTdEhmNVFSXzdCZTVBNGZmcW5MdWhTYURzSlkyR3VmemdvaXJQUWcwejVfbWV1b0hNdTA4TzFkLWc0V1JCLV9qOTZjbVQtLXNLOHhXdjYyMWJNRW4ta0ZEOXFCUDFuREE2X0Ew?oc=5",
-      "published_at": "2026-12-22T12:05:16+00:00",
-      "ts": 1797941116,
-      "tags": [
-        "COLZA",
         "MACRO"
       ]
     },
@@ -365,6 +353,28 @@
       ]
     },
     {
+      "id": "d8b872398196",
+      "title": "Rapeseed Prices Fall in Europe, 21 Dec 2026",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd0hpWEVvNHVDdDQ3cVo2WG1KNkg5Vkl0eVhRZDJvaFdBYUNXaU1ETFFKcmRUM3lLZU5lcmphSW96VDhCMWhzSGx3Wk5ka2E4MVVYQlVHV0Jzc0lTTGE5bTRMOFdUalZuOGRqZmd3MEpmUjNHeUluTVZLRWFuRG9JaGFOLWdoSjZzNzNCVw?oc=5",
+      "published_at": "2026-12-21T12:11:58+00:00",
+      "ts": 1797855118,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "500af7d1099e",
+      "title": "EU could import a record 8.3 mln tons of rapeseed in MY 2027/28",
+      "source": "УкрАгроКонсалт",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNDBaZlUzUjI4aEJ6YWRlNVlveWtKTU5fMzFUVFVSbmhKWGYxcks1ODMybkI5TEdCUnRpcTJKZVh4cmY2dURwdExtd2QwU2ZEc0Z2QzBnSmUzVFlROWFsQkE1M2ttRV9pQmJlOTBYeHdNVmR3eHpKMEpxZFVOcFgzeDJvc2did3hONWp0OTlNS1B1VGFaNDlUMm5WWkdxRHZi?oc=5",
+      "published_at": "2026-12-21T10:16:05+00:00",
+      "ts": 1797848165,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "58b9b3fa3a35",
       "title": "Prix du maïs en hausse, marchés UE, 21 déc. 2026 : EUR 0.272/kg EXW",
       "source": "CMB News",
@@ -431,6 +441,28 @@
       ]
     },
     {
+      "id": "64db3c088dab",
+      "title": "European Biodiesel Board calls for stronger SAF and maritime fuel support under EU ETS",
+      "source": "Biofuels International Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY3daT2tXXzdtUHljQ0s2MTdNT2RfVFR5UXAyTFZScl90TlhYOUxUNmt4TnlUdWRLQ1VrdktoN2p2bl9pQkk5bnlieDVlYmZkamVBcGtybWpmRTl1aHBhSGZrRzNwQWdrcUwwOE5ZOTd3d2NCY2lNdzVrWDhiLXY2c24wLUVWejl3SmFrXzctWnpZV1huTUZHQUlQZXE2NHZyTmtCdzhnVV9nQnhOZWZDUlhnTnl1di1nanc?oc=5",
+      "published_at": "2026-12-18T06:23:08+00:00",
+      "ts": 1797574988,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
+    {
+      "id": "d4e8356fb590",
+      "title": "EU’s palm oil suppliers face human rights and deforestation complaints as new rules loom",
+      "source": "POLITICO.eu",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN2pob1BKQjNVWnQyZF9GSjVDckdIN3pROVpqc2N0OTZEWElTWFQ5SW81QTZRck41NzdHRDhSYUZONDJrSzVwamt3SWVpY3FzVGhaU1lGaUJ2dmNwNFZwd0lPZ1VyUF9PVnp2Q1FiLVRrS0RzWjVEZEhNYUNNaTVCc0FmZEpjMnZReXZWZnM4Uk5IdkxrbVRF?oc=5",
+      "published_at": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
+    {
       "id": "75ee8a195b72",
       "title": "COMMODITIES 2027: Asian SAF, HVO face EU trade probe, margin risk amid supply surplus",
       "source": "S&P Global",
@@ -439,6 +471,17 @@
       "ts": 1797562837,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "c3d91a1ecd4f",
+      "title": "European FOB Dutch Mill Rapeseed Oil (Argus)",
+      "source": "CME Group",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVm56RWZwNlg0YVZKNzdXM1ptVU44QlVGanhXMktVVS1Jcnl3UDYzRnN2WmV6RFVwZVhtOVQ4UWgydHJVTWRnYTFIZHJLUGdoRzV0Rlg0cmx2a0hpTVZqcldsQ2szcVlJWV9kSXU2Nl9nNTBxdFpfLTEtNXpjVWNKSXZXelQyTUFrcVY2NHd6ai1ELXhGeHJpM2Qwa3U?oc=5",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "ts": 1797552000,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -535,17 +578,6 @@
       ]
     },
     {
-      "id": "d06964fe63e4",
-      "title": "Thailand biodiesel demand set to surge as higher blending mandate boosts consumption",
-      "source": "Biofuels International Magazine",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQy1SN1FwUUh1UlF5dWN5UEV2bEVWN3RQUDdQaS1KeEFLazZqREZwU0FLbko4TTZKdDJxdVFXcGdUT1diVDlDdWlaVEVueGJHWXhIaWsxQTRJeUIwVC1RalpvVG9YVW1CT2Q3M3hyMDVWNDJjcURkYmtXZ1BKMlU2TnlIeE9fWjc4ZTFKZHRoVGx1ZEl4dmFoaXBOeTFTUDVyWmZmaXUtV29CRFpERDFqSUVKZV96NzA?oc=5",
-      "published_at": "2026-11-19T08:00:00+00:00",
-      "ts": 1795075200,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
       "id": "c7b6ac25c394",
       "title": "Brazil Biodiesel Outlook: B16 Mandate Likely Delayed Until August 2027 as Diesel Subsidies and El Niño Raise I",
       "source": "AgroLatam",
@@ -554,6 +586,18 @@
       "ts": 1793779200,
       "tags": [
         "BIODIESEL",
+        "MACRO"
+      ]
+    },
+    {
+      "id": "c074dbf02aed",
+      "title": "USDA raises corn production forecast, projects higher ending stocks",
+      "source": "High Plains Journal",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxYnlCUEEwTHhDWWljWVNBUlVhS0lNLVhtVTNUMjhNUWNFUm9hdUp5X0QwVElEOUxyNno3ME9wUTduSE4yVFpESnloTWQwUGdub3VOWURkLTVWSmo4aXFn?oc=5",
+      "published_at": "2026-10-12T07:00:00+00:00",
+      "ts": 1791788400,
+      "tags": [
+        "CÉRÉALES",
         "MACRO"
       ]
     },
@@ -631,50 +675,6 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnU5aHNKT1ltaUl1ekxjNXdlSXN3UkVROHplelQydEhYSHdSTmpLeXpYN28tTTdOLXlWYUh6MEF3QmtJVWRPbjM5UEZsUFoxekpQVFFtbDdtVERJVGZ0MEZ3SERwWi1FZi1zcG9fOV9MMnVjNGpkLUIyS29WeTVDYWsyd0Z6bFNFUWJKaHhtRmFxQnU3bmc?oc=5",
       "published_at": "2026-08-23T07:00:00+00:00",
       "ts": 1787468400,
-      "tags": [
-        "LOGISTIQUE"
-      ]
-    },
-    {
-      "id": "f813b97252b3",
-      "title": "The great drought devours the heart of Europe: Record-low harvests, historic restrictions and a stalled economy",
-      "source": "EL PAÍS English",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPLXZLYmN0eXhSek1WM0lXSjdqdmppSTloeTNoWmRjbVBLbGVESm4xRTFSbnZBd1Z5UEVEclhZNGdZVHIzR19fYWJzVG9uVkR5WmJ0TElsMW93VVFwVXROQmdaRmtvZ2R5SzB5TDVBbEwxMzdabnlyTllCcG9TWlRoUzhmUzhjZXFRV1J3UWRTaUh6WVhQTVJHb3RNU1QzOGlTVnpPN2xGenhVclhsNFFMNDI5ZWVDX1hlUDNpUDY5TXVjdkliVkNwdzVRd3BYRExWU1dTTEFWd0NzT3RyYkdVSnFXUXgtb2N2bU54NDB6Sy15QdIBhgJBVV95cUxPeGw4UkhRQThyeWpLZUZQR2xWS1pPRGs3Tmw3ZkkxNG9CMGctbXVfQlZzRG1tSWw0M0t5eHpsS0FmNHJBaXVOZG92RENrZXUzUmhWZTI0M0g2Yzc2ZWdjbTVGYUk4V1FMSVN4RDVRX011X2xnZXBrcjVsTGdTaDRreUNHVlhGZVBuQk04MnJiblZnRWZVQnJKS2N4eE81cThvR2VOdGhPRHVHdHQ1YXBMdU1lWXU1bVpsM2tvdk4wTXROcHpCclZ1LXhMYzhHUGRiNXRGcWR0WmhQNGNjaVNWYWp3YWN4Zk85VGNVbW5TRFhEaHI0OWM5aHgzT3BmdlBVLTFwdDZB?oc=5",
-      "published_at": "2026-08-19T07:00:00+00:00",
-      "ts": 1787122800,
-      "tags": [
-        "LOGISTIQUE"
-      ]
-    },
-    {
-      "id": "70a21e139cef",
-      "title": "Canola harvest begins in North Dakota",
-      "source": "AgUpdate",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlkwckl6dHRKdTVrNjRVeTFFVnJqNTJ3bDZWWHR2NGpleWk0VnhMVFdmc2V6dDJOcWx2blJLNjZ3YnhwM0lnTnJwWFF2WGMtQ2FOSGFMMUZqdFpLWWVDb1gtTHFFNXNCakRlakdfR09lc2k2OUJjZXVGMElYX2lZWWxYTWMzdXM0VW5RVUJUaWRoNTZkV2hGVnphcUZmUUNUOHRz?oc=5",
-      "published_at": "2026-08-18T07:00:00+00:00",
-      "ts": 1787036400,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "deac8d8ce612",
-      "title": "Indonesia’s transition to B50 biodiesel mandate projected to raise…",
-      "source": "Oils & Fats International",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMEZELTJMVElvSzNZbHJ1Q283dllON1ZDbkVlTXhHTXF5MHU1OVdQZTZ6MkwyYVpsa24yYWpsSDBSYTAxS19UWFlCamFZcC1idWljS3dBdEozQkxkdlIyTkdWRXZpMlhLMnlUVzlUeHk2ZTBEaEpHamJiRDg2ZXBRd0Y4a2RoaXJzMlZ1NTdXb0pDNXRZRlY1YnVXUlQ0aUoxZzQ2QXhRSzdsNHAzWjNyNUJpb2RJNE9Jd2E3MWY2SUQ2VVYwM3hETHliQzNCcDlTdFJCTG5lZlNlRzE4YS1wWXVrajZLa1lobUE?oc=5",
-      "published_at": "2026-08-18T07:00:00+00:00",
-      "ts": 1787036400,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
-      "id": "a24fcf89b7a4",
-      "title": "This is how the Celts lived and ate 2000 years ago before the Romans arrived: cereals and wild fruits, but no legumes",
-      "source": "La Brújula Verde",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdWdkTU1YSFA5VHZNdHIzb0NrUmp1aTNTZHdINnp0dGxwTE53WjRhb2tsMW90aFBiN01pQzgydEtCX0FTaTFrSjF5NTBVOEtER20xbkg4R3BoZUpJUW1meEVpalpKNGNHWnhXQi1GemVCYzJiTWNGNnpaZEcyRlNiWUZVRkwzZUNkZ1UzZ19uYnBmSVJaWlVmOUsxSV9HWjJzSjVBVUV6dGNDT0puVnczSXQ2bHBrdlRKaE9xN2tObWxJS2xZMnBRRjNjQndaeHJYaG15U3p5X1dxeFV6ZnR4UWpjRUVHb1VOcmd2dG9WUQ?oc=5",
-      "published_at": "2026-08-12T07:00:00+00:00",
-      "ts": 1786518000,
       "tags": [
         "LOGISTIQUE"
       ]
