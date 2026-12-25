@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T10:54:41.352988+00:00",
+  "updated_at": "2026-12-25T11:29:23.431188+00:00",
   "count": 60,
   "items": [
     {
@@ -203,6 +203,17 @@
       "ts": 1798008917,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "5739f198d77c",
+      "title": "ICE Closing Review: Canola’s rally comes to an end",
+      "source": "Grainews",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMEU4a1VvM1VGcU56bk5jQ25TMjdoQnI4RzFSQUVseTZaSEZaTHRkTlJBX2loY19QTTNMQ3V6MEh1aGZPbkZXR3Qtc0ZCUGp5d0RRNHlOYkRIcXl2cWFTc3VTUUFlZFZKZ2NhWHl1YmoxWmlWVFBGWnlvQmlxRElCWnItZm9iNVdGRi14NE1xTlo?oc=5",
+      "published_at": "2026-12-23T04:34:09+00:00",
+      "ts": 1798000449,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -665,17 +676,6 @@
       "ts": 1787036400,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "deac8d8ce612",
-      "title": "Indonesia’s transition to B50 biodiesel mandate projected to raise…",
-      "source": "Oils & Fats International",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMEZELTJMVElvSzNZbHJ1Q283dllON1ZDbkVlTXhHTXF5MHU1OVdQZTZ6MkwyYVpsa24yYWpsSDBSYTAxS19UWFlCamFZcC1idWljS3dBdEozQkxkdlIyTkdWRXZpMlhLMnlUVzlUeHk2ZTBEaEpHamJiRDg2ZXBRd0Y4a2RoaXJzMlZ1NTdXb0pDNXRZRlY1YnVXUlQ0aUoxZzQ2QXhRSzdsNHAzWjNyNUJpb2RJNE9Jd2E3MWY2SUQ2VVYwM3hETHliQzNCcDlTdFJCTG5lZlNlRzE4YS1wWXVrajZLa1lobUE?oc=5",
-      "published_at": "2026-08-18T07:00:00+00:00",
-      "ts": 1787036400,
-      "tags": [
-        "BIODIESEL"
       ]
     }
   ]
