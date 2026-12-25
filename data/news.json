@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:05:27.637450+00:00",
+  "updated_at": "2026-12-25T12:56:29.966439+00:00",
   "count": 60,
   "items": [
     {
@@ -240,12 +240,12 @@
       ]
     },
     {
-      "id": "c25403c88f93",
-      "title": "Global rapeseed prices rebound, while logistics constraints weigh on Ukraine’s market",
-      "source": "УкрАгроКонсалт",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMHByRzZGNFBUUURjMzc1MGo4WTNmV1FzVXlEdW1vSHJnbVduYzNIM1ViTVdLZ3dwdTJqT21KM09uTkV1ZUxSeWZ3Tmo0eHJEQ1g1ZFA5VXVzdkFVMy14cUllWDQ4WHpXYkx1Q3BMa3JldGVPYzhfU2RBam9pRTVjNDZraGxnLVpHc3gzWUthWFdCZHV0R245OXlYME16RUlRT1FIenZSSGptY2xFb2tiSE5ZbXByNUhOQWtF?oc=5",
-      "published_at": "2026-12-22T11:58:27+00:00",
-      "ts": 1797940707,
+      "id": "1abac63f822f",
+      "title": "Rapeseed Prices Steady in Europe, 22 Dec 2026: EUR 0.51/kg FOB",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZWIwcFBldF93b2RsYlZxWlkwSzU0ekx1eGpzZjloblZZY2ZBeXdaOVRocFZFVzVzc05sZ3psTVB6NTJOazVIdWFYRU1aQVBKUlI3cllzcUptUG9HTnpmODFlWGttSC1hQjViYVRBWTNNWm0td29PaFVNMVBsTVRyMXBPYXhBaU0tbjFEN2phakU?oc=5",
+      "published_at": "2026-12-22T08:58:43+00:00",
+      "ts": 1797929923,
       "tags": [
         "COLZA"
       ]
@@ -310,7 +310,7 @@
     {
       "id": "55e4c2cc6b10",
       "title": "Les prix du colza et du soja en hausse sur un marché plutôt attentiste à l’approche de la fin d’année",
-      "source": "reussir.fr",
+      "source": "Réussir",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZWJUSEhoUThTRVctaWU2aEw1UUprSV9Sdmx2NWJXYkNWT0xnZGJNYl8yZ0hjWElzaUtueDRGSWh5VDFNMkZiNUh4N1FZM2xOZ1RoVnFxMjliS0VTV2F5dnNUQVBNZGJoLTFEQWowV1RiTlpjYVhDVzdoN01IMTFROXd0b0hWeXBUN3djbUtGZGZQdjBadzJ1WlhwT28xZlBSVUVoVS0xckNLTXZKU0h6YktGRUtTNjJHY3AweUkzWQ?oc=5",
       "published_at": "2026-12-21T13:45:35+00:00",
       "ts": 1797860735,
@@ -327,6 +327,17 @@
       "ts": 1797858000,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "500af7d1099e",
+      "title": "EU could import a record 8.3 mln tons of rapeseed in MY 2027/28",
+      "source": "УкрАгроКонсалт",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNDBaZlUzUjI4aEJ6YWRlNVlveWtKTU5fMzFUVFVSbmhKWGYxcks1ODMybkI5TEdCUnRpcTJKZVh4cmY2dURwdExtd2QwU2ZEc0Z2QzBnSmUzVFlROWFsQkE1M2ttRV9pQmJlOTBYeHdNVmR3eHpKMEpxZFVOcFgzeDJvc2did3hONWp0OTlNS1B1VGFaNDlUMm5WWkdxRHZi?oc=5",
+      "published_at": "2026-12-21T10:16:05+00:00",
+      "ts": 1797848165,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -462,17 +473,6 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
-      ]
-    },
-    {
-      "id": "e3bca93516f3",
-      "title": "ICE Canola Futures Correcting Lower",
-      "source": "marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVHVNczh2emMzTUtWeUFIVEk0YUx6Tmt3UzhNUm9zNkFQUHRvUVFxZzlETkE2eEZkWXlRRTlxSEtNdnNzMmZsMGlSV04xRERJWDVnUVFKeldTaXJJUzFZYkVUOXdnU2FWcl9fM2RVZU9BNzFhVE5sV3pVdHNHNFFXNDhNWTVZTVZYSEdUdEFOTS1IQQ?oc=5",
-      "published_at": "2026-12-11T08:00:00+00:00",
-      "ts": 1796976000,
-      "tags": [
-        "COLZA"
       ]
     },
     {
