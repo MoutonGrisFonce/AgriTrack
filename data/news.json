@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T05:21:44.175140+00:00",
+  "updated_at": "2026-12-25T06:16:15.915060+00:00",
   "count": 60,
   "items": [
     {
@@ -79,17 +79,6 @@
         "COLZA",
         "CÉRÉALES",
         "MACRO"
-      ]
-    },
-    {
-      "id": "9ff5b4c53260",
-      "title": "Ukrainian rapeseed limits price growth in Romania",
-      "source": "УкрАгроКонсалт",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQenJLdXJTeGF5N0gtUTN0ZnBnT1VMMElyRWxCd0pKVFVSMm54VGNtSkVrNWdUdlh0dU4wR3BvQlgyTWtDSmxFSnJhM2ZtOUVaU3VqZXlTUWdISS1WbEVwdnpnWmN4T3R5YnFnaktHQ0cta05YS1RqZ0JqQXhHcUcxVzlrem1DWjVaci1jWm9n?oc=5",
-      "published_at": "2026-12-24T09:07:22+00:00",
-      "ts": 1798103242,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -260,6 +249,17 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
+      ]
+    },
+    {
+      "id": "c25403c88f93",
+      "title": "Global rapeseed prices rebound, while logistics constraints weigh on Ukraine’s market",
+      "source": "УкрАгроКонсалт",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMHByRzZGNFBUUURjMzc1MGo4WTNmV1FzVXlEdW1vSHJnbVduYzNIM1ViTVdLZ3dwdTJqT21KM09uTkV1ZUxSeWZ3Tmo0eHJEQ1g1ZFA5VXVzdkFVMy14cUllWDQ4WHpXYkx1Q3BMa3JldGVPYzhfU2RBam9pRTVjNDZraGxnLVpHc3gzWUthWFdCZHV0R245OXlYME16RUlRT1FIenZSSGptY2xFb2tiSE5ZbXByNUhOQWtF?oc=5",
+      "published_at": "2026-12-22T11:58:27+00:00",
+      "ts": 1797940707,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -443,6 +443,18 @@
       ]
     },
     {
+      "id": "9f477fedbd53",
+      "title": "USDA Reports Pressure Wheat and Oilseeds While Corn and Milo Find Support",
+      "source": "Oklahoma Farm Report",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EaDZUUjJoeE9VOW1keUg3MW5aYVh2OGpTLXk5eS1GWVc4R08xdzJlRS14RGxuc2h5RHJUbzNrVGV5dnd1VUFzZmtMQm0xbF9Uc2JaS2R4RTM2RkZrdUd3?oc=5",
+      "published_at": "2026-12-17T11:06:38+00:00",
+      "ts": 1797505598,
+      "tags": [
+        "CÉRÉALES",
+        "MACRO"
+      ]
+    },
+    {
       "id": "5ce7b314e952",
       "title": "Les prix du blé et du maïs évoluent peu sur Euronext",
       "source": "La France Agricole",
@@ -543,17 +555,6 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
-      ]
-    },
-    {
-      "id": "05eeda98f984",
-      "title": "Thailand’s 2026 biodiesel production and consumption forecast to increase by 22%",
-      "source": "Oils & Fats International",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVGNsdzRaMHNrT0RoN2ktQnRtNHNLeFowTFpUb3ZxRm1SX1JPZWZfd1d2OTIyRHRxb1J1VVNiVWpwTENoUVJXLXViMklfUlJ1ZGdXX3EtcjJPRk5TZ2JwdDNOUFF3eS1fWGNsUjBjRzd4czd0TzJCY2xGLVV4ZzhORXRWOHdEamRkRjFKSzBHYTE5c3BMYnVkczE5di1GMXJVbmtQbmkxbG1CZXpGWDI1OQ?oc=5",
-      "published_at": "2026-11-10T08:00:00+00:00",
-      "ts": 1794297600,
-      "tags": [
-        "BIODIESEL"
       ]
     },
     {
