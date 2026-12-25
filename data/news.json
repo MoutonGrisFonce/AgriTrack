@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T09:26:48.607874+00:00",
+  "updated_at": "2026-12-25T10:12:51.942688+00:00",
   "count": 60,
   "items": [
     {
@@ -25,6 +25,17 @@
       ]
     },
     {
+      "id": "065f48ae1e1d",
+      "title": "ERAMET Cours Action ERA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1haVF6Z2RiVmxSd2lPVWdrVXF5bHk2WWFYakk2T183U3EyUUZiMkFuU0ZqUzRRZk45Wkg2VVFJWkx1NmtBOFhZeV9jRHJyeGEwTVE?oc=5",
+      "published_at": "2026-12-25T07:13:53+00:00",
+      "ts": 1798182833,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "c97a1e0d09f2",
       "title": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
@@ -42,17 +53,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
       "published_at": "2026-12-25T06:17:42+00:00",
       "ts": 1798179462,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "4d4ab44df43b",
-      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
-      "published_at": "2026-12-25T05:40:25+00:00",
-      "ts": 1798177225,
       "tags": [
         "CÉRÉALES"
       ]
@@ -308,14 +308,14 @@
       ]
     },
     {
-      "id": "55e4c2cc6b10",
-      "title": "Les prix du colza et du soja en hausse sur un marché plutôt attentiste à l’approche de la fin d’année",
-      "source": "Réussir",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZWJUSEhoUThTRVctaWU2aEw1UUprSV9Sdmx2NWJXYkNWT0xnZGJNYl8yZ0hjWElzaUtueDRGSWh5VDFNMkZiNUh4N1FZM2xOZ1RoVnFxMjliS0VTV2F5dnNUQVBNZGJoLTFEQWowV1RiTlpjYVhDVzdoN01IMTFROXd0b0hWeXBUN3djbUtGZGZQdjBadzJ1WlhwT28xZlBSVUVoVS0xckNLTXZKU0h6YktGRUtTNjJHY3AweUkzWQ?oc=5",
-      "published_at": "2026-12-21T13:45:35+00:00",
-      "ts": 1797860735,
+      "id": "da52795e035e",
+      "title": "ING relève son objectif de cours sur Euronext",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVnNmM2hNU1Q3dENEVkVMM0h0eEJOSEtBeVFENXlQTGpVd2lxZkJ3bHdWZE9BVElNbmM3UWlyQ3Nva0s3MHV1M1JPQXMwQmk0RDhHeXJGQzFVTnFoNVNuWUpwMFY5V3AzeFJVT2ZWNVhETlI4c0hFNUYyY1lkZ0dDYXNhcmNJbVBSRi1PeXhvWElsVnBHSzEzNml3WktQMktMTmlwQkR0dG5wNHB2ckV0Tk9JNDhKelRJR2xySDVDQWN5a2EzWndIdXFMX0ozRjZIc2h6MTRoOWV1Z2hyRmFhUUpldWlMR25vdWVJV0cwbng?oc=5",
+      "published_at": "2026-12-21T17:38:00+00:00",
+      "ts": 1797874680,
       "tags": [
-        "COLZA"
+        "CÉRÉALES"
       ]
     },
     {
