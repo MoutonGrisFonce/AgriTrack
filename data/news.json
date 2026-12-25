@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T00:18:48.814566+00:00",
+  "updated_at": "2026-12-25T01:34:22.900807+00:00",
   "count": 60,
   "items": [
     {
@@ -99,17 +99,6 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOVJZOGUyR09KTERpdThHUlh1dEVqV2FLR0RBVVlqX05NeVVNdXdDQ1JGN3d0eXk5UEtfdHUwdFA0S3oxTmduVzVGTTVoMmdvZXh3Qnpkd1lXb3lOaTcwZk80bmVqOEprZjdmZzY2V2NZWVl3Y3dVMFAxMlIwVnctYlN4Ty02SWstUW9SREhPczA2US1KZXpWQThrYVFJc1FVeXR0VFJ2RHZfLWVSLXU5UUZMeVhMZGp5dTRfZWFWcw?oc=5",
       "published_at": "2026-12-23T13:46:00+00:00",
       "ts": 1798033560,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "707cde00b28d",
-      "title": "ICE Canadian Canola Board Margin Index Close — Dec. 22 - Manitoba Co-operator",
-      "source": "Manitoba Co-operator",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX2E4RTdwaGdPODE2QkdCdXhPTnU3OUJ0Sm1tQldtNnBwaURPN1NHWU5xRHhMSmNEOFZHLV9rZ0FmRG1FaWs1SVlES3U4SzdxV0dPWFFyYzRaN2RpcXpzdmdaSTZ3UFBhQmgyR1AzMkRqbklmWWRqcll0Z1JwQWpoUkM1blR0MllEWHE3QjRiYUYzdDFjbHNVQjdFaU9ENENJWFE?oc=5",
-      "published_at": "2026-12-23T13:16:38+00:00",
-      "ts": 1798031798,
       "tags": [
         "COLZA"
       ]
@@ -331,6 +320,17 @@
       ]
     },
     {
+      "id": "526684dbe772",
+      "title": "ICE Midday: Canola moving upward to start new week",
+      "source": "Canadian Cattlemen",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOallUdHFNOG14cHExTnNxSXZWX0htQ0tmanhhM05FTEE2S1lGNVhpY2dTSV90VUhKaEFmSWZfMTlnR041dUx2cG5PX3NBUmpVdzgwNXpucDV5OWNYZng1UVVudWNIN1FyalFJN2dRclhreGJSa2FKb0c2TlVLQUZYMzQwdVBMc193VWhtUE5YRnZkZElxV0dXcVFXSlZYdw?oc=5",
+      "published_at": "2026-12-21T16:27:38+00:00",
+      "ts": 1797870458,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "55e4c2cc6b10",
       "title": "Les prix du colza et du soja en hausse sur un marché plutôt attentiste à l’approche de la fin d’année",
       "source": "Réussir",
@@ -455,10 +455,10 @@
     {
       "id": "e3c5af96abe0",
       "title": "Brazil Soybean Oil Basis Pressure Is a Biodiesel Timing Story",
-      "source": "StoneX",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZG9CVWdsLVpxYjFxc0FYYkVLa2ZYRzZuVWFENTFaS1BmdV94eFE4N3JpcGUzbVBTTDdmdmREazlnNEFGQloxeEtuYXBqYTgzRm1NREJLVE9rMF9OMU1weWNscG1Kb253STBRVmI5NzFyd0c4djlzRFJndXhVZ0JRZlFYSUlWWU51eHF3cHhtSGxXV2FiMkJUc0U2b1ZVQQ?oc=5",
-      "published_at": "2026-12-17T13:33:22+00:00",
-      "ts": 1797514402,
+      "source": "www.stonex.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSHRUYmVXLWlrWWlOZnBHckJ6UGhmS3lRanllOXl2WTJZN0Fhci1CTVh2bXkwR0wtR3JEUkpwODNVQXBDNG1iSF82al9wUHVSdlNtUVotamNsczcwd3FCRTVpVTd6b2E3SDVLazF4N1hub2N3ei1fc2FxXzg2UFFJR1kzX19ianh0aUZiOHctRFlvRTlUdmpCLW9SU18teWZVTHc?oc=5",
+      "published_at": "2026-12-17T10:28:12+00:00",
+      "ts": 1797503292,
       "tags": [
         "BIODIESEL",
         "MACRO"
@@ -541,18 +541,6 @@
       "ts": 1795075200,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "06b4f18b7cd1",
-      "title": "Wheat Market: Euronext Above EUR 230/t, Black Sea Talks, WASDE Impact",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMGdvYWR3elgwdExKTXdmbnJNUV9QV200SDlycHd2dGZuc09yVy1MOEZUR3BKN2ItOHh5UkNoaEFzV3NWczkxR0JmbWUzTDV5VkNTcm10VkYzd3FjUmt5WnFoNVBvMmdmdlFEbE01MVNVRkZqdVMzcmdaeDZZby1faks2M3RkWExSMTVNd3J2cHd2SVFSMlZiS1B3Mzg?oc=5",
-      "published_at": "2026-11-11T08:00:00+00:00",
-      "ts": 1794384000,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
       ]
     },
     {
@@ -676,6 +664,17 @@
       "ts": 1787122800,
       "tags": [
         "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "70a21e139cef",
+      "title": "Canola harvest begins in North Dakota",
+      "source": "AgUpdate",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlkwckl6dHRKdTVrNjRVeTFFVnJqNTJ3bDZWWHR2NGpleWk0VnhMVFdmc2V6dDJOcWx2blJLNjZ3YnhwM0lnTnJwWFF2WGMtQ2FOSGFMMUZqdFpLWWVDb1gtTHFFNXNCakRlakdfR09lc2k2OUJjZXVGMElYX2lZWWxYTWMzdXM0VW5RVUJUaWRoNTZkV2hGVnphcUZmUUNUOHRz?oc=5",
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "ts": 1787036400,
+      "tags": [
+        "COLZA"
       ]
     }
   ]
