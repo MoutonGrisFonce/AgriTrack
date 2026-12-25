@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:56:29.966439+00:00",
+  "updated_at": "2026-12-25T13:44:10.227921+00:00",
   "count": 60,
   "items": [
     {
@@ -95,10 +95,10 @@
     {
       "id": "f64219fbccfe",
       "title": "ICE Midday: Canola now lower",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84NFRvOFF6cjNqa09BZWt6OGZuUU9CNTl0dkpnc0VDdG5Cd0F2Qk44ZlFlRGdMRVJsTDMwNklpLTh5WmNHWFV5VmdNRVlKU0UxaWR6QmZpZ2kwV0tiWUlmZXVaeWtfRVVFdXRPVExZMWFCYlpIMmc?oc=5",
-      "published_at": "2026-12-23T16:37:32+00:00",
-      "ts": 1798043852,
+      "source": "Canadian Cattlemen",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSDJFTDdHSWo5dzRRVndlellZeE5WX0x5WVZ6d3pTQ1R3dnk4UkVjUkZIT2NxUjlvOEI1QmVIQm9NWkdEN1JzSV9NS3NsaTQyZ1ozVVI4cWhuUGs1OUxfSC1NMGJCVHdTZ3VXTUdEUHNYZDBvXzNCM3lvV2kyUnYzVQ?oc=5",
+      "published_at": "2026-12-23T16:49:26+00:00",
+      "ts": 1798044566,
       "tags": [
         "COLZA"
       ]
@@ -240,17 +240,6 @@
       ]
     },
     {
-      "id": "1abac63f822f",
-      "title": "Rapeseed Prices Steady in Europe, 22 Dec 2026: EUR 0.51/kg FOB",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZWIwcFBldF93b2RsYlZxWlkwSzU0ekx1eGpzZjloblZZY2ZBeXdaOVRocFZFVzVzc05sZ3psTVB6NTJOazVIdWFYRU1aQVBKUlI3cllzcUptUG9HTnpmODFlWGttSC1hQjViYVRBWTNNWm0td29PaFVNMVBsTVRyMXBPYXhBaU0tbjFEN2phakU?oc=5",
-      "published_at": "2026-12-22T08:58:43+00:00",
-      "ts": 1797929923,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "4651317a49e6",
       "title": "Dotsoft lève 30 M€ et rejoint le marché réglementé d'Euronext Athènes",
       "source": "Idéal Investisseur",
@@ -272,17 +261,6 @@
         "COLZA",
         "CÉRÉALES",
         "MACRO"
-      ]
-    },
-    {
-      "id": "56e8fb99e5cd",
-      "title": "ICE Canadian Canola Board Margin Index Close — Dec. 21 - Manitoba Co-operator",
-      "source": "Manitoba Co-operator",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWElfYzZzMFJWSGpMT2NGbVJpMXJlV3JhREFLQ19zWENJdWpLMEpITk84ZGJ0Q19wYWZYbkFnbzk5MExRQlBNTEdXR1EwbEVCdG53dmR4SU1CX1JtOXFiMWY1eTd2aUhqek5UWExSaklkRW11VHFxMm13OG5KcWQ2Q2xHdWNOZmR0Yk43SjRKVkZDWGdmeWJqWWRVSVpRNWg2eVE?oc=5",
-      "published_at": "2026-12-22T02:03:49+00:00",
-      "ts": 1797905029,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -310,7 +288,7 @@
     {
       "id": "55e4c2cc6b10",
       "title": "Les prix du colza et du soja en hausse sur un marché plutôt attentiste à l’approche de la fin d’année",
-      "source": "Réussir",
+      "source": "reussir.fr",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZWJUSEhoUThTRVctaWU2aEw1UUprSV9Sdmx2NWJXYkNWT0xnZGJNYl8yZ0hjWElzaUtueDRGSWh5VDFNMkZiNUh4N1FZM2xOZ1RoVnFxMjliS0VTV2F5dnNUQVBNZGJoLTFEQWowV1RiTlpjYVhDVzdoN01IMTFROXd0b0hWeXBUN3djbUtGZGZQdjBadzJ1WlhwT28xZlBSVUVoVS0xckNLTXZKU0h6YktGRUtTNjJHY3AweUkzWQ?oc=5",
       "published_at": "2026-12-21T13:45:35+00:00",
       "ts": 1797860735,
@@ -327,6 +305,17 @@
       "ts": 1797858000,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "d8b872398196",
+      "title": "Rapeseed Prices Fall in Europe, 21 Dec 2026",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd0hpWEVvNHVDdDQ3cVo2WG1KNkg5Vkl0eVhRZDJvaFdBYUNXaU1ETFFKcmRUM3lLZU5lcmphSW96VDhCMWhzSGx3Wk5ka2E4MVVYQlVHV0Jzc0lTTGE5bTRMOFdUalZuOGRqZmd3MEpmUjNHeUluTVZLRWFuRG9JaGFOLWdoSjZzNzNCVw?oc=5",
+      "published_at": "2026-12-21T12:11:58+00:00",
+      "ts": 1797855118,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -432,10 +421,10 @@
     {
       "id": "e3c5af96abe0",
       "title": "Brazil Soybean Oil Basis Pressure Is a Biodiesel Timing Story",
-      "source": "StoneX",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZG9CVWdsLVpxYjFxc0FYYkVLa2ZYRzZuVWFENTFaS1BmdV94eFE4N3JpcGUzbVBTTDdmdmREazlnNEFGQloxeEtuYXBqYTgzRm1NREJLVE9rMF9OMU1weWNscG1Kb253STBRVmI5NzFyd0c4djlzRFJndXhVZ0JRZlFYSUlWWU51eHF3cHhtSGxXV2FiMkJUc0U2b1ZVQQ?oc=5",
-      "published_at": "2026-12-17T13:33:22+00:00",
-      "ts": 1797514402,
+      "source": "www.stonex.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSHRUYmVXLWlrWWlOZnBHckJ6UGhmS3lRanllOXl2WTJZN0Fhci1CTVh2bXkwR0wtR3JEUkpwODNVQXBDNG1iSF82al9wUHVSdlNtUVotamNsczcwd3FCRTVpVTd6b2E3SDVLazF4N1hub2N3ei1fc2FxXzg2UFFJR1kzX19ianh0aUZiOHctRFlvRTlUdmpCLW9SU18teWZVTHc?oc=5",
+      "published_at": "2026-12-17T10:28:12+00:00",
+      "ts": 1797503292,
       "tags": [
         "BIODIESEL",
         "MACRO"
@@ -500,6 +489,17 @@
       ]
     },
     {
+      "id": "51f1577e1237",
+      "title": "Canola futures stronger Friday morning",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ3lrT2JnY3d6WHJmLTliQmMyUmJUbDk2NWFJVHFkWTRYMW1UMzNfYjgwb2cwNkR2VTJPbUtCQWUwRDNvcHhkNXVYUWcwSllGTGdPY1NCbjZUbHhVTTdhTFlsTFRjYVFpTFRmNFN3YTJkVEZaQzFZRXpIcXhEV2VuWGN6cEo?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "ts": 1796889600,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "5be3bf5e02f0",
       "title": "ICE canola futures edge up as weaker Canadian dollar lends support",
       "source": "Investing.com",
@@ -554,6 +554,18 @@
       "ts": 1792047600,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "c074dbf02aed",
+      "title": "USDA raises corn production forecast, projects higher ending stocks",
+      "source": "High Plains Journal",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxYnlCUEEwTHhDWWljWVNBUlVhS0lNLVhtVTNUMjhNUWNFUm9hdUp5X0QwVElEOUxyNno3ME9wUTduSE4yVFpESnloTWQwUGdub3VOWURkLTVWSmo4aXFn?oc=5",
+      "published_at": "2026-10-12T07:00:00+00:00",
+      "ts": 1791788400,
+      "tags": [
+        "CÉRÉALES",
+        "MACRO"
       ]
     },
     {
@@ -665,17 +677,6 @@
       "ts": 1787036400,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "deac8d8ce612",
-      "title": "Indonesia’s transition to B50 biodiesel mandate projected to raise…",
-      "source": "Oils & Fats International",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMEZELTJMVElvSzNZbHJ1Q283dllON1ZDbkVlTXhHTXF5MHU1OVdQZTZ6MkwyYVpsa24yYWpsSDBSYTAxS19UWFlCamFZcC1idWljS3dBdEozQkxkdlIyTkdWRXZpMlhLMnlUVzlUeHk2ZTBEaEpHamJiRDg2ZXBRd0Y4a2RoaXJzMlZ1NTdXb0pDNXRZRlY1YnVXUlQ0aUoxZzQ2QXhRSzdsNHAzWjNyNUJpb2RJNE9Jd2E3MWY2SUQ2VVYwM3hETHliQzNCcDlTdFJCTG5lZlNlRzE4YS1wWXVrajZLa1lobUE?oc=5",
-      "published_at": "2026-08-18T07:00:00+00:00",
-      "ts": 1787036400,
-      "tags": [
-        "BIODIESEL"
       ]
     }
   ]
