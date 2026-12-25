@@ -1,29 +1,7 @@
 {
-  "updated_at": "2026-12-25T18:00:06.040728+00:00",
+  "updated_at": "2026-12-25T18:40:34.048606+00:00",
   "count": 60,
   "items": [
-    {
-      "id": "c97a1e0d09f2",
-      "title": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
-      "published_at": "2026-12-25T11:15:44+00:00",
-      "ts": 1798197344,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "1fbed069ecda",
-      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
-      "published_at": "2026-12-25T10:47:41+00:00",
-      "ts": 1798195661,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
     {
       "id": "1c1bb52f3517",
       "title": "DOTSOFT : une entrée réussie sur le marché principal d'Euronext Athènes",
@@ -31,17 +9,6 @@
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa2Z3aTNPUGtRSEpqSzE5bmItOEtaNlVVbE0yUmNrZTkyMEN2XzZkeVN3Ty03dnFqNEFMR2RxY1dodzc5U1d0cWw3R0lxU3FKSmJoUFg3RzNqU0Fsb0ZVQ1hWX0paUnlZeDRBNnhnaEJGLWdCTW1iNy1SQk1sRjg4VjFnSTZmWVZ4VGhfUmU0UzAyLTBfMUgtWk8tVUtucVZDSnJGS1Q3aFFUd0tFSGRHODRhalZBcmVCZ1ZMSWZpMHJTQTZoQnl4VjF1ZGpDUWdZMkE?oc=5",
       "published_at": "2026-12-25T09:00:00+00:00",
       "ts": 1798189200,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "bcfe45a2f3ed",
-      "title": "PERNOD RICARD Cours Action RI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4ta1FZdnY5UVUzYUVtX2hTeFJrVEtVcjlFVTl4MVVwQjA0REFoWk9GdjQwQi1vOXRBVTVLSDZXOW12d1RXR0Z3WXNEV0c0WUxO?oc=5",
-      "published_at": "2026-12-25T08:57:49+00:00",
-      "ts": 1798189069,
       "tags": [
         "CÉRÉALES"
       ]
@@ -57,6 +24,17 @@
         "COLZA",
         "CÉRÉALES",
         "MACRO"
+      ]
+    },
+    {
+      "id": "1fbed069ecda",
+      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
+      "published_at": "2026-12-24T08:00:00+00:00",
+      "ts": 1798099200,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -86,6 +64,17 @@
       "title": "UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzYVl2bkJhY2piTnlTanhRbW1HdWRCdUlVWEx0QTlZbGdqM2M0dVVkZG5hZUVYdEhWRDRMUGJIdjk1cHdJTUdpd2VTNDBqRkNHV2c?oc=5",
+      "published_at": "2026-12-24T08:00:00+00:00",
+      "ts": 1798099200,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "4d4ab44df43b",
+      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
       "published_at": "2026-12-24T08:00:00+00:00",
       "ts": 1798099200,
       "tags": [
@@ -159,6 +148,17 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
+      ]
+    },
+    {
+      "id": "a89f8b7ffdb1",
+      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
+      "published_at": "2026-12-23T08:00:00+00:00",
+      "ts": 1798012800,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
