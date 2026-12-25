@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T16:48:41.843445+00:00",
+  "updated_at": "2026-12-25T17:27:53.064650+00:00",
   "count": 60,
   "items": [
     {
@@ -557,6 +557,18 @@
       ]
     },
     {
+      "id": "c074dbf02aed",
+      "title": "USDA raises corn production forecast, projects higher ending stocks",
+      "source": "High Plains Journal",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxYnlCUEEwTHhDWWljWVNBUlVhS0lNLVhtVTNUMjhNUWNFUm9hdUp5X0QwVElEOUxyNno3ME9wUTduSE4yVFpESnloTWQwUGdub3VOWURkLTVWSmo4aXFn?oc=5",
+      "published_at": "2026-10-12T07:00:00+00:00",
+      "ts": 1791788400,
+      "tags": [
+        "CÉRÉALES",
+        "MACRO"
+      ]
+    },
+    {
       "id": "954cd0b92655",
       "title": "Final Canola Harvest Estimates",
       "source": "Pullman Radio",
@@ -665,17 +677,6 @@
       "ts": 1787036400,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "deac8d8ce612",
-      "title": "Indonesia’s transition to B50 biodiesel mandate projected to raise…",
-      "source": "Oils & Fats International",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMEZELTJMVElvSzNZbHJ1Q283dllON1ZDbkVlTXhHTXF5MHU1OVdQZTZ6MkwyYVpsa24yYWpsSDBSYTAxS19UWFlCamFZcC1idWljS3dBdEozQkxkdlIyTkdWRXZpMlhLMnlUVzlUeHk2ZTBEaEpHamJiRDg2ZXBRd0Y4a2RoaXJzMlZ1NTdXb0pDNXRZRlY1YnVXUlQ0aUoxZzQ2QXhRSzdsNHAzWjNyNUJpb2RJNE9Jd2E3MWY2SUQ2VVYwM3hETHliQzNCcDlTdFJCTG5lZlNlRzE4YS1wWXVrajZLa1lobUE?oc=5",
-      "published_at": "2026-08-18T07:00:00+00:00",
-      "ts": 1787036400,
-      "tags": [
-        "BIODIESEL"
       ]
     }
   ]
