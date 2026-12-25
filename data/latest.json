@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at": "2026-12-25T13:44:02.511581+00:00",
-    "updated_paris": "25/12/2026 14:44 CET",
+    "updated_at": "2026-12-25T14:30:26.902349+00:00",
+    "updated_paris": "25/12/2026 15:30 CET",
     "euronext_open": true,
     "global_open": true,
     "daily_2y_date": "2026-12-25"
@@ -45815,13 +45815,6 @@
       ],
       "history_15m": [
         {
-          "time": 1797973200,
-          "open": 1.535,
-          "high": 1.5352,
-          "low": 1.5343,
-          "close": 1.5349
-        },
-        {
           "time": 1797974100,
           "open": 1.5349,
           "high": 1.5352,
@@ -47563,6 +47556,13 @@
           "high": 1.5339,
           "low": 1.5339,
           "close": 1.5339
+        },
+        {
+          "time": 1798207200,
+          "open": 1.5339,
+          "high": 1.5339,
+          "low": 1.5339,
+          "close": 1.5339
         }
       ]
     }
@@ -47599,35 +47599,35 @@
   "rhine": [
     {
       "station": "Maxau",
-      "value_cm": 401.0,
+      "value_cm": 402.0,
       "low_threshold": 400,
       "crit_threshold": 350,
       "status": "ok",
-      "timestamp": "2026-12-25T14:30:00+01:00"
+      "timestamp": "2026-12-25T15:15:00+01:00"
     },
     {
       "station": "Kaub",
-      "value_cm": 136.0,
+      "value_cm": 139.0,
       "low_threshold": 120,
       "crit_threshold": 78,
       "status": "ok",
-      "timestamp": "2026-12-25T14:30:00+01:00"
+      "timestamp": "2026-12-25T15:15:00+01:00"
     },
     {
       "station": "Köln",
-      "value_cm": 238.0,
+      "value_cm": 239.0,
       "low_threshold": 160,
       "crit_threshold": 100,
       "status": "ok",
-      "timestamp": "2026-12-25T14:30:00+01:00"
+      "timestamp": "2026-12-25T15:15:00+01:00"
     },
     {
       "station": "Duisburg-Ruhrort",
-      "value_cm": 342.0,
+      "value_cm": 343.0,
       "low_threshold": 250,
       "crit_threshold": 190,
       "status": "ok",
-      "timestamp": "2026-12-25T14:30:00+01:00"
+      "timestamp": "2026-12-25T15:15:00+01:00"
     }
   ]
 }
