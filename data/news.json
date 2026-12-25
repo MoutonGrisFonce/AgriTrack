@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-25T10:12:51.942688+00:00",
+  "updated_at": "2026-12-25T10:54:41.352988+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "e0ae423d11a3",
+      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
+      "published_at": "2026-12-25T09:49:01+00:00",
+      "ts": 1798192141,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "42cdabb9528a",
+      "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
+      "published_at": "2026-12-25T09:36:58+00:00",
+      "ts": 1798191418,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "1c1bb52f3517",
       "title": "DOTSOFT : une entrée réussie sur le marché principal d'Euronext Athènes",
@@ -9,6 +31,17 @@
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa2Z3aTNPUGtRSEpqSzE5bmItOEtaNlVVbE0yUmNrZTkyMEN2XzZkeVN3Ty03dnFqNEFMR2RxY1dodzc5U1d0cWw3R0lxU3FKSmJoUFg3RzNqU0Fsb0ZVQ1hWX0paUnlZeDRBNnhnaEJGLWdCTW1iNy1SQk1sRjg4VjFnSTZmWVZ4VGhfUmU0UzAyLTBfMUgtWk8tVUtucVZDSnJGS1Q3aFFUd0tFSGRHODRhalZBcmVCZ1ZMSWZpMHJTQTZoQnl4VjF1ZGpDUWdZMkE?oc=5",
       "published_at": "2026-12-25T09:00:00+00:00",
       "ts": 1798189200,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "bcfe45a2f3ed",
+      "title": "PERNOD RICARD Cours Action RI, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4ta1FZdnY5UVUzYUVtX2hTeFJrVEtVcjlFVTl4MVVwQjA0REFoWk9GdjQwQi1vOXRBVTVLSDZXOW12d1RXR0Z3WXNEV0c0WUxO?oc=5",
+      "published_at": "2026-12-25T08:57:49+00:00",
+      "ts": 1798189069,
       "tags": [
         "CÉRÉALES"
       ]
@@ -47,45 +80,12 @@
       ]
     },
     {
-      "id": "42cdabb9528a",
-      "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
-      "published_at": "2026-12-25T06:17:42+00:00",
-      "ts": 1798179462,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "a0bca8efd5c8",
       "title": "UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzYVl2bkJhY2piTnlTanhRbW1HdWRCdUlVWEx0QTlZbGdqM2M0dVVkZG5hZUVYdEhWRDRMUGJIdjk1cHdJTUdpd2VTNDBqRkNHV2c?oc=5",
       "published_at": "2026-12-25T05:33:38+00:00",
       "ts": 1798176818,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "e0ae423d11a3",
-      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
-      "published_at": "2026-12-25T03:44:20+00:00",
-      "ts": 1798170260,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "7237e0a378bd",
-      "title": "Euronext World Diversified 100 : Cours indice Euronext World Diversified 100 | EWDVG | NLIX00015023 - EURONEXT AMSTERDAM",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZkNUU0dObmRvUXR4TTd4RWhMS2RJZXJuUExTMlJDOENUVU55ZGc5cXBSdzAyNjhvdDM1dWdHTHZNMGhhdS1QNFpvb0NHQWpXcFlmYnRQbFB6a0t3UTBQYTNqMTdxMk1vTzZVTktmOUlMZjFNc3hqbTYyVHk4dnpaaVROaGthYzEyYnkyUFFiU1h0NVlVSFh4QjFoN0ltT0sxOW5fOVFVdHA5NkJhVTlqWW9JVlBuTlhSYXBsanpjbw?oc=5",
-      "published_at": "2026-12-24T13:52:52+00:00",
-      "ts": 1798120372,
       "tags": [
         "CÉRÉALES"
       ]
