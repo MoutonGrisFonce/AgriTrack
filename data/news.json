@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T16:13:38.420328+00:00",
+  "updated_at": "2026-12-26T16:46:39.024049+00:00",
   "count": 60,
   "items": [
     {
@@ -212,17 +212,6 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRlZXY3BjUGRqem9udXFRdFRrZjgwdWVScF9oUEk4aVhvdTFETFhlbmhrX1dQeTNEOVd1bHFVMzZYSjREbFpGUGdKOF9XeFF4UEcxZGV3eDFHQjlsbTNxREY5ZnJGRFFKS1g4UG5GWmhNWmVBRTczbk5YaS04aUxIdHFNdE5tQTZuN3ZLbHhBenlzRDQtZ0pBMTB4eUp5a1JyZC1rWmRTMi1qZF9YSGMyY2thRlp6cUVibGRtSnY0UzVwdkxhd1ZnSWRwd2ZJTmZyNFl4b293MXUtWFY3?oc=5",
       "published_at": "2026-12-23T07:16:57+00:00",
       "ts": 1798010217,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "c9cfaefc12d4",
-      "title": "Prix du maïs en baisse, offre sud-américaine, 23 déc. 2026",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTWVOMlFDekpRTnZrS2RqZVZsYUJfVFJEWGlqN21NOXJwX0dHRGoxTTNGd2NLMVpFRXpqNVJsYXdnelZXa21pSEkxVEllYkE0QTZSTVRpcFpWZUdIWFZzOTVXVVNpZUU0aFNvV0dJTkVQQmttVTZ4RmJaTVJmWV9pcDFyd1kwLXp4cnFJSFIxVDdzSUZKSlZhZzNfRXdtc0UwMEZKMGl1WW15Und1WTROeXpzS2o?oc=5",
-      "published_at": "2026-12-23T06:55:17+00:00",
-      "ts": 1798008917,
       "tags": [
         "CÉRÉALES"
       ]
@@ -520,6 +509,17 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
+      ]
+    },
+    {
+      "id": "ff9a1f7f8441",
+      "title": "Maïs, l'épi de la discorde",
+      "source": "Plein Champ",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFU1ZNQnFld1A1d3hHZHFjZTRVbnNGUlk1WHh4Q01ySU5iRER5U3VpTFotS2tESk4yVmxDVV9DNkdENHlEemp5UW5PbmV1TzJBWmoxcjdzSlVVVXpiYVVxbFpVWUxZTjljSnV4UEhNbnk?oc=5",
+      "published_at": "2026-11-06T08:00:00+00:00",
+      "ts": 1793952000,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
