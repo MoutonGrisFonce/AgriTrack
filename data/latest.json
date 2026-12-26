@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated_at": "2026-12-25T23:43:06.774512+00:00",
-    "updated_paris": "26/12/2026 00:43 CET",
+    "updated_at": "2026-12-26T00:13:21.228964+00:00",
+    "updated_paris": "26/12/2026 01:13 CET",
     "euronext_open": false,
     "global_open": false,
-    "daily_2y_date": "2026-12-25"
+    "daily_2y_date": "2026-12-26"
   },
   "assets": {
     "COM": {
@@ -3582,10 +3582,10 @@
         },
         {
           "time": "2026-12-24",
-          "open": 1288.0,
-          "high": 1289.0,
-          "low": 1275.75,
-          "close": 1276.5
+          "open": 1288.75,
+          "high": 1289.75,
+          "low": 1278.0,
+          "close": 1279.0
         }
       ],
       "history_15m": [
@@ -8812,10 +8812,10 @@
         },
         {
           "time": "2026-12-24",
-          "open": 58.65,
-          "high": 59.09,
-          "low": 58.51,
-          "close": 58.62
+          "open": 58.0,
+          "high": 58.48,
+          "low": 57.89,
+          "close": 57.99
         }
       ],
       "history_15m": [
@@ -14042,10 +14042,10 @@
         },
         {
           "time": "2026-12-24",
-          "open": 346.6,
-          "high": 348.9,
-          "low": 345.2,
-          "close": 345.8
+          "open": 344.1,
+          "high": 346.3,
+          "low": 343.0,
+          "close": 343.2
         }
       ],
       "history_15m": [
@@ -29739,10 +29739,10 @@
         },
         {
           "time": "2026-12-24",
-          "open": 88.24,
-          "high": 88.51,
-          "low": 87.41,
-          "close": 88.22
+          "open": 90.49,
+          "high": 90.92,
+          "low": 89.48,
+          "close": 90.8
         }
       ],
       "history_15m": [
@@ -35025,10 +35025,10 @@
         },
         {
           "time": "2026-12-24",
-          "open": 3.3053,
-          "high": 3.3186,
-          "low": 3.166,
-          "close": 3.1708
+          "open": 3.293,
+          "high": 3.3107,
+          "low": 3.1565,
+          "close": 3.16
         }
       ],
       "history_15m": [
@@ -36791,9 +36791,9 @@
       "group": "energy_fx",
       "unit": "FX",
       "last": 1.0716,
-      "prev_close": 1.0675,
-      "change": 0.0041,
-      "change_pct": 0.38,
+      "prev_close": 1.0703,
+      "change": 0.0013,
+      "change_pct": 0.12,
       "history_daily": [
         {
           "time": "2024-12-25",
@@ -40413,13 +40413,6 @@
           "high": 1.0719,
           "low": 1.0673,
           "close": 1.0675
-        },
-        {
-          "time": "2026-12-25",
-          "open": 1.0708,
-          "high": 1.0714,
-          "low": 1.0707,
-          "close": 1.0709
         }
       ],
       "history_15m": [
@@ -42182,9 +42175,9 @@
       "group": "energy_fx",
       "unit": "FX",
       "last": 1.5339,
-      "prev_close": 1.5332,
-      "change": 0.0007,
-      "change_pct": 0.05,
+      "prev_close": 1.535,
+      "change": -0.0011,
+      "change_pct": -0.07,
       "history_daily": [
         {
           "time": "2024-12-25",
@@ -45804,13 +45797,6 @@
           "high": 1.5363,
           "low": 1.5324,
           "close": 1.5332
-        },
-        {
-          "time": "2026-12-25",
-          "open": 1.5349,
-          "high": 1.535,
-          "low": 1.5342,
-          "close": 1.535
         }
       ],
       "history_15m": [
@@ -47603,15 +47589,15 @@
       "low_threshold": 400,
       "crit_threshold": 350,
       "status": "ok",
-      "timestamp": "2026-12-26T00:30:00+01:00"
+      "timestamp": "2026-12-26T01:00:00+01:00"
     },
     {
       "station": "Kaub",
-      "value_cm": 137.0,
+      "value_cm": 136.0,
       "low_threshold": 120,
       "crit_threshold": 78,
       "status": "ok",
-      "timestamp": "2026-12-26T00:30:00+01:00"
+      "timestamp": "2026-12-26T01:00:00+01:00"
     },
     {
       "station": "Köln",
@@ -47619,7 +47605,7 @@
       "low_threshold": 160,
       "crit_threshold": 100,
       "status": "ok",
-      "timestamp": "2026-12-26T00:30:00+01:00"
+      "timestamp": "2026-12-26T01:00:00+01:00"
     },
     {
       "station": "Duisburg-Ruhrort",
@@ -47627,7 +47613,7 @@
       "low_threshold": 250,
       "crit_threshold": 190,
       "status": "ok",
-      "timestamp": "2026-12-26T00:30:00+01:00"
+      "timestamp": "2026-12-26T01:00:00+01:00"
     }
   ]
 }
