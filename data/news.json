@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T19:11:20.089370+00:00",
+  "updated_at": "2026-12-26T19:42:44.537334+00:00",
   "count": 60,
   "items": [
     {
@@ -228,18 +228,6 @@
       ]
     },
     {
-      "id": "315bb792774c",
-      "title": "Prix du maïs en baisse au Brésil, 22 déc. 2026",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPai1WZWJFNkduYVJmY0ZtSlZ6Z0dpSmdlclJXb3M3S2ozSEJ6VGQwN2gzUDFCMFlKVTJjR1pqZERzTVBOSjY0M0daamtVYmRNVy1RcXhVcHRYbktPb0RYUkZYRm9tYW94c3A3amxtdFoxbDRkLTJpNDNWZVVEZllFTWZOZGIyS1gzel9GQ2xxS1VFUjM2Zk5XZERqZ0tPQ016MVR4cUg1dGFON04wUVowUy0zVWpvSlVVa085dWNvR2k?oc=5",
-      "published_at": "2026-12-22T18:05:34+00:00",
-      "ts": 1797962734,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
       "id": "c6209f8a6b14",
       "title": "Le blé évolue avec prudence sur Euronext - Terre-net",
       "source": "Terre-net",
@@ -398,17 +386,6 @@
       ]
     },
     {
-      "id": "c4a7d76e74b9",
-      "title": "Marché des céréales de 14 décembre 2026 – Le blé résiste sur Euronext, le maïs sous pression",
-      "source": "reussir.fr",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa1RhTGU1c0xobmNaQUxOcG0yWGgtU2JyekhlUTVNWkVaaWlTTXpvOFBzTzBLNElfSXZsVUtFUkFXLS1zNVVnTWxFd1BENjZEaHJnSjBNTHlFUlliQkZfdnBhT2V5cnZBYlZaaGdWY2VJNDkxamVrQjB6YXZucE90SklVVmxmd0VpSW9oQ2h6Q29kWUJ1YmFRWVJ4OXRjNWVFM0JpT2NvVkMzYkJXQWE5LUZQc2xvazg1SEYyMDhB?oc=5",
-      "published_at": "2026-12-15T07:40:51+00:00",
-      "ts": 1797320451,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "f76093330529",
       "title": "USDA Reports Leave Grain Markets Moving Sideways as Oklahoma Growers Weigh Wheat and ARC/PLC Decisions",
       "source": "Oklahoma Farm Report",
@@ -489,6 +466,17 @@
       ]
     },
     {
+      "id": "7ada825f24f8",
+      "title": "Les cours du blé et du maïs pris dans un mouvement baissier sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbWh4U1dCYlFta2QxblZqU2hRdF80dEhjTXpqUjNKR1A3bWJqaFgyRVJqeHZNOG1vdGFaSzZfM0ZZVlY4WHNFTFQ3d2NxSVJKMWN1a01KZ1BnTWlJN1JZQkVnV0lVclIxem0zM1R6clVWd1hWazZPZThfNXJwSzhqQ1poTlFfOGx0NjFES2tlT3BRY0NfTFVjSVZxMmRYdlNBVHl4RlFWY2o4WUhlaTVkcmtKV3k5Y2sxOXlnakZxVzNiNlRoWWFVeFdWWXhYZFJGRVVvYtIB2gFBVV95cUxNLUY4UjgtNjdtcUVFS2dsdmNjZEJ4aHF4cWt4VDhibnJaNzdJd3lvM3lUaGdhMk1fWmhhMWJlRlRwSGZJTGYtdjc0X0VsZkNpY1VLRDZKblR5UFlCVy1lSUV4TFBSdGJLUDljS2w1ck9VdG1Mek9QbXZIWlJmV0dpY2VicHhvOXJHSkltcFJTSGhyRU1oZ3huS19xbHloUTA0aFVoVEdnOVRJQm9ISUVPSUh6N3FMWU5wdEtZU215dDhXSEpvRGg5VnJhY2RVdmVnclhxZk9pUkMtUQ?oc=5",
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "ts": 1796803200,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "d06964fe63e4",
       "title": "Thailand biodiesel demand set to surge as higher blending mandate boosts consumption",
       "source": "Biofuels International Magazine",
@@ -497,6 +485,18 @@
       "ts": 1795075200,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "05c15f2d9bc1",
+      "title": "L'USDA ressere les stocks de maïs américain et fait monter les prix - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR3Bvd3M3aTBuY09WSm9kYXhLYlhDX2JQYXV6cWp0aUg0cS1qdUl5SmVMZHFveGNleHBiRVI1My1ETVcxelNaNm1XZktXS2tyVHhPYm1IWmhrV1VhTjZTZE84OFBJYVc1cjR5Z1ZCUU5nay1PZHZvZHBlU2FGX241YkNvaHlKSm94SnBIMnBJSklpYTRiU3k0UnBCT1dBLWZVNjlKaFpGZHBodTlGWlhz0gG0AUFVX3lxTFBGSnBGdXpBaTBoLXJvLW5XNHFfbUpzclJqYnBsaTJoS0otV3A2VFRwcy1IUkhJUS11bklic0hoRWhKbW9WZmZZaWprck5EWDBMZllwQUF0UUtHUXZKeGFBSkdtbV9Cb21qYUVjVThfMW9HZTBia1FOSjhYX3JlczJZdTQyaHFfc1FJajJ2S20zNjhTcTRNbU5KaGxyNEdYN08xZ0xkVHZjMDVQRXI3dThCLURUcA?oc=5",
+      "published_at": "2026-11-11T08:00:00+00:00",
+      "ts": 1794384000,
+      "tags": [
+        "CÉRÉALES",
+        "MACRO"
       ]
     },
     {
@@ -509,17 +509,6 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
-      ]
-    },
-    {
-      "id": "ff9a1f7f8441",
-      "title": "Maïs, l'épi de la discorde",
-      "source": "Plein Champ",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFU1ZNQnFld1A1d3hHZHFjZTRVbnNGUlk1WHh4Q01ySU5iRER5U3VpTFotS2tESk4yVmxDVV9DNkdENHlEemp5UW5PbmV1TzJBWmoxcjdzSlVVVXpiYVVxbFpVWUxZTjljSnV4UEhNbnk?oc=5",
-      "published_at": "2026-11-06T08:00:00+00:00",
-      "ts": 1793952000,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -554,6 +543,17 @@
       "ts": 1792047600,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "da988fdc4ea0",
+      "title": "Le maïs Euronext bondit en réaction à un bilan tendu en France - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUW8wTFBpbGMtVVlid2dKUm1KektsWXNwX2tmS2ZlUXR4TlgtbTYtVWVud1FtT2Nyck05VlJvZU5paU1WTjRaWWhvZTRKUkhqYmtNdXE0X0R5YnZwcVBGNnpVdXVTR2RnS1RuWlFoM0tVWHYzalYteFdpbmxmRV9iRDNvclJCV2dxR3NvblFEYThQS2JHV0RSedIBngFBVV95cUxNWnQ4b2ppQkFwUFM2Ynd1TDBRaGhCRW9Ec0pwLTdWWWx0X21rMjZGWElnX08wYmRQdUloWG5CZFJpejlaS0poenExU2thNVVGSUZmOGdRVFhxR2ZxWllncWFyV3AwazRDdVVKRFZHcXpHLVBuSGtNRmRaSFhYRGl3QkxETUNKV0ZZTDRVRnR3U3ZjbVktNEhaT3E4Q2dJQQ?oc=5",
+      "published_at": "2026-10-14T07:00:00+00:00",
+      "ts": 1791961200,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
