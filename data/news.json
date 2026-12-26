@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T11:23:14.715049+00:00",
+  "updated_at": "2026-12-26T11:56:32.453102+00:00",
   "count": 60,
   "items": [
     {
@@ -9,17 +9,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
       "published_at": "2026-12-26T06:15:08+00:00",
       "ts": 1798265708,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "be60a0561e66",
-      "title": "VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81dFRQMXV6RUpQQmtqcGVSTFhJa2dsVVlfdElHcXlkOXZraS12QlFTYmY5NkVqYVBuTFRtLW0wbU1jbUdOOF9TY1FFSm0xTjJp?oc=5",
-      "published_at": "2026-12-26T05:38:49+00:00",
-      "ts": 1798263529,
       "tags": [
         "CÉRÉALES"
       ]
@@ -43,17 +32,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
       "published_at": "2026-12-26T04:08:31+00:00",
       "ts": 1798258111,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "bcfe45a2f3ed",
-      "title": "PERNOD RICARD Cours Action RI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4ta1FZdnY5UVUzYUVtX2hTeFJrVEtVcjlFVTl4MVVwQjA0REFoWk9GdjQwQi1vOXRBVTVLSDZXOW12d1RXR0Z3WXNEV0c0WUxO?oc=5",
-      "published_at": "2026-12-26T02:33:29+00:00",
-      "ts": 1798252409,
       "tags": [
         "CÉRÉALES"
       ]
@@ -92,12 +70,34 @@
       ]
     },
     {
+      "id": "04cbde0e1503",
+      "title": "SOITEC Cours Action SOI, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Bb1F0eERTU2FjdlYzeVZySm1sNkJyUW9PdzhwdThleXZXTTdLUVB6RnpTOFM4QnFfbW5VRDBFQ2NIUzIzM0QzTnExYzNETEF5ZXc?oc=5",
+      "published_at": "2026-12-24T13:00:10+00:00",
+      "ts": 1798117210,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "e0ae423d11a3",
       "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
       "published_at": "2026-12-24T13:00:09+00:00",
       "ts": 1798117209,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "64ecbc07a0b3",
+      "title": "SPIE Cours Action SPIE, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50ZFV1eTg5ZHI2TEllWU5KY3d4ZVBQUnF6aG5iaGxSQkdmUXU2azBRUVQ0MFFreVhYR1VSbkhCX3B6a2lka3NLcWlIX1E5LVRmOFlv?oc=5",
+      "published_at": "2026-12-24T13:00:04+00:00",
+      "ts": 1798117204,
       "tags": [
         "CÉRÉALES"
       ]
@@ -114,6 +114,17 @@
       ]
     },
     {
+      "id": "4d4ab44df43b",
+      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
+      "published_at": "2026-12-24T13:00:02+00:00",
+      "ts": 1798117202,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "14a38835b3b9",
       "title": "Marché des oléagineux du 23 décembre 2026 – Nette reprise des cours du soja sur le CBOT, suivie par le colza sur Euronext",
       "source": "Réussir",
@@ -122,18 +133,6 @@
       "ts": 1798104531,
       "tags": [
         "COLZA",
-        "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
-      "id": "283c3672de96",
-      "title": "U.S.-China trade truce extended; corn sales surge as soybeans cool",
-      "source": "Farm Progress",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wMVR3UDJBR1lJUmU1b2NGQjlmQ2phY1htUnVYeE01c1BrOU4wcEl2SS1KZDJMYnRxaXB1Vm5iUVZVYjVwdDh4ajVKVzA0dnRtcHFpRFhLeUFzUUNxU1VFd1FSTjdCZ2x3OXRoZzdpT0dmREhkZTZGRw?oc=5",
-      "published_at": "2026-12-24T08:00:00+00:00",
-      "ts": 1798099200,
-      "tags": [
         "CÉRÉALES",
         "MACRO"
       ]
@@ -283,17 +282,6 @@
       "ts": 1797902976,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "55e4c2cc6b10",
-      "title": "Les prix du colza et du soja en hausse sur un marché plutôt attentiste à l’approche de la fin d’année",
-      "source": "reussir.fr",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZWJUSEhoUThTRVctaWU2aEw1UUprSV9Sdmx2NWJXYkNWT0xnZGJNYl8yZ0hjWElzaUtueDRGSWh5VDFNMkZiNUh4N1FZM2xOZ1RoVnFxMjliS0VTV2F5dnNUQVBNZGJoLTFEQWowV1RiTlpjYVhDVzdoN01IMTFROXd0b0hWeXBUN3djbUtGZGZQdjBadzJ1WlhwT28xZlBSVUVoVS0xckNLTXZKU0h6YktGRUtTNjJHY3AweUkzWQ?oc=5",
-      "published_at": "2026-12-21T13:45:35+00:00",
-      "ts": 1797860735,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -554,6 +542,18 @@
       "ts": 1792047600,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "c074dbf02aed",
+      "title": "USDA raises corn production forecast, projects higher ending stocks",
+      "source": "High Plains Journal",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxYnlCUEEwTHhDWWljWVNBUlVhS0lNLVhtVTNUMjhNUWNFUm9hdUp5X0QwVElEOUxyNno3ME9wUTduSE4yVFpESnloTWQwUGdub3VOWURkLTVWSmo4aXFn?oc=5",
+      "published_at": "2026-10-12T07:00:00+00:00",
+      "ts": 1791788400,
+      "tags": [
+        "CÉRÉALES",
+        "MACRO"
       ]
     },
     {
