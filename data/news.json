@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T01:13:01.581840+00:00",
+  "updated_at": "2026-12-26T02:03:54.732085+00:00",
   "count": 60,
   "items": [
     {
@@ -49,17 +49,6 @@
       ]
     },
     {
-      "id": "a0bca8efd5c8",
-      "title": "UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzYVl2bkJhY2piTnlTanhRbW1HdWRCdUlVWEx0QTlZbGdqM2M0dVVkZG5hZUVYdEhWRDRMUGJIdjk1cHdJTUdpd2VTNDBqRkNHV2c?oc=5",
-      "published_at": "2026-12-24T08:00:00+00:00",
-      "ts": 1798099200,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "4d4ab44df43b",
       "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
@@ -75,6 +64,17 @@
       "title": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
+      "published_at": "2026-12-24T08:00:00+00:00",
+      "ts": 1798099200,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "065f48ae1e1d",
+      "title": "ERAMET Cours Action ERA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1haVF6Z2RiVmxSd2lPVWdrVXF5bHk2WWFYakk2T183U3EyUUZiMkFuU0ZqUzRRZk45Wkg2VVFJWkx1NmtBOFhZeV9jRHJyeGEwTVE?oc=5",
       "published_at": "2026-12-24T08:00:00+00:00",
       "ts": 1798099200,
       "tags": [
@@ -535,15 +535,14 @@
       ]
     },
     {
-      "id": "c074dbf02aed",
-      "title": "USDA raises corn production forecast, projects higher ending stocks",
-      "source": "High Plains Journal",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxYnlCUEEwTHhDWWljWVNBUlVhS0lNLVhtVTNUMjhNUWNFUm9hdUp5X0QwVElEOUxyNno3ME9wUTduSE4yVFpESnloTWQwUGdub3VOWURkLTVWSmo4aXFn?oc=5",
+      "id": "f7ae0a8465dd",
+      "title": "Little League® Europe and Africa Region Director, Beata Kaszuba-Baker, Inducted into Arizona State University Athletics Hall of Fame",
+      "source": "Little League",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZ2NnUy1ScElJaEpDOVBZTHRqTEZMVlpGRlRuY2x1cUtzZjdlZWFidDh3cUk3Zkp2UDg5bGdUbzRlUXJEZV80dnRlcW9ZdmJlREFSaExaUF9ZTkJ4REZYSkhRVi1HbzY1NFEwemF3cTQwZGkzMDdaT2lyRjU2N0JtWHNmN2J4VUZHSldIc09uUkJJZF9pdW5pTU8wQ0RFYkhFenBlRnBwZ0VzWHhwdkhrV1dNT3c0UjNIRXVXRmRCN2QzdTY1cTFsZHJqeThXQlR0SkozMUVHX0RUOGd2czZiczdkV3NobG5aeUdDaFJxUXhHZ1BJNXlv?oc=5",
       "published_at": "2026-10-12T07:00:00+00:00",
       "ts": 1791788400,
       "tags": [
-        "CÉRÉALES",
-        "MACRO"
+        "BIODIESEL"
       ]
     },
     {
