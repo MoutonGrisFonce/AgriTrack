@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T21:13:07.161939+00:00",
+  "updated_at": "2026-12-26T21:42:41.049041+00:00",
   "count": 60,
   "items": [
     {
@@ -12,17 +12,6 @@
       "tags": [
         "BIODIESEL",
         "MACRO"
-      ]
-    },
-    {
-      "id": "1c1bb52f3517",
-      "title": "DOTSOFT : une entrée réussie sur le marché principal d'Euronext Athènes",
-      "source": "Presse Agence",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa2Z3aTNPUGtRSEpqSzE5bmItOEtaNlVVbE0yUmNrZTkyMEN2XzZkeVN3Ty03dnFqNEFMR2RxY1dodzc5U1d0cWw3R0lxU3FKSmJoUFg3RzNqU0Fsb0ZVQ1hWX0paUnlZeDRBNnhnaEJGLWdCTW1iNy1SQk1sRjg4VjFnSTZmWVZ4VGhfUmU0UzAyLTBfMUgtWk8tVUtucVZDSnJGS1Q3aFFUd0tFSGRHODRhalZBcmVCZ1ZMSWZpMHJTQTZoQnl4VjF1ZGpDUWdZMkE?oc=5",
-      "published_at": "2026-12-26T00:00:00+00:00",
-      "ts": 1798243200,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -120,6 +109,17 @@
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
       "published_at": "2026-12-24T13:00:03+00:00",
       "ts": 1798117203,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "4d4ab44df43b",
+      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
+      "published_at": "2026-12-24T13:00:02+00:00",
+      "ts": 1798117202,
       "tags": [
         "CÉRÉALES"
       ]
@@ -225,18 +225,6 @@
       "ts": 1797970277,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "315bb792774c",
-      "title": "Prix du maïs en baisse au Brésil, 22 déc. 2026",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPai1WZWJFNkduYVJmY0ZtSlZ6Z0dpSmdlclJXb3M3S2ozSEJ6VGQwN2gzUDFCMFlKVTJjR1pqZERzTVBOSjY0M0daamtVYmRNVy1RcXhVcHRYbktPb0RYUkZYRm9tYW94c3A3amxtdFoxbDRkLTJpNDNWZVVEZllFTWZOZGIyS1gzel9GQ2xxS1VFUjM2Zk5XZERqZ0tPQ016MVR4cUg1dGFON04wUVowUy0zVWpvSlVVa085dWNvR2k?oc=5",
-      "published_at": "2026-12-22T18:05:34+00:00",
-      "ts": 1797962734,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
       ]
     },
     {
@@ -497,6 +485,18 @@
       "ts": 1795075200,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "05c15f2d9bc1",
+      "title": "L'USDA ressere les stocks de maïs américain et fait monter les prix - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR3Bvd3M3aTBuY09WSm9kYXhLYlhDX2JQYXV6cWp0aUg0cS1qdUl5SmVMZHFveGNleHBiRVI1My1ETVcxelNaNm1XZktXS2tyVHhPYm1IWmhrV1VhTjZTZE84OFBJYVc1cjR5Z1ZCUU5nay1PZHZvZHBlU2FGX241YkNvaHlKSm94SnBIMnBJSklpYTRiU3k0UnBCT1dBLWZVNjlKaFpGZHBodTlGWlhz0gG0AUFVX3lxTFBGSnBGdXpBaTBoLXJvLW5XNHFfbUpzclJqYnBsaTJoS0otV3A2VFRwcy1IUkhJUS11bklic0hoRWhKbW9WZmZZaWprck5EWDBMZllwQUF0UUtHUXZKeGFBSkdtbV9Cb21qYUVjVThfMW9HZTBia1FOSjhYX3JlczJZdTQyaHFfc1FJajJ2S20zNjhTcTRNbU5KaGxyNEdYN08xZ0xkVHZjMDVQRXI3dThCLURUcA?oc=5",
+      "published_at": "2026-11-11T08:00:00+00:00",
+      "ts": 1794384000,
+      "tags": [
+        "CÉRÉALES",
+        "MACRO"
       ]
     },
     {
