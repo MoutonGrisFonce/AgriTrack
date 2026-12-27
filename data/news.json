@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:59:41.413326+00:00",
+  "updated_at": "2026-12-27T20:28:54.732021+00:00",
   "count": 60,
   "items": [
     {
@@ -441,6 +441,17 @@
       ]
     },
     {
+      "id": "08e923f069e7",
+      "title": "Canola Crush Growth Signals Stronger Domestic Processing Demand - RFD-TV",
+      "source": "RFD-TV",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ0JMb0ljbGVtblRXbDBUYXhHWGVsRkd1bEhzeXI3ZVdHZ2ZZQVU2ckgwbnRMWXRrUGoybFV6MGgxbHFoZnkybURjQnNlZ3pRVnNnLVRNRnM3VTRGM0NhVGo5dElYNFgwaVBkblJla19BdFRCRzIzOEg0eXlRMGoxbE5pT2ZPYUlzVEhIUWVR?oc=5",
+      "published_at": "2026-12-07T08:00:00+00:00",
+      "ts": 1796630400,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "3af63012c1cb",
       "title": "Les cours du blé et du maïs perdent du terrain sur Euronext",
       "source": "La France Agricole",
@@ -662,17 +673,6 @@
       "ts": 1787036400,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "b7fb1990bfe7",
-      "title": "Canola Futures Chart & Price — ICEUS:RS1!",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTGVFRW9uRFZCcy1PR2IwTUZxdUJ2NlBxM3Jmb1NFQlhza0xNZk1ocFRHcWVDOGtnTmp2MmJWRlJ4T25SZnZyeU1iUUpJcTNEYnRwMHZub3VOOUU?oc=5",
-      "published_at": "2026-08-17T07:00:00+00:00",
-      "ts": 1786950000,
-      "tags": [
-        "COLZA"
       ]
     }
   ]
