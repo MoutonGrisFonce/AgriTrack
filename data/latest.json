@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at": "2026-12-27T22:45:11.657721+00:00",
-    "updated_paris": "27/12/2026 23:45 CET",
+    "updated_at": "2026-12-27T23:14:20.673036+00:00",
+    "updated_paris": "28/12/2026 00:14 CET",
     "euronext_open": false,
     "global_open": true,
     "daily_2y_date": "2026-12-27"
@@ -25658,10 +25658,10 @@
       "name": "Brent ICE",
       "group": "energy_fx",
       "unit": "$/bbl",
-      "last": 87.73,
+      "last": 87.84,
       "prev_close": 90.65,
-      "change": -2.92,
-      "change_pct": -3.22,
+      "change": -2.81,
+      "change_pct": -3.1,
       "history_daily": [
         {
           "time": "2024-12-26",
@@ -29187,13 +29187,6 @@
       ],
       "history_15m": [
         {
-          "time": 1797860700,
-          "open": 88.57,
-          "high": 88.7,
-          "low": 88.55,
-          "close": 88.63
-        },
-        {
           "time": 1797861600,
           "open": 88.61,
           "high": 88.82,
@@ -30935,6 +30928,13 @@
           "high": 87.99,
           "low": 87.72,
           "close": 87.73
+        },
+        {
+          "time": 1798412400,
+          "open": 88.5,
+          "high": 88.6,
+          "low": 87.84,
+          "close": 87.84
         }
       ]
     },
@@ -30944,10 +30944,10 @@
       "name": "Gasoil / ULSD",
       "group": "energy_fx",
       "unit": "$/gal",
-      "last": 3.1775,
+      "last": 3.1673,
       "prev_close": 3.2865,
-      "change": -0.109,
-      "change_pct": -3.32,
+      "change": -0.1192,
+      "change_pct": -3.63,
       "history_daily": [
         {
           "time": "2024-12-26",
@@ -34473,13 +34473,6 @@
       ],
       "history_15m": [
         {
-          "time": 1797865200,
-          "open": 3.3583,
-          "high": 3.364,
-          "low": 3.3513,
-          "close": 3.3533
-        },
-        {
           "time": 1797866100,
           "open": 3.3536,
           "high": 3.3553,
@@ -36221,6 +36214,13 @@
           "high": 3.1906,
           "low": 3.1746,
           "close": 3.1775
+        },
+        {
+          "time": 1798412400,
+          "open": 3.1764,
+          "high": 3.1764,
+          "low": 3.1584,
+          "close": 3.1673
         }
       ]
     },
@@ -47036,7 +47036,7 @@
       "low_threshold": 400,
       "crit_threshold": 350,
       "status": "ok",
-      "timestamp": "2026-12-27T23:30:00+01:00"
+      "timestamp": "2026-12-28T00:00:00+01:00"
     },
     {
       "station": "Kaub",
@@ -47044,15 +47044,15 @@
       "low_threshold": 120,
       "crit_threshold": 78,
       "status": "ok",
-      "timestamp": "2026-12-27T23:30:00+01:00"
+      "timestamp": "2026-12-28T00:00:00+01:00"
     },
     {
       "station": "Köln",
-      "value_cm": 240.0,
+      "value_cm": 241.0,
       "low_threshold": 160,
       "crit_threshold": 100,
       "status": "ok",
-      "timestamp": "2026-12-27T23:30:00+01:00"
+      "timestamp": "2026-12-28T00:00:00+01:00"
     },
     {
       "station": "Duisburg-Ruhrort",
@@ -47060,7 +47060,7 @@
       "low_threshold": 250,
       "crit_threshold": 190,
       "status": "ok",
-      "timestamp": "2026-12-27T23:30:00+01:00"
+      "timestamp": "2026-12-28T00:00:00+01:00"
     }
   ]
 }
