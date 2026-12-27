@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T11:30:35.909624+00:00",
+  "updated_at": "2026-12-27T12:12:54.634571+00:00",
   "count": 60,
   "items": [
     {
@@ -36,17 +36,6 @@
       ]
     },
     {
-      "id": "9ac884f50fb8",
-      "title": "CARREFOUR Cours Action CA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtZU5uaUhjMk1BUEU2R21SZlNmWVV0QV9MZ0hYZWNaR0VaOGNrWkxpMmNXYWtTYlB2OVlMSTMzZUk1UTV6QkpERFRrVnphQ3Bk?oc=5",
-      "published_at": "2026-12-24T13:02:03+00:00",
-      "ts": 1798117323,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "9b418fe01ab1",
       "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
@@ -73,6 +62,17 @@
       "title": "Euronext, Cours Action ENX, Bourse Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSaWVWMldtQ0xvTW9uMTZqclBVTkFia2RybHhVUEV3dVlpR082Y1JqN0lhUl9UT3doVzZaU09KTGVJUjMzcnFfM01aQ3JQLTNzUkE?oc=5",
+      "published_at": "2026-12-24T13:00:09+00:00",
+      "ts": 1798117209,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "e0ae423d11a3",
+      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
       "published_at": "2026-12-24T13:00:09+00:00",
       "ts": 1798117209,
       "tags": [
@@ -162,7 +162,7 @@
     {
       "id": "5dd70285c2a4",
       "title": "Marché des oléagineux et coproduits du 16 au 22 décembre 2026 - Les prix du colza ont grimpé dans le sillage du complexe oléagineux mondial et du pétrole",
-      "source": "Réussir",
+      "source": "reussir.fr",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOVJZOGUyR09KTERpdThHUlh1dEVqV2FLR0RBVVlqX05NeVVNdXdDQ1JGN3d0eXk5UEtfdHUwdFA0S3oxTmduVzVGTTVoMmdvZXh3Qnpkd1lXb3lOaTcwZk80bmVqOEprZjdmZzY2V2NZWVl3Y3dVMFAxMlIwVnctYlN4Ty02SWstUW9SREhPczA2US1KZXpWQThrYVFJc1FVeXR0VFJ2RHZfLWVSLXU5UUZMeVhMZGp5dTRfZWFWcw?oc=5",
       "published_at": "2026-12-23T13:46:00+00:00",
       "ts": 1798033560,
