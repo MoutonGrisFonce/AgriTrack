@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated_at": "2026-12-26T23:41:27.605123+00:00",
-    "updated_paris": "27/12/2026 00:41 CET",
+    "updated_at": "2026-12-27T00:07:54.324722+00:00",
+    "updated_paris": "27/12/2026 01:07 CET",
     "euronext_open": false,
     "global_open": false,
-    "daily_2y_date": "2026-12-26"
+    "daily_2y_date": "2026-12-27"
   },
   "assets": {
     "COM": {
@@ -42175,9 +42175,9 @@
       "group": "energy_fx",
       "unit": "FX",
       "last": 1.5339,
-      "prev_close": 1.535,
-      "change": -0.0011,
-      "change_pct": -0.07,
+      "prev_close": 1.5332,
+      "change": 0.0007,
+      "change_pct": 0.05,
       "history_daily": [
         {
           "time": "2024-12-25",
@@ -45797,6 +45797,13 @@
           "high": 1.5363,
           "low": 1.5324,
           "close": 1.5332
+        },
+        {
+          "time": "2026-12-26",
+          "open": 1.5339,
+          "high": 1.5339,
+          "low": 1.5339,
+          "close": 1.5339
         }
       ],
       "history_15m": [
@@ -47589,15 +47596,15 @@
       "low_threshold": 400,
       "crit_threshold": 350,
       "status": "ok",
-      "timestamp": "2026-12-27T00:30:00+01:00"
+      "timestamp": "2026-12-27T01:00:00+01:00"
     },
     {
       "station": "Kaub",
-      "value_cm": 140.0,
+      "value_cm": 141.0,
       "low_threshold": 120,
       "crit_threshold": 78,
       "status": "ok",
-      "timestamp": "2026-12-27T00:30:00+01:00"
+      "timestamp": "2026-12-27T01:00:00+01:00"
     },
     {
       "station": "Köln",
@@ -47605,7 +47612,7 @@
       "low_threshold": 160,
       "crit_threshold": 100,
       "status": "ok",
-      "timestamp": "2026-12-27T00:30:00+01:00"
+      "timestamp": "2026-12-27T01:00:00+01:00"
     },
     {
       "station": "Duisburg-Ruhrort",
@@ -47613,7 +47620,7 @@
       "low_threshold": 250,
       "crit_threshold": 190,
       "status": "ok",
-      "timestamp": "2026-12-27T00:30:00+01:00"
+      "timestamp": "2026-12-27T01:00:00+01:00"
     }
   ]
 }
