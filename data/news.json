@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:27:57.875487+00:00",
+  "updated_at": "2026-12-27T19:59:41.413326+00:00",
   "count": 60,
   "items": [
     {
@@ -36,6 +36,17 @@
       ]
     },
     {
+      "id": "9ac884f50fb8",
+      "title": "CARREFOUR Cours Action CA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtZU5uaUhjMk1BUEU2R21SZlNmWVV0QV9MZ0hYZWNaR0VaOGNrWkxpMmNXYWtTYlB2OVlMSTMzZUk1UTV6QkpERFRrVnphQ3Bk?oc=5",
+      "published_at": "2026-12-24T13:02:03+00:00",
+      "ts": 1798117323,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "9b418fe01ab1",
       "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
@@ -62,17 +73,6 @@
       "title": "Euronext, Cours Action ENX, Bourse Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSaWVWMldtQ0xvTW9uMTZqclBVTkFia2RybHhVUEV3dVlpR082Y1JqN0lhUl9UT3doVzZaU09KTGVJUjMzcnFfM01aQ3JQLTNzUkE?oc=5",
-      "published_at": "2026-12-24T13:00:09+00:00",
-      "ts": 1798117209,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "e0ae423d11a3",
-      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
       "published_at": "2026-12-24T13:00:09+00:00",
       "ts": 1798117209,
       "tags": [
@@ -283,17 +283,6 @@
       ]
     },
     {
-      "id": "3f4e1ddbbb6c",
-      "title": "European FOB Dutch Mill Rapeseed Oil (Argus) Futures Margins",
-      "source": "CME Group",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVU1MMEJNWXdNbFF4VEZEaEtfMlVqRmJUVGNZSmtIam1LNHFyejJTUzdoamQ4czg1d3hRLWxhZUN4X1NsT3EybUZXeVMxbTlSdnU0eVpPZEZGc2IydV82SVduQUVZNDFBcGt2Wjg3ZzhYY1BfNWc4bXZHaEQ5bFd5ZkJRYkN3WG9tVXhoa1ZySDVvYkQzNjhVRVhRVjJRWjF5bERiVnRUSQ?oc=5",
-      "published_at": "2026-12-18T22:40:02+00:00",
-      "ts": 1797633602,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "4cb05ecfa8b0",
       "title": "Les cours du blé et du maïs progressent sur Euronext",
       "source": "La France Agricole",
@@ -407,12 +396,12 @@
       ]
     },
     {
-      "id": "10ddeb0da09e",
-      "title": "Reduction in canola production fails to move the market",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ0VRbWl2NVlxQVVmYjdMc2Q5REhZTk1mdU8ySlVHZEhmUUxDd1kzOVd6NmJoZTh0TkZ2U2szNTdwT1JncG1YWUU3Uk5OYlprR1FwY25kR0pGRlJVeVV1el9mQlJkZlFtU2Fyc2JfU3RzU09ER0FSLVFseDVSdHM1RUFsQnIwU1BlVnJ1a0EwQjFCd0U?oc=5",
-      "published_at": "2026-12-12T08:00:00+00:00",
-      "ts": 1797062400,
+      "id": "e3bca93516f3",
+      "title": "ICE Canola Futures Correcting Lower",
+      "source": "marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVHVNczh2emMzTUtWeUFIVEk0YUx6Tmt3UzhNUm9zNkFQUHRvUVFxZzlETkE2eEZkWXlRRTlxSEtNdnNzMmZsMGlSV04xRERJWDVnUVFKeldTaXJJUzFZYkVUOXdnU2FWcl9fM2RVZU9BNzFhVE5sV3pVdHNHNFFXNDhNWTVZTVZYSEdUdEFOTS1IQQ?oc=5",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "ts": 1796976000,
       "tags": [
         "COLZA"
       ]
@@ -452,17 +441,6 @@
       ]
     },
     {
-      "id": "08e923f069e7",
-      "title": "Canola Crush Growth Signals Stronger Domestic Processing Demand - RFD-TV",
-      "source": "RFD-TV",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ0JMb0ljbGVtblRXbDBUYXhHWGVsRkd1bEhzeXI3ZVdHZ2ZZQVU2ckgwbnRMWXRrUGoybFV6MGgxbHFoZnkybURjQnNlZ3pRVnNnLVRNRnM3VTRGM0NhVGo5dElYNFgwaVBkblJla19BdFRCRzIzOEg0eXlRMGoxbE5pT2ZPYUlzVEhIUWVR?oc=5",
-      "published_at": "2026-12-07T08:00:00+00:00",
-      "ts": 1796630400,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "3af63012c1cb",
       "title": "Les cours du blé et du maïs perdent du terrain sur Euronext",
       "source": "La France Agricole",
@@ -470,18 +448,6 @@
       "published_at": "2026-12-03T08:00:00+00:00",
       "ts": 1796284800,
       "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "61736af8667f",
-      "title": "Rapeseed market update: MATIF softens, physical prices stabilise",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYUZzUFVXNUxadnF0MEVQaXItMG9uWElwVXVjMWM4b3paYVQ1Z21nRkVYVEF0Tzk0aWNGczl6M3JoUThnNE9QMllRZ3o5Ny1Qc1JoSEVHN19aOW12NGdnN01JSTNfRDFySjFDWmw4ckNfWUc3dEUxeGJBUDdnT2Y0dllhS2RHTlMydThWdFVEaHl0cll2SHMzWVVDS1AyejVsRFgxdG1B?oc=5",
-      "published_at": "2026-11-23T08:00:00+00:00",
-      "ts": 1795420800,
-      "tags": [
-        "COLZA",
         "CÉRÉALES"
       ]
     },
@@ -544,12 +510,12 @@
       ]
     },
     {
-      "id": "228dd580673f",
-      "title": "EU rapeseed imports decline despite reduced harvest",
-      "source": "Oils & Fats International",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbzVXR0VvXzB5bmZKQjVuR1dMeXpWRDlVNHg0a24zdGkzNkRwNW02eUlLSU1zbmhSTkJRb1NRcnFtVjFsV2p2cDlfRDBGYmdndnVXSk5mSFRQSzFaTW1vRGZDLTFsSm44ZjdSZVRzYU9RYjVFM1pPRHpVVVJLeVRTdUVwZzJhclVWNXYzaw?oc=5",
-      "published_at": "2026-10-28T07:00:00+00:00",
-      "ts": 1793170800,
+      "id": "bc518884242c",
+      "title": "EU rapeseed import slowdown highlights shifting biofuel feedstock dynamics",
+      "source": "Biofuels International Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHAzNmliODJUR0E5ZUNUYk8tZjJ6dGY5UUtvWDJhQ1NvNTJXNDYxS3hmTUJWQWVqbEtxNjdwWGRGZmRGZXBqR1hQLWRCaGJHSlNmWDdvME16VlpfTENLWGFqTXFqU0daWWVkTDdheHBlU1cxYjMxdk9QbnZHblhfSjdJSmFwdU00VVNtbkhkN1F4RmsxQkE3VVFKOFVDVFpzWFpTTU1HT0JqZw?oc=5",
+      "published_at": "2026-10-19T07:00:00+00:00",
+      "ts": 1792393200,
       "tags": [
         "COLZA"
       ]
@@ -574,6 +540,17 @@
       "ts": 1791961200,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "954cd0b92655",
+      "title": "Final Canola Harvest Estimates",
+      "source": "Pullman Radio",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByWExvQ0tuYzc2SmZNdE83Qm5oaGFIMWk2Zzg4Xzc0WDVGd0t0VFJSblpTX1d6bEhfRUMtcWtZdmtlaGxyUWZjZll4TGtRZTg4eDJhdWZVX081Q1dLeEdQR2JIMzRudkU?oc=5",
+      "published_at": "2026-10-09T07:00:00+00:00",
+      "ts": 1791529200,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -672,6 +649,28 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlkwckl6dHRKdTVrNjRVeTFFVnJqNTJ3bDZWWHR2NGpleWk0VnhMVFdmc2V6dDJOcWx2blJLNjZ3YnhwM0lnTnJwWFF2WGMtQ2FOSGFMMUZqdFpLWWVDb1gtTHFFNXNCakRlakdfR09lc2k2OUJjZXVGMElYX2lZWWxYTWMzdXM0VW5RVUJUaWRoNTZkV2hGVnphcUZmUUNUOHRz?oc=5",
       "published_at": "2026-08-18T07:00:00+00:00",
       "ts": 1787036400,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "deac8d8ce612",
+      "title": "Indonesia’s transition to B50 biodiesel mandate projected to raise…",
+      "source": "Oils & Fats International",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMEZELTJMVElvSzNZbHJ1Q283dllON1ZDbkVlTXhHTXF5MHU1OVdQZTZ6MkwyYVpsa24yYWpsSDBSYTAxS19UWFlCamFZcC1idWljS3dBdEozQkxkdlIyTkdWRXZpMlhLMnlUVzlUeHk2ZTBEaEpHamJiRDg2ZXBRd0Y4a2RoaXJzMlZ1NTdXb0pDNXRZRlY1YnVXUlQ0aUoxZzQ2QXhRSzdsNHAzWjNyNUJpb2RJNE9Jd2E3MWY2SUQ2VVYwM3hETHliQzNCcDlTdFJCTG5lZlNlRzE4YS1wWXVrajZLa1lobUE?oc=5",
+      "published_at": "2026-08-18T07:00:00+00:00",
+      "ts": 1787036400,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
+    {
+      "id": "b7fb1990bfe7",
+      "title": "Canola Futures Chart & Price — ICEUS:RS1!",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTGVFRW9uRFZCcy1PR2IwTUZxdUJ2NlBxM3Jmb1NFQlhza0xNZk1ocFRHcWVDOGtnTmp2MmJWRlJ4T25SZnZyeU1iUUpJcTNEYnRwMHZub3VOOUU?oc=5",
+      "published_at": "2026-08-17T07:00:00+00:00",
+      "ts": 1786950000,
       "tags": [
         "COLZA"
       ]
