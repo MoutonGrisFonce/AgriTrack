@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T04:21:32.514842+00:00",
+  "updated_at": "2026-12-27T05:14:05.391974+00:00",
   "count": 60,
   "items": [
     {
@@ -534,17 +534,6 @@
       ]
     },
     {
-      "id": "7e1914f2cbfe",
-      "title": "Grain Markets Mixed as Traders Await USDA Stocks Report",
-      "source": "Farms.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT1JUWWNwWlhpYkNORFVONVBWMzVUdWdQeHJaal9ZWmFxSXFYMkVZYTNCVk9wbENla3pVQ1JQalhBTjZNYU9NeG00Zmpfdk44ZElZbTdJUXQyRG53U1kwbm9Zb1ZjTXVtSl93blVvR3AzNllpR1B6dmVsUnR4cXBJcTBDN29jVGk2QW1oWVhzYi1yZUl6Y3lhWmdmVFVnY013Z3U0?oc=5",
-      "published_at": "2026-09-28T07:00:00+00:00",
-      "ts": 1790578800,
-      "tags": [
-        "MACRO"
-      ]
-    },
-    {
       "id": "7adb3d2e113b",
       "title": "Grains End Lower Post-WASDE: Is the Rally Over?",
       "source": "AgWeb",
@@ -675,6 +664,17 @@
       "ts": 1786518000,
       "tags": [
         "CÉRÉALES",
+        "MACRO"
+      ]
+    },
+    {
+      "id": "3476523b66ff",
+      "title": "USDA Report Looms as Grain Markets Brace for a Volatile Yield Surprise",
+      "source": "AgroLatam",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGxXbng4RDg3bUFYQW9nLXhONFNKbzY2NDBmTUdNYUFHSjA2TVV3U2pIS0l6OW5TU3d6TmRsWWZOWkRfZFlQS3BLakJIQWYxcTc3TXNRdnBnM0dfeGFqa05oVzFfSF94Q0NTNHdVY2FxZTdQbWZmd1BiVVY2VE5yLVAzdnNzVktBLW1hc2V4c0o?oc=5",
+      "published_at": "2026-08-12T07:00:00+00:00",
+      "ts": 1786518000,
+      "tags": [
         "MACRO"
       ]
     }
