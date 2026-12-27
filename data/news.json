@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T07:37:28.457632+00:00",
+  "updated_at": "2026-12-27T08:23:10.706602+00:00",
   "count": 60,
   "items": [
     {
@@ -144,6 +144,17 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVm56RWZwNlg0YVZKNzdXM1ptVU44QlVGanhXMktVVS1Jcnl3UDYzRnN2WmV6RFVwZVhtOVQ4UWgydHJVTWRnYTFIZHJLUGdoRzV0Rlg0cmx2a0hpTVZqcldsQ2szcVlJWV9kSXU2Nl9nNTBxdFpfLTEtNXpjVWNKSXZXelQyTUFrcVY2NHd6ai1ELXhGeHJpM2Qwa3U?oc=5",
       "published_at": "2026-12-24T02:16:34+00:00",
       "ts": 1798078594,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "bda379302738",
+      "title": "ICE Closing Review: Canola turns positive",
+      "source": "Canadian Cattlemen",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVEFZNHdudkwzb2VseU5JZWJ2TzI1NVA4NlJWZTVFR3dVd21NeE1nWjZOcWlQcXZPTWhDLTk0YXR2RzFuVTdhTG1yZXdoNEd0VzE5ZXpuZWZ3MEdHT1MzekNjd1Q4ZkhsTWdtU3B4N29CSk9zSzFrWGZkSFFvNnNZUnF3UHNGVVFlM3NyenVjWFRsZw?oc=5",
+      "published_at": "2026-12-23T21:03:37+00:00",
+      "ts": 1798059817,
       "tags": [
         "COLZA"
       ]
@@ -432,6 +443,17 @@
       ]
     },
     {
+      "id": "51f1577e1237",
+      "title": "Canola futures stronger Friday morning",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ3lrT2JnY3d6WHJmLTliQmMyUmJUbDk2NWFJVHFkWTRYMW1UMzNfYjgwb2cwNkR2VTJPbUtCQWUwRDNvcHhkNXVYUWcwSllGTGdPY1NCbjZUbHhVTTdhTFlsTFRjYVFpTFRmNFN3YTJkVEZaQzFZRXpIcXhEV2VuWGN6cEo?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "ts": 1796889600,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "5be3bf5e02f0",
       "title": "ICE canola futures edge up as weaker Canadian dollar lends support",
       "source": "Investing.com",
@@ -451,17 +473,6 @@
       "ts": 1796803200,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "54b2b5d2668e",
-      "title": "Canola futures correcting higher Tuesday morning",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkxZMGhDWk9KeVJTbWtiOVJUdGo1Z2ZxYWZGYXlXVHlwRm1Da2QyQ2xNajZSeklCNFl1NTZvWU1YV18ySU8yT0RHcnFBRGxJamJPVGFKMnV5cUI2c3F1S09KanpUd1VfWmJqYVJXem4tLW9JR3JWd0RIY29hN0dYQVdTejZCMjJlRkFzZVdYcnRJZw?oc=5",
-      "published_at": "2026-12-08T08:00:00+00:00",
-      "ts": 1796716800,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -520,6 +531,17 @@
       "tags": [
         "BIODIESEL",
         "MACRO"
+      ]
+    },
+    {
+      "id": "bc518884242c",
+      "title": "EU rapeseed import slowdown highlights shifting biofuel feedstock dynamics",
+      "source": "Biofuels International Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHAzNmliODJUR0E5ZUNUYk8tZjJ6dGY5UUtvWDJhQ1NvNTJXNDYxS3hmTUJWQWVqbEtxNjdwWGRGZmRGZXBqR1hQLWRCaGJHSlNmWDdvME16VlpfTENLWGFqTXFqU0daWWVkTDdheHBlU1cxYjMxdk9QbnZHblhfSjdJSmFwdU00VVNtbkhkN1F4RmsxQkE3VVFKOFVDVFpzWFpTTU1HT0JqZw?oc=5",
+      "published_at": "2026-10-19T07:00:00+00:00",
+      "ts": 1792393200,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -653,28 +675,6 @@
       "ts": 1787036400,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "b7fb1990bfe7",
-      "title": "Canola Futures Chart & Price — ICEUS:RS1!",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTGVFRW9uRFZCcy1PR2IwTUZxdUJ2NlBxM3Jmb1NFQlhza0xNZk1ocFRHcWVDOGtnTmp2MmJWRlJ4T25SZnZyeU1iUUpJcTNEYnRwMHZub3VOOUU?oc=5",
-      "published_at": "2026-08-17T07:00:00+00:00",
-      "ts": 1786950000,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "a24fcf89b7a4",
-      "title": "This is how the Celts lived and ate 2000 years ago before the Romans arrived: cereals and wild fruits, but no legumes",
-      "source": "La Brújula Verde",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdWdkTU1YSFA5VHZNdHIzb0NrUmp1aTNTZHdINnp0dGxwTE53WjRhb2tsMW90aFBiN01pQzgydEtCX0FTaTFrSjF5NTBVOEtER20xbkg4R3BoZUpJUW1meEVpalpKNGNHWnhXQi1GemVCYzJiTWNGNnpaZEcyRlNiWUZVRkwzZUNkZ1UzZ19uYnBmSVJaWlVmOUsxSV9HWjJzSjVBVUV6dGNDT0puVnczSXQ2bHBrdlRKaE9xN2tObWxJS2xZMnBRRjNjQndaeHJYaG15U3p5X1dxeFV6ZnR4UWpjRUVHb1VOcmd2dG9WUQ?oc=5",
-      "published_at": "2026-08-12T07:00:00+00:00",
-      "ts": 1786518000,
-      "tags": [
-        "LOGISTIQUE"
       ]
     }
   ]
