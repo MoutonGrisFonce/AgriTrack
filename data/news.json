@@ -1,7 +1,30 @@
 {
-  "updated_at": "2026-12-28T14:25:31.493710+00:00",
+  "updated_at": "2026-12-28T15:13:47.212370+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "3e2e6b7d733f",
+      "title": "Le colza Euronext perd du terrain - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU3dlZGgzeTh2WnpuUHNNSy1TU215YWpPaHktUE9SR29PZm9LODY0aHhPa1JxUklMWWxzRTBYYjhvVVVzQ3NGUTJqYV9rS3JjMnNPb1lPVGlWZ3lUbjZQQXUwb0RwWU9KaVUxS2FlV3BsOHpZd2pqbzI5WDZjYlRqTmZvSkdPbkFOSmRoTnlybUhsT2pzN3ZGUzE3djFzMDAx0gGmAUFVX3lxTE5MMjNGaTFxS0xBQzhhVWk4MEYxa3RJMThzRFRfckxvdXBtaGZLUXE2Z1JsMVJza24zV3plVllyci1RMnNDV2VNWHdXV0hSLVc2aTVJQ3QxSEJBaE1maHEwa1E0bmw4WVEzWWg4OWpuc2tIYzJiLXlNN1pPMi1GVkZmMFlVb01VSXpFRjZoZkZaa005ZURiSjdieE9tY0JhRUlYU1VzMFE?oc=5",
+      "published_at": "2026-12-28T13:30:00+00:00",
+      "ts": 1798464600,
+      "tags": [
+        "COLZA",
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "d0a8919ae77e",
+      "title": "Le blé Euronext démarre la semaine dans le rouge - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOVBiUkhGTDBPSVBpMDVWY0R0ZExFUFhJS2VWYkVwLXVsc1lkTEJlQnB0Wk1qcUZKd0RSVmRIZEZndzNzWm14NTZqekc5LW45MjFmZ0hQZkFKN3FpMF9LVkc2WGJLMkRSUktEdkNHdjhBSmJSdWFBT25panZHbW90am5hQnBZOF94QVNhZUt0RXBHTXdXSU5FcDIzc9IBoAFBVV95cUxPUWZTbkt2TWp0SGFSanJ6LWFxZVVIWmV3MERpSFNqNFZUVG5TM19yNGUtSTUyNi1QV1BLWEZLV3hEUjFCZDdMX0pOV21XVUZYZ2RCU09UN1BxNlJaT2tCcGZlSUxQNWppcTJ5cGtmTVlqOE9wc0xwWmxxaWVVb3lQQk1IcGJMREJaYWJCRlRGYWxzeWR6SXRpZ2xoeFJiT2s5?oc=5",
+      "published_at": "2026-12-28T13:00:00+00:00",
+      "ts": 1798462800,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "02dd3a57b8aa",
       "title": "Repli des cours du colza sur Euronext",
@@ -92,6 +115,29 @@
       ]
     },
     {
+      "id": "22cecf7f3e8b",
+      "title": "Indonesia To Scrap Palm Oil Export Levies For EU Shipment Under 2027 Trade Agreement",
+      "source": "BusinessToday Malaysia",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdHVCUWNiMXNQQTZiRkFZcXJFcUlUWTRvb05rSFRCSURfMi1RcldCTlFzSWlUa185OHRNYkZjLXZ3X0plSEpGTlNCSE1UVld4RUNwa1U3cDJ4M2QzUkJXLUFpT28taDZfc3JqaEhvRVkwZkJHcTFVRjhOQWtWbjBwS2o5a0xNcmVWWWZaVXUzV295TVQtY3l3R1hoS0FVVjY4ZEJfWWhnYU9uQ0YySGp4cmpNX1VuU2sxTGFHNHhHNTFUc1V2bzdkRQ?oc=5",
+      "published_at": "2026-12-26T04:59:03+00:00",
+      "ts": 1798261143,
+      "tags": [
+        "BIODIESEL",
+        "MACRO"
+      ]
+    },
+    {
+      "id": "c51672992560",
+      "title": "Trump Biofuel Goals Hit Reality as US Plants Lag",
+      "source": "EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOXdKWlRyZlBnV1lhTE1KSlZDR2x0Vl9mWi1ObXJvNzBHeXZudkpIcVNPM3dvaDJEdHhoTkVpWWI5S2k0NXhjc0hCYzhPT3Vocy05TG5nTDhiQ202WlhnTncxVmgtZHMxTHdiZHN1N01OM0RPQTh1WHZZUUplZVFaS1dVaW0zN1U?oc=5",
+      "published_at": "2026-12-25T14:53:54+00:00",
+      "ts": 1798210434,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
+    {
       "id": "58a13c1965ac",
       "title": "Marché des oléagineux du 24 et 25 décembre 2026 : Les prix du soja et du colza ont cédé du terrain avant Noël, tandis que les huiles végétales se sont raffermies",
       "source": "Réussir",
@@ -114,38 +160,14 @@
       ]
     },
     {
-      "id": "9ac884f50fb8",
-      "title": "CARREFOUR Cours Action CA, Cotation Bourse Euronext Paris",
+      "id": "64ecbc07a0b3",
+      "title": "SPIE Cours Action SPIE, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtZU5uaUhjMk1BUEU2R21SZlNmWVV0QV9MZ0hYZWNaR0VaOGNrWkxpMmNXYWtTYlB2OVlMSTMzZUk1UTV6QkpERFRrVnphQ3Bk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50ZFV1eTg5ZHI2TEllWU5KY3d4ZVBQUnF6aG5iaGxSQkdmUXU2azBRUVQ0MFFreVhYR1VSbkhCX3B6a2lka3NLcWlIX1E5LVRmOFlv?oc=5",
       "published_at": "2026-12-25T08:00:00+00:00",
       "ts": 1798185600,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "5490c25a7ffe",
-      "title": "ARCELORMITTAL Cours Action MT, Cotation Bourse Euronext Amsterdam",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZR1doelFQQkEzcXg4QzhWY01xSHBkcnZOVmx6NTk1UFFYV3MyeUlkZHVOZ1FkajdfanMxYkI3VzlqenprU0ZlRGNrUWRuZER0?oc=5",
-      "published_at": "2026-12-25T08:00:00+00:00",
-      "ts": 1798185600,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "14a38835b3b9",
-      "title": "Marché des oléagineux du 23 décembre 2026 – Nette reprise des cours du soja sur le CBOT, suivie par le colza sur Euronext",
-      "source": "Réussir",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV2pqMFMxaGgySlNUZzJqc2pMTmpuWHZITWNlMUVmSW1BdUQ1VURqdFZFX1ItXzd6cFBmUXpvc0h6NWpkUTdQbThpNVdwZnZrZHN4aGgxOWZyMzBsSTI5dWZNcU1aT2tOSUlBZF9NZUZZTEY4WWNLd2dPM2p3UHlRM0tmQkdia1I1V1d5Yzc3RVFOX3dSNFNlWE14cDZPcWlhaTFPc0NiNTR2R19zR3JROW5vOV94cDNF?oc=5",
-      "published_at": "2026-12-24T09:28:51+00:00",
-      "ts": 1798104531,
-      "tags": [
-        "COLZA",
-        "CÉRÉALES",
-        "MACRO"
       ]
     },
     {
@@ -281,17 +303,6 @@
       "ts": 1797858132,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "160f04853712",
-      "title": "Europe keeps burning more palm oil in its diesel cars and trucks",
-      "source": "www.transportenvironment.org",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV0t3a1N2Ri0zRnBCM0E0YTE5Zmdld0ZxN2JGT0xTNkpFMGtUblhxUEstOFh0d3pEM2d0eUFoWWR0Q29HY21BYmtZZ0J5UnJ5TWFneGVtRV9sdHVCNjRhUWtLM2VackhFczNfNGxDWFZpeS1RNXIwUWZCdmxoVzhEMDM4LTZSeEFnZ3p6dUtyRFdScW10UmhaRWhpZjB3b2NxWWl1QmVtcWt6Y2c?oc=5",
-      "published_at": "2026-12-21T08:00:00+00:00",
-      "ts": 1797840000,
-      "tags": [
-        "BIODIESEL"
       ]
     },
     {
@@ -607,17 +618,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByWExvQ0tuYzc2SmZNdE83Qm5oaGFIMWk2Zzg4Xzc0WDVGd0t0VFJSblpTX1d6bEhfRUMtcWtZdmtlaGxyUWZjZll4TGtRZTg4eDJhdWZVX081Q1dLeEdQR2JIMzRudkU?oc=5",
       "published_at": "2026-10-09T07:00:00+00:00",
       "ts": 1791529200,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "2ac4b2a77d9a",
-      "title": "Harvest 2026 Update",
-      "source": "SK Oilseeds",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJWXh4WHd1UWRnTW9nMTJjZUlfRi01ZC1kZjdoc1M5RHUwNTdCbWtGVXNidkM4UWlQaXZpYVF1bHk5M1RTcHUwaTJ2N2VoOGVRV2c3U2FVQ3M?oc=5",
-      "published_at": "2026-09-28T07:00:00+00:00",
-      "ts": 1790578800,
       "tags": [
         "COLZA"
       ]
