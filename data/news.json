@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-28T09:47:53.045416+00:00",
+  "updated_at": "2026-12-28T10:42:23.499421+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "1c209b468d9e",
+      "title": "Rapeseed Prices Steady in Canada, 28 Dec 2026",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSVRFelJVT0tESzNiblRNV0dlQlR3YW1UUk5uYlZuT1FRR2t4c296OEE4b2JHU19lUW1reUh1MFFWSzZRZ0VnQ0NIV3NXd2NZdV85MExYTl9OMVAxY2NhT3J1cGgxRVNXOVBiRDVNY0c0ZmtQdEVpR1o0aWpOdTZnZVB0RmoyN3VnaHI5QmI5aEh3b0RLaHJqZ1Q0UGotOGFHLWZUT3czNA?oc=5",
+      "published_at": "2026-12-28T10:04:35+00:00",
+      "ts": 1798452275,
+      "tags": [
+        "COLZA"
+      ]
+    },
     {
       "id": "47568759d4d9",
       "title": "Canada surpasses annual canola crush record in 11 months",
@@ -25,6 +36,50 @@
       ]
     },
     {
+      "id": "8e1358f9d8a0",
+      "title": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZGRqT0RwNDhIdzJYcEN1XzdPa3VfRzlGcmI0OGlhOHk3aVJjdUU5aDE3NUVJS0g5aUdHR3dCaTQtSW9xeVFLUFZCcHVNVkRY?oc=5",
+      "published_at": "2026-12-26T08:00:00+00:00",
+      "ts": 1798272000,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "c97a1e0d09f2",
+      "title": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
+      "published_at": "2026-12-26T08:00:00+00:00",
+      "ts": 1798272000,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "bcfe45a2f3ed",
+      "title": "PERNOD RICARD Cours Action RI, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4ta1FZdnY5UVUzYUVtX2hTeFJrVEtVcjlFVTl4MVVwQjA0REFoWk9GdjQwQi1vOXRBVTVLSDZXOW12d1RXR0Z3WXNEV0c0WUxO?oc=5",
+      "published_at": "2026-12-26T08:00:00+00:00",
+      "ts": 1798272000,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "4d4ab44df43b",
+      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
+      "published_at": "2026-12-26T06:30:00+00:00",
+      "ts": 1798266600,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "58a13c1965ac",
       "title": "Marché des oléagineux du 24 et 25 décembre 2026 : Les prix du soja et du colza ont cédé du terrain avant Noël, tandis que les huiles végétales se sont raffermies",
       "source": "Réussir",
@@ -36,23 +91,23 @@
       ]
     },
     {
-      "id": "f2d16cd13f44",
-      "title": "Action Euronext N.V. | Cours ENX Bourse Euronext Paris",
-      "source": "Zonebourse",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmYmktMHd5WnRfMUR4LWVKQlRWLUNyTE5DWFE2NkFWY1c5b2lnY1d2WFYyUUNtYUhDUjZwekhkeE9aLWNsTEljbnM4TG9fVTN4aEZUWnY5QTN3NEVuMmJhbUtIY3p5bVRqUUg1Q3NHOA?oc=5",
-      "published_at": "2026-12-24T13:20:00+00:00",
-      "ts": 1798118400,
+      "id": "59c3dfa52a8e",
+      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
+      "published_at": "2026-12-25T08:00:00+00:00",
+      "ts": 1798185600,
       "tags": [
         "CÉRÉALES"
       ]
     },
     {
-      "id": "59c3dfa52a8e",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
+      "id": "9b418fe01ab1",
+      "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published_at": "2026-12-24T13:04:43+00:00",
-      "ts": 1798117483,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
+      "published_at": "2026-12-25T08:00:00+00:00",
+      "ts": 1798185600,
       "tags": [
         "CÉRÉALES"
       ]
@@ -69,67 +124,12 @@
       ]
     },
     {
-      "id": "9b418fe01ab1",
-      "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
-      "published_at": "2026-12-24T13:00:16+00:00",
-      "ts": 1798117216,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "04cbde0e1503",
-      "title": "SOITEC Cours Action SOI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Bb1F0eERTU2FjdlYzeVZySm1sNkJyUW9PdzhwdThleXZXTTdLUVB6RnpTOFM4QnFfbW5VRDBFQ2NIUzIzM0QzTnExYzNETEF5ZXc?oc=5",
-      "published_at": "2026-12-24T13:00:10+00:00",
-      "ts": 1798117210,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "d31ebf8a2391",
       "title": "Euronext, Cours Action ENX, Bourse Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSaWVWMldtQ0xvTW9uMTZqclBVTkFia2RybHhVUEV3dVlpR082Y1JqN0lhUl9UT3doVzZaU09KTGVJUjMzcnFfM01aQ3JQLTNzUkE?oc=5",
       "published_at": "2026-12-24T13:00:09+00:00",
       "ts": 1798117209,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "e0ae423d11a3",
-      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
-      "published_at": "2026-12-24T13:00:09+00:00",
-      "ts": 1798117209,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "64ecbc07a0b3",
-      "title": "SPIE Cours Action SPIE, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50ZFV1eTg5ZHI2TEllWU5KY3d4ZVBQUnF6aG5iaGxSQkdmUXU2azBRUVQ0MFFreVhYR1VSbkhCX3B6a2lka3NLcWlIX1E5LVRmOFlv?oc=5",
-      "published_at": "2026-12-24T13:00:04+00:00",
-      "ts": 1798117204,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "a89f8b7ffdb1",
-      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
-      "published_at": "2026-12-24T13:00:03+00:00",
-      "ts": 1798117203,
       "tags": [
         "CÉRÉALES"
       ]
@@ -145,6 +145,17 @@
         "COLZA",
         "CÉRÉALES",
         "MACRO"
+      ]
+    },
+    {
+      "id": "e0ae423d11a3",
+      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
+      "published_at": "2026-12-24T08:00:00+00:00",
+      "ts": 1798099200,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -239,7 +250,7 @@
     {
       "id": "0a09c9e49c7b",
       "title": "Marché des oléagineux du 21 décembre 2026 – Les cours du soja sur le CBOT et du colza sur Euronext en très nette hausse",
-      "source": "Réussir",
+      "source": "reussir.fr",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORnBXemdQbjJpbGxoVUxrMHdoSU1EYUZKN2IyUFB6RDhUMEFwTnBWbE5LUERBbEJlbFplVUN5ZHJ0NDFVTWZSTWlGNW5DNzZNaF9JcjZzTlFqNzZtd3UwUEVHVUtSQUFOU3Voc3RXTHUzYVNPRkRSenN4MXJDTTIxVGNISkhtZF9NUHlIQlBhbmlOcUF5aWx1U0YwMGdVdWk0TTI4SmtreEZYVVhoM19HQXBvT19FdWFMcWNR?oc=5",
       "published_at": "2026-12-22T07:52:09+00:00",
       "ts": 1797925929,
@@ -542,17 +553,6 @@
       "tags": [
         "BIODIESEL",
         "MACRO"
-      ]
-    },
-    {
-      "id": "bc518884242c",
-      "title": "EU rapeseed import slowdown highlights shifting biofuel feedstock dynamics",
-      "source": "Biofuels International Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHAzNmliODJUR0E5ZUNUYk8tZjJ6dGY5UUtvWDJhQ1NvNTJXNDYxS3hmTUJWQWVqbEtxNjdwWGRGZmRGZXBqR1hQLWRCaGJHSlNmWDdvME16VlpfTENLWGFqTXFqU0daWWVkTDdheHBlU1cxYjMxdk9QbnZHblhfSjdJSmFwdU00VVNtbkhkN1F4RmsxQkE3VVFKOFVDVFpzWFpTTU1HT0JqZw?oc=5",
-      "published_at": "2026-10-19T07:00:00+00:00",
-      "ts": 1792393200,
-      "tags": [
-        "COLZA"
       ]
     },
     {
