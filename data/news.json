@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T21:45:25.424506+00:00",
+  "updated_at": "2026-12-28T22:23:11.249373+00:00",
   "count": 60,
   "items": [
     {
@@ -314,18 +314,6 @@
       ]
     },
     {
-      "id": "e3c5af96abe0",
-      "title": "Brazil Soybean Oil Basis Pressure Is a Biodiesel Timing Story",
-      "source": "www.stonex.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSHRUYmVXLWlrWWlOZnBHckJ6UGhmS3lRanllOXl2WTJZN0Fhci1CTVh2bXkwR0wtR3JEUkpwODNVQXBDNG1iSF82al9wUHVSdlNtUVotamNsczcwd3FCRTVpVTd6b2E3SDVLazF4N1hub2N3ei1fc2FxXzg2UFFJR1kzX19ianh0aUZiOHctRFlvRTlUdmpCLW9SU18teWZVTHc?oc=5",
-      "published_at": "2026-12-17T10:28:12+00:00",
-      "ts": 1797503292,
-      "tags": [
-        "BIODIESEL",
-        "MACRO"
-      ]
-    },
-    {
       "id": "5ce7b314e952",
       "title": "Les prix du blé et du maïs évoluent peu sur Euronext",
       "source": "La France Agricole",
@@ -345,17 +333,6 @@
       "ts": 1797329267,
       "tags": [
         "MACRO"
-      ]
-    },
-    {
-      "id": "c4a7d76e74b9",
-      "title": "Marché des céréales de 14 décembre 2026 – Le blé résiste sur Euronext, le maïs sous pression",
-      "source": "reussir.fr",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa1RhTGU1c0xobmNaQUxOcG0yWGgtU2JyekhlUTVNWkVaaWlTTXpvOFBzTzBLNElfSXZsVUtFUkFXLS1zNVVnTWxFd1BENjZEaHJnSjBNTHlFUlliQkZfdnBhT2V5cnZBYlZaaGdWY2VJNDkxamVrQjB6YXZucE90SklVVmxmd0VpSW9oQ2h6Q29kWUJ1YmFRWVJ4OXRjNWVFM0JpT2NvVkMzYkJXQWE5LUZQc2xvazg1SEYyMDhB?oc=5",
-      "published_at": "2026-12-15T07:40:51+00:00",
-      "ts": 1797320451,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -439,17 +416,6 @@
       ]
     },
     {
-      "id": "2926c0ec61c0",
-      "title": "Les cours du blé et du maïs à contrecourant sur Euronext",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSG1PRXR4SVdqY2c0dmpRUmlzSGl1WVlneUdHd2d3OVE2eXhFY0tFTms3MC1Hd2w2VkR4cDQ0VzlSU1N2X3FjQjlHNERHUFo0eEFQNHpfWVU2cnZQOU1oLTNpNmpwakx3Wm5CbjVlZE9LZTBCU3RwRS03NUo0VWo4SUlDZGNJZTc2ZlJ3SFpkMVVSY0VpT2YwdUYxVnpualdYUk9pNHJuS3pjWjNYTl9UX2dyTDlFVDF3NHZBcHVGSdIBxAFBVV95cUxOQ1hTWnRXVFBuSEpIMU1xcXFVM18yS1ZyM09PWXplckZUVnBTTzdoRUZiQWFtS3pJU3lGWHJXZGtXeTV5dVN4djgxTnRkT0t3UTJZRERhMk9VRkdLS1pOU0Z2Slk4OVBsRG5ETDNqeTkyaTJZYjhlclduS2NSV2wtWHNsS0FERHlScFpfVFVtZ1lSN0hJS05DRTh6YXFTamVwVk5vbjJzaU9uYkZFNlI3R2pjTEd4SmN5SmZid290bWN4Q2VW?oc=5",
-      "published_at": "2026-12-09T08:00:00+00:00",
-      "ts": 1796803200,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "08e923f069e7",
       "title": "Canola Crush Growth Signals Stronger Domestic Processing Demand - RFD-TV",
       "source": "RFD-TV",
@@ -495,6 +461,18 @@
       ]
     },
     {
+      "id": "05c15f2d9bc1",
+      "title": "L'USDA ressere les stocks de maïs américain et fait monter les prix - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR3Bvd3M3aTBuY09WSm9kYXhLYlhDX2JQYXV6cWp0aUg0cS1qdUl5SmVMZHFveGNleHBiRVI1My1ETVcxelNaNm1XZktXS2tyVHhPYm1IWmhrV1VhTjZTZE84OFBJYVc1cjR5Z1ZCUU5nay1PZHZvZHBlU2FGX241YkNvaHlKSm94SnBIMnBJSklpYTRiU3k0UnBCT1dBLWZVNjlKaFpGZHBodTlGWlhz0gG0AUFVX3lxTFBGSnBGdXpBaTBoLXJvLW5XNHFfbUpzclJqYnBsaTJoS0otV3A2VFRwcy1IUkhJUS11bklic0hoRWhKbW9WZmZZaWprck5EWDBMZllwQUF0UUtHUXZKeGFBSkdtbV9Cb21qYUVjVThfMW9HZTBia1FOSjhYX3JlczJZdTQyaHFfc1FJajJ2S20zNjhTcTRNbU5KaGxyNEdYN08xZ0xkVHZjMDVQRXI3dThCLURUcA?oc=5",
+      "published_at": "2026-11-11T08:00:00+00:00",
+      "ts": 1794384000,
+      "tags": [
+        "CÉRÉALES",
+        "MACRO"
+      ]
+    },
+    {
       "id": "06b4f18b7cd1",
       "title": "Wheat Market: Euronext Above EUR 230/t, Black Sea Talks, WASDE Impact",
       "source": "CMB News",
@@ -504,6 +482,17 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
+      ]
+    },
+    {
+      "id": "ff9a1f7f8441",
+      "title": "Maïs, l'épi de la discorde",
+      "source": "Plein Champ",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFU1ZNQnFld1A1d3hHZHFjZTRVbnNGUlk1WHh4Q01ySU5iRER5U3VpTFotS2tESk4yVmxDVV9DNkdENHlEemp5UW5PbmV1TzJBWmoxcjdzSlVVVXpiYVVxbFpVWUxZTjljSnV4UEhNbnk?oc=5",
+      "published_at": "2026-11-06T08:00:00+00:00",
+      "ts": 1793952000,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -527,6 +516,17 @@
       "ts": 1792047600,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "f7ae0a8465dd",
+      "title": "Little League® Europe and Africa Region Director, Beata Kaszuba-Baker, Inducted into Arizona State University Athletics Hall of Fame",
+      "source": "Little League",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZ2NnUy1ScElJaEpDOVBZTHRqTEZMVlpGRlRuY2x1cUtzZjdlZWFidDh3cUk3Zkp2UDg5bGdUbzRlUXJEZV80dnRlcW9ZdmJlREFSaExaUF9ZTkJ4REZYSkhRVi1HbzY1NFEwemF3cTQwZGkzMDdaT2lyRjU2N0JtWHNmN2J4VUZHSldIc09uUkJJZF9pdW5pTU8wQ0RFYkhFenBlRnBwZ0VzWHhwdkhrV1dNT3c0UjNIRXVXRmRCN2QzdTY1cTFsZHJqeThXQlR0SkozMUVHX0RUOGd2czZiczdkV3NobG5aeUdDaFJxUXhHZ1BJNXlv?oc=5",
+      "published_at": "2026-10-12T07:00:00+00:00",
+      "ts": 1791788400,
+      "tags": [
+        "BIODIESEL"
       ]
     },
     {
