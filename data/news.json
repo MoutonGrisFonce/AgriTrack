@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T05:17:36.898391+00:00",
+  "updated_at": "2026-12-28T06:24:20.309182+00:00",
   "count": 60,
   "items": [
     {
@@ -155,17 +155,6 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVm56RWZwNlg0YVZKNzdXM1ptVU44QlVGanhXMktVVS1Jcnl3UDYzRnN2WmV6RFVwZVhtOVQ4UWgydHJVTWRnYTFIZHJLUGdoRzV0Rlg0cmx2a0hpTVZqcldsQ2szcVlJWV9kSXU2Nl9nNTBxdFpfLTEtNXpjVWNKSXZXelQyTUFrcVY2NHd6ai1ELXhGeHJpM2Qwa3U?oc=5",
       "published_at": "2026-12-24T02:16:34+00:00",
       "ts": 1798078594,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "bda379302738",
-      "title": "ICE Closing Review: Canola turns positive",
-      "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVEFZNHdudkwzb2VseU5JZWJ2TzI1NVA4NlJWZTVFR3dVd21NeE1nWjZOcWlQcXZPTWhDLTk0YXR2RzFuVTdhTG1yZXdoNEd0VzE5ZXpuZWZ3MEdHT1MzekNjd1Q4ZkhsTWdtU3B4N29CSk9zSzFrWGZkSFFvNnNZUnF3UHNGVVFlM3NyenVjWFRsZw?oc=5",
-      "published_at": "2026-12-23T21:03:37+00:00",
-      "ts": 1798059817,
       "tags": [
         "COLZA"
       ]
@@ -674,6 +663,17 @@
       "ts": 1787036400,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "b7fb1990bfe7",
+      "title": "Canola Futures Chart & Price — ICEUS:RS1!",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTGVFRW9uRFZCcy1PR2IwTUZxdUJ2NlBxM3Jmb1NFQlhza0xNZk1ocFRHcWVDOGtnTmp2MmJWRlJ4T25SZnZyeU1iUUpJcTNEYnRwMHZub3VOOUU?oc=5",
+      "published_at": "2026-08-17T07:00:00+00:00",
+      "ts": 1786950000,
+      "tags": [
+        "COLZA"
       ]
     }
   ]
