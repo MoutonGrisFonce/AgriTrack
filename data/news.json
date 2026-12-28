@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T04:12:06.201055+00:00",
+  "updated_at": "2026-12-28T05:17:36.898391+00:00",
   "count": 60,
   "items": [
     {
@@ -226,18 +226,6 @@
       ]
     },
     {
-      "id": "315bb792774c",
-      "title": "Prix du maïs en baisse au Brésil, 22 déc. 2026",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPai1WZWJFNkduYVJmY0ZtSlZ6Z0dpSmdlclJXb3M3S2ozSEJ6VGQwN2gzUDFCMFlKVTJjR1pqZERzTVBOSjY0M0daamtVYmRNVy1RcXhVcHRYbktPb0RYUkZYRm9tYW94c3A3amxtdFoxbDRkLTJpNDNWZVVEZllFTWZOZGIyS1gzel9GQ2xxS1VFUjM2Zk5XZERqZ0tPQ016MVR4cUg1dGFON04wUVowUy0zVWpvSlVVa085dWNvR2k?oc=5",
-      "published_at": "2026-12-22T18:05:34+00:00",
-      "ts": 1797962734,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
       "id": "c6209f8a6b14",
       "title": "Le blé évolue avec prudence sur Euronext - Terre-net",
       "source": "Terre-net",
@@ -451,6 +439,17 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
+      ]
+    },
+    {
+      "id": "8e6da10d4536",
+      "title": "Le blé tente de rebondir sur Euronext - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa0E4Nkd2eWcyUUZUQ2dIS0R2Q1RGeDNsb201bU9HRmNMNVowZUlSQWpPTU01VTNvaHpUTXhxSlB4YWZ4dDFoTW1ONERTQ0lsQ09WXzFPNW9ZNmdFRFpFSFFYVm9uWW53aldLODRDMlJHOFdObjJwRnZidWRpRlNqM1NxX2UyWGNiQ1lRSzFuWDNDTTRWRERV0gGcAUFVX3lxTE80Q1d3T3Z5YWpaTXhCRTc3SHczN3NrNWtPbEJLZkN0dzlMaG56VmRmWDFqbzJVNUhpNTNBems4VS1JNlVhdFFRNndLWWZ0YUZ1cmx4S3J3MlhRc0FXVlB6QXU5WU9QbXZiSVoxclczS1J4c2psS05TcE5LMTg4dnFnb2h1X283SjNJZHRROHJJODNVMGJwNEFXemxfQQ?oc=5",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "ts": 1796889600,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
