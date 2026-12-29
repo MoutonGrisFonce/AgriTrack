@@ -1,14 +1,36 @@
 {
-  "updated_at": "2026-12-29T18:04:42.890870+00:00",
+  "updated_at": "2026-12-29T18:57:38.517184+00:00",
   "count": 60,
   "items": [
     {
+      "id": "68d20574e60a",
+      "title": "iShares MSCI Emerging Markets (MPEA) - Cours Tracker | IE000K49GS28 - Cotation EURONEXT PARIS",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeWtHR3MwZmtEN3RkbzJSQVNzR0NrYk9jWDB4S04xbGNIcmZGSzAyc0ZZdW55ZGd3dk1uMWFpVU5uanFLa1BDMzExLTJFS19iWUFCQzh5bnpJMFRVMFpPc05jeDgyQUdjeHBudTB6dVh6XzJLM0o4ZFZEY1FVTC00TDhjVHRvbmtxdWo2M1FrV19BNlFSUG1NNDRqWWgwOWxFMG1uRkFqTWhNR0pseEdaZ0dfRENPbFU?oc=5",
+      "published_at": "2026-12-29T18:41:43+00:00",
+      "ts": 1798569703,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "37d8e384da09",
       "title": "ICE Canola Midday: Now pointing lower",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQzBWV2ZzOGRPQUJMYkxaalJONGo0Ml90akNaZWFyMGJlOURnUmpZbWtrdGtNY3hCM2thelpRc3RYamQ2emxSLWlGa2RfS09ra3ktNmhWUEozZll0Q0d4M1BvWm9qRXhKNm5peXlXZWxLNk1Ea1pFTVdOcEZxTWFCSExn?oc=5",
+      "published_at": "2026-12-29T16:59:16+00:00",
+      "ts": 1798563556,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "4054f2362b7c",
+      "title": "StatCan reports strong November crush",
       "source": "Country Guide",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN1hzQU5EdWNjLXZwQmZqMU5zYTNxbV9kYU5CWko1dkJxSzllemNQRWNzOTdJdnFfd09PRnJyejhQVElMZzVDOWkxU1QwRjRneHBFeTRBZUVwcThrV1Fqb3YwR3l6RTgxOFhHai16ajlTM3p0UEtjUUdyR3EyOTN2VWY0UFVsVlU?oc=5",
-      "published_at": "2026-12-29T16:51:30+00:00",
-      "ts": 1798563090,
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMExzUUxNNDM2a0h3cDFvOGZnUlRhZEJUQkdzRnBDSzlPV1dYZ0xjb25mUGZRU1RZVnpERFlEZlU1RFBaWGVfZy0wUDE1SGkwMnc1dGpUWndkcG1rZTVZZk1nY2hfenQxZzNUZDRiRHJaXzV3cEVNbE5aUzZQYlRjN0F3NEoyVzZ6?oc=5",
+      "published_at": "2026-12-29T16:11:55+00:00",
+      "ts": 1798560715,
       "tags": [
         "COLZA"
       ]
@@ -25,14 +47,14 @@
       ]
     },
     {
-      "id": "258259ccda6e",
-      "title": "ISHARES III PLC CORE MSCI JPN (IJPA) - Cours Tracker | IE00B4L5YX21 - Cotation EURONEXT AMSTERDAM",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY3JUa1RZb3hrek5mM1l0cUwzNnV0Z19LNFdWeGJBY1FiTUxiVEp6S3MwcTFCekJ1SHl1c2NucVJGZ3lCZ0RzWFl2ZHVCcWZSNGREcU83WHVFT2JseEl0bHYyNWVKNmtpX1dWN0c5aTlvNTA3ZTk5UVZSM0F5aGtZQWhyeG4wNDJFMWFPQjEwZmZNbmprWEJYMWZEVnZYYkc0Zm1QMUQ5MGVxb29XZnVuZkFFZHNPd19Id3hIVA?oc=5",
-      "published_at": "2026-12-29T13:36:37+00:00",
-      "ts": 1798551397,
+      "id": "735e63decc10",
+      "title": "ICE Canada Morning Comment: Canola on the rise",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMVFuX28zTFdlVlpBdzFPdTFuY05QdmZGa19iTWc5YU00U000WGlnUk16US1peTl3U0d5MHg0VnN6T2swQVp1VDNYV2VaandHa1kxc2dvZ1lvcXMyRTNvRWdCdENST2FRdmtUQUVDWWMzTDZIM0wtWHVjQmtSX0hxOVRNeGhWbEE3UVoxc1lRNkhZZw?oc=5",
+      "published_at": "2026-12-29T14:06:37+00:00",
+      "ts": 1798553197,
       "tags": [
-        "CÉRÉALES"
+        "COLZA"
       ]
     },
     {
@@ -44,17 +66,6 @@
       "ts": 1798546867,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "ce7f52629c23",
-      "title": "SOPRA STERIA Cours Action SOP, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaVmRvLXo3eUxhY1lXOXBmNlNUaTJNX2xDemVHQXBmY05sbk1wQ3BtaXlMQURSMDNvSUo3N3pJY1N5WFh6bnRlai0ydG9UdjZ6ZUE?oc=5",
-      "published_at": "2026-12-29T11:30:52+00:00",
-      "ts": 1798543852,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -182,10 +193,10 @@
       ]
     },
     {
-      "id": "42cdabb9528a",
-      "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
+      "id": "04cbde0e1503",
+      "title": "SOITEC Cours Action SOI, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Bb1F0eERTU2FjdlYzeVZySm1sNkJyUW9PdzhwdThleXZXTTdLUVB6RnpTOFM4QnFfbW5VRDBFQ2NIUzIzM0QzTnExYzNETEF5ZXc?oc=5",
       "published_at": "2026-12-28T08:00:00+00:00",
       "ts": 1798444800,
       "tags": [
@@ -204,10 +215,10 @@
       ]
     },
     {
-      "id": "04cbde0e1503",
-      "title": "SOITEC Cours Action SOI, Cotation Bourse Euronext Paris",
+      "id": "4d4ab44df43b",
+      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Bb1F0eERTU2FjdlYzeVZySm1sNkJyUW9PdzhwdThleXZXTTdLUVB6RnpTOFM4QnFfbW5VRDBFQ2NIUzIzM0QzTnExYzNETEF5ZXc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
       "published_at": "2026-12-28T08:00:00+00:00",
       "ts": 1798444800,
       "tags": [
@@ -215,10 +226,10 @@
       ]
     },
     {
-      "id": "4d4ab44df43b",
-      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
+      "id": "c97a1e0d09f2",
+      "title": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
       "published_at": "2026-12-28T08:00:00+00:00",
       "ts": 1798444800,
       "tags": [
@@ -234,18 +245,6 @@
       "ts": 1798267795,
       "tags": [
         "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
-      "id": "22cecf7f3e8b",
-      "title": "Indonesia To Scrap Palm Oil Export Levies For EU Shipment Under 2027 Trade Agreement",
-      "source": "BusinessToday Malaysia",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdHVCUWNiMXNQQTZiRkFZcXJFcUlUWTRvb05rSFRCSURfMi1RcldCTlFzSWlUa185OHRNYkZjLXZ3X0plSEpGTlNCSE1UVld4RUNwa1U3cDJ4M2QzUkJXLUFpT28taDZfc3JqaEhvRVkwZkJHcTFVRjhOQWtWbjBwS2o5a0xNcmVWWWZaVXUzV295TVQtY3l3R1hoS0FVVjY4ZEJfWWhnYU9uQ0YySGp4cmpNX1VuU2sxTGFHNHhHNTFUc1V2bzdkRQ?oc=5",
-      "published_at": "2026-12-26T04:59:03+00:00",
-      "ts": 1798261143,
-      "tags": [
-        "BIODIESEL",
         "MACRO"
       ]
     },
@@ -267,6 +266,17 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVm56RWZwNlg0YVZKNzdXM1ptVU44QlVGanhXMktVVS1Jcnl3UDYzRnN2WmV6RFVwZVhtOVQ4UWgydHJVTWRnYTFIZHJLUGdoRzV0Rlg0cmx2a0hpTVZqcldsQ2szcVlJWV9kSXU2Nl9nNTBxdFpfLTEtNXpjVWNKSXZXelQyTUFrcVY2NHd6ai1ELXhGeHJpM2Qwa3U?oc=5",
       "published_at": "2026-12-24T02:16:34+00:00",
       "ts": 1798078594,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "5dd70285c2a4",
+      "title": "Marché des oléagineux et coproduits du 16 au 22 décembre 2026 - Les prix du colza ont grimpé dans le sillage du complexe oléagineux mondial et du pétrole",
+      "source": "reussir.fr",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOVJZOGUyR09KTERpdThHUlh1dEVqV2FLR0RBVVlqX05NeVVNdXdDQ1JGN3d0eXk5UEtfdHUwdFA0S3oxTmduVzVGTTVoMmdvZXh3Qnpkd1lXb3lOaTcwZk80bmVqOEprZjdmZzY2V2NZWVl3Y3dVMFAxMlIwVnctYlN4Ty02SWstUW9SREhPczA2US1KZXpWQThrYVFJc1FVeXR0VFJ2RHZfLWVSLXU5UUZMeVhMZGp5dTRfZWFWcw?oc=5",
+      "published_at": "2026-12-23T13:46:00+00:00",
+      "ts": 1798033560,
       "tags": [
         "COLZA"
       ]
@@ -338,6 +348,17 @@
       ]
     },
     {
+      "id": "160f04853712",
+      "title": "Europe keeps burning more palm oil in its diesel cars and trucks",
+      "source": "www.transportenvironment.org",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV0t3a1N2Ri0zRnBCM0E0YTE5Zmdld0ZxN2JGT0xTNkpFMGtUblhxUEstOFh0d3pEM2d0eUFoWWR0Q29HY21BYmtZZ0J5UnJ5TWFneGVtRV9sdHVCNjRhUWtLM2VackhFczNfNGxDWFZpeS1RNXIwUWZCdmxoVzhEMDM4LTZSeEFnZ3p6dUtyRFdScW10UmhaRWhpZjB3b2NxWWl1QmVtcWt6Y2c?oc=5",
+      "published_at": "2026-12-21T08:00:00+00:00",
+      "ts": 1797840000,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
+    {
       "id": "a6468bf6a834",
       "title": "Europe still buying ‘land grab’ palm oil as new rules loom",
       "source": "SourceMaterial",
@@ -357,28 +378,6 @@
       "ts": 1797580800,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "d4e8356fb590",
-      "title": "EU’s palm oil suppliers face human rights and deforestation complaints as new rules loom",
-      "source": "POLITICO.eu",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN2pob1BKQjNVWnQyZF9GSjVDckdIN3pROVpqc2N0OTZEWElTWFQ5SW81QTZRck41NzdHRDhSYUZONDJrSzVwamt3SWVpY3FzVGhaU1lGaUJ2dmNwNFZwd0lPZ1VyUF9PVnp2Q1FiLVRrS0RzWjVEZEhNYUNNaTVCc0FmZEpjMnZReXZWZnM4Uk5IdkxrbVRF?oc=5",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "ts": 1797580800,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
-      "id": "64db3c088dab",
-      "title": "European Biodiesel Board calls for stronger SAF and maritime fuel support under EU ETS",
-      "source": "Biofuels International Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY3daT2tXXzdtUHljQ0s2MTdNT2RfVFR5UXAyTFZScl90TlhYOUxUNmt4TnlUdWRLQ1VrdktoN2p2bl9pQkk5bnlieDVlYmZkamVBcGtybWpmRTl1aHBhSGZrRzNwQWdrcUwwOE5ZOTd3d2NCY2lNdzVrWDhiLXY2c24wLUVWejl3SmFrXzctWnpZV1huTUZHQUlQZXE2NHZyTmtCdzhnVV9nQnhOZWZDUlhnTnl1di1nanc?oc=5",
-      "published_at": "2026-12-18T06:23:08+00:00",
-      "ts": 1797574988,
-      "tags": [
-        "BIODIESEL"
       ]
     },
     {
@@ -436,17 +435,6 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
-      ]
-    },
-    {
-      "id": "10ddeb0da09e",
-      "title": "Reduction in canola production fails to move the market",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ0VRbWl2NVlxQVVmYjdMc2Q5REhZTk1mdU8ySlVHZEhmUUxDd1kzOVd6NmJoZTh0TkZ2U2szNTdwT1JncG1YWUU3Uk5OYlprR1FwY25kR0pGRlJVeVV1el9mQlJkZlFtU2Fyc2JfU3RzU09ER0FSLVFseDVSdHM1RUFsQnIwU1BlVnJ1a0EwQjFCd0U?oc=5",
-      "published_at": "2026-12-12T08:00:00+00:00",
-      "ts": 1797062400,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -526,6 +514,17 @@
       "ts": 1796284800,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "d06964fe63e4",
+      "title": "Thailand biodiesel demand set to surge as higher blending mandate boosts consumption",
+      "source": "Biofuels International Magazine",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQy1SN1FwUUh1UlF5dWN5UEV2bEVWN3RQUDdQaS1KeEFLazZqREZwU0FLbko4TTZKdDJxdVFXcGdUT1diVDlDdWlaVEVueGJHWXhIaWsxQTRJeUIwVC1RalpvVG9YVW1CT2Q3M3hyMDVWNDJjcURkYmtXZ1BKMlU2TnlIeE9fWjc4ZTFKZHRoVGx1ZEl4dmFoaXBOeTFTUDVyWmZmaXUtV29CRFpERDFqSUVKZV96NzA?oc=5",
+      "published_at": "2026-11-19T08:00:00+00:00",
+      "ts": 1795075200,
+      "tags": [
+        "BIODIESEL"
       ]
     },
     {
