@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at": "2026-12-29T22:24:15.259550+00:00",
-    "updated_paris": "29/12/2026 23:24 CET",
+    "updated_at": "2026-12-29T22:58:14.380087+00:00",
+    "updated_paris": "29/12/2026 23:58 CET",
     "euronext_open": false,
     "global_open": true,
     "daily_2y_date": "2026-12-29"
@@ -36181,9 +36181,9 @@
       "name": "EUR / USD",
       "group": "energy_fx",
       "unit": "FX",
-      "last": 1.063,
+      "last": 1.0629,
       "prev_close": 1.0698,
-      "change": -0.0068,
+      "change": -0.0069,
       "change_pct": -0.64,
       "history_daily": [
         {
@@ -39801,20 +39801,6 @@
       ],
       "history_15m": [
         {
-          "time": 1798119000,
-          "open": 1.07,
-          "high": 1.0702,
-          "low": 1.07,
-          "close": 1.0701
-        },
-        {
-          "time": 1798119900,
-          "open": 1.07,
-          "high": 1.0704,
-          "low": 1.0699,
-          "close": 1.0704
-        },
-        {
           "time": 1798120800,
           "open": 1.0703,
           "high": 1.0707,
@@ -41546,9 +41532,23 @@
         {
           "time": 1798582500,
           "open": 1.0622,
-          "high": 1.063,
+          "high": 1.0632,
           "low": 1.0622,
-          "close": 1.063
+          "close": 1.0632
+        },
+        {
+          "time": 1798583400,
+          "open": 1.0632,
+          "high": 1.0632,
+          "low": 1.0628,
+          "close": 1.0628
+        },
+        {
+          "time": 1798584300,
+          "open": 1.0628,
+          "high": 1.063,
+          "low": 1.0628,
+          "close": 1.0629
         }
       ]
     },
@@ -41558,10 +41558,10 @@
       "name": "EUR / CAD",
       "group": "energy_fx",
       "unit": "FX",
-      "last": 1.5298,
+      "last": 1.5304,
       "prev_close": 1.5348,
-      "change": -0.005,
-      "change_pct": -0.33,
+      "change": -0.0044,
+      "change_pct": -0.29,
       "history_daily": [
         {
           "time": "2024-12-30",
@@ -45178,20 +45178,6 @@
       ],
       "history_15m": [
         {
-          "time": 1798149600,
-          "open": 1.5346,
-          "high": 1.5347,
-          "low": 1.5346,
-          "close": 1.5347
-        },
-        {
-          "time": 1798150500,
-          "open": 1.5347,
-          "high": 1.5347,
-          "low": 1.5347,
-          "close": 1.5347
-        },
-        {
           "time": 1798151400,
           "open": 1.5349,
           "high": 1.5349,
@@ -46923,9 +46909,23 @@
         {
           "time": 1798582500,
           "open": 1.5298,
-          "high": 1.5306,
+          "high": 1.5307,
           "low": 1.5289,
-          "close": 1.5298
+          "close": 1.5297
+        },
+        {
+          "time": 1798583400,
+          "open": 1.5299,
+          "high": 1.5309,
+          "low": 1.5295,
+          "close": 1.5302
+        },
+        {
+          "time": 1798584300,
+          "open": 1.5303,
+          "high": 1.5311,
+          "low": 1.5302,
+          "close": 1.5304
         }
       ]
     }
@@ -46962,11 +46962,11 @@
   "rhine": [
     {
       "station": "Maxau",
-      "value_cm": 415.0,
+      "value_cm": 416.0,
       "low_threshold": 400,
       "crit_threshold": 350,
       "status": "ok",
-      "timestamp": "2026-12-29T23:15:00+01:00"
+      "timestamp": "2026-12-29T23:45:00+01:00"
     },
     {
       "station": "Kaub",
@@ -46974,7 +46974,7 @@
       "low_threshold": 120,
       "crit_threshold": 78,
       "status": "ok",
-      "timestamp": "2026-12-29T23:15:00+01:00"
+      "timestamp": "2026-12-29T23:45:00+01:00"
     },
     {
       "station": "Köln",
@@ -46982,7 +46982,7 @@
       "low_threshold": 160,
       "crit_threshold": 100,
       "status": "ok",
-      "timestamp": "2026-12-29T23:15:00+01:00"
+      "timestamp": "2026-12-29T23:45:00+01:00"
     },
     {
       "station": "Duisburg-Ruhrort",
@@ -46990,7 +46990,7 @@
       "low_threshold": 250,
       "crit_threshold": 190,
       "status": "ok",
-      "timestamp": "2026-12-29T23:15:00+01:00"
+      "timestamp": "2026-12-29T23:45:00+01:00"
     }
   ]
 }

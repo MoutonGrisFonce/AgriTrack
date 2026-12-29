@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:24:24.100315+00:00",
+  "updated_at": "2026-12-29T22:58:21.711898+00:00",
   "count": 60,
   "items": [
     {
@@ -47,6 +47,17 @@
       ]
     },
     {
+      "id": "bd2ac6d6ed87",
+      "title": "StatCan reports strong November crush - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWDNjUTlabml5dGpsa0xOd0xUVHVMREVFX2hZX1lCQTJNRWhGZ1BoTmx1YjBTOVlnMlJySXBnN2FqZmctdnBSZVA1QkZYSnNOam81d0sxbVRkLXNoaU5fUGVNRVYtZlJDZ0ZnN0ttODlzcFNkRVNYWG9QbnIyczEzOXB1RkpfblZiOGNGNnVCQQ?oc=5",
+      "published_at": "2026-12-29T16:33:59+00:00",
+      "ts": 1798562039,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "171bcf24b68a",
       "title": "L'action Euronext inscrit un record à 181,50 €, au-dessus de son sommet de la veille",
       "source": "Idéal Investisseur",
@@ -58,34 +69,12 @@
       ]
     },
     {
-      "id": "735e63decc10",
-      "title": "ICE Canada Morning Comment: Canola on the rise",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMVFuX28zTFdlVlpBdzFPdTFuY05QdmZGa19iTWc5YU00U000WGlnUk16US1peTl3U0d5MHg0VnN6T2swQVp1VDNYV2VaandHa1kxc2dvZ1lvcXMyRTNvRWdCdENST2FRdmtUQUVDWWMzTDZIM0wtWHVjQmtSX0hxOVRNeGhWbEE3UVoxc1lRNkhZZw?oc=5",
-      "published_at": "2026-12-29T14:01:07+00:00",
-      "ts": 1798552867,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "b0c5d5ce5f26",
       "title": "Rising Canadian canola prices support rapeseed futures in Paris",
       "source": "УкрАгроКонсалт",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU3ViZy1GZFVUbFN1RmNUZzJfczZMSXVPdnR5R2xBR3E5ejZZdC1HTHlaM0FiaS1pYXRoNnRjMDBxNW83QldsdURzZWU4WFljZXBRdW1INnhOc3ljbG9oN25ZaTFZOTlpdnVEQ2tYdzFlQXlDbUlvYmEwOTNydUNhRXRIOVIzMDJZbEhrVUJ6M1drMGY3UUZWQjVBYmlidFVZ?oc=5",
       "published_at": "2026-12-29T12:21:07+00:00",
       "ts": 1798546867,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "857155881888",
-      "title": "Rising Canadian canola quotes and limited imports will support rapeseed prices in Paris",
-      "source": "електронна зернова біржа України",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMGgyU29zaWc1Rm1PTU9uSUpTN1dkZVN0RE1OQ3N1TTQ2eUVnSXRhTjd0ZnNEWWh4R0FoMUd3MHBJZ3ZQRG1YMmVFaU55ZXc1Nk1UeWNtaWd1YzNEd0pET1ZNVjEtcDUxdmZ6SzA1dGtMN21aWjZRR0Yya3V3dmJ5d3Q4RDRPZFp2dC1tSEdFTmk4S1lmeDNmckJ5TERTMS1TM1BaYTNoWnQ3UVlrOXRjc01pWUo3bFB3QWZwMUl0cXg3RWM3SXlOTnhoVVk?oc=5",
-      "published_at": "2026-12-29T10:10:34+00:00",
-      "ts": 1798539034,
       "tags": [
         "COLZA"
       ]
@@ -293,17 +282,6 @@
       ]
     },
     {
-      "id": "8bc850348604",
-      "title": "Prix du maïs stables en Inde et UE, 23 Dec 2026",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRlZXY3BjUGRqem9udXFRdFRrZjgwdWVScF9oUEk4aVhvdTFETFhlbmhrX1dQeTNEOVd1bHFVMzZYSjREbFpGUGdKOF9XeFF4UEcxZGV3eDFHQjlsbTNxREY5ZnJGRFFKS1g4UG5GWmhNWmVBRTczbk5YaS04aUxIdHFNdE5tQTZuN3ZLbHhBenlzRDQtZ0pBMTB4eUp5a1JyZC1rWmRTMi1qZF9YSGMyY2thRlp6cUVibGRtSnY0UzVwdkxhd1ZnSWRwd2ZJTmZyNFl4b293MXUtWFY3?oc=5",
-      "published_at": "2026-12-23T07:16:57+00:00",
-      "ts": 1798010217,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "35d7aa8265e8",
       "title": "Aemetis India receives ISCC EU certification for biodiesel sales in Europe",
       "source": "Biodiesel Magazine",
@@ -345,17 +323,6 @@
       "ts": 1797840000,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "4cb05ecfa8b0",
-      "title": "Les cours du blé et du maïs progressent sur Euronext",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaFZBUXRJRGxHMHhXRm9ZTVdxYnQ5SWFMZ2VBVE1DX3lyRkNJYzU4ZE51NDJXTmp1cDR2V19odkRVTi1VMGU4UEZlYkljTTkwZHh4Y3N6c0FIR0x4M3JkdmgyWHFGVjhleTNwaXRIeVAwMnRPLVN5bTBpdkc2YkM0M0ZLV01zcUU0Y3l2X08tbXVNdklVYnMxNW5qemNTRlVQZXZrUkdPeVozQnBPcWlPd1ZPTkh1VkxCNEHSAb8BQVVfeXFMT3ctVWJtUWRUbm1ZanNOajNpeXRlWG9Bb19xWFVndElZeEtUSURNQm1LMVRMa0ZSWUVScTRlQVZZYnpMSUpEQ1pxSTdKNEtWbWhicDFBc0R2VXgtTE94bmxyTlN6SElJSDNxcG9PYTFmMjZZYlF5LXh2MlB2OVYxaFA4OGpXVmJjSWtQaVlVQlNUMmhqclFCTlgyOXpoZEUzeV9EUG0wekpreTRSMXI4SzVkZFZEU1Z5LUZwTGpfRXc?oc=5",
-      "published_at": "2026-12-18T15:24:00+00:00",
-      "ts": 1797607440,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -431,6 +398,18 @@
       "title": "Le maïs subit des pertes à Chicago après un bilan USDA peu favorable - Terre-net",
       "source": "Terre-net",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcmp0Q3VLZl9hc3Y1dHV5bGpBdXp6NmpWaVRsOGs4S1p1QW5tYUNCTXBWaWJfSlVWZlNPZGgtZnduQ2x2dXoyb0hLcWt0bGZIa05VMnBXb3FvTWpBTjAtMWw1czZlN3daV2ZwdWlYU2lZMXMweldBZm1zWmhSVFpGZC1xLW40UE91d1B1RHJZMm5uM0VzTnNOM0tqNGs2bl8yTGxyZWFLU0hJdEQzLUHSAbMBQVVfeXFMUFZTajlEbnB5SS1nUjJCYnBGTUlzeXp2bjAtNk1fUkw2Y2pDbW96MWhILTFaNG5LWVIyMXgzZjlKeHFkX1BqSTl5Rm9CVDVVX0JEaUFuRXhIM0cxS05LeHZwd0FjQkpHT1dlMDJ1THVFQl9lSW9WeDlZN3dXZEdNaFplYVlEMFVpTHpkLTFiNUhSS01YczlEb3p4dVNqbW1zZWlzMEY0anAtM0tqaTh4TWtFR2c?oc=5",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "ts": 1796976000,
+      "tags": [
+        "CÉRÉALES",
+        "MACRO"
+      ]
+    },
+    {
+      "id": "68f1b173d340",
+      "title": "L’USDA revoit à la baisse les exportations américaines de maïs",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYV9wVFVJVklVNURmV0gxVVZfa3FXY1BmMjZaU0Z2bmRKdmlDYmVwRWw5dmxtYU9kWXAtTmxXUGYyM1MyNjNsUWdJUzZKWFdsSlZITjVrdEJ6bHF3T3ZNeGRLWEZQUTZEdWt0cW1FNk5BYi02NXZEbnRGU01EVTdva3VkRXFncHRHYXdWUDRFS3RDS0t5Z1hzdWhweW9uVGd5aHlSbmpqVHZuR1NJZ1ZJb2Z1MnpxSDI5RlIyUDhLRldnQWVyeC13WWNn0gHPAUFVX3lxTE01WFVuVmtZTGtteWhTc1hKa0RDYXk5dzFxTEtYM1ZZVVRZdm5zRzhMdDVWNXRFSUtpSG4zR3Y0c3lsVnZacHE2Z2FPS0o2R3dzcG0yTXcyTllfN1pGcDlGZEQzRy0tMmVTaFJQYWlHb2MyYnJpUy1ETjktVlJjWUR3VWhKSUVQYXJrZjk0ZXVNRXB1ZnNMdmtxOWFvQXVTVEFtX0xCbzhaZm00UFlaRVFLbmdmUXlWcWNnVFptN2UwdzNjeWFtbWFxdnZXcThUMA?oc=5",
       "published_at": "2026-12-11T08:00:00+00:00",
       "ts": 1796976000,
       "tags": [
@@ -541,6 +520,17 @@
       ]
     },
     {
+      "id": "ff9a1f7f8441",
+      "title": "Maïs, l'épi de la discorde",
+      "source": "Plein Champ",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFU1ZNQnFld1A1d3hHZHFjZTRVbnNGUlk1WHh4Q01ySU5iRER5U3VpTFotS2tESk4yVmxDVV9DNkdENHlEemp5UW5PbmV1TzJBWmoxcjdzSlVVVXpiYVVxbFpVWUxZTjljSnV4UEhNbnk?oc=5",
+      "published_at": "2026-11-06T08:00:00+00:00",
+      "ts": 1793952000,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "c7b6ac25c394",
       "title": "Brazil Biodiesel Outlook: B16 Mandate Likely Delayed Until August 2027 as Diesel Subsidies and El Niño Raise I",
       "source": "AgroLatam",
@@ -550,6 +540,17 @@
       "tags": [
         "BIODIESEL",
         "MACRO"
+      ]
+    },
+    {
+      "id": "11ee79624716",
+      "title": "Price certainty is powerful perk for winter canola",
+      "source": "Farm Progress",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSVZyRUItb1hmZ1ZRUXFpMTNiTXR0SDcyWFR2ZUFld3Jfa0c0ODRUS1VOSk5CWEtsb0RiMVpTeW5Gakl4QmZyRllhN1p1RkZYcXZNWFl5c1VmdEhKSE5CVDZaT2F0RXMtOVI0N1RNRi14cDR1aGhlLTBpOGlHQ25LYkEycFZMVEtvWjhSTnVn?oc=5",
+      "published_at": "2026-10-15T07:00:00+00:00",
+      "ts": 1792047600,
+      "tags": [
+        "COLZA"
       ]
     },
     {
