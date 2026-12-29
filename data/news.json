@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-29T00:58:00.658227+00:00",
+  "updated_at": "2026-12-29T03:03:44.403505+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "5c9b768583c0",
+      "title": "EVS (EVS) - Cours Action | BE0003820371 - Cotation EURONEXT BRUSSELS",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQlRpcEVWU183d0ZSbVBTTHpWbGVmOU9QQkZUVm9iWThqNjhJbGNIZ2NWdXRKeUZjWDBwZDF0d0lvZ3ZkdzlMeE5WUVNyb0hOQkd1d3cwd0JieDd1OXVPMGVIcERKcEk1T212amJ5MVBFTHlodGdodFp1SXYyOEJZUFdxc0FTY09JeVhRWTFZUmg0Ti1zWWNn?oc=5",
+      "published_at": "2026-12-29T01:26:01+00:00",
+      "ts": 1798507561,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "3e2e6b7d733f",
       "title": "Le colza Euronext perd du terrain - Terre-net",
@@ -93,6 +104,18 @@
       ]
     },
     {
+      "id": "fb24096317e5",
+      "title": "December WASDE Report Highlights: Rich Nelson Breaks Down Wheat, Corn, and Soybean Outlooks & Cotton Production",
+      "source": "Oklahoma Farm Report",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcXBLeHpWekRBRTVkUnZleFNwZmI1dU1OSDR6bzd5TmN0b0ZqR0wyVXhBeW5PNFVKU1lzNGgwRDdvb1Q1dEM3MEM5cW5FQl9idF81MjhINWJ2aUtHNndzbjVTdDNzX1F1SVFKenNxU0ExTWRPZGdqSi1taXRycGEyUGgtRVlXTUpBb0xHS0wxWlJnWXZwUE5tQmhiT0RndVdKU3lvdjRZNUxWd1lqeEc5M0RSZHJoUGpWcG9HNjRHOTEwWTh6SjZFLTNFU2hDRnB2T2doTk9FaVNVQk5yM3FVVnNOZWdLbGtFdTRLMldR?oc=5",
+      "published_at": "2026-12-26T06:49:55+00:00",
+      "ts": 1798267795,
+      "tags": [
+        "CÉRÉALES",
+        "MACRO"
+      ]
+    },
+    {
       "id": "4d4ab44df43b",
       "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
@@ -126,45 +149,34 @@
       ]
     },
     {
+      "id": "e0ae423d11a3",
+      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
+      "published_at": "2026-12-25T08:00:00+00:00",
+      "ts": 1798185600,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "a89f8b7ffdb1",
+      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
+      "published_at": "2026-12-25T08:00:00+00:00",
+      "ts": 1798185600,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "64ecbc07a0b3",
       "title": "SPIE Cours Action SPIE, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50ZFV1eTg5ZHI2TEllWU5KY3d4ZVBQUnF6aG5iaGxSQkdmUXU2azBRUVQ0MFFreVhYR1VSbkhCX3B6a2lka3NLcWlIX1E5LVRmOFlv?oc=5",
       "published_at": "2026-12-25T08:00:00+00:00",
       "ts": 1798185600,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "9b418fe01ab1",
-      "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
-      "published_at": "2026-12-25T08:00:00+00:00",
-      "ts": 1798185600,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "9ac884f50fb8",
-      "title": "CARREFOUR Cours Action CA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtZU5uaUhjMk1BUEU2R21SZlNmWVV0QV9MZ0hYZWNaR0VaOGNrWkxpMmNXYWtTYlB2OVlMSTMzZUk1UTV6QkpERFRrVnphQ3Bk?oc=5",
-      "published_at": "2026-12-25T08:00:00+00:00",
-      "ts": 1798185600,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "e0ae423d11a3",
-      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
-      "published_at": "2026-12-24T13:46:00+00:00",
-      "ts": 1798119960,
       "tags": [
         "CÉRÉALES"
       ]
@@ -299,6 +311,18 @@
       "ts": 1797533386,
       "tags": [
         "CÉRÉALES",
+        "MACRO"
+      ]
+    },
+    {
+      "id": "e3c5af96abe0",
+      "title": "Brazil Soybean Oil Basis Pressure Is a Biodiesel Timing Story",
+      "source": "www.stonex.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSHRUYmVXLWlrWWlOZnBHckJ6UGhmS3lRanllOXl2WTJZN0Fhci1CTVh2bXkwR0wtR3JEUkpwODNVQXBDNG1iSF82al9wUHVSdlNtUVotamNsczcwd3FCRTVpVTd6b2E3SDVLazF4N1hub2N3ei1fc2FxXzg2UFFJR1kzX19ianh0aUZiOHctRFlvRTlUdmpCLW9SU18teWZVTHc?oc=5",
+      "published_at": "2026-12-17T10:28:12+00:00",
+      "ts": 1797503292,
+      "tags": [
+        "BIODIESEL",
         "MACRO"
       ]
     },
@@ -438,6 +462,18 @@
       ]
     },
     {
+      "id": "c8c4345ace07",
+      "title": "Wheat prices edge higher as WASDE lifts global stocks",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWlHbHlSQ0NZWkFmZW9BYkpKMjlKa0oxRlFpdXdOTnprLUp1QlZ4bWlJVzBWdlZ4Y05VU3ZjZzltRTJoSVZId0s0MmZVT1ZTTTJCQWdYMHhReGR2VGF1VElacnkwWlBicmoxLXpMX3VFRzFiWVN4bzNHS1ZLYk9nbEdtYVpGQ3NLSnhqckhmRmRDWnA4aURJLU42WWlrZw?oc=5",
+      "published_at": "2026-11-12T08:00:00+00:00",
+      "ts": 1794470400,
+      "tags": [
+        "CÉRÉALES",
+        "MACRO"
+      ]
+    },
+    {
       "id": "05c15f2d9bc1",
       "title": "L'USDA ressere les stocks de maïs américain et fait monter les prix - Terre-net",
       "source": "Terre-net",
@@ -504,28 +540,6 @@
       "ts": 1791961200,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "f7ae0a8465dd",
-      "title": "Little League® Europe and Africa Region Director, Beata Kaszuba-Baker, Inducted into Arizona State University Athletics Hall of Fame",
-      "source": "Little League",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZ2NnUy1ScElJaEpDOVBZTHRqTEZMVlpGRlRuY2x1cUtzZjdlZWFidDh3cUk3Zkp2UDg5bGdUbzRlUXJEZV80dnRlcW9ZdmJlREFSaExaUF9ZTkJ4REZYSkhRVi1HbzY1NFEwemF3cTQwZGkzMDdaT2lyRjU2N0JtWHNmN2J4VUZHSldIc09uUkJJZF9pdW5pTU8wQ0RFYkhFenBlRnBwZ0VzWHhwdkhrV1dNT3c0UjNIRXVXRmRCN2QzdTY1cTFsZHJqeThXQlR0SkozMUVHX0RUOGd2czZiczdkV3NobG5aeUdDaFJxUXhHZ1BJNXlv?oc=5",
-      "published_at": "2026-10-12T07:00:00+00:00",
-      "ts": 1791788400,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
-      "id": "7e1914f2cbfe",
-      "title": "Grain Markets Mixed as Traders Await USDA Stocks Report",
-      "source": "Farms.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT1JUWWNwWlhpYkNORFVONVBWMzVUdWdQeHJaal9ZWmFxSXFYMkVZYTNCVk9wbENla3pVQ1JQalhBTjZNYU9NeG00Zmpfdk44ZElZbTdJUXQyRG53U1kwbm9Zb1ZjTXVtSl93blVvR3AzNllpR1B6dmVsUnR4cXBJcTBDN29jVGk2QW1oWVhzYi1yZUl6Y3lhWmdmVFVnY013Z3U0?oc=5",
-      "published_at": "2026-09-28T07:00:00+00:00",
-      "ts": 1790578800,
-      "tags": [
-        "MACRO"
       ]
     },
     {
@@ -659,17 +673,6 @@
       "ts": 1786518000,
       "tags": [
         "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
-      "id": "3476523b66ff",
-      "title": "USDA Report Looms as Grain Markets Brace for a Volatile Yield Surprise",
-      "source": "AgroLatam",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGxXbng4RDg3bUFYQW9nLXhONFNKbzY2NDBmTUdNYUFHSjA2TVV3U2pIS0l6OW5TU3d6TmRsWWZOWkRfZFlQS3BLakJIQWYxcTc3TXNRdnBnM0dfeGFqa05oVzFfSF94Q0NTNHdVY2FxZTdQbWZmd1BiVVY2VE5yLVAzdnNzVktBLW1hc2V4c0o?oc=5",
-      "published_at": "2026-08-12T07:00:00+00:00",
-      "ts": 1786518000,
-      "tags": [
         "MACRO"
       ]
     }
