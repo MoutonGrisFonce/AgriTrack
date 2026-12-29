@@ -1,25 +1,14 @@
 {
-  "updated_at": "2026-12-29T17:16:50.159429+00:00",
+  "updated_at": "2026-12-29T18:04:42.890870+00:00",
   "count": 60,
   "items": [
     {
       "id": "37d8e384da09",
       "title": "ICE Canola Midday: Now pointing lower",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQzBWV2ZzOGRPQUJMYkxaalJONGo0Ml90akNaZWFyMGJlOURnUmpZbWtrdGtNY3hCM2thelpRc3RYamQ2emxSLWlGa2RfS09ra3ktNmhWUEozZll0Q0d4M1BvWm9qRXhKNm5peXlXZWxLNk1Ea1pFTVdOcEZxTWFCSExn?oc=5",
-      "published_at": "2026-12-29T16:59:16+00:00",
-      "ts": 1798563556,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "4054f2362b7c",
-      "title": "StatCan reports strong November crush",
       "source": "Country Guide",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMExzUUxNNDM2a0h3cDFvOGZnUlRhZEJUQkdzRnBDSzlPV1dYZ0xjb25mUGZRU1RZVnpERFlEZlU1RFBaWGVfZy0wUDE1SGkwMnc1dGpUWndkcG1rZTVZZk1nY2hfenQxZzNUZDRiRHJaXzV3cEVNbE5aUzZQYlRjN0F3NEoyVzZ6?oc=5",
-      "published_at": "2026-12-29T16:11:55+00:00",
-      "ts": 1798560715,
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN1hzQU5EdWNjLXZwQmZqMU5zYTNxbV9kYU5CWko1dkJxSzllemNQRWNzOTdJdnFfd09PRnJyejhQVElMZzVDOWkxU1QwRjRneHBFeTRBZUVwcThrV1Fqb3YwR3l6RTgxOFhHai16ajlTM3p0UEtjUUdyR3EyOTN2VWY0UFVsVlU?oc=5",
+      "published_at": "2026-12-29T16:51:30+00:00",
+      "ts": 1798563090,
       "tags": [
         "COLZA"
       ]
@@ -33,17 +22,6 @@
       "ts": 1798557660,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "735e63decc10",
-      "title": "ICE Canada Morning Comment: Canola on the rise",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMVFuX28zTFdlVlpBdzFPdTFuY05QdmZGa19iTWc5YU00U000WGlnUk16US1peTl3U0d5MHg0VnN6T2swQVp1VDNYV2VaandHa1kxc2dvZ1lvcXMyRTNvRWdCdENST2FRdmtUQUVDWWMzTDZIM0wtWHVjQmtSX0hxOVRNeGhWbEE3UVoxc1lRNkhZZw?oc=5",
-      "published_at": "2026-12-29T14:06:37+00:00",
-      "ts": 1798553197,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -260,6 +238,18 @@
       ]
     },
     {
+      "id": "22cecf7f3e8b",
+      "title": "Indonesia To Scrap Palm Oil Export Levies For EU Shipment Under 2027 Trade Agreement",
+      "source": "BusinessToday Malaysia",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdHVCUWNiMXNQQTZiRkFZcXJFcUlUWTRvb05rSFRCSURfMi1RcldCTlFzSWlUa185OHRNYkZjLXZ3X0plSEpGTlNCSE1UVld4RUNwa1U3cDJ4M2QzUkJXLUFpT28taDZfc3JqaEhvRVkwZkJHcTFVRjhOQWtWbjBwS2o5a0xNcmVWWWZaVXUzV295TVQtY3l3R1hoS0FVVjY4ZEJfWWhnYU9uQ0YySGp4cmpNX1VuU2sxTGFHNHhHNTFUc1V2bzdkRQ?oc=5",
+      "published_at": "2026-12-26T04:59:03+00:00",
+      "ts": 1798261143,
+      "tags": [
+        "BIODIESEL",
+        "MACRO"
+      ]
+    },
+    {
       "id": "58a13c1965ac",
       "title": "Marché des oléagineux du 24 et 25 décembre 2026 : Les prix du soja et du colza ont cédé du terrain avant Noël, tandis que les huiles végétales se sont raffermies",
       "source": "Réussir",
@@ -348,17 +338,6 @@
       ]
     },
     {
-      "id": "160f04853712",
-      "title": "Europe keeps burning more palm oil in its diesel cars and trucks",
-      "source": "www.transportenvironment.org",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV0t3a1N2Ri0zRnBCM0E0YTE5Zmdld0ZxN2JGT0xTNkpFMGtUblhxUEstOFh0d3pEM2d0eUFoWWR0Q29HY21BYmtZZ0J5UnJ5TWFneGVtRV9sdHVCNjRhUWtLM2VackhFczNfNGxDWFZpeS1RNXIwUWZCdmxoVzhEMDM4LTZSeEFnZ3p6dUtyRFdScW10UmhaRWhpZjB3b2NxWWl1QmVtcWt6Y2c?oc=5",
-      "published_at": "2026-12-21T08:00:00+00:00",
-      "ts": 1797840000,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
       "id": "a6468bf6a834",
       "title": "Europe still buying ‘land grab’ palm oil as new rules loom",
       "source": "SourceMaterial",
@@ -378,6 +357,28 @@
       "ts": 1797580800,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "d4e8356fb590",
+      "title": "EU’s palm oil suppliers face human rights and deforestation complaints as new rules loom",
+      "source": "POLITICO.eu",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN2pob1BKQjNVWnQyZF9GSjVDckdIN3pROVpqc2N0OTZEWElTWFQ5SW81QTZRck41NzdHRDhSYUZONDJrSzVwamt3SWVpY3FzVGhaU1lGaUJ2dmNwNFZwd0lPZ1VyUF9PVnp2Q1FiLVRrS0RzWjVEZEhNYUNNaTVCc0FmZEpjMnZReXZWZnM4Uk5IdkxrbVRF?oc=5",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "ts": 1797580800,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
+    {
+      "id": "64db3c088dab",
+      "title": "European Biodiesel Board calls for stronger SAF and maritime fuel support under EU ETS",
+      "source": "Biofuels International Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY3daT2tXXzdtUHljQ0s2MTdNT2RfVFR5UXAyTFZScl90TlhYOUxUNmt4TnlUdWRLQ1VrdktoN2p2bl9pQkk5bnlieDVlYmZkamVBcGtybWpmRTl1aHBhSGZrRzNwQWdrcUwwOE5ZOTd3d2NCY2lNdzVrWDhiLXY2c24wLUVWejl3SmFrXzctWnpZV1huTUZHQUlQZXE2NHZyTmtCdzhnVV9nQnhOZWZDUlhnTnl1di1nanc?oc=5",
+      "published_at": "2026-12-18T06:23:08+00:00",
+      "ts": 1797574988,
+      "tags": [
+        "BIODIESEL"
       ]
     },
     {
@@ -438,6 +439,17 @@
       ]
     },
     {
+      "id": "10ddeb0da09e",
+      "title": "Reduction in canola production fails to move the market",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ0VRbWl2NVlxQVVmYjdMc2Q5REhZTk1mdU8ySlVHZEhmUUxDd1kzOVd6NmJoZTh0TkZ2U2szNTdwT1JncG1YWUU3Uk5OYlprR1FwY25kR0pGRlJVeVV1el9mQlJkZlFtU2Fyc2JfU3RzU09ER0FSLVFseDVSdHM1RUFsQnIwU1BlVnJ1a0EwQjFCd0U?oc=5",
+      "published_at": "2026-12-12T08:00:00+00:00",
+      "ts": 1797062400,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "7e86340580c6",
       "title": "Distribuer tout ce qui est récolté",
       "source": "Journal Paysan Breton",
@@ -453,6 +465,18 @@
       "title": "Le maïs subit des pertes à Chicago après un bilan USDA peu favorable - Terre-net",
       "source": "Terre-net",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcmp0Q3VLZl9hc3Y1dHV5bGpBdXp6NmpWaVRsOGs4S1p1QW5tYUNCTXBWaWJfSlVWZlNPZGgtZnduQ2x2dXoyb0hLcWt0bGZIa05VMnBXb3FvTWpBTjAtMWw1czZlN3daV2ZwdWlYU2lZMXMweldBZm1zWmhSVFpGZC1xLW40UE91d1B1RHJZMm5uM0VzTnNOM0tqNGs2bl8yTGxyZWFLU0hJdEQzLUHSAbMBQVVfeXFMUFZTajlEbnB5SS1nUjJCYnBGTUlzeXp2bjAtNk1fUkw2Y2pDbW96MWhILTFaNG5LWVIyMXgzZjlKeHFkX1BqSTl5Rm9CVDVVX0JEaUFuRXhIM0cxS05LeHZwd0FjQkpHT1dlMDJ1THVFQl9lSW9WeDlZN3dXZEdNaFplYVlEMFVpTHpkLTFiNUhSS01YczlEb3p4dVNqbW1zZWlzMEY0anAtM0tqaTh4TWtFR2c?oc=5",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "ts": 1796976000,
+      "tags": [
+        "CÉRÉALES",
+        "MACRO"
+      ]
+    },
+    {
+      "id": "68f1b173d340",
+      "title": "L’USDA revoit à la baisse les exportations américaines de maïs",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYV9wVFVJVklVNURmV0gxVVZfa3FXY1BmMjZaU0Z2bmRKdmlDYmVwRWw5dmxtYU9kWXAtTmxXUGYyM1MyNjNsUWdJUzZKWFdsSlZITjVrdEJ6bHF3T3ZNeGRLWEZQUTZEdWt0cW1FNk5BYi02NXZEbnRGU01EVTdva3VkRXFncHRHYXdWUDRFS3RDS0t5Z1hzdWhweW9uVGd5aHlSbmpqVHZuR1NJZ1ZJb2Z1MnpxSDI5RlIyUDhLRldnQWVyeC13WWNn0gHPAUFVX3lxTE01WFVuVmtZTGtteWhTc1hKa0RDYXk5dzFxTEtYM1ZZVVRZdm5zRzhMdDVWNXRFSUtpSG4zR3Y0c3lsVnZacHE2Z2FPS0o2R3dzcG0yTXcyTllfN1pGcDlGZEQzRy0tMmVTaFJQYWlHb2MyYnJpUy1ETjktVlJjWUR3VWhKSUVQYXJrZjk0ZXVNRXB1ZnNMdmtxOWFvQXVTVEFtX0xCbzhaZm00UFlaRVFLbmdmUXlWcWNnVFptN2UwdzNjeWFtbWFxdnZXcThUMA?oc=5",
       "published_at": "2026-12-11T08:00:00+00:00",
       "ts": 1796976000,
       "tags": [
@@ -502,28 +526,6 @@
       "ts": 1796284800,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "3af63012c1cb",
-      "title": "Les cours du blé et du maïs perdent du terrain sur Euronext",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYThPWlVDTzF0bUtxNVV1S3Y1LTZiNnVRanB6c2M1SmRaS3ZqSTlCZThBZUtzcFRyMFVJOTBBb1dZc2RieE9xYUNJeXVEcWZ2RUgybDNlVUpOaWFra2hNWEdMWWpldmVrdkUwcFdLVFRCZGFucko2Q3JUODVSZEE1UUVDRlVoUS1XcE9VZFVVaWtyWmprdjZuWGU3QlNTaFM1bjExdnpQcVoteU50ZjFmTTVXOVRwSFpqZXVvbnE0RkZnc2vSAcgBQVVfeXFMTzRkcVZ4TEN0b280Nzd0elh3YmRSUHJtZ1FLZURfelp4Y045X2hOQS1UdUxHME1JcEgxYi03bEczUDREZHlHd0hLUy1kMmE5dUVSVDhxdElXaG81SEJSOFJ0aml5bDktbGZfbWxnSllKZnlUQjNKRXVpSnF0d2xfRUd1MGhDV1BVb3BZRVJCSGYySGdwek5mcHF0Z1QzdEUtOXl6QWZ6eUE3VzZHNkcyTDBuVWlXZlc2aVhjWTRhQnhqREo3SHBvRFo?oc=5",
-      "published_at": "2026-12-03T08:00:00+00:00",
-      "ts": 1796284800,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "d06964fe63e4",
-      "title": "Thailand biodiesel demand set to surge as higher blending mandate boosts consumption",
-      "source": "Biofuels International Magazine",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQy1SN1FwUUh1UlF5dWN5UEV2bEVWN3RQUDdQaS1KeEFLazZqREZwU0FLbko4TTZKdDJxdVFXcGdUT1diVDlDdWlaVEVueGJHWXhIaWsxQTRJeUIwVC1RalpvVG9YVW1CT2Q3M3hyMDVWNDJjcURkYmtXZ1BKMlU2TnlIeE9fWjc4ZTFKZHRoVGx1ZEl4dmFoaXBOeTFTUDVyWmZmaXUtV29CRFpERDFqSUVKZV96NzA?oc=5",
-      "published_at": "2026-11-19T08:00:00+00:00",
-      "ts": 1795075200,
-      "tags": [
-        "BIODIESEL"
       ]
     },
     {
