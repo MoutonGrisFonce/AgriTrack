@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T15:38:38.967898+00:00",
+  "updated_at": "2026-12-29T16:29:06.011400+00:00",
   "count": 60,
   "items": [
     {
@@ -25,14 +25,14 @@
       ]
     },
     {
-      "id": "258259ccda6e",
-      "title": "ISHARES III PLC CORE MSCI JPN (IJPA) - Cours Tracker | IE00B4L5YX21 - Cotation EURONEXT AMSTERDAM",
+      "id": "e5c19fa1b44a",
+      "title": "VANGUARD FUNDS PLC FTSE DEVELO",
       "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY3JUa1RZb3hrek5mM1l0cUwzNnV0Z19LNFdWeGJBY1FiTUxiVEp6S3MwcTFCekJ1SHl1c2NucVJGZ3lCZ0RzWFl2ZHVCcWZSNGREcU83WHVFT2JseEl0bHYyNWVKNmtpX1dWN0c5aTlvNTA3ZTk5UVZSM0F5aGtZQWhyeG4wNDJFMWFPQjEwZmZNbmprWEJYMWZEVnZYYkc0Zm1QMUQ5MGVxb29XZnVuZkFFZHNPd19Id3hIVA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRUJOMHNscERtWnpGQ3AwMlRuUlpEUE5RQ0V0X1FGOERrd2wxdDYxU2JIaDFBbDBWWm80UkFzVDFhTTBqM1VFbXJzd0RpRlQwQTZ6bGZfZGJTUkZBcUtxdS1reW9tSW5tMFNPaGN4TjBVZExxemN2QzcyY3dxaVV3TnRjOTM2eVVDU2Q3VjR4VzVvVWctdGtNdy11TU5NVTlpRHlOSVpaQVJfZTlweDBsT29DTnFzeGJodElETG1n?oc=5",
       "published_at": "2026-12-29T13:36:37+00:00",
       "ts": 1798551397,
       "tags": [
-        "CÉRÉALES"
+        "COLZA"
       ]
     },
     {
@@ -103,6 +103,17 @@
       ]
     },
     {
+      "id": "5c9b768583c0",
+      "title": "EVS (EVS) - Cours Action | BE0003820371 - Cotation EURONEXT BRUSSELS",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQlRpcEVWU183d0ZSbVBTTHpWbGVmOU9QQkZUVm9iWThqNjhJbGNIZ2NWdXRKeUZjWDBwZDF0d0lvZ3ZkdzlMeE5WUVNyb0hOQkd1d3cwd0JieDd1OXVPMGVIcERKcEk1T212amJ5MVBFTHlodGdodFp1SXYyOEJZUFdxc0FTY09JeVhRWTFZUmg0Ti1zWWNn?oc=5",
+      "published_at": "2026-12-29T01:26:01+00:00",
+      "ts": 1798507561,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "3e2e6b7d733f",
       "title": "Le colza Euronext perd du terrain - Terre-net",
       "source": "Terre-net",
@@ -146,17 +157,6 @@
       "ts": 1798457340,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "1c209b468d9e",
-      "title": "Rapeseed Prices Steady in Canada, 28 Dec 2026",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSVRFelJVT0tESzNiblRNV0dlQlR3YW1UUk5uYlZuT1FRR2t4c296OEE4b2JHU19lUW1reUh1MFFWSzZRZ0VnQ0NIV3NXd2NZdV85MExYTl9OMVAxY2NhT3J1cGgxRVNXOVBiRDVNY0c0ZmtQdEVpR1o0aWpOdTZnZVB0RmoyN3VnaHI5QmI5aEh3b0RLaHJqZ1Q0UGotOGFHLWZUT3czNA?oc=5",
-      "published_at": "2026-12-28T10:04:35+00:00",
-      "ts": 1798452275,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -226,17 +226,6 @@
       ]
     },
     {
-      "id": "4d4ab44df43b",
-      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
-      "published_at": "2026-12-28T08:00:00+00:00",
-      "ts": 1798444800,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "fb24096317e5",
       "title": "December WASDE Report Highlights: Rich Nelson Breaks Down Wheat, Corn, and Soybean Outlooks & Cotton Production",
       "source": "Oklahoma Farm Report",
@@ -293,6 +282,17 @@
       ]
     },
     {
+      "id": "8bc850348604",
+      "title": "Prix du maïs stables en Inde et UE, 23 Dec 2026",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRlZXY3BjUGRqem9udXFRdFRrZjgwdWVScF9oUEk4aVhvdTFETFhlbmhrX1dQeTNEOVd1bHFVMzZYSjREbFpGUGdKOF9XeFF4UEcxZGV3eDFHQjlsbTNxREY5ZnJGRFFKS1g4UG5GWmhNWmVBRTczbk5YaS04aUxIdHFNdE5tQTZuN3ZLbHhBenlzRDQtZ0pBMTB4eUp5a1JyZC1rWmRTMi1qZF9YSGMyY2thRlp6cUVibGRtSnY0UzVwdkxhd1ZnSWRwd2ZJTmZyNFl4b293MXUtWFY3?oc=5",
+      "published_at": "2026-12-23T07:16:57+00:00",
+      "ts": 1798010217,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "35d7aa8265e8",
       "title": "Aemetis India receives ISCC EU certification for biodiesel sales in Europe",
       "source": "Biodiesel Magazine",
@@ -321,17 +321,6 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObGtmcVJXQ09OcmNlZ0ttOVNTZ1U1eF81WllsaVppVnNXVmJ6VWV2WnoxQUZMeUFwbzJTaGlNcjZ1bUI1d0FpS1J2Mi10QmFMU0ZrNEc4Wk5yTTY1WlBFUDliTjJHaXlPMEZ4b21zMTRLZklJMzRHOEI4Y3ZadnZQSDJCTHZvdUN6QTh1S1BR?oc=5",
       "published_at": "2026-12-22T01:29:36+00:00",
       "ts": 1797902976,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "4f779feadf1a",
-      "title": "Le blé Euronext engrange de nouveaux gains - Terre-net",
-      "source": "Terre-net",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVzJ5VmJDSDc4MXVwRURhSy13azVmSVJ4X3h5UEpXX2lwT044NEw4ZkZnNjY0VlJnQW1xLXpJQk0ybHA3Q2UyQU5qTW9lZ3RZeEtQYjRZQ21pckpuNGJKakh6SVNGcTdTSnFabE9OdnRRemlCLUNKQkVSMC1MZm4tNHlzQVJvbFc2QVpFcmpBUmI3S0xHVUVyNDhmWXbSAaIBQVVfeXFMTnBqT05hS09LQWVZZTdVMFBSQkl1LWkzSlByMmNZbEJ4bHhrS1F4azk1c0J3Z2RiN1pKUGNkRk5OVjBwNHlINGFfOTJIMkdqdjRWMkFjT0NPcWdibFV3Q1NQbExnQzlRckJ1YnRjUUZvQU1JWG5BSlgxa05NRW1rb2JzYlAzUjJScnVSWFlKMDcwVjJEbzBJTmFQcDFhZWdhZjB3?oc=5",
-      "published_at": "2026-12-21T13:00:00+00:00",
-      "ts": 1797858000,
       "tags": [
         "CÉRÉALES"
       ]
@@ -516,18 +505,6 @@
       ]
     },
     {
-      "id": "c8c4345ace07",
-      "title": "Wheat prices edge higher as WASDE lifts global stocks",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWlHbHlSQ0NZWkFmZW9BYkpKMjlKa0oxRlFpdXdOTnprLUp1QlZ4bWlJVzBWdlZ4Y05VU3ZjZzltRTJoSVZId0s0MmZVT1ZTTTJCQWdYMHhReGR2VGF1VElacnkwWlBicmoxLXpMX3VFRzFiWVN4bzNHS1ZLYk9nbEdtYVpGQ3NLSnhqckhmRmRDWnA4aURJLU42WWlrZw?oc=5",
-      "published_at": "2026-11-12T08:00:00+00:00",
-      "ts": 1794470400,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
       "id": "06b4f18b7cd1",
       "title": "Wheat Market: Euronext Above EUR 230/t, Black Sea Talks, WASDE Impact",
       "source": "CMB News",
@@ -560,6 +537,17 @@
       "ts": 1792047600,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "7e1914f2cbfe",
+      "title": "Grain Markets Mixed as Traders Await USDA Stocks Report",
+      "source": "Farms.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT1JUWWNwWlhpYkNORFVONVBWMzVUdWdQeHJaal9ZWmFxSXFYMkVZYTNCVk9wbENla3pVQ1JQalhBTjZNYU9NeG00Zmpfdk44ZElZbTdJUXQyRG53U1kwbm9Zb1ZjTXVtSl93blVvR3AzNllpR1B6dmVsUnR4cXBJcTBDN29jVGk2QW1oWVhzYi1yZUl6Y3lhWmdmVFVnY013Z3U0?oc=5",
+      "published_at": "2026-09-28T07:00:00+00:00",
+      "ts": 1790578800,
+      "tags": [
+        "MACRO"
       ]
     },
     {
@@ -671,6 +659,17 @@
       "ts": 1787036400,
       "tags": [
         "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "b7fb1990bfe7",
+      "title": "Canola Futures Chart & Price — ICEUS:RS1!",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTGVFRW9uRFZCcy1PR2IwTUZxdUJ2NlBxM3Jmb1NFQlhza0xNZk1ocFRHcWVDOGtnTmp2MmJWRlJ4T25SZnZyeU1iUUpJcTNEYnRwMHZub3VOOUU?oc=5",
+      "published_at": "2026-08-17T07:00:00+00:00",
+      "ts": 1786950000,
+      "tags": [
+        "COLZA"
       ]
     }
   ]
