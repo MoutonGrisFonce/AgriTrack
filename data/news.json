@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-29T03:03:44.403505+00:00",
+  "updated_at": "2026-12-29T05:04:15.855855+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "ce7f52629c23",
+      "title": "SOPRA STERIA Cours Action SOP, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaVmRvLXo3eUxhY1lXOXBmNlNUaTJNX2xDemVHQXBmY05sbk1wQ3BtaXlMQURSMDNvSUo3N3pJY1N5WFh6bnRlai0ydG9UdjZ6ZUE?oc=5",
+      "published_at": "2026-12-29T03:12:35+00:00",
+      "ts": 1798513955,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "4d4ab44df43b",
+      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
+      "published_at": "2026-12-29T02:56:45+00:00",
+      "ts": 1798513005,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "5c9b768583c0",
       "title": "EVS (EVS) - Cours Action | BE0003820371 - Cotation EURONEXT BRUSSELS",
@@ -93,17 +115,6 @@
       ]
     },
     {
-      "id": "bcfe45a2f3ed",
-      "title": "PERNOD RICARD Cours Action RI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4ta1FZdnY5UVUzYUVtX2hTeFJrVEtVcjlFVTl4MVVwQjA0REFoWk9GdjQwQi1vOXRBVTVLSDZXOW12d1RXR0Z3WXNEV0c0WUxO?oc=5",
-      "published_at": "2026-12-26T08:00:00+00:00",
-      "ts": 1798272000,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "fb24096317e5",
       "title": "December WASDE Report Highlights: Rich Nelson Breaks Down Wheat, Corn, and Soybean Outlooks & Cotton Production",
       "source": "Oklahoma Farm Report",
@@ -116,12 +127,12 @@
       ]
     },
     {
-      "id": "4d4ab44df43b",
-      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
+      "id": "d31ebf8a2391",
+      "title": "Euronext, Cours Action ENX, Bourse Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
-      "published_at": "2026-12-26T06:30:00+00:00",
-      "ts": 1798266600,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSaWVWMldtQ0xvTW9uMTZqclBVTkFia2RybHhVUEV3dVlpR082Y1JqN0lhUl9UT3doVzZaU09KTGVJUjMzcnFfM01aQ3JQLTNzUkE?oc=5",
+      "published_at": "2026-12-25T08:00:00+00:00",
+      "ts": 1798185600,
       "tags": [
         "CÉRÉALES"
       ]
@@ -164,17 +175,6 @@
       "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
-      "published_at": "2026-12-25T08:00:00+00:00",
-      "ts": 1798185600,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "64ecbc07a0b3",
-      "title": "SPIE Cours Action SPIE, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50ZFV1eTg5ZHI2TEllWU5KY3d4ZVBQUnF6aG5iaGxSQkdmUXU2azBRUVQ0MFFreVhYR1VSbkhCX3B6a2lka3NLcWlIX1E5LVRmOFlv?oc=5",
       "published_at": "2026-12-25T08:00:00+00:00",
       "ts": 1798185600,
       "tags": [
@@ -274,8 +274,8 @@
       "title": "Le blé Euronext engrange de nouveaux gains - Terre-net",
       "source": "Terre-net",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVzJ5VmJDSDc4MXVwRURhSy13azVmSVJ4X3h5UEpXX2lwT044NEw4ZkZnNjY0VlJnQW1xLXpJQk0ybHA3Q2UyQU5qTW9lZ3RZeEtQYjRZQ21pckpuNGJKakh6SVNGcTdTSnFabE9OdnRRemlCLUNKQkVSMC1MZm4tNHlzQVJvbFc2QVpFcmpBUmI3S0xHVUVyNDhmWXbSAaIBQVVfeXFMTnBqT05hS09LQWVZZTdVMFBSQkl1LWkzSlByMmNZbEJ4bHhrS1F4azk1c0J3Z2RiN1pKUGNkRk5OVjBwNHlINGFfOTJIMkdqdjRWMkFjT0NPcWdibFV3Q1NQbExnQzlRckJ1YnRjUUZvQU1JWG5BSlgxa05NRW1rb2JzYlAzUjJScnVSWFlKMDcwVjJEbzBJTmFQcDFhZWdhZjB3?oc=5",
-      "published_at": "2026-12-21T13:02:12+00:00",
-      "ts": 1797858132,
+      "published_at": "2026-12-21T13:00:00+00:00",
+      "ts": 1797858000,
       "tags": [
         "CÉRÉALES"
       ]
@@ -317,7 +317,7 @@
     {
       "id": "e3c5af96abe0",
       "title": "Brazil Soybean Oil Basis Pressure Is a Biodiesel Timing Story",
-      "source": "www.stonex.com",
+      "source": "stonex.com",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSHRUYmVXLWlrWWlOZnBHckJ6UGhmS3lRanllOXl2WTJZN0Fhci1CTVh2bXkwR0wtR3JEUkpwODNVQXBDNG1iSF82al9wUHVSdlNtUVotamNsczcwd3FCRTVpVTd6b2E3SDVLazF4N1hub2N3ei1fc2FxXzg2UFFJR1kzX19ianh0aUZiOHctRFlvRTlUdmpCLW9SU18teWZVTHc?oc=5",
       "published_at": "2026-12-17T10:28:12+00:00",
       "ts": 1797503292,
