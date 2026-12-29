@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T23:47:34.911490+00:00",
+  "updated_at": "2026-12-29T00:58:00.658227+00:00",
   "count": 60,
   "items": [
     {
@@ -438,18 +438,6 @@
       ]
     },
     {
-      "id": "c8c4345ace07",
-      "title": "Wheat prices edge higher as WASDE lifts global stocks",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWlHbHlSQ0NZWkFmZW9BYkpKMjlKa0oxRlFpdXdOTnprLUp1QlZ4bWlJVzBWdlZ4Y05VU3ZjZzltRTJoSVZId0s0MmZVT1ZTTTJCQWdYMHhReGR2VGF1VElacnkwWlBicmoxLXpMX3VFRzFiWVN4bzNHS1ZLYk9nbEdtYVpGQ3NLSnhqckhmRmRDWnA4aURJLU42WWlrZw?oc=5",
-      "published_at": "2026-11-12T08:00:00+00:00",
-      "ts": 1794470400,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
       "id": "05c15f2d9bc1",
       "title": "L'USDA ressere les stocks de maïs américain et fait monter les prix - Terre-net",
       "source": "Terre-net",
@@ -641,17 +629,6 @@
       ]
     },
     {
-      "id": "e60a3fc77204",
-      "title": "Drought and heat: Twin woes punishing Europe’s economy",
-      "source": "The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd2o2M2hETkZpcENJRndHVk9YdlRFc3d5NnYxeE1VUVo4YlBHbXNSbTVhNTFwQ0xPNFl4OUhvMVpGTzFJQXp5d3NVUmh2b2tNR25uTGF6RlJReXdXX1FBSy1ZS0pjdmNwaHNfMnBLeU9Ha1NIeUl2S0E1MVNlaHRzZUFybGJqekl0RkI4cnh6ek1xTlZYV0NnZV91UGhRY2lxNXBFNVFZSXhMNlJvU0ZaS1ZWUFY5NGxz?oc=5",
-      "published_at": "2026-08-18T07:00:00+00:00",
-      "ts": 1787036400,
-      "tags": [
-        "LOGISTIQUE"
-      ]
-    },
-    {
       "id": "b7fb1990bfe7",
       "title": "Canola Futures Chart & Price — ICEUS:RS1!",
       "source": "TradingView",
@@ -663,6 +640,17 @@
       ]
     },
     {
+      "id": "a24fcf89b7a4",
+      "title": "This is how the Celts lived and ate 2000 years ago before the Romans arrived: cereals and wild fruits, but no legumes",
+      "source": "La Brújula Verde",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdWdkTU1YSFA5VHZNdHIzb0NrUmp1aTNTZHdINnp0dGxwTE53WjRhb2tsMW90aFBiN01pQzgydEtCX0FTaTFrSjF5NTBVOEtER20xbkg4R3BoZUpJUW1meEVpalpKNGNHWnhXQi1GemVCYzJiTWNGNnpaZEcyRlNiWUZVRkwzZUNkZ1UzZ19uYnBmSVJaWlVmOUsxSV9HWjJzSjVBVUV6dGNDT0puVnczSXQ2bHBrdlRKaE9xN2tObWxJS2xZMnBRRjNjQndaeHJYaG15U3p5X1dxeFV6ZnR4UWpjRUVHb1VOcmd2dG9WUQ?oc=5",
+      "published_at": "2026-08-12T07:00:00+00:00",
+      "ts": 1786518000,
+      "tags": [
+        "LOGISTIQUE"
+      ]
+    },
+    {
       "id": "7f0e28949e04",
       "title": "Grains Explode Higher on WASDE, Black Sea Export Concerns: How High Could Prices Go?",
       "source": "AgWeb",
@@ -671,6 +659,17 @@
       "ts": 1786518000,
       "tags": [
         "CÉRÉALES",
+        "MACRO"
+      ]
+    },
+    {
+      "id": "3476523b66ff",
+      "title": "USDA Report Looms as Grain Markets Brace for a Volatile Yield Surprise",
+      "source": "AgroLatam",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGxXbng4RDg3bUFYQW9nLXhONFNKbzY2NDBmTUdNYUFHSjA2TVV3U2pIS0l6OW5TU3d6TmRsWWZOWkRfZFlQS3BLakJIQWYxcTc3TXNRdnBnM0dfeGFqa05oVzFfSF94Q0NTNHdVY2FxZTdQbWZmd1BiVVY2VE5yLVAzdnNzVktBLW1hc2V4c0o?oc=5",
+      "published_at": "2026-08-12T07:00:00+00:00",
+      "ts": 1786518000,
+      "tags": [
         "MACRO"
       ]
     }
