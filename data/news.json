@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T21:08:08.467592+00:00",
+  "updated_at": "2026-12-30T21:46:48.532548+00:00",
   "count": 60,
   "items": [
     {
@@ -27,23 +27,23 @@
     {
       "id": "26d139870257",
       "title": "ICE Canola Midday: Push back from resistance",
-      "source": "Country Guide",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcnF0bjBoajBhNDVuc24yYWY1RUJNOHV4QTVwUEtDTENiRWZpeDJPRVJITmZnaE9lZlpLeEtyY2p4QWhWdXVvbUdhLVBOZjh4T3E5Q192QzBVd3dJRTd5VERoRkVQRGdXTHpkb2VKTWctQUxic1d6S19iWDVWZEkwajlSZk0zUGJvU3UzOFk5RVg?oc=5",
-      "published_at": "2026-12-30T16:18:21+00:00",
-      "ts": 1798647501,
+      "source": "Alberta Farmer Express",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWmc0QTlqd3RraGpEa3M0OXoxSHdZZk9YTi1sMHRBUjVWeUhzMExRcVJwVUtwTGlnbXRJdGR0NjlGY1U2Y2s2aTdXRUNhNnFmakxya013V29Mdm1TNUtvdmpTY0FGNy0wMENxbENXX3cxR0V2S1ZILXU1VlZqVllzSy0xb3pDbGdKay1VTVA1SkJQZGlQWFFn?oc=5",
+      "published_at": "2026-12-30T16:25:47+00:00",
+      "ts": 1798647947,
       "tags": [
         "COLZA"
       ]
     },
     {
-      "id": "ef66790323c4",
-      "title": "ICE Canada Morning Comment: Small upticks in canola",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdVlvNEFGdXpMenZCMGw2TjQ0NVdEZWx1RGxQcngxZldQNVkwODdXOHNrZFdhMWtlZmFFNkNOdWtCblZ4MUI4MF9xY0hDZjduSXlxVVJaT1pUVkV1MDFVM1RVa3o3SEhnSHNkMkpnMENYa2Z4Vk12cFk3OGg5VGx1MXlRWWN1VHUzWklZRTRnTURlZlZw?oc=5",
-      "published_at": "2026-12-30T14:36:31+00:00",
-      "ts": 1798641391,
+      "id": "d8432728ff35",
+      "title": "Europe’s new deforestation rules will test Asia",
+      "source": "The Economist",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV3NYYmRLVkNnM3dqUkJVeWJNOFBvdDRpZ1h4UjNONWJEczNwVGF1S3pSRFJ3dVVQV3E0YnJRTnI1b2t1U2ZBSmw1ekR2U0pFQTRUajVreHdCTmlfTTJ1THZWbEExalBKcFh6eFo2MzZJWDVOcU14ZGl6d19NUWpET3paSEwzYUVjWnVJaEQyX1JJZw?oc=5",
+      "published_at": "2026-12-30T13:58:07+00:00",
+      "ts": 1798639087,
       "tags": [
-        "COLZA"
+        "BIODIESEL"
       ]
     },
     {
@@ -473,6 +473,17 @@
       ]
     },
     {
+      "id": "10ddeb0da09e",
+      "title": "Reduction in canola production fails to move the market",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ0VRbWl2NVlxQVVmYjdMc2Q5REhZTk1mdU8ySlVHZEhmUUxDd1kzOVd6NmJoZTh0TkZ2U2szNTdwT1JncG1YWUU3Uk5OYlprR1FwY25kR0pGRlJVeVV1el9mQlJkZlFtU2Fyc2JfU3RzU09ER0FSLVFseDVSdHM1RUFsQnIwU1BlVnJ1a0EwQjFCd0U?oc=5",
+      "published_at": "2026-12-12T08:00:00+00:00",
+      "ts": 1797062400,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "68a15d830808",
       "title": "Le maïs subit des pertes à Chicago après un bilan USDA peu favorable - Terre-net",
       "source": "Terre-net",
@@ -663,17 +674,6 @@
       "ts": 1787122800,
       "tags": [
         "LOGISTIQUE"
-      ]
-    },
-    {
-      "id": "70a21e139cef",
-      "title": "Canola harvest begins in North Dakota",
-      "source": "AgUpdate",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlkwckl6dHRKdTVrNjRVeTFFVnJqNTJ3bDZWWHR2NGpleWk0VnhMVFdmc2V6dDJOcWx2blJLNjZ3YnhwM0lnTnJwWFF2WGMtQ2FOSGFMMUZqdFpLWWVDb1gtTHFFNXNCakRlakdfR09lc2k2OUJjZXVGMElYX2lZWWxYTWMzdXM0VW5RVUJUaWRoNTZkV2hGVnphcUZmUUNUOHRz?oc=5",
-      "published_at": "2026-08-18T07:00:00+00:00",
-      "ts": 1787036400,
-      "tags": [
-        "COLZA"
       ]
     }
   ]

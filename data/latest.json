@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at": "2026-12-30T21:08:00.698597+00:00",
-    "updated_paris": "30/12/2026 22:08 CET",
+    "updated_at": "2026-12-30T21:46:40.510423+00:00",
+    "updated_paris": "30/12/2026 22:46 CET",
     "euronext_open": false,
     "global_open": true,
     "daily_2y_date": "2026-12-30"
@@ -39332,27 +39332,6 @@
       ],
       "history_15m": [
         {
-          "time": 1798440300,
-          "open": 1.0699,
-          "high": 1.07,
-          "low": 1.0694,
-          "close": 1.0696
-        },
-        {
-          "time": 1798441200,
-          "open": 1.0695,
-          "high": 1.0695,
-          "low": 1.068,
-          "close": 1.0684
-        },
-        {
-          "time": 1798442100,
-          "open": 1.0681,
-          "high": 1.0688,
-          "low": 1.068,
-          "close": 1.0688
-        },
-        {
           "time": 1798443000,
           "open": 1.0689,
           "high": 1.0691,
@@ -41080,6 +41059,27 @@
           "high": 1.0601,
           "low": 1.06,
           "close": 1.0601
+        },
+        {
+          "time": 1798665300,
+          "open": 1.06,
+          "high": 1.0602,
+          "low": 1.0599,
+          "close": 1.0602
+        },
+        {
+          "time": 1798666200,
+          "open": 1.0601,
+          "high": 1.0602,
+          "low": 1.06,
+          "close": 1.0601
+        },
+        {
+          "time": 1798667100,
+          "open": 1.0601,
+          "high": 1.0601,
+          "low": 1.0601,
+          "close": 1.0601
         }
       ]
     },
@@ -41089,10 +41089,10 @@
       "name": "EUR / CAD",
       "group": "energy_fx",
       "unit": "FX",
-      "last": 1.5288,
+      "last": 1.5285,
       "prev_close": 1.5314,
-      "change": -0.0026,
-      "change_pct": -0.17,
+      "change": -0.0029,
+      "change_pct": -0.19,
       "history_daily": [
         {
           "time": "2024-12-30",
@@ -44716,27 +44716,6 @@
       ],
       "history_15m": [
         {
-          "time": 1798440300,
-          "open": 1.5341,
-          "high": 1.5343,
-          "low": 1.5334,
-          "close": 1.5339
-        },
-        {
-          "time": 1798441200,
-          "open": 1.5339,
-          "high": 1.5341,
-          "low": 1.532,
-          "close": 1.5328
-        },
-        {
-          "time": 1798442100,
-          "open": 1.5326,
-          "high": 1.5329,
-          "low": 1.5317,
-          "close": 1.5323
-        },
-        {
           "time": 1798443000,
           "open": 1.5323,
           "high": 1.5327,
@@ -46461,9 +46440,30 @@
         {
           "time": 1798664400,
           "open": 1.5285,
-          "high": 1.5289,
+          "high": 1.529,
           "low": 1.5284,
-          "close": 1.5288
+          "close": 1.5285
+        },
+        {
+          "time": 1798665300,
+          "open": 1.5285,
+          "high": 1.5287,
+          "low": 1.5283,
+          "close": 1.5285
+        },
+        {
+          "time": 1798666200,
+          "open": 1.5285,
+          "high": 1.5288,
+          "low": 1.5284,
+          "close": 1.5286
+        },
+        {
+          "time": 1798667100,
+          "open": 1.5285,
+          "high": 1.5287,
+          "low": 1.5284,
+          "close": 1.5285
         }
       ]
     }
@@ -46500,11 +46500,11 @@
   "rhine": [
     {
       "station": "Maxau",
-      "value_cm": 409.0,
+      "value_cm": 408.0,
       "low_threshold": 400,
       "crit_threshold": 350,
       "status": "ok",
-      "timestamp": "2026-12-30T22:00:00+01:00"
+      "timestamp": "2026-12-30T22:30:00+01:00"
     },
     {
       "station": "Kaub",
@@ -46512,7 +46512,7 @@
       "low_threshold": 120,
       "crit_threshold": 78,
       "status": "ok",
-      "timestamp": "2026-12-30T22:00:00+01:00"
+      "timestamp": "2026-12-30T22:45:00+01:00"
     },
     {
       "station": "Köln",
@@ -46520,15 +46520,15 @@
       "low_threshold": 160,
       "crit_threshold": 100,
       "status": "ok",
-      "timestamp": "2026-12-30T22:00:00+01:00"
+      "timestamp": "2026-12-30T22:45:00+01:00"
     },
     {
       "station": "Duisburg-Ruhrort",
-      "value_cm": 374.0,
+      "value_cm": 376.0,
       "low_threshold": 250,
       "crit_threshold": 190,
       "status": "ok",
-      "timestamp": "2026-12-30T22:00:00+01:00"
+      "timestamp": "2026-12-30T22:30:00+01:00"
     }
   ]
 }
