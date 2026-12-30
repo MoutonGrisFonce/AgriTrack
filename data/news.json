@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T23:27:43.549401+00:00",
+  "updated_at": "2026-12-30T00:00:10.587732+00:00",
   "count": 60,
   "items": [
     {
@@ -204,17 +204,6 @@
       ]
     },
     {
-      "id": "42cdabb9528a",
-      "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
-      "published_at": "2026-12-28T08:00:00+00:00",
-      "ts": 1798444800,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "a89f8b7ffdb1",
       "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
@@ -230,6 +219,17 @@
       "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
+      "published_at": "2026-12-28T08:00:00+00:00",
+      "ts": 1798444800,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "c97a1e0d09f2",
+      "title": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
       "published_at": "2026-12-28T08:00:00+00:00",
       "ts": 1798444800,
       "tags": [
