@@ -1,7 +1,51 @@
 {
-  "updated_at": "2026-12-30T12:34:12.937021+00:00",
+  "updated_at": "2026-12-30T13:40:12.000350+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "59c3dfa52a8e",
+      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
+      "published_at": "2026-12-30T11:34:26+00:00",
+      "ts": 1798630466,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "04cbde0e1503",
+      "title": "SOITEC Cours Action SOI, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Bb1F0eERTU2FjdlYzeVZySm1sNkJyUW9PdzhwdThleXZXTTdLUVB6RnpTOFM4QnFfbW5VRDBFQ2NIUzIzM0QzTnExYzNETEF5ZXc?oc=5",
+      "published_at": "2026-12-30T10:55:53+00:00",
+      "ts": 1798628153,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "e43437ed79bc",
+      "title": "VIRIDIEN Cours Action VIRI, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15WlZRN0ZxanJKSXNxYmE2WlgzcGRVNGhublZBWjhxS2YwT19NSzh1aWYwYWdTWlltRkdiZ3VjRlhvMDlmRFRDTndhY0ctc3U5U2JV?oc=5",
+      "published_at": "2026-12-30T10:55:53+00:00",
+      "ts": 1798628153,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "9b418fe01ab1",
+      "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
+      "published_at": "2026-12-30T10:51:58+00:00",
+      "ts": 1798627918,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "9148e8433fea",
       "title": "Les cours du colza reculent sur Euronext",
@@ -11,6 +55,17 @@
       "ts": 1798627620,
       "tags": [
         "COLZA",
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "29e94804ad78",
+      "title": "Les cours du blé rebondissent sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNODI3Q3NleERsUUlGOFkzRmU5U01SZmRqdktrYVFrWVFOUVFLeWFrNWh0YXhTRWF0cmVXUnpXVkEtaHY5WTlaVmw4QlJhcjc1cWVyZ09DeEhQMkdQcXdVeVotYWtEYjBLLTFDTEROVm9CNlRjcW16M0NsTDlJb0xVR29rMTRJNUlrOGNzMVQ2Y1NVNVFEM01XS09zTlE3WVRSbVBBRzZHclNHTFVV0gGyAUFVX3lxTFBZZS1LZW1sU09MMERjWlhUelVsWGZ2NzdmODU1Qk10X2p2YTNOdktiVUJ6SGNqRVZOS0lzdTM2bFlfLXB3RTBpRjdKZDVhcTJjOER0UjNSWjVFQ1ZOZTItZW5URHFnOWJFMWR3UlhaVmVyaktnNEN5SEUycmlqT1psUUI1a3h4RmtGNkhabmpGZFczSW53VFF1bjYyTGk2S0w3cXJoOFA2SFBJR09nb2k0RWc?oc=5",
+      "published_at": "2026-12-30T10:43:00+00:00",
+      "ts": 1798627380,
+      "tags": [
         "CÉRÉALES"
       ]
     },
@@ -70,45 +125,12 @@
       ]
     },
     {
-      "id": "a89f8b7ffdb1",
-      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
-      "published_at": "2026-12-30T09:33:30+00:00",
-      "ts": 1798623210,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "9b418fe01ab1",
-      "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
-      "published_at": "2026-12-30T09:31:27+00:00",
-      "ts": 1798623087,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "8e1358f9d8a0",
       "title": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZGRqT0RwNDhIdzJYcEN1XzdPa3VfRzlGcmI0OGlhOHk3aVJjdUU5aDE3NUVJS0g5aUdHR3dCaTQtSW9xeVFLUFZCcHVNVkRY?oc=5",
       "published_at": "2026-12-30T09:29:34+00:00",
       "ts": 1798622974,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "42cdabb9528a",
-      "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
-      "published_at": "2026-12-30T09:01:18+00:00",
-      "ts": 1798621278,
       "tags": [
         "CÉRÉALES"
       ]
@@ -134,17 +156,6 @@
       "ts": 1798619910,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "59c3dfa52a8e",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published_at": "2026-12-30T08:33:10+00:00",
-      "ts": 1798619590,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -232,17 +243,6 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU3ViZy1GZFVUbFN1RmNUZzJfczZMSXVPdnR5R2xBR3E5ejZZdC1HTHlaM0FiaS1pYXRoNnRjMDBxNW83QldsdURzZWU4WFljZXBRdW1INnhOc3ljbG9oN25ZaTFZOTlpdnVEQ2tYdzFlQXlDbUlvYmEwOTNydUNhRXRIOVIzMDJZbEhrVUJ6M1drMGY3UUZWQjVBYmlidFVZ?oc=5",
       "published_at": "2026-12-29T12:21:07+00:00",
       "ts": 1798546867,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "62247f65594d",
-      "title": "Marché des oléagineux du 28 décembre 2026 : Le prix du soja décroche à Chicago face au regain de tensions commerciales sino-américaines, tandis que le colza européen résiste",
-      "source": "Réussir",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT2hTZktsQ1g0MlF0R2hEbl9TS0FwZ0ZVSDJxZzlWUGhGTGVnRWJaMEhMX2VDSkREdFpsQUhVc20tZGt1cVcycEVOZE1BcGx4Y3NPeG9kNTZhN21UWklETGJZRVdraFNWYUVGWmNvTzBfNkdTbFJFaFV4YXp5LVhlMVRTZEhja0owMHkydmR5ZVllUmpYN1pJUmZiTktIQmYwekU5RHZvcDFIZHJWeXo1N0VmVmcwa2ZhZjU5NUhB?oc=5",
-      "published_at": "2026-12-29T08:35:35+00:00",
-      "ts": 1798533335,
       "tags": [
         "COLZA"
       ]
