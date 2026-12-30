@@ -1,7 +1,51 @@
 {
-  "updated_at": "2026-12-30T02:40:36.993080+00:00",
+  "updated_at": "2026-12-30T03:33:01.000683+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "04cbde0e1503",
+      "title": "SOITEC Cours Action SOI, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Bb1F0eERTU2FjdlYzeVZySm1sNkJyUW9PdzhwdThleXZXTTdLUVB6RnpTOFM4QnFfbW5VRDBFQ2NIUzIzM0QzTnExYzNETEF5ZXc?oc=5",
+      "published_at": "2026-12-30T01:51:52+00:00",
+      "ts": 1798595512,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "a0bca8efd5c8",
+      "title": "UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzYVl2bkJhY2piTnlTanhRbW1HdWRCdUlVWEx0QTlZbGdqM2M0dVVkZG5hZUVYdEhWRDRMUGJIdjk1cHdJTUdpd2VTNDBqRkNHV2c?oc=5",
+      "published_at": "2026-12-30T01:25:47+00:00",
+      "ts": 1798593947,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "8e1358f9d8a0",
+      "title": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZGRqT0RwNDhIdzJYcEN1XzdPa3VfRzlGcmI0OGlhOHk3aVJjdUU5aDE3NUVJS0g5aUdHR3dCaTQtSW9xeVFLUFZCcHVNVkRY?oc=5",
+      "published_at": "2026-12-30T01:06:37+00:00",
+      "ts": 1798592797,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "42cdabb9528a",
+      "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
+      "published_at": "2026-12-30T01:01:41+00:00",
+      "ts": 1798592501,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "e43437ed79bc",
       "title": "VIRIDIEN Cours Action VIRI, Cotation Bourse Euronext Paris",
@@ -9,6 +53,17 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15WlZRN0ZxanJKSXNxYmE2WlgzcGRVNGhublZBWjhxS2YwT19NSzh1aWYwYWdTWlltRkdiZ3VjRlhvMDlmRFRDTndhY0ctc3U5U2JV?oc=5",
       "published_at": "2026-12-30T00:57:45+00:00",
       "ts": 1798592265,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "4d4ab44df43b",
+      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
+      "published_at": "2026-12-30T00:51:37+00:00",
+      "ts": 1798591897,
       "tags": [
         "CÉRÉALES"
       ]
@@ -31,17 +86,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
       "published_at": "2026-12-30T00:27:30+00:00",
       "ts": 1798590450,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "2de5a605c40f",
-      "title": "EUROAPI Cours Action EAPI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zSnUtTlFJYWU3OXlKT3N2X21YYzNZcC1wNkhTdWtzS1NDVHRJY0pDLWw1Wmo4dDRGNmo1UmVoMElJMEZZRHQxN1lMbnZfdF83RnFj?oc=5",
-      "published_at": "2026-12-30T00:13:15+00:00",
-      "ts": 1798589595,
       "tags": [
         "CÉRÉALES"
       ]
@@ -73,8 +117,8 @@
       "title": "ICE Closing Review: Canola higher in front months",
       "source": "Country Guide",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRWIzdm85emZmSUlGM0ctc1NRVHRJazBGUDJNMG9NRVI4T0Q4cXh6XzZpSk5jQnNXMDE4Ym1rYm05bnREMnN2WUgzTFBTTXR5akF3aThIMFZyOExxOVJwZXJLQ3hHWVA1dUxhR0lCVXV1d3ZXREpJMENtSEVyaGZtT05OZmFVTVVuVTZqM1lDemZBaExKVlhB?oc=5",
-      "published_at": "2026-12-29T19:52:19+00:00",
-      "ts": 1798573939,
+      "published_at": "2026-12-29T19:56:35+00:00",
+      "ts": 1798574195,
       "tags": [
         "COLZA"
       ]
@@ -88,17 +132,6 @@
       "ts": 1798572487,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "93c88919c4c8",
-      "title": "European stocks steady, US futures weaken as AI fears linger - Euronext Markets: Real-time Stock Market Data | live",
-      "source": "Euronext Markets: Real-time Stock Market Data | live",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWGdHSE42OFprYzlyaWxSb3dIbDFYcmtON1lWcjFoRnhhdU9tMHR4bTN1SDlQVXZCUVlCT19tV19QaWhkcEN6alNOQlJ2Z01WUFZLZHJzYVZRMWtYcVR6cDFKeTlIc19JcF9Xd3E5WEJKM0xvV180X2JDaDRETnR0NVo4ZTlrcHVLMEFqRUhiLUZIYzFiSEdBcll0MkU3SDJDZEE?oc=5",
-      "published_at": "2026-12-29T17:54:45+00:00",
-      "ts": 1798566885,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -121,17 +154,6 @@
       "ts": 1798557660,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "735e63decc10",
-      "title": "ICE Canada Morning Comment: Canola on the rise",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMVFuX28zTFdlVlpBdzFPdTFuY05QdmZGa19iTWc5YU00U000WGlnUk16US1peTl3U0d5MHg0VnN6T2swQVp1VDNYV2VaandHa1kxc2dvZ1lvcXMyRTNvRWdCdENST2FRdmtUQUVDWWMzTDZIM0wtWHVjQmtSX0hxOVRNeGhWbEE3UVoxc1lRNkhZZw?oc=5",
-      "published_at": "2026-12-29T14:36:46+00:00",
-      "ts": 1798555006,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -191,17 +213,6 @@
       ]
     },
     {
-      "id": "cabb1ff2f271",
-      "title": "Hopium (ALHPI) - Cours Action | FR001401ATE9 - Cotation EURONEXT GROWTH PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeGZITFNnMkFvMTQwM1o5ZmhmQUdpVmdpeVVBbUtzd0I3QTE2eFJzNUpnR0dDVUd2ZWJ4QmRDNkt4SFEyQklSOUcyLXdxbVBkLU8yNU5pSG9PVWtuSFBST3o0cHVyRjR3bE1nVXpLcnZLQnJXOUo5ck9mSzhMeHh3Ny12eXE1QlhLdHQ4aFZhaU5LZ2dxNG51aG9kNEM0Y20yeURv?oc=5",
-      "published_at": "2026-12-28T15:28:06+00:00",
-      "ts": 1798471686,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "3e2e6b7d733f",
       "title": "Le colza Euronext perd du terrain - Terre-net",
       "source": "Terre-net",
@@ -248,17 +259,6 @@
       ]
     },
     {
-      "id": "4d4ab44df43b",
-      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
-      "published_at": "2026-12-28T08:00:00+00:00",
-      "ts": 1798444800,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "fb24096317e5",
       "title": "December WASDE Report Highlights: Rich Nelson Breaks Down Wheat, Corn, and Soybean Outlooks & Cotton Production",
       "source": "Oklahoma Farm Report",
@@ -299,17 +299,6 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObHQ2cVVvRU1DamZTR1FZNFFZQUZkdFc0Z2VwUDIyTDNROGNFWGVkNFdxVHdsVW4xRlFJaHg1OU9VZzMtOFExYlhRMG90dEd3UGNGWV9kRnpBWmdhMHFkTW5MU3hiaUZ4QjVsd0huVTFYX1JXazcwV0xiWF96YVh0d3p1MVRkcVN4T2lwTXZHMUx4Vi1hLVhLdkZPS0Y2U1JzbllqTXBmMXhMamNtUDdTYmdUeXAzQdIBuwFBVV95cUxNb1BPQlo3MllLUTg3WWp3Q1F0NU9zUkFlS0JtWVNiR0JMZ21wS29qbXdOTnM4cGN2dnBzQzlkY1ZwdG5wOE1RVkUzOXRjak52NHo4eEp0aDBQdGl1OGxQS1JybkVUbWRvYy1FQUZUVGR5MHF6am1Lb1ZLNUNsMENJMXU0QmgyaVlhTllxY2p5MzFmMXI2b3V3TXYtZlA0dTNtMFRjNHY1S0R3dGpneUpYWkxSeGlKQVJBb0VN?oc=5",
       "published_at": "2026-12-23T11:54:00+00:00",
       "ts": 1798026840,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "8bc850348604",
-      "title": "Prix du maïs stables en Inde et UE, 23 Dec 2026",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRlZXY3BjUGRqem9udXFRdFRrZjgwdWVScF9oUEk4aVhvdTFETFhlbmhrX1dQeTNEOVd1bHFVMzZYSjREbFpGUGdKOF9XeFF4UEcxZGV3eDFHQjlsbTNxREY5ZnJGRFFKS1g4UG5GWmhNWmVBRTczbk5YaS04aUxIdHFNdE5tQTZuN3ZLbHhBenlzRDQtZ0pBMTB4eUp5a1JyZC1rWmRTMi1qZF9YSGMyY2thRlp6cUVibGRtSnY0UzVwdkxhd1ZnSWRwd2ZJTmZyNFl4b293MXUtWFY3?oc=5",
-      "published_at": "2026-12-23T07:16:57+00:00",
-      "ts": 1798010217,
       "tags": [
         "CÉRÉALES"
       ]
@@ -416,10 +405,33 @@
       ]
     },
     {
+      "id": "10ddeb0da09e",
+      "title": "Reduction in canola production fails to move the market",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ0VRbWl2NVlxQVVmYjdMc2Q5REhZTk1mdU8ySlVHZEhmUUxDd1kzOVd6NmJoZTh0TkZ2U2szNTdwT1JncG1YWUU3Uk5OYlprR1FwY25kR0pGRlJVeVV1el9mQlJkZlFtU2Fyc2JfU3RzU09ER0FSLVFseDVSdHM1RUFsQnIwU1BlVnJ1a0EwQjFCd0U?oc=5",
+      "published_at": "2026-12-12T08:00:00+00:00",
+      "ts": 1797062400,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "68a15d830808",
       "title": "Le maïs subit des pertes à Chicago après un bilan USDA peu favorable - Terre-net",
       "source": "Terre-net",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcmp0Q3VLZl9hc3Y1dHV5bGpBdXp6NmpWaVRsOGs4S1p1QW5tYUNCTXBWaWJfSlVWZlNPZGgtZnduQ2x2dXoyb0hLcWt0bGZIa05VMnBXb3FvTWpBTjAtMWw1czZlN3daV2ZwdWlYU2lZMXMweldBZm1zWmhSVFpGZC1xLW40UE91d1B1RHJZMm5uM0VzTnNOM0tqNGs2bl8yTGxyZWFLU0hJdEQzLUHSAbMBQVVfeXFMUFZTajlEbnB5SS1nUjJCYnBGTUlzeXp2bjAtNk1fUkw2Y2pDbW96MWhILTFaNG5LWVIyMXgzZjlKeHFkX1BqSTl5Rm9CVDVVX0JEaUFuRXhIM0cxS05LeHZwd0FjQkpHT1dlMDJ1THVFQl9lSW9WeDlZN3dXZEdNaFplYVlEMFVpTHpkLTFiNUhSS01YczlEb3p4dVNqbW1zZWlzMEY0anAtM0tqaTh4TWtFR2c?oc=5",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "ts": 1796976000,
+      "tags": [
+        "CÉRÉALES",
+        "MACRO"
+      ]
+    },
+    {
+      "id": "68f1b173d340",
+      "title": "L’USDA revoit à la baisse les exportations américaines de maïs",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYV9wVFVJVklVNURmV0gxVVZfa3FXY1BmMjZaU0Z2bmRKdmlDYmVwRWw5dmxtYU9kWXAtTmxXUGYyM1MyNjNsUWdJUzZKWFdsSlZITjVrdEJ6bHF3T3ZNeGRLWEZQUTZEdWt0cW1FNk5BYi02NXZEbnRGU01EVTdva3VkRXFncHRHYXdWUDRFS3RDS0t5Z1hzdWhweW9uVGd5aHlSbmpqVHZuR1NJZ1ZJb2Z1MnpxSDI5RlIyUDhLRldnQWVyeC13WWNn0gHPAUFVX3lxTE01WFVuVmtZTGtteWhTc1hKa0RDYXk5dzFxTEtYM1ZZVVRZdm5zRzhMdDVWNXRFSUtpSG4zR3Y0c3lsVnZacHE2Z2FPS0o2R3dzcG0yTXcyTllfN1pGcDlGZEQzRy0tMmVTaFJQYWlHb2MyYnJpUy1ETjktVlJjWUR3VWhKSUVQYXJrZjk0ZXVNRXB1ZnNMdmtxOWFvQXVTVEFtX0xCbzhaZm00UFlaRVFLbmdmUXlWcWNnVFptN2UwdzNjeWFtbWFxdnZXcThUMA?oc=5",
       "published_at": "2026-12-11T08:00:00+00:00",
       "ts": 1796976000,
       "tags": [
@@ -661,17 +673,6 @@
       "ts": 1787036400,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "e60a3fc77204",
-      "title": "Drought and heat: Twin woes punishing Europe’s economy",
-      "source": "The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd2o2M2hETkZpcENJRndHVk9YdlRFc3d5NnYxeE1VUVo4YlBHbXNSbTVhNTFwQ0xPNFl4OUhvMVpGTzFJQXp5d3NVUmh2b2tNR25uTGF6RlJReXdXX1FBSy1ZS0pjdmNwaHNfMnBLeU9Ha1NIeUl2S0E1MVNlaHRzZUFybGJqekl0RkI4cnh6ek1xTlZYV0NnZV91UGhRY2lxNXBFNVFZSXhMNlJvU0ZaS1ZWUFY5NGxz?oc=5",
-      "published_at": "2026-08-18T07:00:00+00:00",
-      "ts": 1787036400,
-      "tags": [
-        "LOGISTIQUE"
       ]
     }
   ]
