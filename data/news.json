@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-30T09:30:55.305306+00:00",
+  "updated_at": "2026-12-30T10:26:20.217283+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "8e1358f9d8a0",
+      "title": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZGRqT0RwNDhIdzJYcEN1XzdPa3VfRzlGcmI0OGlhOHk3aVJjdUU5aDE3NUVJS0g5aUdHR3dCaTQtSW9xeVFLUFZCcHVNVkRY?oc=5",
+      "published_at": "2026-12-30T09:29:34+00:00",
+      "ts": 1798622974,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "42cdabb9528a",
+      "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
+      "published_at": "2026-12-30T09:01:18+00:00",
+      "ts": 1798621278,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "f0a9978f017c",
       "title": "Rapeseed Prices Steady in Europe, 30 Dec 2026: EUR 0.43/kg FCA",
@@ -11,6 +33,28 @@
       "ts": 1798619910,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "59c3dfa52a8e",
+      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
+      "published_at": "2026-12-30T08:33:10+00:00",
+      "ts": 1798619590,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "8d0f9b2e8462",
+      "title": "VIVENDI Cours Action VIV, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsbzMwdXd0bjNDWTI5cW5QSDJxZENTWWFQaW5MRGN2dVl4Nlhwb3JtUWJNVlFCTldSOEkxNjhWZUQyNVZwNmt5eDRIYlNGX1BTWFE?oc=5",
+      "published_at": "2026-12-30T08:25:09+00:00",
+      "ts": 1798619109,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -25,12 +69,34 @@
       ]
     },
     {
-      "id": "8e1358f9d8a0",
-      "title": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
+      "id": "be60a0561e66",
+      "title": "VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZGRqT0RwNDhIdzJYcEN1XzdPa3VfRzlGcmI0OGlhOHk3aVJjdUU5aDE3NUVJS0g5aUdHR3dCaTQtSW9xeVFLUFZCcHVNVkRY?oc=5",
-      "published_at": "2026-12-30T07:09:19+00:00",
-      "ts": 1798614559,
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81dFRQMXV6RUpQQmtqcGVSTFhJa2dsVVlfdElHcXlkOXZraS12QlFTYmY5NkVqYVBuTFRtLW0wbU1jbUdOOF9TY1FFSm0xTjJp?oc=5",
+      "published_at": "2026-12-30T08:05:06+00:00",
+      "ts": 1798617906,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "a89f8b7ffdb1",
+      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
+      "published_at": "2026-12-30T08:01:38+00:00",
+      "ts": 1798617698,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "a0bca8efd5c8",
+      "title": "UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzYVl2bkJhY2piTnlTanhRbW1HdWRCdUlVWEx0QTlZbGdqM2M0dVVkZG5hZUVYdEhWRDRMUGJIdjk1cHdJTUdpd2VTNDBqRkNHV2c?oc=5",
+      "published_at": "2026-12-30T07:05:57+00:00",
+      "ts": 1798614357,
       "tags": [
         "CÉRÉALES"
       ]
@@ -59,17 +125,6 @@
       ]
     },
     {
-      "id": "4d4ab44df43b",
-      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
-      "published_at": "2026-12-30T06:52:56+00:00",
-      "ts": 1798613576,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "e0ae423d11a3",
       "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
@@ -92,67 +147,12 @@
       ]
     },
     {
-      "id": "42cdabb9528a",
-      "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
-      "published_at": "2026-12-30T06:00:59+00:00",
-      "ts": 1798610459,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "e43437ed79bc",
-      "title": "VIRIDIEN Cours Action VIRI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15WlZRN0ZxanJKSXNxYmE2WlgzcGRVNGhublZBWjhxS2YwT19NSzh1aWYwYWdTWlltRkdiZ3VjRlhvMDlmRFRDTndhY0ctc3U5U2JV?oc=5",
-      "published_at": "2026-12-30T06:00:38+00:00",
-      "ts": 1798610438,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "59c3dfa52a8e",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published_at": "2026-12-30T05:30:29+00:00",
-      "ts": 1798608629,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "9b418fe01ab1",
       "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
       "published_at": "2026-12-30T05:20:14+00:00",
       "ts": 1798608014,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "be60a0561e66",
-      "title": "VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81dFRQMXV6RUpQQmtqcGVSTFhJa2dsVVlfdElHcXlkOXZraS12QlFTYmY5NkVqYVBuTFRtLW0wbU1jbUdOOF9TY1FFSm0xTjJp?oc=5",
-      "published_at": "2026-12-30T04:58:50+00:00",
-      "ts": 1798606730,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "04cbde0e1503",
-      "title": "SOITEC Cours Action SOI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Bb1F0eERTU2FjdlYzeVZySm1sNkJyUW9PdzhwdThleXZXTTdLUVB6RnpTOFM4QnFfbW5VRDBFQ2NIUzIzM0QzTnExYzNETEF5ZXc?oc=5",
-      "published_at": "2026-12-30T04:52:00+00:00",
-      "ts": 1798606320,
       "tags": [
         "CÉRÉALES"
       ]
@@ -166,17 +166,6 @@
       "ts": 1798604866,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "a0bca8efd5c8",
-      "title": "UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzYVl2bkJhY2piTnlTanhRbW1HdWRCdUlVWEx0QTlZbGdqM2M0dVVkZG5hZUVYdEhWRDRMUGJIdjk1cHdJTUdpd2VTNDBqRkNHV2c?oc=5",
-      "published_at": "2026-12-30T04:09:46+00:00",
-      "ts": 1798603786,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -224,12 +213,34 @@
       ]
     },
     {
+      "id": "735e63decc10",
+      "title": "ICE Canada Morning Comment: Canola on the rise",
+      "source": "Canadian Cattlemen",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSDJaZG5ldkFlMFN6bGE0ckJtRkU0cW1KVWpHdzJfeVRneUdZWVNvYnVkR095U01OcVJfdFZ6a05Rd2xmUlZzbGZMREVBb0I2U0Q5a0QzNnpyZ2NpUk9fQnh5dlItT2RDWmFxanR4bThfMV8xZUtsOWJreGU4X3Brb09MRWNodlhuckFoMlAxQW1TMjNGUVpkMngzTHA?oc=5",
+      "published_at": "2026-12-29T13:53:04+00:00",
+      "ts": 1798552384,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "b0c5d5ce5f26",
       "title": "Rising Canadian canola prices support rapeseed futures in Paris",
       "source": "УкрАгроКонсалт",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU3ViZy1GZFVUbFN1RmNUZzJfczZMSXVPdnR5R2xBR3E5ejZZdC1HTHlaM0FiaS1pYXRoNnRjMDBxNW83QldsdURzZWU4WFljZXBRdW1INnhOc3ljbG9oN25ZaTFZOTlpdnVEQ2tYdzFlQXlDbUlvYmEwOTNydUNhRXRIOVIzMDJZbEhrVUJ6M1drMGY3UUZWQjVBYmlidFVZ?oc=5",
       "published_at": "2026-12-29T12:21:07+00:00",
       "ts": 1798546867,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "62247f65594d",
+      "title": "Marché des oléagineux du 28 décembre 2026 : Le prix du soja décroche à Chicago face au regain de tensions commerciales sino-américaines, tandis que le colza européen résiste",
+      "source": "Réussir",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT2hTZktsQ1g0MlF0R2hEbl9TS0FwZ0ZVSDJxZzlWUGhGTGVnRWJaMEhMX2VDSkREdFpsQUhVc20tZGt1cVcycEVOZE1BcGx4Y3NPeG9kNTZhN21UWklETGJZRVdraFNWYUVGWmNvTzBfNkdTbFJFaFV4YXp5LVhlMVRTZEhja0owMHkydmR5ZVllUmpYN1pJUmZiTktIQmYwekU5RHZvcDFIZHJWeXo1N0VmVmcwa2ZhZjU5NUhB?oc=5",
+      "published_at": "2026-12-29T08:35:35+00:00",
+      "ts": 1798533335,
       "tags": [
         "COLZA"
       ]
@@ -353,17 +364,6 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMG5GWTNkbDZTaTRMc2d2R21mNGxkSWpLVVJ0YWNHeGttV2dPUzMtdzN4WG95TVVqX3dMUlJvZkdKOEktQjVyTS1rTi1QZEVIYVNyRHJPNVc3cTJzSzdiUnNSSGphUTQtZUNzVGtYMmRFN0VIYlhQcUROZUNoUVl6OWlDRk1UWXRrTmVld1FlTTRxVTJHZnJwWjlnNlBiMU0xWWdPbUl2TGktWHJh0gGyAUFVX3lxTFAzTi1yUUNTUEEzSzBGNzZjSWlqN3pqVFlzemtzM0FXUjY2MHIzQUx0dExRUVJnNVp0LVAwNFFOYUpuajlqeHpGVTVPSmVGT2RmY19Jbk9yNUkzSjNVQ2cxNTV2M1gyTHl3OWl4eHppMWJXWGtNSGxBZ0M4QkJ1WUFSQmxfUEpnM2pRZTN2Z1VZTGRLc01TM3lSRGl6bWlWcWpRRHVfSEM0NTdHWlI2Y0pCWGc?oc=5",
       "published_at": "2026-12-22T13:14:31+00:00",
       "ts": 1797945271,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "b25bd744b97d",
-      "title": "Le blé amortit la chute du maïs français en 2026",
-      "source": "laclepublique.fr",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObGtmcVJXQ09OcmNlZ0ttOVNTZ1U1eF81WllsaVppVnNXVmJ6VWV2WnoxQUZMeUFwbzJTaGlNcjZ1bUI1d0FpS1J2Mi10QmFMU0ZrNEc4Wk5yTTY1WlBFUDliTjJHaXlPMEZ4b21zMTRLZklJMzRHOEI4Y3ZadnZQSDJCTHZvdUN6QTh1S1BR?oc=5",
-      "published_at": "2026-12-22T01:29:36+00:00",
-      "ts": 1797902976,
       "tags": [
         "CÉRÉALES"
       ]
@@ -584,6 +584,17 @@
       ]
     },
     {
+      "id": "ff9a1f7f8441",
+      "title": "Maïs, l'épi de la discorde",
+      "source": "Plein Champ",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFU1ZNQnFld1A1d3hHZHFjZTRVbnNGUlk1WHh4Q01ySU5iRER5U3VpTFotS2tESk4yVmxDVV9DNkdENHlEemp5UW5PbmV1TzJBWmoxcjdzSlVVVXpiYVVxbFpVWUxZTjljSnV4UEhNbnk?oc=5",
+      "published_at": "2026-11-06T08:00:00+00:00",
+      "ts": 1793952000,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "c7b6ac25c394",
       "title": "Brazil Biodiesel Outlook: B16 Mandate Likely Delayed Until August 2027 as Diesel Subsidies and El Niño Raise I",
       "source": "AgroLatam",
@@ -660,17 +671,6 @@
       "ts": 1787814000,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "b61e97db821d",
-      "title": "Europe at 'breaking point' as extreme summer dries up waterways",
-      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnU5aHNKT1ltaUl1ekxjNXdlSXN3UkVROHplelQydEhYSHdSTmpLeXpYN28tTTdOLXlWYUh6MEF3QmtJVWRPbjM5UEZsUFoxekpQVFFtbDdtVERJVGZ0MEZ3SERwWi1FZi1zcG9fOV9MMnVjNGpkLUIyS29WeTVDYWsyd0Z6bFNFUWJKaHhtRmFxQnU3bmc?oc=5",
-      "published_at": "2026-08-23T07:00:00+00:00",
-      "ts": 1787468400,
-      "tags": [
-        "LOGISTIQUE"
       ]
     }
   ]
