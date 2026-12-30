@@ -1,25 +1,47 @@
 {
-  "updated_at": "2026-12-30T10:26:20.217283+00:00",
+  "updated_at": "2026-12-30T11:08:12.282451+00:00",
   "count": 60,
   "items": [
     {
-      "id": "8e1358f9d8a0",
-      "title": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
+      "id": "4d4ab44df43b",
+      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZGRqT0RwNDhIdzJYcEN1XzdPa3VfRzlGcmI0OGlhOHk3aVJjdUU5aDE3NUVJS0g5aUdHR3dCaTQtSW9xeVFLUFZCcHVNVkRY?oc=5",
-      "published_at": "2026-12-30T09:29:34+00:00",
-      "ts": 1798622974,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
+      "published_at": "2026-12-30T09:53:35+00:00",
+      "ts": 1798624415,
       "tags": [
         "CÉRÉALES"
       ]
     },
     {
-      "id": "42cdabb9528a",
-      "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
+      "id": "e0ae423d11a3",
+      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
-      "published_at": "2026-12-30T09:01:18+00:00",
-      "ts": 1798621278,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
+      "published_at": "2026-12-30T09:43:35+00:00",
+      "ts": 1798623815,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "a89f8b7ffdb1",
+      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
+      "published_at": "2026-12-30T09:33:30+00:00",
+      "ts": 1798623210,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "9b418fe01ab1",
+      "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
+      "published_at": "2026-12-30T09:31:27+00:00",
+      "ts": 1798623087,
       "tags": [
         "CÉRÉALES"
       ]
@@ -80,23 +102,12 @@
       ]
     },
     {
-      "id": "a89f8b7ffdb1",
-      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
+      "id": "8e1358f9d8a0",
+      "title": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
-      "published_at": "2026-12-30T08:01:38+00:00",
-      "ts": 1798617698,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "a0bca8efd5c8",
-      "title": "UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzYVl2bkJhY2piTnlTanhRbW1HdWRCdUlVWEx0QTlZbGdqM2M0dVVkZG5hZUVYdEhWRDRMUGJIdjk1cHdJTUdpd2VTNDBqRkNHV2c?oc=5",
-      "published_at": "2026-12-30T07:05:57+00:00",
-      "ts": 1798614357,
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZGRqT0RwNDhIdzJYcEN1XzdPa3VfRzlGcmI0OGlhOHk3aVJjdUU5aDE3NUVJS0g5aUdHR3dCaTQtSW9xeVFLUFZCcHVNVkRY?oc=5",
+      "published_at": "2026-12-30T07:09:19+00:00",
+      "ts": 1798614559,
       "tags": [
         "CÉRÉALES"
       ]
@@ -125,17 +136,6 @@
       ]
     },
     {
-      "id": "e0ae423d11a3",
-      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
-      "published_at": "2026-12-30T06:43:00+00:00",
-      "ts": 1798612980,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "89314973c47f",
       "title": "Marché des oléagineux du 29 décembre 2026 : Le soja se redresse à Chicago à la faveur de nouveaux achats chinois, tandis que le colza européen marque le pas",
       "source": "Réussir",
@@ -144,17 +144,6 @@
       "ts": 1798612761,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "9b418fe01ab1",
-      "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
-      "published_at": "2026-12-30T05:20:14+00:00",
-      "ts": 1798608014,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -210,17 +199,6 @@
       "ts": 1798557660,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "735e63decc10",
-      "title": "ICE Canada Morning Comment: Canola on the rise",
-      "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSDJaZG5ldkFlMFN6bGE0ckJtRkU0cW1KVWpHdzJfeVRneUdZWVNvYnVkR095U01OcVJfdFZ6a05Rd2xmUlZzbGZMREVBb0I2U0Q5a0QzNnpyZ2NpUk9fQnh5dlItT2RDWmFxanR4bThfMV8xZUtsOWJreGU4X3Brb09MRWNodlhuckFoMlAxQW1TMjNGUVpkMngzTHA?oc=5",
-      "published_at": "2026-12-29T13:53:04+00:00",
-      "ts": 1798552384,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -287,6 +265,18 @@
       "published_at": "2026-12-28T13:00:00+00:00",
       "ts": 1798462800,
       "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "02dd3a57b8aa",
+      "title": "Repli des cours du colza sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNFRXTXlHVVlNSEdjYWx1cHRVc3BReWd2T1lPTW9mZmhlU3dKX2pCX1JiUW5TZWhTLTcyT0R2ak5oUHhMUkNrc0NxSHkwM0ZvRGV6MmhHMWg4RkM1LUxoVmZPVmhJWm5hNTlpMFlOSFB6SWI5bWxJaUdfcVVlYk12cGNSdTBRTVIxZndqbXNPSHI1bEEzSnJtZFlwNk9tZ0RjVU9YQVFPMEbSAa4BQVVfeXFMTWRjdEFjem1Jb2NzNHN0aVlTQjVGRDR6YUpDQkVnYm1GTFNYQ25fSG50YVdhWnh5dUE0Wnk5TE1CRGpnUDdvNm93R1M0bXBRZ2xack1TMDJLT2liTmRnOTRXNXcyV2pyZVd3bUMtaVQ5SVVFQUZDdDROM3hsYXppcTJlNzFGa0VFaHlEaGFGREtCZGw1SkplZDEtZEMtM0JEcVk1VUlFU3VxWHhzS3dB?oc=5",
+      "published_at": "2026-12-28T11:51:00+00:00",
+      "ts": 1798458660,
+      "tags": [
+        "COLZA",
         "CÉRÉALES"
       ]
     },
@@ -604,6 +594,17 @@
       "tags": [
         "BIODIESEL",
         "MACRO"
+      ]
+    },
+    {
+      "id": "11ee79624716",
+      "title": "Price certainty is powerful perk for winter canola",
+      "source": "Farm Progress",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSVZyRUItb1hmZ1ZRUXFpMTNiTXR0SDcyWFR2ZUFld3Jfa0c0ODRUS1VOSk5CWEtsb0RiMVpTeW5Gakl4QmZyRllhN1p1RkZYcXZNWFl5c1VmdEhKSE5CVDZaT2F0RXMtOVI0N1RNRi14cDR1aGhlLTBpOGlHQ25LYkEycFZMVEtvWjhSTnVn?oc=5",
+      "published_at": "2026-10-15T07:00:00+00:00",
+      "ts": 1792047600,
+      "tags": [
+        "COLZA"
       ]
     },
     {
