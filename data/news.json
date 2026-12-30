@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-30T08:43:22.979865+00:00",
+  "updated_at": "2026-12-30T09:30:55.305306+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "f0a9978f017c",
+      "title": "Rapeseed Prices Steady in Europe, 30 Dec 2026: EUR 0.43/kg FCA",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ3pNMzA4TmNjZnBrQmtoeGxxYkh2cFlVUFFlRFFTWVJpZHVQd01sMW44QzNsWnhZUXhyNC04TnVYRTByWDRKZTJ6c1lQQ3l2UDlrMndFYW5uajhScFk4dlVUdUNKWTZnbDVRbWFITE9tTjZNSUprUmExbW9xbWM4T3l2b09mUFpTNUcxUGNhUXIwZ3I2MmRfR1gyN241NTJYOUE?oc=5",
+      "published_at": "2026-12-30T08:38:30+00:00",
+      "ts": 1798619910,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "1fbed069ecda",
+      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
+      "published_at": "2026-12-30T08:09:07+00:00",
+      "ts": 1798618147,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "8e1358f9d8a0",
       "title": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
@@ -43,6 +65,17 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
       "published_at": "2026-12-30T06:52:56+00:00",
       "ts": 1798613576,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "e0ae423d11a3",
+      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
+      "published_at": "2026-12-30T06:43:00+00:00",
+      "ts": 1798612980,
       "tags": [
         "CÉRÉALES"
       ]
@@ -114,6 +147,17 @@
       ]
     },
     {
+      "id": "04cbde0e1503",
+      "title": "SOITEC Cours Action SOI, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Bb1F0eERTU2FjdlYzeVZySm1sNkJyUW9PdzhwdThleXZXTTdLUVB6RnpTOFM4QnFfbW5VRDBFQ2NIUzIzM0QzTnExYzNETEF5ZXc?oc=5",
+      "published_at": "2026-12-30T04:52:00+00:00",
+      "ts": 1798606320,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "3bc802253dc2",
       "title": "Kim Loong poised to benefit from tighter palm oil supply in 2027",
       "source": "NST Online",
@@ -136,45 +180,12 @@
       ]
     },
     {
-      "id": "bcfe45a2f3ed",
-      "title": "PERNOD RICARD Cours Action RI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4ta1FZdnY5UVUzYUVtX2hTeFJrVEtVcjlFVTl4MVVwQjA0REFoWk9GdjQwQi1vOXRBVTVLSDZXOW12d1RXR0Z3WXNEV0c0WUxO?oc=5",
-      "published_at": "2026-12-30T03:43:09+00:00",
-      "ts": 1798602189,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "e0ae423d11a3",
-      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
-      "published_at": "2026-12-30T00:37:32+00:00",
-      "ts": 1798591052,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "1fbed069ecda",
-      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
-      "published_at": "2026-12-29T23:59:29+00:00",
-      "ts": 1798588769,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "0eaf78a64e37",
       "title": "ICE Closing Review: Canola higher in front months",
       "source": "Country Guide",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRWIzdm85emZmSUlGM0ctc1NRVHRJazBGUDJNMG9NRVI4T0Q4cXh6XzZpSk5jQnNXMDE4Ym1rYm05bnREMnN2WUgzTFBTTXR5akF3aThIMFZyOExxOVJwZXJLQ3hHWVA1dUxhR0lCVXV1d3ZXREpJMENtSEVyaGZtT05OZmFVTVVuVTZqM1lDemZBaExKVlhB?oc=5",
-      "published_at": "2026-12-29T19:56:35+00:00",
-      "ts": 1798574195,
+      "published_at": "2026-12-29T19:56:36+00:00",
+      "ts": 1798574196,
       "tags": [
         "COLZA"
       ]
@@ -658,17 +669,6 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnU5aHNKT1ltaUl1ekxjNXdlSXN3UkVROHplelQydEhYSHdSTmpLeXpYN28tTTdOLXlWYUh6MEF3QmtJVWRPbjM5UEZsUFoxekpQVFFtbDdtVERJVGZ0MEZ3SERwWi1FZi1zcG9fOV9MMnVjNGpkLUIyS29WeTVDYWsyd0Z6bFNFUWJKaHhtRmFxQnU3bmc?oc=5",
       "published_at": "2026-08-23T07:00:00+00:00",
       "ts": 1787468400,
-      "tags": [
-        "LOGISTIQUE"
-      ]
-    },
-    {
-      "id": "f813b97252b3",
-      "title": "The great drought devours the heart of Europe: Record-low harvests, historic restrictions and a stalled economy",
-      "source": "EL PAÍS English",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPLXZLYmN0eXhSek1WM0lXSjdqdmppSTloeTNoWmRjbVBLbGVESm4xRTFSbnZBd1Z5UEVEclhZNGdZVHIzR19fYWJzVG9uVkR5WmJ0TElsMW93VVFwVXROQmdaRmtvZ2R5SzB5TDVBbEwxMzdabnlyTllCcG9TWlRoUzhmUzhjZXFRV1J3UWRTaUh6WVhQTVJHb3RNU1QzOGlTVnpPN2xGenhVclhsNFFMNDI5ZWVDX1hlUDNpUDY5TXVjdkliVkNwdzVRd3BYRExWU1dTTEFWd0NzT3RyYkdVSnFXUXgtb2N2bU54NDB6Sy15QdIBhgJBVV95cUxPeGw4UkhRQThyeWpLZUZQR2xWS1pPRGs3Tmw3ZkkxNG9CMGctbXVfQlZzRG1tSWw0M0t5eHpsS0FmNHJBaXVOZG92RENrZXUzUmhWZTI0M0g2Yzc2ZWdjbTVGYUk4V1FMSVN4RDVRX011X2xnZXBrcjVsTGdTaDRreUNHVlhGZVBuQk04MnJiblZnRWZVQnJKS2N4eE81cThvR2VOdGhPRHVHdHQ1YXBMdU1lWXU1bVpsM2tvdk4wTXROcHpCclZ1LXhMYzhHUGRiNXRGcWR0WmhQNGNjaVNWYWp3YWN4Zk85VGNVbW5TRFhEaHI0OWM5aHgzT3BmdlBVLTFwdDZB?oc=5",
-      "published_at": "2026-08-19T07:00:00+00:00",
-      "ts": 1787122800,
       "tags": [
         "LOGISTIQUE"
       ]
