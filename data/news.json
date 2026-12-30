@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T22:29:16.377748+00:00",
+  "updated_at": "2026-12-30T23:05:26.298851+00:00",
   "count": 60,
   "items": [
     {
@@ -44,17 +44,6 @@
       "ts": 1798639087,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "3f7520824158",
-      "title": "ICE Canadian Canola Board Margin Index Close – Dec. 29",
-      "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMzBoV0txeE81bmZKNTNRZkNfYVVlWXJQWldvOVFzbTUwNWg3QVBPTFk2N2h5dzhBQktHYWhxU0VhaE8xTTA4M1M5SkpKZjA2WnczQVdiUENqS0ZsTjd4WHl6MVFYMldZMXh1MWdFWDhCYjdiMGpfbGRFeWlHWG8tSURoeDA0VTN3OG9LTGdvLVBXX3NIcE04cy1XcnREQlNs?oc=5",
-      "published_at": "2026-12-30T13:41:27+00:00",
-      "ts": 1798638087,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -193,10 +182,10 @@
       ]
     },
     {
-      "id": "a89f8b7ffdb1",
-      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
+      "id": "9b418fe01ab1",
+      "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
       "published_at": "2026-12-29T08:00:00+00:00",
       "ts": 1798531200,
       "tags": [
@@ -204,10 +193,21 @@
       ]
     },
     {
-      "id": "9b418fe01ab1",
-      "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
+      "id": "bcfe45a2f3ed",
+      "title": "PERNOD RICARD Cours Action RI, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4ta1FZdnY5UVUzYUVtX2hTeFJrVEtVcjlFVTl4MVVwQjA0REFoWk9GdjQwQi1vOXRBVTVLSDZXOW12d1RXR0Z3WXNEV0c0WUxO?oc=5",
+      "published_at": "2026-12-29T08:00:00+00:00",
+      "ts": 1798531200,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "4d4ab44df43b",
+      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
       "published_at": "2026-12-29T08:00:00+00:00",
       "ts": 1798531200,
       "tags": [
@@ -440,6 +440,17 @@
       ]
     },
     {
+      "id": "744917a4e77d",
+      "title": "Sur Euronext, les cours du blé et du maïs subissent la pression du marché américain",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMmRLTlVONjBqcGpCaWRMZFg2SElyZFRyb2MySVNRZVJ3RWxuYXhOYWRwcjQxdjQ2TTdtM3JNRUZyWHlkTnZGQmNvR3E4WWkwSkVZVGtnRkE0LUZvRjFhRExqOUdlczgzQXZveklvTkt2bDBLLWdBRjd4VTR2Rjg0ZENDZzFBY1IwdzlkYVd1dTZmclhsWFhPVkFrU05NRnY0cXJtV3l2bXNIWlpOQUZCQ3lYXzduMkFOdUNaSXgtVGRWRklOZFl5ZDE4LWRNU2NTaVdRbFJTNzVNUWlTT1RJ0gHkAUFVX3lxTE9vTmlBRndPc3Z6blIwY2FKR1RBX3VUUkplR0szRmtNWlFQUUFlUlFna0F2U1o2MlF6TEszNzFHNWJzektYb1RxY0R5SS01QUlIcGFjY3g4WHQwRmkyV0pEanU4R3BISm0yZUNfM1VhaW5ySXFvRURUTExLV1l2ZFVXZUJhU0FUOGNWMEhkT1hCb3V1VnVUbEl5WDJwdUpfV2pwWW9WWHVqeU9UVVRmT0RBby1LRl9jNDJ6YnZoMGtZcmpJMjFDWUVuaGp2czRlQlMxaTc5RWtiMm9DdzNMSVZWQXN0Qg?oc=5",
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "ts": 1797235200,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "10ddeb0da09e",
       "title": "Reduction in canola production fails to move the market",
       "source": "The Western Producer",
@@ -504,17 +515,6 @@
       "ts": 1796284800,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "3af63012c1cb",
-      "title": "Les cours du blé et du maïs perdent du terrain sur Euronext",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYThPWlVDTzF0bUtxNVV1S3Y1LTZiNnVRanB6c2M1SmRaS3ZqSTlCZThBZUtzcFRyMFVJOTBBb1dZc2RieE9xYUNJeXVEcWZ2RUgybDNlVUpOaWFra2hNWEdMWWpldmVrdkUwcFdLVFRCZGFucko2Q3JUODVSZEE1UUVDRlVoUS1XcE9VZFVVaWtyWmprdjZuWGU3QlNTaFM1bjExdnpQcVoteU50ZjFmTTVXOVRwSFpqZXVvbnE0RkZnc2vSAcgBQVVfeXFMTzRkcVZ4TEN0b280Nzd0elh3YmRSUHJtZ1FLZURfelp4Y045X2hOQS1UdUxHME1JcEgxYi03bEczUDREZHlHd0hLUy1kMmE5dUVSVDhxdElXaG81SEJSOFJ0aml5bDktbGZfbWxnSllKZnlUQjNKRXVpSnF0d2xfRUd1MGhDV1BVb3BZRVJCSGYySGdwek5mcHF0Z1QzdEUtOXl6QWZ6eUE3VzZHNkcyTDBuVWlXZlc2aVhjWTRhQnhqREo3SHBvRFo?oc=5",
-      "published_at": "2026-12-03T08:00:00+00:00",
-      "ts": 1796284800,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
