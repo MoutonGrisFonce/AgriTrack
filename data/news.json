@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T00:00:10.587732+00:00",
+  "updated_at": "2026-12-30T00:47:12.309005+00:00",
   "count": 60,
   "items": [
     {
@@ -36,17 +36,6 @@
       ]
     },
     {
-      "id": "37d8e384da09",
-      "title": "ICE Canola Midday: Now pointing lower",
-      "source": "The Western Producer",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQzBWV2ZzOGRPQUJMYkxaalJONGo0Ml90akNaZWFyMGJlOURnUmpZbWtrdGtNY3hCM2thelpRc3RYamQ2emxSLWlGa2RfS09ra3ktNmhWUEozZll0Q0d4M1BvWm9qRXhKNm5peXlXZWxLNk1Ea1pFTVdOcEZxTWFCSExn?oc=5",
-      "published_at": "2026-12-29T17:24:00+00:00",
-      "ts": 1798565040,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "bd2ac6d6ed87",
       "title": "StatCan reports strong November crush - Manitoba Co-operator",
       "source": "Manitoba Co-operator",
@@ -66,6 +55,17 @@
       "ts": 1798557660,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "735e63decc10",
+      "title": "ICE Canada Morning Comment: Canola on the rise",
+      "source": "The Western Producer",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMVFuX28zTFdlVlpBdzFPdTFuY05QdmZGa19iTWc5YU00U000WGlnUk16US1peTl3U0d5MHg0VnN6T2swQVp1VDNYV2VaandHa1kxc2dvZ1lvcXMyRTNvRWdCdENST2FRdmtUQUVDWWMzTDZIM0wtWHVjQmtSX0hxOVRNeGhWbEE3UVoxc1lRNkhZZw?oc=5",
+      "published_at": "2026-12-29T14:01:07+00:00",
+      "ts": 1798552867,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -122,17 +122,6 @@
       "ts": 1798529853,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "cabb1ff2f271",
-      "title": "Hopium (ALHPI) - Cours Action | FR001401ATE9 - Cotation EURONEXT GROWTH PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeGZITFNnMkFvMTQwM1o5ZmhmQUdpVmdpeVVBbUtzd0I3QTE2eFJzNUpnR0dDVUd2ZWJ4QmRDNkt4SFEyQklSOUcyLXdxbVBkLU8yNU5pSG9PVWtuSFBST3o0cHVyRjR3bE1nVXpLcnZLQnJXOUo5ck9mSzhMeHh3Ny12eXE1QlhLdHQ4aFZhaU5LZ2dxNG51aG9kNEM0Y20yeURv?oc=5",
-      "published_at": "2026-12-28T15:28:06+00:00",
-      "ts": 1798471686,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -672,6 +661,17 @@
       "ts": 1787036400,
       "tags": [
         "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "b7fb1990bfe7",
+      "title": "Canola Futures Chart & Price — ICEUS:RS1!",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSTGVFRW9uRFZCcy1PR2IwTUZxdUJ2NlBxM3Jmb1NFQlhza0xNZk1ocFRHcWVDOGtnTmp2MmJWRlJ4T25SZnZyeU1iUUpJcTNEYnRwMHZub3VOOUU?oc=5",
+      "published_at": "2026-08-17T07:00:00+00:00",
+      "ts": 1786950000,
+      "tags": [
+        "COLZA"
       ]
     }
   ]
