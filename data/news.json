@@ -1,14 +1,36 @@
 {
-  "updated_at": "2026-12-31T13:41:57.618389+00:00",
+  "updated_at": "2026-12-31T14:32:21.197499+00:00",
   "count": 60,
   "items": [
     {
-      "id": "8e1358f9d8a0",
-      "title": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
+      "id": "db4f99b98bcc",
+      "title": "ICE Canada Morning Comment: Strong upswing pushes up canola, veg oils",
+      "source": "Canadian Cattlemen",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVC12UkZOdWVVRHZuUld2T2VTcTgzQVFWWmF6YVdXRUxzYW5yQmh1VGxneWlFa3FVUXI4SU11TVBxUm1ZdEdUMHVBNzVMdVFQWFR4SHhNZGt6YVRrd01nZzJkUGpfUDByTGdXNEJpV0ZVb2pLV09NUmpldWwtOC1CUGpzR2pJaGNFcUc4VS1QM1pQZDRQaVZJc2RZVTVYMHdvVVRMd3FNVTdXaEROVWNUMXozZjBUQQ?oc=5",
+      "published_at": "2026-12-31T14:07:35+00:00",
+      "ts": 1798726055,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "262e323a1b33",
+      "title": "ICE Canadian Canola Board Margin Index Close – Dec. 30",
+      "source": "Canadian Cattlemen",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa3dGbFlDc1hZVWtKN1JQYXhzVHltTzIySW0xdWZDUXZTZGNGV2ppdmFoT1VWTUMtaEtiMmI1dVVfOFRiQnpqN1dRcWlSajA1YTJNUDdmWDNReDZtQ256aWRjMEdad0U3cDFyZFhHb2ZzM1cyN1JuS3pOeVRqQ0JMV2ZyQ0I5bHZrT29SLXBwc0lPNzhOU1JOQWtYcnV1emxj?oc=5",
+      "published_at": "2026-12-31T13:50:32+00:00",
+      "ts": 1798725032,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
+      "id": "a89f8b7ffdb1",
+      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZGRqT0RwNDhIdzJYcEN1XzdPa3VfRzlGcmI0OGlhOHk3aVJjdUU5aDE3NUVJS0g5aUdHR3dCaTQtSW9xeVFLUFZCcHVNVkRY?oc=5",
-      "published_at": "2026-12-31T11:44:29+00:00",
-      "ts": 1798717469,
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
+      "published_at": "2026-12-31T11:57:32+00:00",
+      "ts": 1798718252,
       "tags": [
         "CÉRÉALES"
       ]
@@ -47,23 +69,23 @@
       ]
     },
     {
+      "id": "4d4ab44df43b",
+      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
+      "published_at": "2026-12-31T09:44:56+00:00",
+      "ts": 1798710296,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "e8ff19b70f93",
       "title": "HDF Energy rejoint Euronext Growth Paris le 4 janvier 2027 sous le code ALHDF",
       "source": "Idéal Investisseur",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSDNfamJXc0R3cG9xVk1SZ3dMQWFOWEpZWWk4TmljOEgta3dsRzRIdHVFU2FtOVNrRW94dGQzdm0tV3RlWDVRRENnM3hqY05hUGNfTFpDemgydlo0ZGZpN1Rid2NMc2ZWWU1JdnEyZkRuYnlEY0p4QzJNRWQ2MGc2bS1tX1k5bzJ4R3R1Q09CNXNUZnhZYl9uekNmRTBjTlc0azVpSVQyZWloc29iV2xJYVBBbWdSdEw1U2cwQ2sxYzQyeVVMbld3TlFRaHE?oc=5",
       "published_at": "2026-12-31T09:19:00+00:00",
       "ts": 1798708740,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "a89f8b7ffdb1",
-      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
-      "published_at": "2026-12-31T08:54:52+00:00",
-      "ts": 1798707292,
       "tags": [
         "CÉRÉALES"
       ]
@@ -114,12 +136,12 @@
       ]
     },
     {
-      "id": "38103337fe69",
-      "title": "ICE Closing Review: Canola down in lighter trading",
-      "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNelFERG9qM0V0WGd1Y0FuZEtVN2c1dTVTUHh2NU5pNUZwcVNpMEhoek1PTEZISm9nRHNMeHpZdVpyZU5YX2FBTUlrdnpUZ2J4ZUY2a1RLUUdBRWRsbk5fbGw5WlVGLUMteVFVYVYzbHlsTlJhYVVFYlJGc014QlB3MXJ5MWxJS2tKc1lQOW5QWkllZ2dUbzlua283VFVkZw?oc=5",
-      "published_at": "2026-12-30T19:59:26+00:00",
-      "ts": 1798660766,
+      "id": "a863a11fa7e6",
+      "title": "ICE Closing Review: Canola down in lighter trading - Manitoba Co-operator",
+      "source": "Manitoba Co-operator",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU1IwRGl0MlIzRjIxUW5JdG5STFUyRGdOYWdncGpVbTBZR09rT01xczFoeGdGNEluY2tyM0QyQWZOSVB5RlN4TWNFWmFCdnF1V3ViU0NNZ1l5NFIyYnhVYldfVFViM2c2ZXYzc1B2V3JWQWp3elRfTGk4Q1VhUXNLempOdXRwTXR0WWQ5YndGMzVqM1BHUW00WjVCRkFzRk0?oc=5",
+      "published_at": "2026-12-30T19:46:45+00:00",
+      "ts": 1798660005,
       "tags": [
         "COLZA"
       ]
@@ -373,6 +395,17 @@
       ]
     },
     {
+      "id": "4cb05ecfa8b0",
+      "title": "Les cours du blé et du maïs progressent sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaFZBUXRJRGxHMHhXRm9ZTVdxYnQ5SWFMZ2VBVE1DX3lyRkNJYzU4ZE51NDJXTmp1cDR2V19odkRVTi1VMGU4UEZlYkljTTkwZHh4Y3N6c0FIR0x4M3JkdmgyWHFGVjhleTNwaXRIeVAwMnRPLVN5bTBpdkc2YkM0M0ZLV01zcUU0Y3l2X08tbXVNdklVYnMxNW5qemNTRlVQZXZrUkdPeVozQnBPcWlPd1ZPTkh1VkxCNEHSAb8BQVVfeXFMT3ctVWJtUWRUbm1ZanNOajNpeXRlWG9Bb19xWFVndElZeEtUSURNQm1LMVRMa0ZSWUVScTRlQVZZYnpMSUpEQ1pxSTdKNEtWbWhicDFBc0R2VXgtTE94bmxyTlN6SElJSDNxcG9PYTFmMjZZYlF5LXh2MlB2OVYxaFA4OGpXVmJjSWtQaVlVQlNUMmhqclFCTlgyOXpoZEUzeV9EUG0wekpreTRSMXI4SzVkZFZEU1Z5LUZwTGpfRXc?oc=5",
+      "published_at": "2026-12-18T15:24:00+00:00",
+      "ts": 1797607440,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "5850d478ba96",
       "title": "Les céréales s'offrent des gains sur Euronext - Terre-net",
       "source": "Terre-net",
@@ -471,17 +504,6 @@
       "ts": 1797062400,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "7e86340580c6",
-      "title": "Distribuer tout ce qui est récolté",
-      "source": "Journal Paysan Breton",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TTVRmbjhWZF84ZXRvSmhZSzVTcjAxUW11U2Z5TXk2WG9YcVJ6NVVISHBkaUo4VGtQbWVPUEE0VzN2QnBQTG93QS1iYnROMnlOUzVoVDIwMzZmcklWR1ZWTm5Pa3ZwQ2lZYnlhV21GZFI3MXR1czZ6aU9YMFU?oc=5",
-      "published_at": "2026-12-11T08:00:00+00:00",
-      "ts": 1796976000,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -588,17 +610,6 @@
       ]
     },
     {
-      "id": "11ee79624716",
-      "title": "Price certainty is powerful perk for winter canola",
-      "source": "Farm Progress",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSVZyRUItb1hmZ1ZRUXFpMTNiTXR0SDcyWFR2ZUFld3Jfa0c0ODRUS1VOSk5CWEtsb0RiMVpTeW5Gakl4QmZyRllhN1p1RkZYcXZNWFl5c1VmdEhKSE5CVDZaT2F0RXMtOVI0N1RNRi14cDR1aGhlLTBpOGlHQ25LYkEycFZMVEtvWjhSTnVn?oc=5",
-      "published_at": "2026-10-15T07:00:00+00:00",
-      "ts": 1792047600,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "7adb3d2e113b",
       "title": "Grains End Lower Post-WASDE: Is the Rally Over?",
       "source": "AgWeb",
@@ -661,17 +672,6 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnU5aHNKT1ltaUl1ekxjNXdlSXN3UkVROHplelQydEhYSHdSTmpLeXpYN28tTTdOLXlWYUh6MEF3QmtJVWRPbjM5UEZsUFoxekpQVFFtbDdtVERJVGZ0MEZ3SERwWi1FZi1zcG9fOV9MMnVjNGpkLUIyS29WeTVDYWsyd0Z6bFNFUWJKaHhtRmFxQnU3bmc?oc=5",
       "published_at": "2026-08-23T07:00:00+00:00",
       "ts": 1787468400,
-      "tags": [
-        "LOGISTIQUE"
-      ]
-    },
-    {
-      "id": "f813b97252b3",
-      "title": "The great drought devours the heart of Europe: Record-low harvests, historic restrictions and a stalled economy",
-      "source": "EL PAÍS English",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPLXZLYmN0eXhSek1WM0lXSjdqdmppSTloeTNoWmRjbVBLbGVESm4xRTFSbnZBd1Z5UEVEclhZNGdZVHIzR19fYWJzVG9uVkR5WmJ0TElsMW93VVFwVXROQmdaRmtvZ2R5SzB5TDVBbEwxMzdabnlyTllCcG9TWlRoUzhmUzhjZXFRV1J3UWRTaUh6WVhQTVJHb3RNU1QzOGlTVnpPN2xGenhVclhsNFFMNDI5ZWVDX1hlUDNpUDY5TXVjdkliVkNwdzVRd3BYRExWU1dTTEFWd0NzT3RyYkdVSnFXUXgtb2N2bU54NDB6Sy15QdIBhgJBVV95cUxPeGw4UkhRQThyeWpLZUZQR2xWS1pPRGs3Tmw3ZkkxNG9CMGctbXVfQlZzRG1tSWw0M0t5eHpsS0FmNHJBaXVOZG92RENrZXUzUmhWZTI0M0g2Yzc2ZWdjbTVGYUk4V1FMSVN4RDVRX011X2xnZXBrcjVsTGdTaDRreUNHVlhGZVBuQk04MnJiblZnRWZVQnJKS2N4eE81cThvR2VOdGhPRHVHdHQ1YXBMdU1lWXU1bVpsM2tvdk4wTXROcHpCclZ1LXhMYzhHUGRiNXRGcWR0WmhQNGNjaVNWYWp3YWN4Zk85VGNVbW5TRFhEaHI0OWM5aHgzT3BmdlBVLTFwdDZB?oc=5",
-      "published_at": "2026-08-19T07:00:00+00:00",
-      "ts": 1787122800,
       "tags": [
         "LOGISTIQUE"
       ]
