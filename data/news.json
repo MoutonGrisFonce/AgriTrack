@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T19:25:38.284414+00:00",
+  "updated_at": "2026-12-31T20:03:19.943052+00:00",
   "count": 60,
   "items": [
     {
@@ -89,17 +89,6 @@
       "ts": 1798687560,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "a863a11fa7e6",
-      "title": "ICE Closing Review: Canola down in lighter trading - Manitoba Co-operator",
-      "source": "Manitoba Co-operator",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU1IwRGl0MlIzRjIxUW5JdG5STFUyRGdOYWdncGpVbTBZR09rT01xczFoeGdGNEluY2tyM0QyQWZOSVB5RlN4TWNFWmFCdnF1V3ViU0NNZ1l5NFIyYnhVYldfVFViM2c2ZXYzc1B2V3JWQWp3elRfTGk4Q1VhUXNLempOdXRwTXR0WWQ5YndGMzVqM1BHUW00WjVCRkFzRk0?oc=5",
-      "published_at": "2026-12-30T19:46:45+00:00",
-      "ts": 1798660005,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -608,6 +597,18 @@
       "tags": [
         "BIODIESEL",
         "MACRO"
+      ]
+    },
+    {
+      "id": "bd3672e18bd1",
+      "title": "Cover Crop Recipes: Post Winter Canola, Going to Corn or Soybean: Use Clovers and Winter Cereal Grains",
+      "source": "Michigan State University",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN3JlU1lnMmdGTnMwUk1xcmU0XzVHQWF3c2VVX3Z3NThFenZzeW4wN2hmY3Q2ZEUxbDRyMko1X19GTDBLRWM0ODhGZ01nRlBiR09Da1g1a3hHaE9NVlpmWTZJWmMyLTZDLW1CN2lSSEtsT0RXRllSd20wMWlrSWFWVnJpUmlOeFJxQkY2ai1Cemd6dWVwRURPaXRudGVOUEN0NWRrbnVyc2t5WXFVNXFINFE1MlR6NlBnS2ZkdGxVZXk?oc=5",
+      "published_at": "2026-09-24T07:00:00+00:00",
+      "ts": 1790233200,
+      "tags": [
+        "COLZA",
+        "CÉRÉALES"
       ]
     },
     {
