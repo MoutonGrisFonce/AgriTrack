@@ -1,16 +1,38 @@
 {
-  "updated_at": "2026-12-31T07:52:26.548205+00:00",
+  "updated_at": "2026-12-31T08:42:16.018735+00:00",
   "count": 60,
   "items": [
     {
-      "id": "7823e354f8c6",
-      "title": "Palm Oil Heads For A Higher Year",
-      "source": "Finimize",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mZ2xGSlVDcnktWl9lUFpBVkJNNG8zR3c1MnRQN3NsYTFOS2dIVUVVRFZVMDdUT1p3WDkwQ1JPelpQMHh5b3MzaTdtMGdPendyay1YSm1iYlJYYWNFcklkZXZSc0oxaDhJYmJKSlB3?oc=5",
-      "published_at": "2026-12-31T03:31:52+00:00",
-      "ts": 1798687912,
+      "id": "3d73a3f3c9fc",
+      "title": "Marché des oléagineux du 30 décembre 2026 : les prix du colza et du canola reculent dans un contexte de forte baisse des cours du pétrole tandis que le cours du soja stagne",
+      "source": "Réussir",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb2d2SE54eEdiak9DM3pfN2xkay0tTkx2Zk9IRUcxZWlwdTJqQkx0WGJBejh5QzY2VUozLXMxR3ZWTVpaZGdGVEhkaVhVRWp6SHM4NDBWSm16bWt1NlJOOU5CbGNCWGxOYXZCX1BZZ2R6ekZkY0hkNU0yVkYyMU0ybkpTUzAxSTZWWDRVSTd6MU9lUGJOaTVSbzRxZnFHOEtpVDlNWkRlSW5SVHlNOUNQdl80d0lyV0hDdDBCRXJ3?oc=5",
+      "published_at": "2026-12-31T06:35:22+00:00",
+      "ts": 1798698922,
       "tags": [
-        "BIODIESEL"
+        "COLZA"
+      ]
+    },
+    {
+      "id": "ce7f52629c23",
+      "title": "SOPRA STERIA Cours Action SOP, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaVmRvLXo3eUxhY1lXOXBmNlNUaTJNX2xDemVHQXBmY05sbk1wQ3BtaXlMQURSMDNvSUo3N3pJY1N5WFh6bnRlai0ydG9UdjZ6ZUE?oc=5",
+      "published_at": "2026-12-31T04:30:58+00:00",
+      "ts": 1798691458,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "be60a0561e66",
+      "title": "VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81dFRQMXV6RUpQQmtqcGVSTFhJa2dsVVlfdElHcXlkOXZraS12QlFTYmY5NkVqYVBuTFRtLW0wbU1jbUdOOF9TY1FFSm0xTjJp?oc=5",
+      "published_at": "2026-12-31T04:05:44+00:00",
+      "ts": 1798689944,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -75,28 +97,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
       "published_at": "2026-12-31T00:47:11+00:00",
       "ts": 1798678031,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "a89f8b7ffdb1",
-      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
-      "published_at": "2026-12-31T00:37:09+00:00",
-      "ts": 1798677429,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "be60a0561e66",
-      "title": "VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81dFRQMXV6RUpQQmtqcGVSTFhJa2dsVVlfdElHcXlkOXZraS12QlFTYmY5NkVqYVBuTFRtLW0wbU1jbUdOOF9TY1FFSm0xTjJp?oc=5",
-      "published_at": "2026-12-30T23:10:53+00:00",
-      "ts": 1798672253,
       "tags": [
         "CÉRÉALES"
       ]
@@ -190,17 +190,6 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
-      ]
-    },
-    {
-      "id": "8abae300b03c",
-      "title": "NL2.5% DSL 15JAN30 (NL0015001DQ7) - Cours Obligation | NL0015001DQ7 - Cotation EURONEXT AMSTERDAM",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbmVvX20wY2RyR0R0d3h1VFdPN3JEM19nbkNDWUVDYVhaTmFfSUk1WUFNU1VQWWVPb2VhZE9NN01fcFoweVJnczlMejlWSWl4eWRqSk1ObWRJNXlrNHFqNUlLVTA1MVpmTGVqSmpWWW96dnZDWHpBazhQeWo5SW5zd1J4aHl2aU13aHQxenRfRTBFYXRaak9TdDdnQWlKajVBdzVwejY2Z01RTzZrcGpYSE5oU0FUYmc?oc=5",
-      "published_at": "2026-12-30T06:53:58+00:00",
-      "ts": 1798613638,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -328,6 +317,17 @@
       ]
     },
     {
+      "id": "6d5a287465e0",
+      "title": "Le blé Euronext repart à la hausse - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcjlHMkwtVVZtLVlRMVlacTFtVnQzeUktTUJOSVR5dkFnVF9PajdqY0c3OGJOMDFhcGpaVS0zUE96b2tPblhMajhOQlhOX0lwanIxd0hqS0RrSEhxU3BCTUVvM2s3d2VRd2IxeENyT3dIZkxldHUwc2phRnl0U2xaamlLV3RKc08zWUxzUF9IbnN4SWFGZXRsQlpXTVJXLW9MVkFtYdIBqgFBVV95cUxPWFNvQ3ZNVG9XanNaV2w1Y21uMEZGVDAtUVRrRnFRcG9fLUVHNTF3SU11bWZvelE4eno1ZlNnREpVZnNudkVMY2M3alFMbmtFdnViOGRWTFViM0lZZHFObHA4dUR4dkVTSjZYaWJWN0RNSFhCNXNzZDZzejJNVHVoMkVIM0xVcl9OMWJXcnJMZTllUHYweDlKQnJLZS1Md0duY201VTgyTlN1dw?oc=5",
+      "published_at": "2026-12-23T13:10:00+00:00",
+      "ts": 1798031400,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "264edc06c72e",
       "title": "Les cours du blé et du maïs en repli sur Euronext",
       "source": "La France Agricole",
@@ -361,14 +361,25 @@
       ]
     },
     {
-      "id": "b25bd744b97d",
-      "title": "Le blé amortit la chute du maïs français en 2026",
-      "source": "laclepublique.fr",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObGtmcVJXQ09OcmNlZ0ttOVNTZ1U1eF81WllsaVppVnNXVmJ6VWV2WnoxQUZMeUFwbzJTaGlNcjZ1bUI1d0FpS1J2Mi10QmFMU0ZrNEc4Wk5yTTY1WlBFUDliTjJHaXlPMEZ4b21zMTRLZklJMzRHOEI4Y3ZadnZQSDJCTHZvdUN6QTh1S1BR?oc=5",
-      "published_at": "2026-12-22T01:29:36+00:00",
-      "ts": 1797902976,
+      "id": "c6209f8a6b14",
+      "title": "Le blé évolue avec prudence sur Euronext - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMG5GWTNkbDZTaTRMc2d2R21mNGxkSWpLVVJ0YWNHeGttV2dPUzMtdzN4WG95TVVqX3dMUlJvZkdKOEktQjVyTS1rTi1QZEVIYVNyRHJPNVc3cTJzSzdiUnNSSGphUTQtZUNzVGtYMmRFN0VIYlhQcUROZUNoUVl6OWlDRk1UWXRrTmVld1FlTTRxVTJHZnJwWjlnNlBiMU0xWWdPbUl2TGktWHJh0gGyAUFVX3lxTFAzTi1yUUNTUEEzSzBGNzZjSWlqN3pqVFlzemtzM0FXUjY2MHIzQUx0dExRUVJnNVp0LVAwNFFOYUpuajlqeHpGVTVPSmVGT2RmY19Jbk9yNUkzSjNVQ2cxNTV2M1gyTHl3OWl4eHppMWJXWGtNSGxBZ0M4QkJ1WUFSQmxfUEpnM2pRZTN2Z1VZTGRLc01TM3lSRGl6bWlWcWpRRHVfSEM0NTdHWlI2Y0pCWGc?oc=5",
+      "published_at": "2026-12-22T13:14:31+00:00",
+      "ts": 1797945271,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "160f04853712",
+      "title": "Europe keeps burning more palm oil in its diesel cars and trucks",
+      "source": "www.transportenvironment.org",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV0t3a1N2Ri0zRnBCM0E0YTE5Zmdld0ZxN2JGT0xTNkpFMGtUblhxUEstOFh0d3pEM2d0eUFoWWR0Q29HY21BYmtZZ0J5UnJ5TWFneGVtRV9sdHVCNjRhUWtLM2VackhFczNfNGxDWFZpeS1RNXIwUWZCdmxoVzhEMDM4LTZSeEFnZ3p6dUtyRFdScW10UmhaRWhpZjB3b2NxWWl1QmVtcWt6Y2c?oc=5",
+      "published_at": "2026-12-21T08:00:00+00:00",
+      "ts": 1797840000,
+      "tags": [
+        "BIODIESEL"
       ]
     },
     {
@@ -389,28 +400,6 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdWhNT2NRZ1MwZEFxNkFZZm1HLXVlXzdfcC14OXFiSUliMGxKMzBFU3Yzem9EVHRLSTF6bWNyLXhLN0hBN3lTRDV1YkQxZDRhVHNKN200bEdQVG44Q000ZnVSVkZCX2dEblkteE85XzZwYzFMLVVMcWxueEtqTTZ0QzR5X2VodDRNRTlNMjRmeFQ?oc=5",
       "published_at": "2026-12-18T13:00:00+00:00",
       "ts": 1797598800,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
-      "id": "5850d478ba96",
-      "title": "Les céréales s'offrent des gains sur Euronext - Terre-net",
-      "source": "Terre-net",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObkVoazZZRHM0bmt3a19kckpXUHhsN3p2ck91SHl4MnQ5Q210SnRxVjg2LXk2Z3dmaFdKaHBhWmNvYVo5eVBMaENxVUV1QnRhNzY3YnMyU2RMRWV3dklRWXAtWDJiaU1RLXNLQW82aEZqSEN6b1RHMzNLak1kTFI0SlhZNGZaUkEtaDhBMVY0WVhzR2lHalJ6dmJxZ1NnX2lJX2fSAacBQVVfeXFMUHdsRHpLRl9MTHQ0ZXpEZFJYMVNvSEh2azQ4TVpTU1RuOFhyRGh6X29ESUhIcEZzM1diY1RuTXZDMEkxalJpLXlmTEk0QWV4MUJqVE9fNXFXTlFrMmpLXzBJWERQM19wYjdyb3V1ZHFBeE1LYWQ2RVFYckh6ZnRLVzZoRkpUUjBNaWhmczVZWVRLSFVLaTNkcDg5a3E3SUlCajRsamNkQVk?oc=5",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "ts": 1797580800,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "d4e8356fb590",
-      "title": "EU’s palm oil suppliers face human rights and deforestation complaints as new rules loom",
-      "source": "POLITICO.eu",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN2pob1BKQjNVWnQyZF9GSjVDckdIN3pROVpqc2N0OTZEWElTWFQ5SW81QTZRck41NzdHRDhSYUZONDJrSzVwamt3SWVpY3FzVGhaU1lGaUJ2dmNwNFZwd0lPZ1VyUF9PVnp2Q1FiLVRrS0RzWjVEZEhNYUNNaTVCc0FmZEpjMnZReXZWZnM4Uk5IdkxrbVRF?oc=5",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "ts": 1797580800,
       "tags": [
         "BIODIESEL"
       ]
@@ -459,6 +448,17 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
+      ]
+    },
+    {
+      "id": "744917a4e77d",
+      "title": "Sur Euronext, les cours du blé et du maïs subissent la pression du marché américain",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMmRLTlVONjBqcGpCaWRMZFg2SElyZFRyb2MySVNRZVJ3RWxuYXhOYWRwcjQxdjQ2TTdtM3JNRUZyWHlkTnZGQmNvR3E4WWkwSkVZVGtnRkE0LUZvRjFhRExqOUdlczgzQXZveklvTkt2bDBLLWdBRjd4VTR2Rjg0ZENDZzFBY1IwdzlkYVd1dTZmclhsWFhPVkFrU05NRnY0cXJtV3l2bXNIWlpOQUZCQ3lYXzduMkFOdUNaSXgtVGRWRklOZFl5ZDE4LWRNU2NTaVdRbFJTNzVNUWlTT1RJ0gHkAUFVX3lxTE9vTmlBRndPc3Z6blIwY2FKR1RBX3VUUkplR0szRmtNWlFQUUFlUlFna0F2U1o2MlF6TEszNzFHNWJzektYb1RxY0R5SS01QUlIcGFjY3g4WHQwRmkyV0pEanU4R3BISm0yZUNfM1VhaW5ySXFvRURUTExLV1l2ZFVXZUJhU0FUOGNWMEhkT1hCb3V1VnVUbEl5WDJwdUpfV2pwWW9WWHVqeU9UVVRmT0RBby1LRl9jNDJ6YnZoMGtZcmpJMjFDWUVuaGp2czRlQlMxaTc5RWtiMm9DdzNMSVZWQXN0Qg?oc=5",
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "ts": 1797235200,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -576,17 +576,6 @@
       ]
     },
     {
-      "id": "ff9a1f7f8441",
-      "title": "Maïs, l'épi de la discorde",
-      "source": "Plein Champ",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFU1ZNQnFld1A1d3hHZHFjZTRVbnNGUlk1WHh4Q01ySU5iRER5U3VpTFotS2tESk4yVmxDVV9DNkdENHlEemp5UW5PbmV1TzJBWmoxcjdzSlVVVXpiYVVxbFpVWUxZTjljSnV4UEhNbnk?oc=5",
-      "published_at": "2026-11-06T08:00:00+00:00",
-      "ts": 1793952000,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "c7b6ac25c394",
       "title": "Brazil Biodiesel Outlook: B16 Mandate Likely Delayed Until August 2027 as Diesel Subsidies and El Niño Raise I",
       "source": "AgroLatam",
@@ -674,6 +663,17 @@
       "ts": 1787814000,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "b61e97db821d",
+      "title": "Europe at 'breaking point' as extreme summer dries up waterways",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnU5aHNKT1ltaUl1ekxjNXdlSXN3UkVROHplelQydEhYSHdSTmpLeXpYN28tTTdOLXlWYUh6MEF3QmtJVWRPbjM5UEZsUFoxekpQVFFtbDdtVERJVGZ0MEZ3SERwWi1FZi1zcG9fOV9MMnVjNGpkLUIyS29WeTVDYWsyd0Z6bFNFUWJKaHhtRmFxQnU3bmc?oc=5",
+      "published_at": "2026-08-23T07:00:00+00:00",
+      "ts": 1787468400,
+      "tags": [
+        "LOGISTIQUE"
       ]
     }
   ]
