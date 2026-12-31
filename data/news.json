@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T22:43:58.208242+00:00",
+  "updated_at": "2026-12-31T23:16:45.010707+00:00",
   "count": 60,
   "items": [
     {
@@ -160,10 +160,10 @@
       ]
     },
     {
-      "id": "42cdabb9528a",
-      "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
+      "id": "a89f8b7ffdb1",
+      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
       "published_at": "2026-12-30T08:00:00+00:00",
       "ts": 1798617600,
       "tags": [
@@ -171,10 +171,10 @@
       ]
     },
     {
-      "id": "a0bca8efd5c8",
-      "title": "UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris",
+      "id": "04cbde0e1503",
+      "title": "SOITEC Cours Action SOI, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzYVl2bkJhY2piTnlTanhRbW1HdWRCdUlVWEx0QTlZbGdqM2M0dVVkZG5hZUVYdEhWRDRMUGJIdjk1cHdJTUdpd2VTNDBqRkNHV2c?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Bb1F0eERTU2FjdlYzeVZySm1sNkJyUW9PdzhwdThleXZXTTdLUVB6RnpTOFM4QnFfbW5VRDBFQ2NIUzIzM0QzTnExYzNETEF5ZXc?oc=5",
       "published_at": "2026-12-30T08:00:00+00:00",
       "ts": 1798617600,
       "tags": [
@@ -318,37 +318,26 @@
       ]
     },
     {
-      "id": "c3d91a1ecd4f",
-      "title": "European FOB Dutch Mill Rapeseed Oil (Argus)",
-      "source": "CME Group",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVm56RWZwNlg0YVZKNzdXM1ptVU44QlVGanhXMktVVS1Jcnl3UDYzRnN2WmV6RFVwZVhtOVQ4UWgydHJVTWRnYTFIZHJLUGdoRzV0Rlg0cmx2a0hpTVZqcldsQ2szcVlJWV9kSXU2Nl9nNTBxdFpfLTEtNXpjVWNKSXZXelQyTUFrcVY2NHd6ai1ELXhGeHJpM2Qwa3U?oc=5",
-      "published_at": "2026-12-24T02:16:34+00:00",
-      "ts": 1798078594,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "264edc06c72e",
-      "title": "Les cours du blé et du maïs en repli sur Euronext",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObHQ2cVVvRU1DamZTR1FZNFFZQUZkdFc0Z2VwUDIyTDNROGNFWGVkNFdxVHdsVW4xRlFJaHg1OU9VZzMtOFExYlhRMG90dEd3UGNGWV9kRnpBWmdhMHFkTW5MU3hiaUZ4QjVsd0huVTFYX1JXazcwV0xiWF96YVh0d3p1MVRkcVN4T2lwTXZHMUx4Vi1hLVhLdkZPS0Y2U1JzbllqTXBmMXhMamNtUDdTYmdUeXAzQdIBuwFBVV95cUxNb1BPQlo3MllLUTg3WWp3Q1F0NU9zUkFlS0JtWVNiR0JMZ21wS29qbXdOTnM4cGN2dnBzQzlkY1ZwdG5wOE1RVkUzOXRjak52NHo4eEp0aDBQdGl1OGxQS1JybkVUbWRvYy1FQUZUVGR5MHF6am1Lb1ZLNUNsMENJMXU0QmgyaVlhTllxY2p5MzFmMXI2b3V3TXYtZlA0dTNtMFRjNHY1S0R3dGpneUpYWkxSeGlKQVJBb0VN?oc=5",
-      "published_at": "2026-12-23T11:54:00+00:00",
-      "ts": 1798026840,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "f735a43f25e7",
       "title": "Marché des céréales du 22 décembre 2026 – Baisse générale des cours en blé et en maïs sur le CBOT comme sur Euronext",
       "source": "reussir.fr",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa1ZYRllIcXRCUllZeTZncWJSQUNwTXNpdldyS283RE93cWI2Q0xWZ0lCUnNXLXZ6OGFZMHM2UXBraFlLUHdDVV9YQ1dRN3VDNjNPS0dMVlV5TGtKRHlOdTlKVWxMMHA1VHFMRGxvUnBtZ3hBbFoxdFlSSHVubk5kWkNUN0M2VUUzc3pBWVIyVk5lWXRTbXNFa09uZ1NSdi12NDAtUUFkeVI3WVFwdlVLel95QWNvOWxVSk1oV0prNA?oc=5",
-      "published_at": "2026-12-23T08:00:00+00:00",
-      "ts": 1798012800,
+      "published_at": "2026-12-23T08:35:58+00:00",
+      "ts": 1798014958,
       "tags": [
         "CÉRÉALES",
         "MACRO"
+      ]
+    },
+    {
+      "id": "c3d91a1ecd4f",
+      "title": "European FOB Dutch Mill Rapeseed Oil (Argus)",
+      "source": "CME Group",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVm56RWZwNlg0YVZKNzdXM1ptVU44QlVGanhXMktVVS1Jcnl3UDYzRnN2WmV6RFVwZVhtOVQ4UWgydHJVTWRnYTFIZHJLUGdoRzV0Rlg0cmx2a0hpTVZqcldsQ2szcVlJWV9kSXU2Nl9nNTBxdFpfLTEtNXpjVWNKSXZXelQyTUFrcVY2NHd6ai1ELXhGeHJpM2Qwa3U?oc=5",
+      "published_at": "2026-12-23T08:00:00+00:00",
+      "ts": 1798012800,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -449,6 +438,17 @@
       "ts": 1797494400,
       "tags": [
         "MACRO"
+      ]
+    },
+    {
+      "id": "5ce7b314e952",
+      "title": "Les prix du blé et du maïs évoluent peu sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYUxJNUZGTzNjVE1NbGYzNHpjaFdFTGtZbUl4UmVaMVlXdFY0Q3Zob0xZNzN1RkRkODJQWEp5WHgzOXl3V3g2bGp5a1NZYVB6THNQOTlIUHR6QVc4dVNNdnFLWnFUWGxROTZnSFRJVVFLNFB6eXVZWW1QcUdLWUFCU2ZyeDMzNXBBNGlEaVlPYTU4VDhjMzE1bmVWYnlpRmM5dW45cUpRYlV0cHdVbjh4NjJudEN6NDVpU0HSAb8BQVVfeXFMTVJ1MEhnYS1HUXpwXzU3cmlVMVZob1I3ci1qSEh1LUthaVVsbHZFdDhxVmdPS1pFa2R5YnhXcXFFb1NiTWNqZEd4SkF5Yi1lbzVRS05XdmFGMjJ4c1hzUVlmTUhkVjJlNFkxZDI3VmJUdi1PX2k0Y0NKV1g5UVFKMzV0OEx4bmxuRWpUWjlFNlhsY2Q3Y0Z6ams2aVFEMEl2Q3NHdFZERFlQa194NUd5N0RtTnBsSGdjNVJJY3pybzg?oc=5",
+      "published_at": "2026-12-16T10:30:56+00:00",
+      "ts": 1797417056,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
