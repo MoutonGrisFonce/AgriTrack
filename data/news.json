@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T02:10:26.200468+00:00",
+  "updated_at": "2026-12-31T02:56:23.247439+00:00",
   "count": 60,
   "items": [
     {
@@ -18,8 +18,8 @@
       "title": "ICE Closing Review: Canola down in lighter trading - Manitoba Co-operator",
       "source": "Manitoba Co-operator",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU1IwRGl0MlIzRjIxUW5JdG5STFUyRGdOYWdncGpVbTBZR09rT01xczFoeGdGNEluY2tyM0QyQWZOSVB5RlN4TWNFWmFCdnF1V3ViU0NNZ1l5NFIyYnhVYldfVFViM2c2ZXYzc1B2V3JWQWp3elRfTGk4Q1VhUXNLempOdXRwTXR0WWQ5YndGMzVqM1BHUW00WjVCRkFzRk0?oc=5",
-      "published_at": "2026-12-30T20:04:06+00:00",
-      "ts": 1798661046,
+      "published_at": "2026-12-30T19:46:42+00:00",
+      "ts": 1798660002,
       "tags": [
         "COLZA"
       ]
@@ -36,17 +36,6 @@
       ]
     },
     {
-      "id": "0d7ac377a057",
-      "title": "ICE Canola Midday: Push back from resistance - Manitoba Co-operator",
-      "source": "Manitoba Co-operator",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX3VHaUFtSXpCazZZblRRckRsem1MbjZhYy1iYWpIV25FVzFnYnFfT2UzUEdxMklXZHF0bm83emk0TXlMN1A3NUFfcHVzS3VCTm5jZnl1NXVXTHAwQksySnR4Ql82VXdIWTVXX254NzNkRWVHX09ac3JtVG53R3ZWaE91ZXFNdGRsNUJjSTlmVFRvRW5LOGxz?oc=5",
-      "published_at": "2026-12-30T16:46:22+00:00",
-      "ts": 1798649182,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
       "id": "d8432728ff35",
       "title": "Europe’s new deforestation rules will test Asia",
       "source": "The Economist",
@@ -55,6 +44,17 @@
       "ts": 1798639087,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "ef66790323c4",
+      "title": "ICE Canada Morning Comment: Small upticks in canola",
+      "source": "Canadian Cattlemen",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYjZzXzN6U2dPd1doMXhJYmNiY3JMeG9FTnZqUy15UWZtUkgtSTBQMm1lWmE1M3VwTlNFSUw5b0swbk9NMm5rU2F4aE1UdEU1U1I4enJOb3M4UzkxZkszVmE0SmFMdnNjcS1ad3FrN0VrS3MyUG1rVHh2QmNjZlhXOHBKUzhKMTFQREItUVBTRHZxRFR5WUxFT0JneXNseDQ?oc=5",
+      "published_at": "2026-12-30T13:44:15+00:00",
+      "ts": 1798638255,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -317,14 +317,15 @@
       ]
     },
     {
-      "id": "a6468bf6a834",
-      "title": "Europe still buying ‘land grab’ palm oil as new rules loom",
-      "source": "SourceMaterial",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQjRITXJaTzdKYVJzUUJrVzNYWU9mYjZFcWhRRTBhN2lUbWtmazNGOW82QkNxeWxOZnpOME8zaWZMbzg3YzhGVHMwVy1ORno5WXhkTDN4a0UyWGFFblBFVTFwWWdXYm9UQXNBaTAxc1dzd2x5WEhjYWhxYjY1SG1lSENONDlNZGE1OWdnMndZT1FjWjREWmVrM254NA?oc=5",
-      "published_at": "2026-12-23T08:00:00+00:00",
-      "ts": 1798012800,
+      "id": "f735a43f25e7",
+      "title": "Marché des céréales du 22 décembre 2026 – Baisse générale des cours en blé et en maïs sur le CBOT comme sur Euronext",
+      "source": "reussir.fr",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa1ZYRllIcXRCUllZeTZncWJSQUNwTXNpdldyS283RE93cWI2Q0xWZ0lCUnNXLXZ6OGFZMHM2UXBraFlLUHdDVV9YQ1dRN3VDNjNPS0dMVlV5TGtKRHlOdTlKVWxMMHA1VHFMRGxvUnBtZ3hBbFoxdFlSSHVubk5kWkNUN0M2VUUzc3pBWVIyVk5lWXRTbXNFa09uZ1NSdi12NDAtUUFkeVI3WVFwdlVLel95QWNvOWxVSk1oV0prNA?oc=5",
+      "published_at": "2026-12-23T08:35:58+00:00",
+      "ts": 1798014958,
       "tags": [
-        "BIODIESEL"
+        "CÉRÉALES",
+        "MACRO"
       ]
     },
     {
@@ -369,6 +370,17 @@
       "ts": 1797607440,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "a6468bf6a834",
+      "title": "Europe still buying ‘land grab’ palm oil as new rules loom",
+      "source": "SourceMaterial",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQjRITXJaTzdKYVJzUUJrVzNYWU9mYjZFcWhRRTBhN2lUbWtmazNGOW82QkNxeWxOZnpOME8zaWZMbzg3YzhGVHMwVy1ORno5WXhkTDN4a0UyWGFFblBFVTFwWWdXYm9UQXNBaTAxc1dzd2x5WEhjYWhxYjY1SG1lSENONDlNZGE1OWdnMndZT1FjWjREWmVrM254NA?oc=5",
+      "published_at": "2026-12-18T08:01:55+00:00",
+      "ts": 1797580915,
+      "tags": [
+        "BIODIESEL"
       ]
     },
     {
@@ -493,17 +505,6 @@
       "ts": 1796803200,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "7ada825f24f8",
-      "title": "Les cours du blé et du maïs pris dans un mouvement baissier sur Euronext",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbWh4U1dCYlFta2QxblZqU2hRdF80dEhjTXpqUjNKR1A3bWJqaFgyRVJqeHZNOG1vdGFaSzZfM0ZZVlY4WHNFTFQ3d2NxSVJKMWN1a01KZ1BnTWlJN1JZQkVnV0lVclIxem0zM1R6clVWd1hWazZPZThfNXJwSzhqQ1poTlFfOGx0NjFES2tlT3BRY0NfTFVjSVZxMmRYdlNBVHl4RlFWY2o4WUhlaTVkcmtKV3k5Y2sxOXlnakZxVzNiNlRoWWFVeFdWWXhYZFJGRVVvYtIB2gFBVV95cUxNLUY4UjgtNjdtcUVFS2dsdmNjZEJ4aHF4cWt4VDhibnJaNzdJd3lvM3lUaGdhMk1fWmhhMWJlRlRwSGZJTGYtdjc0X0VsZkNpY1VLRDZKblR5UFlCVy1lSUV4TFBSdGJLUDljS2w1ck9VdG1Mek9QbXZIWlJmV0dpY2VicHhvOXJHSkltcFJTSGhyRU1oZ3huS19xbHloUTA0aFVoVEdnOVRJQm9ISUVPSUh6N3FMWU5wdEtZU215dDhXSEpvRGg5VnJhY2RVdmVnclhxZk9pUkMtUQ?oc=5",
-      "published_at": "2026-12-09T08:00:00+00:00",
-      "ts": 1796803200,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
