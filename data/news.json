@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-31T08:42:16.018735+00:00",
+  "updated_at": "2026-12-31T09:32:53.001477+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "c7f8ffbf3069",
+      "title": "Marché des céréales du 30 décembre 2026 : Le blé rebondit à Chicago, le maïs recule sur Euronext et le CBOT",
+      "source": "Réussir",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbkhlRG5hN0dycWJCY2pQM3FYUll3b2Vxb1B2TC1TaklqT3lPUk9TNVlLeVRoZVhiV08xYlNHNW85VTVqdDZvS0hjOFo0TThqYkNtS1kzM3pXNkpXUjZVeXZPZjBSYkJieXQ3dUFRcGs0UFlEYWQ0Z1NVbUlDZFVCX01UdGpKV3ZJUzRldnJFQ0xtMm9tZTA5bEVxb0c1eE56TjBjRk5qeGZsZEpNX09fX21hQl8?oc=5",
+      "published_at": "2026-12-31T06:49:36+00:00",
+      "ts": 1798699776,
+      "tags": [
+        "CÉRÉALES",
+        "MACRO"
+      ]
+    },
     {
       "id": "3d73a3f3c9fc",
       "title": "Marché des oléagineux du 30 décembre 2026 : les prix du colza et du canola reculent dans un contexte de forte baisse des cours du pétrole tandis que le cours du soja stagne",
@@ -11,6 +23,17 @@
       "ts": 1798698922,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "2de5a605c40f",
+      "title": "EUROAPI Cours Action EAPI, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zSnUtTlFJYWU3OXlKT3N2X21YYzNZcC1wNkhTdWtzS1NDVHRJY0pDLWw1Wmo4dDRGNmo1UmVoMElJMEZZRHQxN1lMbnZfdF83RnFj?oc=5",
+      "published_at": "2026-12-31T04:31:21+00:00",
+      "ts": 1798691481,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -91,23 +114,12 @@
       ]
     },
     {
-      "id": "c97a1e0d09f2",
-      "title": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
-      "published_at": "2026-12-31T00:47:11+00:00",
-      "ts": 1798678031,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "a863a11fa7e6",
       "title": "ICE Closing Review: Canola down in lighter trading - Manitoba Co-operator",
       "source": "Manitoba Co-operator",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU1IwRGl0MlIzRjIxUW5JdG5STFUyRGdOYWdncGpVbTBZR09rT01xczFoeGdGNEluY2tyM0QyQWZOSVB5RlN4TWNFWmFCdnF1V3ViU0NNZ1l5NFIyYnhVYldfVFViM2c2ZXYzc1B2V3JWQWp3elRfTGk4Q1VhUXNLempOdXRwTXR0WWQ5YndGMzVqM1BHUW00WjVCRkFzRk0?oc=5",
-      "published_at": "2026-12-30T19:46:42+00:00",
-      "ts": 1798660002,
+      "published_at": "2026-12-30T19:46:45+00:00",
+      "ts": 1798660005,
       "tags": [
         "COLZA"
       ]
@@ -126,10 +138,10 @@
     {
       "id": "26d139870257",
       "title": "ICE Canola Midday: Push back from resistance",
-      "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ1RjY0FZLWZlTGJLYk84NnJaclFocDgwTEJBZG1rSEtuaHVCUGoyNHM0RUpIbkJhWGcxU3hOenNkWTRfYUVHTy1MN2otaW5Tai1ic0czeFRteXpXNlJwV0pQaFJPbjkwSW1YVXRfQWVrMXhSSVRvb25PcFZSclBseGhjSkNYcFNTeFBkT3hNRllGSmY5eXc?oc=5",
-      "published_at": "2026-12-30T15:54:12+00:00",
-      "ts": 1798646052,
+      "source": "Alberta Farmer Express",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWmc0QTlqd3RraGpEa3M0OXoxSHdZZk9YTi1sMHRBUjVWeUhzMExRcVJwVUtwTGlnbXRJdGR0NjlGY1U2Y2s2aTdXRUNhNnFmakxya013V29Mdm1TNUtvdmpTY0FGNy0wMENxbENXX3cxR0V2S1ZILXU1VlZqVllzSy0xb3pDbGdKay1VTVA1SkJQZGlQWFFn?oc=5",
+      "published_at": "2026-12-30T16:26:15+00:00",
+      "ts": 1798647975,
       "tags": [
         "COLZA"
       ]
@@ -143,6 +155,17 @@
       "ts": 1798639087,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "3f7520824158",
+      "title": "ICE Canadian Canola Board Margin Index Close – Dec. 29",
+      "source": "Canadian Cattlemen",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMzBoV0txeE81bmZKNTNRZkNfYVVlWXJQWldvOVFzbTUwNWg3QVBPTFk2N2h5dzhBQktHYWhxU0VhaE8xTTA4M1M5SkpKZjA2WnczQVdiUENqS0ZsTjd4WHl6MVFYMldZMXh1MWdFWDhCYjdiMGpfbGRFeWlHWG8tSURoeDA0VTN3OG9LTGdvLVBXX3NIcE04cy1XcnREQlNs?oc=5",
+      "published_at": "2026-12-30T13:41:27+00:00",
+      "ts": 1798638087,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -314,17 +337,6 @@
       "ts": 1798078594,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "6d5a287465e0",
-      "title": "Le blé Euronext repart à la hausse - Terre-net",
-      "source": "Terre-net",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcjlHMkwtVVZtLVlRMVlacTFtVnQzeUktTUJOSVR5dkFnVF9PajdqY0c3OGJOMDFhcGpaVS0zUE96b2tPblhMajhOQlhOX0lwanIxd0hqS0RrSEhxU3BCTUVvM2s3d2VRd2IxeENyT3dIZkxldHUwc2phRnl0U2xaamlLV3RKc08zWUxzUF9IbnN4SWFGZXRsQlpXTVJXLW9MVkFtYdIBqgFBVV95cUxPWFNvQ3ZNVG9XanNaV2w1Y21uMEZGVDAtUVRrRnFRcG9fLUVHNTF3SU11bWZvelE4eno1ZlNnREpVZnNudkVMY2M3alFMbmtFdnViOGRWTFViM0lZZHFObHA4dUR4dkVTSjZYaWJWN0RNSFhCNXNzZDZzejJNVHVoMkVIM0xVcl9OMWJXcnJMZTllUHYweDlKQnJLZS1Md0duY201VTgyTlN1dw?oc=5",
-      "published_at": "2026-12-23T13:10:00+00:00",
-      "ts": 1798031400,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -585,17 +597,6 @@
       "tags": [
         "BIODIESEL",
         "MACRO"
-      ]
-    },
-    {
-      "id": "11ee79624716",
-      "title": "Price certainty is powerful perk for winter canola",
-      "source": "Farm Progress",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSVZyRUItb1hmZ1ZRUXFpMTNiTXR0SDcyWFR2ZUFld3Jfa0c0ODRUS1VOSk5CWEtsb0RiMVpTeW5Gakl4QmZyRllhN1p1RkZYcXZNWFl5c1VmdEhKSE5CVDZaT2F0RXMtOVI0N1RNRi14cDR1aGhlLTBpOGlHQ25LYkEycFZMVEtvWjhSTnVn?oc=5",
-      "published_at": "2026-10-15T07:00:00+00:00",
-      "ts": 1792047600,
-      "tags": [
-        "COLZA"
       ]
     },
     {
