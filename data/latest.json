@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated_at": "2026-12-30T23:42:11.423679+00:00",
-    "updated_paris": "31/12/2026 00:42 CET",
+    "updated_at": "2026-12-31T00:15:01.335125+00:00",
+    "updated_paris": "31/12/2026 01:15 CET",
     "euronext_open": false,
     "global_open": true,
-    "daily_2y_date": "2026-12-30"
+    "daily_2y_date": "2026-12-31"
   },
   "assets": {
     "COM": {
@@ -69,9 +69,9 @@
       "group": "cbot",
       "unit": "c$/bu",
       "last": 1258.5,
-      "prev_close": 1256.75,
-      "change": 1.75,
-      "change_pct": 0.14,
+      "prev_close": 1265.75,
+      "change": -7.25,
+      "change_pct": -0.57,
       "history_daily": [
         {
           "time": "2024-12-30",
@@ -3582,10 +3582,17 @@
         },
         {
           "time": "2026-12-29",
-          "open": 1254.5,
-          "high": 1270.0,
-          "low": 1253.75,
-          "close": 1260.25
+          "open": 1257.75,
+          "high": 1273.75,
+          "low": 1257.5,
+          "close": 1265.75
+        },
+        {
+          "time": "2026-12-30",
+          "open": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "close": 1260.0
         }
       ],
       "history_15m": [
@@ -5096,9 +5103,9 @@
       "group": "cbot",
       "unit": "c$/lb",
       "last": 58.25,
-      "prev_close": 58.09,
-      "change": 0.16,
-      "change_pct": 0.28,
+      "prev_close": 58.43,
+      "change": -0.18,
+      "change_pct": -0.31,
       "history_daily": [
         {
           "time": "2024-12-30",
@@ -8609,10 +8616,17 @@
         },
         {
           "time": "2026-12-29",
-          "open": 58.75,
-          "high": 59.37,
-          "low": 58.42,
-          "close": 58.98
+          "open": 58.15,
+          "high": 58.79,
+          "low": 57.82,
+          "close": 58.43
+        },
+        {
+          "time": "2026-12-30",
+          "open": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "close": 58.06
         }
       ],
       "history_15m": [
@@ -10102,9 +10116,9 @@
       "group": "cbot",
       "unit": "$/st",
       "last": 340.2,
-      "prev_close": 334.1,
-      "change": 6.1,
-      "change_pct": 1.83,
+      "prev_close": 337.1,
+      "change": 3.1,
+      "change_pct": 0.92,
       "history_daily": [
         {
           "time": "2024-12-30",
@@ -13615,10 +13629,17 @@
         },
         {
           "time": "2026-12-29",
-          "open": 338.5,
-          "high": 342.4,
-          "low": 336.4,
-          "close": 340.4
+          "open": 335.7,
+          "high": 339.6,
+          "low": 333.1,
+          "close": 337.1
+        },
+        {
+          "time": "2026-12-30",
+          "open": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "close": 342.3
         }
       ],
       "history_15m": [
@@ -15129,9 +15150,9 @@
       "group": "cbot",
       "unit": "c$/bu",
       "last": 549.75,
-      "prev_close": 538.0,
-      "change": 11.75,
-      "change_pct": 2.18,
+      "prev_close": 548.25,
+      "change": 1.5,
+      "change_pct": 0.27,
       "history_daily": [
         {
           "time": "2024-12-30",
@@ -18646,6 +18667,13 @@
           "high": 553.0,
           "low": 537.5,
           "close": 548.25
+        },
+        {
+          "time": "2026-12-30",
+          "open": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "close": 552.25
         }
       ],
       "history_15m": [
@@ -20135,9 +20163,9 @@
       "group": "cbot",
       "unit": "c$/bu",
       "last": 445.0,
-      "prev_close": 437.5,
-      "change": 7.5,
-      "change_pct": 1.71,
+      "prev_close": 445.75,
+      "change": -0.75,
+      "change_pct": -0.17,
       "history_daily": [
         {
           "time": "2024-12-30",
@@ -23651,7 +23679,14 @@
           "open": 438.0,
           "high": 447.0,
           "low": 437.25,
-          "close": 445.25
+          "close": 445.75
+        },
+        {
+          "time": "2026-12-30",
+          "open": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "close": 443.75
         }
       ],
       "history_15m": [
@@ -25141,9 +25176,9 @@
       "group": "energy_fx",
       "unit": "$/bbl",
       "last": 85.06,
-      "prev_close": 90.15,
-      "change": -5.09,
-      "change_pct": -5.65,
+      "prev_close": 89.37,
+      "change": -4.31,
+      "change_pct": -4.82,
       "history_daily": [
         {
           "time": "2024-12-30",
@@ -28661,10 +28696,17 @@
         },
         {
           "time": "2026-12-29",
-          "open": 87.04,
-          "high": 87.14,
-          "low": 86.79,
-          "close": 86.8
+          "open": 90.65,
+          "high": 91.31,
+          "low": 88.98,
+          "close": 89.37
+        },
+        {
+          "time": "2026-12-30",
+          "open": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "close": 85.46
         }
       ],
       "history_15m": [
@@ -30427,9 +30469,9 @@
       "group": "energy_fx",
       "unit": "$/gal",
       "last": 3.0356,
-      "prev_close": 3.1516,
-      "change": -0.116,
-      "change_pct": -3.68,
+      "prev_close": 3.0788,
+      "change": -0.0432,
+      "change_pct": -1.4,
       "history_daily": [
         {
           "time": "2024-12-30",
@@ -33947,10 +33989,17 @@
         },
         {
           "time": "2026-12-29",
-          "open": 3.0854,
-          "high": 3.0854,
-          "low": 3.0768,
-          "close": 3.0791
+          "open": 3.1569,
+          "high": 3.1933,
+          "low": 3.0673,
+          "close": 3.0788
+        },
+        {
+          "time": "2026-12-30",
+          "open": 0.0,
+          "high": 0.0,
+          "low": 0.0,
+          "close": 3.0336
         }
       ],
       "history_15m": [
@@ -35712,18 +35761,11 @@
       "name": "EUR / USD",
       "group": "energy_fx",
       "unit": "FX",
-      "last": 1.0601,
-      "prev_close": 1.0698,
-      "change": -0.0097,
-      "change_pct": -0.91,
+      "last": 1.06,
+      "prev_close": 1.0629,
+      "change": -0.0029,
+      "change_pct": -0.27,
       "history_daily": [
-        {
-          "time": "2024-12-30",
-          "open": 1.0429,
-          "high": 1.0459,
-          "low": 1.0374,
-          "close": 1.0429
-        },
         {
           "time": "2024-12-31",
           "open": 1.0406,
@@ -39328,9 +39370,30 @@
           "high": 1.0691,
           "low": 1.0637,
           "close": 1.0676
+        },
+        {
+          "time": "2026-12-30",
+          "open": 1.0626,
+          "high": 1.0635,
+          "low": 1.0597,
+          "close": 1.0629
+        },
+        {
+          "time": "2026-12-31",
+          "open": 1.0602,
+          "high": 1.0602,
+          "low": 1.0599,
+          "close": 1.06
         }
       ],
       "history_15m": [
+        {
+          "time": 1798448400,
+          "open": 1.0676,
+          "high": 1.0685,
+          "low": 1.0676,
+          "close": 1.0684
+        },
         {
           "time": 1798449300,
           "open": 1.0686,
@@ -41065,21 +41128,14 @@
           "open": 1.0601,
           "high": 1.0602,
           "low": 1.06,
-          "close": 1.0601
-        },
-        {
-          "time": 1798672500,
-          "open": 1.06,
-          "high": 1.06,
-          "low": 1.06,
           "close": 1.06
         },
         {
-          "time": 1798673400,
+          "time": 1798675200,
           "open": 1.06,
-          "high": 1.0602,
-          "low": 1.06,
-          "close": 1.0601
+          "high": 1.0601,
+          "low": 1.0599,
+          "close": 1.06
         }
       ]
     },
@@ -41089,18 +41145,11 @@
       "name": "EUR / CAD",
       "group": "energy_fx",
       "unit": "FX",
-      "last": 1.5286,
-      "prev_close": 1.5314,
-      "change": -0.0028,
-      "change_pct": -0.18,
+      "last": 1.5288,
+      "prev_close": 1.5312,
+      "change": -0.0024,
+      "change_pct": -0.16,
       "history_daily": [
-        {
-          "time": "2024-12-30",
-          "open": 1.5021,
-          "high": 1.5038,
-          "low": 1.4927,
-          "close": 1.5021
-        },
         {
           "time": "2024-12-31",
           "open": 1.4931,
@@ -44708,10 +44757,17 @@
         },
         {
           "time": "2026-12-30",
-          "open": 1.5303,
-          "high": 1.5315,
-          "low": 1.5297,
+          "open": 1.5313,
+          "high": 1.533,
+          "low": 1.5277,
           "close": 1.5312
+        },
+        {
+          "time": "2026-12-31",
+          "open": 1.5281,
+          "high": 1.5288,
+          "low": 1.5276,
+          "close": 1.5288
         }
       ],
       "history_15m": [
@@ -45998,7 +46054,7 @@
         },
         {
           "time": 1798614000,
-          "open": 1.5315,
+          "open": 1.5316,
           "high": 1.5316,
           "low": 1.5313,
           "close": 1.5315
@@ -46355,7 +46411,7 @@
         },
         {
           "time": 1798659900,
-          "open": 1.5291,
+          "open": 1.5292,
           "high": 1.5293,
           "low": 1.5287,
           "close": 1.5287
@@ -46449,21 +46505,21 @@
           "open": 1.528,
           "high": 1.5285,
           "low": 1.5276,
-          "close": 1.5283
+          "close": 1.5284
         },
         {
-          "time": 1798672500,
-          "open": 1.5284,
-          "high": 1.5285,
-          "low": 1.528,
-          "close": 1.5283
-        },
-        {
-          "time": 1798673400,
-          "open": 1.5281,
+          "time": 1798675200,
+          "open": 1.5286,
           "high": 1.5288,
-          "low": 1.528,
-          "close": 1.5286
+          "low": 1.5283,
+          "close": 1.5287
+        },
+        {
+          "time": 1798676100,
+          "open": 1.5288,
+          "high": 1.5288,
+          "low": 1.5288,
+          "close": 1.5288
         }
       ]
     }
@@ -46504,15 +46560,15 @@
       "low_threshold": 400,
       "crit_threshold": 350,
       "status": "ok",
-      "timestamp": "2026-12-31T00:30:00+01:00"
+      "timestamp": "2026-12-31T01:00:00+01:00"
     },
     {
       "station": "Kaub",
-      "value_cm": 160.0,
+      "value_cm": 159.0,
       "low_threshold": 120,
       "crit_threshold": 78,
       "status": "ok",
-      "timestamp": "2026-12-31T00:30:00+01:00"
+      "timestamp": "2026-12-31T01:00:00+01:00"
     },
     {
       "station": "Köln",
@@ -46520,7 +46576,7 @@
       "low_threshold": 160,
       "crit_threshold": 100,
       "status": "ok",
-      "timestamp": "2026-12-31T00:30:00+01:00"
+      "timestamp": "2026-12-31T01:00:00+01:00"
     },
     {
       "station": "Duisburg-Ruhrort",
@@ -46528,7 +46584,7 @@
       "low_threshold": 250,
       "crit_threshold": 190,
       "status": "ok",
-      "timestamp": "2026-12-31T00:30:00+01:00"
+      "timestamp": "2026-12-31T01:00:00+01:00"
     }
   ]
 }
