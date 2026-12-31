@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-31T16:17:14.627823+00:00",
+  "updated_at": "2026-12-31T17:13:06.918664+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "0f8a77f45092",
+      "title": "ICE Canola Midday: Crude oil underpinning increases",
+      "source": "Country Guide",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX2kyWlZpOEJVZzRZZ1FuS3NfdkE3R2Z6bGtqUVY4UVdZcUFSajV4cmZJT0JrTzNGUUxad2hJYnJtVy1SeGc1Y1YwT3R4U1VyQWdTcnFMb1UySTg1NmlHbklpeml1R1NjS3F3dGhLSFc2ME9adzl6ZHdNalFlZVNXMFNiRVE0Q2w4NEZnam1aaXNHR2ZjNTZIdEtB?oc=5",
+      "published_at": "2026-12-31T16:21:48+00:00",
+      "ts": 1798734108,
+      "tags": [
+        "COLZA"
+      ]
+    },
     {
       "id": "69289e06876d",
       "title": "ICE Canada Morning Comment: Strong upswing in crude oil pushes up canola, veg oils",
@@ -59,17 +70,6 @@
       ]
     },
     {
-      "id": "187ec56348f3",
-      "title": "Action Addendo Group S.p.A. | Cours ALMEX Bourse Euronext Paris",
-      "source": "Zonebourse",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBPaHNzSklLZEtBR3BON2FWelN3c19ncTJ3QWxtR3NiaEFwUXZNZ1ZEbVZDUnRNRmVwSDJaeEZ0aWVSYXJLTUpfVjJSS08zMUVQUXRJSnVJYS1tVVk2aE1ocU9QeUtjY3pQXzVFS3Q3a0hCRVY4cGZ0dXB3?oc=5",
-      "published_at": "2026-12-31T04:10:14+00:00",
-      "ts": 1798690214,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "28b902512653",
       "title": "Palm set for annual gain on El Niño risks, Indonesia biodiesel mandate",
       "source": "TradingView",
@@ -78,17 +78,6 @@
       "ts": 1798687560,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "a863a11fa7e6",
-      "title": "ICE Closing Review: Canola down in lighter trading - Manitoba Co-operator",
-      "source": "Manitoba Co-operator",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU1IwRGl0MlIzRjIxUW5JdG5STFUyRGdOYWdncGpVbTBZR09rT01xczFoeGdGNEluY2tyM0QyQWZOSVB5RlN4TWNFWmFCdnF1V3ViU0NNZ1l5NFIyYnhVYldfVFViM2c2ZXYzc1B2V3JWQWp3elRfTGk4Q1VhUXNLempOdXRwTXR0WWQ5YndGMzVqM1BHUW00WjVCRkFzRk0?oc=5",
-      "published_at": "2026-12-30T19:46:45+00:00",
-      "ts": 1798660005,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -160,6 +149,17 @@
       ]
     },
     {
+      "id": "42cdabb9528a",
+      "title": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
+      "published_at": "2026-12-30T08:00:00+00:00",
+      "ts": 1798617600,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "a0bca8efd5c8",
       "title": "UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
@@ -182,10 +182,10 @@
       ]
     },
     {
-      "id": "4d4ab44df43b",
-      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
+      "id": "a89f8b7ffdb1",
+      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
       "published_at": "2026-12-30T08:00:00+00:00",
       "ts": 1798617600,
       "tags": [
