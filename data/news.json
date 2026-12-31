@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:28:49.946522+00:00",
+  "updated_at": "2026-12-31T16:17:14.627823+00:00",
   "count": 60,
   "items": [
     {
@@ -22,28 +22,6 @@
       "ts": 1798725032,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "ce7f52629c23",
-      "title": "SOPRA STERIA Cours Action SOP, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaVmRvLXo3eUxhY1lXOXBmNlNUaTJNX2xDemVHQXBmY05sbk1wQ3BtaXlMQURSMDNvSUo3N3pJY1N5WFh6bnRlai0ydG9UdjZ6ZUE?oc=5",
-      "published_at": "2026-12-31T11:05:16+00:00",
-      "ts": 1798715116,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "fa2584bd7518",
-      "title": "NEXANS Cours Action NEX, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82djB1RmVXWUNtdjFXVlVMVzFrdWlPUldOUnY5bnc1UWNHZ3VYTmNaM3lLdkIxTFFzNG4tWjZ6Q0p3dzZxZUFiUDdidHh1Rmpkc0E?oc=5",
-      "published_at": "2026-12-31T10:33:21+00:00",
-      "ts": 1798713201,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -114,17 +92,6 @@
       ]
     },
     {
-      "id": "c3e0b5149a11",
-      "title": "HDF Energy : transfert sur Euronext Growth le 4 janvier...",
-      "source": "Fortuneo",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM0kwZzVXbzZrbHA3d19JaHF4VEp2bURZWE1KM19pUlFxQ0llN3FEXzRfdEpzSlktdTM2NWxHNkwwSm5KTTBYTnNHWV9Zd2FUdW4xcURDUENVOS1qRGFqalRTVS1vWjVSNEgwOFR0UUJybWgyUEpVWVRDajB4UW5XTXZPckYyY1hrN2tDZXRVR0ROTWl4UVpSWjVQbTVIZUnSAaQBQVVfeXFMTjlyeEY4N3ZJbHFwcXZUUm1EeUJKS0ZzTE1mb1REY01iLU1lcE9vOXR0a0hRTWZQbGJoaDVGRTdYZEpSX2pUaUdyY2FnRXJvQktOSF9oVVpHX3JNLVFhSkJLa3U2RDlPbXkweHgzNGpSMFJlOHdxUzZhNjBpVTg2cWlZVnZ4WVc4Z3NlU3RsNzlKd2l4ZVZUbWhFYS1jakdYTHlLRHc?oc=5",
-      "published_at": "2026-12-30T17:23:00+00:00",
-      "ts": 1798651380,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "d8432728ff35",
       "title": "Europe’s new deforestation rules will test Asia",
       "source": "The Economist",
@@ -186,6 +153,39 @@
       "title": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZGRqT0RwNDhIdzJYcEN1XzdPa3VfRzlGcmI0OGlhOHk3aVJjdUU5aDE3NUVJS0g5aUdHR3dCaTQtSW9xeVFLUFZCcHVNVkRY?oc=5",
+      "published_at": "2026-12-30T08:00:00+00:00",
+      "ts": 1798617600,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "a0bca8efd5c8",
+      "title": "UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzYVl2bkJhY2piTnlTanhRbW1HdWRCdUlVWEx0QTlZbGdqM2M0dVVkZG5hZUVYdEhWRDRMUGJIdjk1cHdJTUdpd2VTNDBqRkNHV2c?oc=5",
+      "published_at": "2026-12-30T08:00:00+00:00",
+      "ts": 1798617600,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "04cbde0e1503",
+      "title": "SOITEC Cours Action SOI, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Bb1F0eERTU2FjdlYzeVZySm1sNkJyUW9PdzhwdThleXZXTTdLUVB6RnpTOFM4QnFfbW5VRDBFQ2NIUzIzM0QzTnExYzNETEF5ZXc?oc=5",
+      "published_at": "2026-12-30T08:00:00+00:00",
+      "ts": 1798617600,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "4d4ab44df43b",
+      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
       "published_at": "2026-12-30T08:00:00+00:00",
       "ts": 1798617600,
       "tags": [
@@ -396,17 +396,6 @@
       ]
     },
     {
-      "id": "b25bd744b97d",
-      "title": "Le blé amortit la chute du maïs français en 2026",
-      "source": "laclepublique.fr",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObGtmcVJXQ09OcmNlZ0ttOVNTZ1U1eF81WllsaVppVnNXVmJ6VWV2WnoxQUZMeUFwbzJTaGlNcjZ1bUI1d0FpS1J2Mi10QmFMU0ZrNEc4Wk5yTTY1WlBFUDliTjJHaXlPMEZ4b21zMTRLZklJMzRHOEI4Y3ZadnZQSDJCTHZvdUN6QTh1S1BR?oc=5",
-      "published_at": "2026-12-22T01:29:36+00:00",
-      "ts": 1797902976,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "160f04853712",
       "title": "Europe keeps burning more palm oil in its diesel cars and trucks",
       "source": "www.transportenvironment.org",
@@ -460,6 +449,17 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
+      ]
+    },
+    {
+      "id": "5ce7b314e952",
+      "title": "Les prix du blé et du maïs évoluent peu sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYUxJNUZGTzNjVE1NbGYzNHpjaFdFTGtZbUl4UmVaMVlXdFY0Q3Zob0xZNzN1RkRkODJQWEp5WHgzOXl3V3g2bGp5a1NZYVB6THNQOTlIUHR6QVc4dVNNdnFLWnFUWGxROTZnSFRJVVFLNFB6eXVZWW1QcUdLWUFCU2ZyeDMzNXBBNGlEaVlPYTU4VDhjMzE1bmVWYnlpRmM5dW45cUpRYlV0cHdVbjh4NjJudEN6NDVpU0HSAb8BQVVfeXFMTVJ1MEhnYS1HUXpwXzU3cmlVMVZob1I3ci1qSEh1LUthaVVsbHZFdDhxVmdPS1pFa2R5YnhXcXFFb1NiTWNqZEd4SkF5Yi1lbzVRS05XdmFGMjJ4c1hzUVlmTUhkVjJlNFkxZDI3VmJUdi1PX2k0Y0NKV1g5UVFKMzV0OEx4bmxuRWpUWjlFNlhsY2Q3Y0Z6ams2aVFEMEl2Q3NHdFZERFlQa194NUd5N0RtTnBsSGdjNVJJY3pybzg?oc=5",
+      "published_at": "2026-12-16T10:30:56+00:00",
+      "ts": 1797417056,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
