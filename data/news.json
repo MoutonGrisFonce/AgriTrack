@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T10:29:48.897481+00:00",
+  "updated_at": "2026-12-31T11:14:06.113960+00:00",
   "count": 60,
   "items": [
     {
@@ -9,50 +9,6 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSDNfamJXc0R3cG9xVk1SZ3dMQWFOWEpZWWk4TmljOEgta3dsRzRIdHVFU2FtOVNrRW94dGQzdm0tV3RlWDVRRENnM3hqY05hUGNfTFpDemgydlo0ZGZpN1Rid2NMc2ZWWU1JdnEyZkRuYnlEY0p4QzJNRWQ2MGc2bS1tX1k5bzJ4R3R1Q09CNXNUZnhZYl9uekNmRTBjTlc0azVpSVQyZWloc29iV2xJYVBBbWdSdEw1U2cwQ2sxYzQyeVVMbld3TlFRaHE?oc=5",
       "published_at": "2026-12-31T09:19:00+00:00",
       "ts": 1798708740,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "a89f8b7ffdb1",
-      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
-      "published_at": "2026-12-31T08:54:52+00:00",
-      "ts": 1798707292,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "c97a1e0d09f2",
-      "title": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
-      "published_at": "2026-12-31T08:21:46+00:00",
-      "ts": 1798705306,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "04cbde0e1503",
-      "title": "SOITEC Cours Action SOI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Bb1F0eERTU2FjdlYzeVZySm1sNkJyUW9PdzhwdThleXZXTTdLUVB6RnpTOFM4QnFfbW5VRDBFQ2NIUzIzM0QzTnExYzNETEF5ZXc?oc=5",
-      "published_at": "2026-12-31T07:34:15+00:00",
-      "ts": 1798702455,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "e43437ed79bc",
-      "title": "VIRIDIEN Cours Action VIRI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15WlZRN0ZxanJKSXNxYmE2WlgzcGRVNGhublZBWjhxS2YwT19NSzh1aWYwYWdTWlltRkdiZ3VjRlhvMDlmRFRDTndhY0ctc3U5U2JV?oc=5",
-      "published_at": "2026-12-31T07:20:59+00:00",
-      "ts": 1798701659,
       "tags": [
         "CÉRÉALES"
       ]
@@ -70,17 +26,6 @@
       ]
     },
     {
-      "id": "4d4ab44df43b",
-      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
-      "published_at": "2026-12-31T06:44:28+00:00",
-      "ts": 1798699468,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "3d73a3f3c9fc",
       "title": "Marché des oléagineux du 30 décembre 2026 : les prix du colza et du canola reculent dans un contexte de forte baisse des cours du pétrole tandis que le cours du soja stagne",
       "source": "Réussir",
@@ -92,12 +37,23 @@
       ]
     },
     {
-      "id": "59c3dfa52a8e",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
+      "id": "ce7f52629c23",
+      "title": "SOPRA STERIA Cours Action SOP, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published_at": "2026-12-31T03:36:56+00:00",
-      "ts": 1798688216,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaVmRvLXo3eUxhY1lXOXBmNlNUaTJNX2xDemVHQXBmY05sbk1wQ3BtaXlMQURSMDNvSUo3N3pJY1N5WFh6bnRlai0ydG9UdjZ6ZUE?oc=5",
+      "published_at": "2026-12-31T04:30:58+00:00",
+      "ts": 1798691458,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "be60a0561e66",
+      "title": "VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81dFRQMXV6RUpQQmtqcGVSTFhJa2dsVVlfdElHcXlkOXZraS12QlFTYmY5NkVqYVBuTFRtLW0wbU1jbUdOOF9TY1FFSm0xTjJp?oc=5",
+      "published_at": "2026-12-31T04:05:44+00:00",
+      "ts": 1798689944,
       "tags": [
         "CÉRÉALES"
       ]
@@ -111,6 +67,50 @@
       "ts": 1798687560,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "59c3dfa52a8e",
+      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
+      "published_at": "2026-12-31T02:39:00+00:00",
+      "ts": 1798684740,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "04cbde0e1503",
+      "title": "SOITEC Cours Action SOI, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Bb1F0eERTU2FjdlYzeVZySm1sNkJyUW9PdzhwdThleXZXTTdLUVB6RnpTOFM4QnFfbW5VRDBFQ2NIUzIzM0QzTnExYzNETEF5ZXc?oc=5",
+      "published_at": "2026-12-31T02:03:31+00:00",
+      "ts": 1798682611,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "4d4ab44df43b",
+      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
+      "published_at": "2026-12-31T00:59:13+00:00",
+      "ts": 1798678753,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "c97a1e0d09f2",
+      "title": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
+      "published_at": "2026-12-31T00:47:11+00:00",
+      "ts": 1798678031,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -213,6 +213,17 @@
       "ts": 1798612761,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "a098a1e7cf68",
+      "title": "Emerson selected to automate Europe’s first greenfield facility dedicated to SAF",
+      "source": "Biodiesel Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYVh4WnN1ZnNTTUlSNXB0d2VINTZjS3VETXNaSllDcHZ2UUMtM1JyOFRJZEtzQkwyaHNPaWFRNTNreFItNmY2cmlEVTk5NE5qQXhPZmYyaEx3Y3JQRzk1eVpubFMxeEd3M1V6WFp3S1VFalJNczNtWENUY1VNcUo3TU1tMGhncWxRSHJ1YnVIYmdWTlNsUms3Z04tVmRUYXVldV9lNnlOazBnS1loT1dEZXBSanpBckRFYkE?oc=5",
+      "published_at": "2026-12-29T19:54:42+00:00",
+      "ts": 1798574082,
+      "tags": [
+        "BIODIESEL"
       ]
     },
     {
@@ -351,17 +362,6 @@
       ]
     },
     {
-      "id": "35d7aa8265e8",
-      "title": "Aemetis India receives ISCC EU certification for biodiesel sales in Europe",
-      "source": "Biodiesel Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTkFKZnZjdjd3aGEzM0YyVXVpWkx6bTNlbU43b1NBMi1YbDQwdC1QUF9BUjhkUnZVdTlydkNOR1BMUTdjb29WS2UxQU05YU1LVzZud0FtMUpzS2NnQzdvcDBPZmZjNXBpR2N6SXQ0UWFLTzBBV3BaeGZCSDEyYk44NlU5akZJSVNWYTM1eFdWWnhHQTZIUHZzNlNtYm81Rl9faGo3Z1dUck05LVQ0bTZHTU9Maw?oc=5",
-      "published_at": "2026-12-22T20:11:17+00:00",
-      "ts": 1797970277,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
       "id": "b25bd744b97d",
       "title": "Le blé amortit la chute du maïs français en 2026",
       "source": "laclepublique.fr",
@@ -384,6 +384,17 @@
       ]
     },
     {
+      "id": "4cb05ecfa8b0",
+      "title": "Les cours du blé et du maïs progressent sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaFZBUXRJRGxHMHhXRm9ZTVdxYnQ5SWFMZ2VBVE1DX3lyRkNJYzU4ZE51NDJXTmp1cDR2V19odkRVTi1VMGU4UEZlYkljTTkwZHh4Y3N6c0FIR0x4M3JkdmgyWHFGVjhleTNwaXRIeVAwMnRPLVN5bTBpdkc2YkM0M0ZLV01zcUU0Y3l2X08tbXVNdklVYnMxNW5qemNTRlVQZXZrUkdPeVozQnBPcWlPd1ZPTkh1VkxCNEHSAb8BQVVfeXFMT3ctVWJtUWRUbm1ZanNOajNpeXRlWG9Bb19xWFVndElZeEtUSURNQm1LMVRMa0ZSWUVScTRlQVZZYnpMSUpEQ1pxSTdKNEtWbWhicDFBc0R2VXgtTE94bmxyTlN6SElJSDNxcG9PYTFmMjZZYlF5LXh2MlB2OVYxaFA4OGpXVmJjSWtQaVlVQlNUMmhqclFCTlgyOXpoZEUzeV9EUG0wekpreTRSMXI4SzVkZFZEU1Z5LUZwTGpfRXc?oc=5",
+      "published_at": "2026-12-18T15:24:00+00:00",
+      "ts": 1797607440,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "5850d478ba96",
       "title": "Les céréales s'offrent des gains sur Euronext - Terre-net",
       "source": "Terre-net",
@@ -392,6 +403,17 @@
       "ts": 1797580800,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "35d7aa8265e8",
+      "title": "Aemetis India Receives ISCC EU Certification for Biodiesel Sales in Europe",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdWhNT2NRZ1MwZEFxNkFZZm1HLXVlXzdfcC14OXFiSUliMGxKMzBFU3Yzem9EVHRLSTF6bWNyLXhLN0hBN3lTRDV1YkQxZDRhVHNKN200bEdQVG44Q000ZnVSVkZCX2dEblkteE85XzZwYzFMLVVMcWxueEtqTTZ0QzR5X2VodDRNRTlNMjRmeFQ?oc=5",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "ts": 1797580800,
+      "tags": [
+        "BIODIESEL"
       ]
     },
     {
@@ -471,17 +493,6 @@
       "ts": 1797062400,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "7e86340580c6",
-      "title": "Distribuer tout ce qui est récolté",
-      "source": "Journal Paysan Breton",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TTVRmbjhWZF84ZXRvSmhZSzVTcjAxUW11U2Z5TXk2WG9YcVJ6NVVISHBkaUo4VGtQbWVPUEE0VzN2QnBQTG93QS1iYnROMnlOUzVoVDIwMzZmcklWR1ZWTm5Pa3ZwQ2lZYnlhV21GZFI3MXR1czZ6aU9YMFU?oc=5",
-      "published_at": "2026-12-11T08:00:00+00:00",
-      "ts": 1796976000,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -661,17 +672,6 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnU5aHNKT1ltaUl1ekxjNXdlSXN3UkVROHplelQydEhYSHdSTmpLeXpYN28tTTdOLXlWYUh6MEF3QmtJVWRPbjM5UEZsUFoxekpQVFFtbDdtVERJVGZ0MEZ3SERwWi1FZi1zcG9fOV9MMnVjNGpkLUIyS29WeTVDYWsyd0Z6bFNFUWJKaHhtRmFxQnU3bmc?oc=5",
       "published_at": "2026-08-23T07:00:00+00:00",
       "ts": 1787468400,
-      "tags": [
-        "LOGISTIQUE"
-      ]
-    },
-    {
-      "id": "f813b97252b3",
-      "title": "The great drought devours the heart of Europe: Record-low harvests, historic restrictions and a stalled economy",
-      "source": "EL PAÍS English",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPLXZLYmN0eXhSek1WM0lXSjdqdmppSTloeTNoWmRjbVBLbGVESm4xRTFSbnZBd1Z5UEVEclhZNGdZVHIzR19fYWJzVG9uVkR5WmJ0TElsMW93VVFwVXROQmdaRmtvZ2R5SzB5TDVBbEwxMzdabnlyTllCcG9TWlRoUzhmUzhjZXFRV1J3UWRTaUh6WVhQTVJHb3RNU1QzOGlTVnpPN2xGenhVclhsNFFMNDI5ZWVDX1hlUDNpUDY5TXVjdkliVkNwdzVRd3BYRExWU1dTTEFWd0NzT3RyYkdVSnFXUXgtb2N2bU54NDB6Sy15QdIBhgJBVV95cUxPeGw4UkhRQThyeWpLZUZQR2xWS1pPRGs3Tmw3ZkkxNG9CMGctbXVfQlZzRG1tSWw0M0t5eHpsS0FmNHJBaXVOZG92RENrZXUzUmhWZTI0M0g2Yzc2ZWdjbTVGYUk4V1FMSVN4RDVRX011X2xnZXBrcjVsTGdTaDRreUNHVlhGZVBuQk04MnJiblZnRWZVQnJKS2N4eE81cThvR2VOdGhPRHVHdHQ1YXBMdU1lWXU1bVpsM2tvdk4wTXROcHpCclZ1LXhMYzhHUGRiNXRGcWR0WmhQNGNjaVNWYWp3YWN4Zk85VGNVbW5TRFhEaHI0OWM5aHgzT3BmdlBVLTFwdDZB?oc=5",
-      "published_at": "2026-08-19T07:00:00+00:00",
-      "ts": 1787122800,
       "tags": [
         "LOGISTIQUE"
       ]
