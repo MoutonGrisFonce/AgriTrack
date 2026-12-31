@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-31T03:41:40.744918+00:00",
+  "updated_at": "2026-12-31T04:36:48.103001+00:00",
   "count": 60,
   "items": [
     {
-      "id": "57c3b107dbd4",
-      "title": "VEGOILS-Palm set for annual gain on El Niño risks, Indonesia biodiesel mandate",
-      "source": "marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYUV2TS02Y2JZeGtody1VZEZYSUNZQWtQNnVTVnk5azBWbkwxemd6TjRvZkloMXhueWZoWHBGNzFpQUd4OEdLc0ZNMGdTYm1sdkFyZ1BGLWRaY1JNVER2MXB1OGdKaTB2eDFDYUZIbU1HQ0V2RHV1d0hhbklrcXB5azlHUi1lQmFHajRxWUNjQzJCX1J6bExHSC0yeDh5S1pZcnQ1Z09nTFFDcWNKamJrbktGSDJvWlJxRklvRTdvZXYzekdEZVR5TTB3?oc=5",
-      "published_at": "2026-12-31T03:28:12+00:00",
-      "ts": 1798687692,
+      "id": "28b902512653",
+      "title": "Palm set for annual gain on El Niño risks, Indonesia biodiesel mandate",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSmR3bk5CQjg0T1k0cVhZRXA3VVBhTG5PaDJucXh1LTFVeENBeklKVU5XWmdSVkhNYlRYM3JHajBPTUdqMFhpdDhjbkNjSXlsbEdnbkFzdE8xVEpHWEV1Z3JkT2k5c2p4aXdYR2V1a1I2YXFxb0hOeF83NjdEZVhldkpaNmwyUlVMd2JzSjhGZXdFY0h5bGo5N3JzSUd5N0VOa2hVMFZkaUh3THdsOWN5d2F1RmttS2FybDRXS3l0ZzlaMGVUdzhlRHY0djlwV1QtQUd3WGdB?oc=5",
+      "published_at": "2026-12-31T03:26:00+00:00",
+      "ts": 1798687560,
       "tags": [
         "BIODIESEL"
       ]
@@ -47,17 +47,6 @@
       ]
     },
     {
-      "id": "a0bca8efd5c8",
-      "title": "UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzYVl2bkJhY2piTnlTanhRbW1HdWRCdUlVWEx0QTlZbGdqM2M0dVVkZG5hZUVYdEhWRDRMUGJIdjk1cHdJTUdpd2VTNDBqRkNHV2c?oc=5",
-      "published_at": "2026-12-31T01:05:57+00:00",
-      "ts": 1798679157,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "4d4ab44df43b",
       "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
@@ -86,6 +75,17 @@
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
       "published_at": "2026-12-31T00:37:09+00:00",
       "ts": 1798677429,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "be60a0561e66",
+      "title": "VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81dFRQMXV6RUpQQmtqcGVSTFhJa2dsVVlfdElHcXlkOXZraS12QlFTYmY5NkVqYVBuTFRtLW0wbU1jbUdOOF9TY1FFSm0xTjJp?oc=5",
+      "published_at": "2026-12-30T23:10:53+00:00",
+      "ts": 1798672253,
       "tags": [
         "CÉRÉALES"
       ]
@@ -204,17 +204,6 @@
       ]
     },
     {
-      "id": "3bc802253dc2",
-      "title": "Kim Loong poised to benefit from tighter palm oil supply in 2027",
-      "source": "NST Online",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUHAtRWxPZ1FOUU9YT1kwbjFDTE5ETzFFUnlvQ2VjZUdZaWlSNkJOaEVJeFQ1OW4tamR0UmJDSF9LMk5IR0ZldHFkSTQ0OGdnTVNvTmVrNlVIWGZOc2czNDZ6WlFjdmk3NzFyZ2I1Snp4S0FtTS16SEp0eUtzY1RZWUZrdVo4YjFkR2lWdHpBUU1QaDE2WUtoemI4TmU3N19meTRYcndhcGxNMzI2SUhYctIBtgFBVV95cUxNWlFzeEIwZDdZMVVpNXB5TW43T3JFamdsRUhXOE01RHZacFJWX3FZWHhxZzNkSW1WZDNSNzVMWlhnR3E3VmREcS0yT2Q5MHNnLUtFd2htUWplLXJDa0I0Q2cyZTdYLWJpNGpnRDBZRk9MVTh4amlQV0tyMzM5dF9HOG1TekI2NWtUOHRhQmpIRWwtOWVwc1A4Y1dtX19yVWFJdVlIeTJ6RG5zWTVCQUFObkF6OV94Zw?oc=5",
-      "published_at": "2026-12-30T04:27:46+00:00",
-      "ts": 1798604866,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
       "id": "a098a1e7cf68",
       "title": "Emerson selected to automate Europe’s first greenfield facility dedicated to SAF",
       "source": "Biodiesel Magazine",
@@ -294,6 +283,17 @@
       ]
     },
     {
+      "id": "47568759d4d9",
+      "title": "Canada surpasses annual canola crush record in 11 months",
+      "source": "УкрАгроКонсалт",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc1hteHl5TlNjNUtjUUIteUdsZDhmbVVqTXpOV01kNV9wbW8xZUNCSEJjWS1fZ2NXcks4WFhhX0k2M3ZCNUduZ2daeUtFWU56QUQwOTZBbkFiTDlLa3RBR0xZQWJabEttelgzclFOQ3RyMVhiTDJBaEktMnJVSDlOMW1wOUVhdHRVaWxydGdLS3JGM2dMdzFV?oc=5",
+      "published_at": "2026-12-28T09:18:55+00:00",
+      "ts": 1798449535,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "fb24096317e5",
       "title": "December WASDE Report Highlights: Rich Nelson Breaks Down Wheat, Corn, and Soybean Outlooks & Cotton Production",
       "source": "Oklahoma Farm Report",
@@ -302,18 +302,6 @@
       "ts": 1798267795,
       "tags": [
         "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
-      "id": "22cecf7f3e8b",
-      "title": "Indonesia To Scrap Palm Oil Export Levies For EU Shipment Under 2027 Trade Agreement",
-      "source": "BusinessToday Malaysia",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdHVCUWNiMXNQQTZiRkFZcXJFcUlUWTRvb05rSFRCSURfMi1RcldCTlFzSWlUa185OHRNYkZjLXZ3X0plSEpGTlNCSE1UVld4RUNwa1U3cDJ4M2QzUkJXLUFpT28taDZfc3JqaEhvRVkwZkJHcTFVRjhOQWtWbjBwS2o5a0xNcmVWWWZaVXUzV295TVQtY3l3R1hoS0FVVjY4ZEJfWWhnYU9uQ0YySGp4cmpNX1VuU2sxTGFHNHhHNTFUc1V2bzdkRQ?oc=5",
-      "published_at": "2026-12-26T04:59:03+00:00",
-      "ts": 1798261143,
-      "tags": [
-        "BIODIESEL",
         "MACRO"
       ]
     },
@@ -599,17 +587,6 @@
       ]
     },
     {
-      "id": "05eeda98f984",
-      "title": "Thailand’s 2026 biodiesel production and consumption forecast to increase by 22%",
-      "source": "Oils & Fats International",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVGNsdzRaMHNrT0RoN2ktQnRtNHNLeFowTFpUb3ZxRm1SX1JPZWZfd1d2OTIyRHRxb1J1VVNiVWpwTENoUVJXLXViMklfUlJ1ZGdXX3EtcjJPRk5TZ2JwdDNOUFF3eS1fWGNsUjBjRzd4czd0TzJCY2xGLVV4ZzhORXRWOHdEamRkRjFKSzBHYTE5c3BMYnVkczE5di1GMXJVbmtQbmkxbG1CZXpGWDI1OQ?oc=5",
-      "published_at": "2026-11-10T08:00:00+00:00",
-      "ts": 1794297600,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
       "id": "c7b6ac25c394",
       "title": "Brazil Biodiesel Outlook: B16 Mandate Likely Delayed Until August 2027 as Diesel Subsidies and El Niño Raise I",
       "source": "AgroLatam",
@@ -673,6 +650,28 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNlhnbDdrOGdpMW5wNXJFRElyMTJfT0RURVNZd0VKX0ZzMDMwNE92ck5SR0hnWTZvcVZJdFVnblh3TzREallEOUhnZ0R5R3VMdHhyeFRmRU92ZTJ2akJrVFRtcWJ4ck9FOUIwckF6NnVlV1BQckJnN24xOE5zQzJCdHpsUDMzQUdWbUVERE1fVUdNMHYxeEtTbzJ5cjhmZld0Tk5TaTVqNTk1NjdvcHd3OHZHazZBbHJnVG85SzVmRHpmYVNwaUZEWXNoZDdFV00?oc=5",
       "published_at": "2026-09-03T07:00:00+00:00",
       "ts": 1788418800,
+      "tags": [
+        "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "14e8a0c6c921",
+      "title": "Washington state agencies break biodiesel mandate again",
+      "source": "Capital Press",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcXY1X1duMW1BWFJFVUZOX1NJVUVnZkl6NGk2WTY0djlEelVjTDZvaGgzWDZqNXFzc2s2d2NCWlNpZXNfVnFTNE9ocVpaU2xmMV8ydnZCbFF5RXFoWkVHMjlrVTBXS3ZzTGlNX1JMdGdTc0RIa0htaUhlT1pPbHlwTFB3Q3paY3dMZktMVkdzU1lrdlJIdUNN?oc=5",
+      "published_at": "2026-08-27T07:00:00+00:00",
+      "ts": 1787814000,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
+    {
+      "id": "b61e97db821d",
+      "title": "Europe at 'breaking point' as extreme summer dries up waterways",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnU5aHNKT1ltaUl1ekxjNXdlSXN3UkVROHplelQydEhYSHdSTmpLeXpYN28tTTdOLXlWYUh6MEF3QmtJVWRPbjM5UEZsUFoxekpQVFFtbDdtVERJVGZ0MEZ3SERwWi1FZi1zcG9fOV9MMnVjNGpkLUIyS29WeTVDYWsyd0Z6bFNFUWJKaHhtRmFxQnU3bmc?oc=5",
+      "published_at": "2026-08-23T07:00:00+00:00",
+      "ts": 1787468400,
       "tags": [
         "LOGISTIQUE"
       ]
