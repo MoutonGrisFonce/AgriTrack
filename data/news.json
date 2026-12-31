@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-31T22:00:39.208194+00:00",
+  "updated_at": "2026-12-31T22:43:58.208242+00:00",
   "count": 60,
   "items": [
     {
       "id": "ef3b1ea99507",
       "title": "ICE Closing Review: Canola rises with veg oils, crude oil",
-      "source": "Country Guide",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeFRFMG9LTWRtNEhWYWdweGJQa053R3ctTm9ld2JUSXNNemd1bkRUNFB0UERiVk9YcVc1d3ptUTJlc1pteS1sekQ1MFdJbG91TDFhVHVtR290VTB2NEZUWkhJbmFtQTRRaFlzRmREdkhaWDlYUHY4NnlaUGZNbTFWT2kwenJhbXN1djdoR0tqcnRpb3pTTDdjZm5sN1FvY0Vz?oc=5",
-      "published_at": "2026-12-31T20:02:42+00:00",
-      "ts": 1798747362,
+      "source": "Canadian Cattlemen",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYTdvRTEtcXFKZWFxWlBKRFJ0akM0V2dLZDhkRXhRNXFZdXBxUzBBMUROeUhNT2c0eTN0dm9ZTkVLVmRmNVJhSnVvbWpjVkNJekI1MXU0dGpTNFY3M2xfWGR5Rk5RRHlxUE96REdlZmRPdDNMUzlYNzNtVXZQcEh6M1N1dEVzWWJLX0Nma3hNVFlmTmlQRGJMckFWTGV1YTNMNTFwRjNR?oc=5",
+      "published_at": "2026-12-31T20:03:11+00:00",
+      "ts": 1798747391,
       "tags": [
         "COLZA"
       ]
@@ -42,17 +42,6 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZGlrYmNsY2JkRUhLUG56MzRPNms1RUFwY0J4YThPSDQyX1Q2a2tON0tfZ1pLcS1hb3FSOThQOVhzOEVqTERBMmhlSVV6WldIY29fTDh6VW4yTGF6c0JPdmhyZXEtMjFZSzR1QWxKaDcwSGNNcms4ZE41bXItRlQ4VGk2Q1laSVE0TGllSUxINFJ0Z0hQYXcyZ1lUOGNWcGNf?oc=5",
       "published_at": "2026-12-31T16:29:27+00:00",
       "ts": 1798734567,
-      "tags": [
-        "COLZA"
-      ]
-    },
-    {
-      "id": "262e323a1b33",
-      "title": "ICE Canadian Canola Board Margin Index Close – Dec. 30",
-      "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa3dGbFlDc1hZVWtKN1JQYXhzVHltTzIySW0xdWZDUXZTZGNGV2ppdmFoT1VWTUMtaEtiMmI1dVVfOFRiQnpqN1dRcWlSajA1YTJNUDdmWDNReDZtQ256aWRjMEdad0U3cDFyZFhHb2ZzM1cyN1JuS3pOeVRqQ0JMV2ZyQ0I5bHZrT29SLXBwc0lPNzhOU1JOQWtYcnV1emxj?oc=5",
-      "published_at": "2026-12-31T13:50:32+00:00",
-      "ts": 1798725032,
       "tags": [
         "COLZA"
       ]
@@ -238,6 +227,18 @@
       ]
     },
     {
+      "id": "f56518f2b3af",
+      "title": "Prix du maïs CBOT en baisse, marché mondial, 29 déc. 2026",
+      "source": "CMB News",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTUJtWHhnTlNUSjJ5VERPYmd5LXRJQlB6Sl9PUm1va3pSbGlMdzh4WDNlODFMS1FPVThESWNEZXhmY2tqVGcySm5JS01NR21MU3VMbEtNUGpwam5oMlV4UVJ0cDREVUtuSDRoN0pLNE5Tem5hY2wxWTNqaXAzR3dWdktERkZCaFE3ZnUxUlpZZmRWZ2otOWNVV1ZGYTQtSXZEdmFZa0YyRjIwSWFxS3drdmhqWlNDMkFnbkxBbG9IdTN4LTYtOUZVc2dRU3NuRVVTNkFCYVQ5eFN4R185bDV0d3Y1MEgyOWpQTkJTSlJn?oc=5",
+      "published_at": "2026-12-29T07:58:37+00:00",
+      "ts": 1798531117,
+      "tags": [
+        "CÉRÉALES",
+        "MACRO"
+      ]
+    },
+    {
       "id": "6bb1b004e073",
       "title": "Rapeseed Prices Steady in Europe, 29 Dec 2026: EUR 0.518/kg FOB",
       "source": "CMB News",
@@ -328,6 +329,29 @@
       ]
     },
     {
+      "id": "264edc06c72e",
+      "title": "Les cours du blé et du maïs en repli sur Euronext",
+      "source": "La France Agricole",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObHQ2cVVvRU1DamZTR1FZNFFZQUZkdFc0Z2VwUDIyTDNROGNFWGVkNFdxVHdsVW4xRlFJaHg1OU9VZzMtOFExYlhRMG90dEd3UGNGWV9kRnpBWmdhMHFkTW5MU3hiaUZ4QjVsd0huVTFYX1JXazcwV0xiWF96YVh0d3p1MVRkcVN4T2lwTXZHMUx4Vi1hLVhLdkZPS0Y2U1JzbllqTXBmMXhMamNtUDdTYmdUeXAzQdIBuwFBVV95cUxNb1BPQlo3MllLUTg3WWp3Q1F0NU9zUkFlS0JtWVNiR0JMZ21wS29qbXdOTnM4cGN2dnBzQzlkY1ZwdG5wOE1RVkUzOXRjak52NHo4eEp0aDBQdGl1OGxQS1JybkVUbWRvYy1FQUZUVGR5MHF6am1Lb1ZLNUNsMENJMXU0QmgyaVlhTllxY2p5MzFmMXI2b3V3TXYtZlA0dTNtMFRjNHY1S0R3dGpneUpYWkxSeGlKQVJBb0VN?oc=5",
+      "published_at": "2026-12-23T11:54:00+00:00",
+      "ts": 1798026840,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "f735a43f25e7",
+      "title": "Marché des céréales du 22 décembre 2026 – Baisse générale des cours en blé et en maïs sur le CBOT comme sur Euronext",
+      "source": "reussir.fr",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa1ZYRllIcXRCUllZeTZncWJSQUNwTXNpdldyS283RE93cWI2Q0xWZ0lCUnNXLXZ6OGFZMHM2UXBraFlLUHdDVV9YQ1dRN3VDNjNPS0dMVlV5TGtKRHlOdTlKVWxMMHA1VHFMRGxvUnBtZ3hBbFoxdFlSSHVubk5kWkNUN0M2VUUzc3pBWVIyVk5lWXRTbXNFa09uZ1NSdi12NDAtUUFkeVI3WVFwdlVLel95QWNvOWxVSk1oV0prNA?oc=5",
+      "published_at": "2026-12-23T08:00:00+00:00",
+      "ts": 1798012800,
+      "tags": [
+        "CÉRÉALES",
+        "MACRO"
+      ]
+    },
+    {
       "id": "a6468bf6a834",
       "title": "Europe still buying ‘land grab’ palm oil as new rules loom",
       "source": "SourceMaterial",
@@ -394,6 +418,17 @@
       ]
     },
     {
+      "id": "5850d478ba96",
+      "title": "Les céréales s'offrent des gains sur Euronext - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObkVoazZZRHM0bmt3a19kckpXUHhsN3p2ck91SHl4MnQ5Q210SnRxVjg2LXk2Z3dmaFdKaHBhWmNvYVo5eVBMaENxVUV1QnRhNzY3YnMyU2RMRWV3dklRWXAtWDJiaU1RLXNLQW82aEZqSEN6b1RHMzNLak1kTFI0SlhZNGZaUkEtaDhBMVY0WVhzR2lHalJ6dmJxZ1NnX2lJX2fSAacBQVVfeXFMUHdsRHpLRl9MTHQ0ZXpEZFJYMVNvSEh2azQ4TVpTU1RuOFhyRGh6X29ESUhIcEZzM1diY1RuTXZDMEkxalJpLXlmTEk0QWV4MUJqVE9fNXFXTlFrMmpLXzBJWERQM19wYjdyb3V1ZHFBeE1LYWQ2RVFYckh6ZnRLVzZoRkpUUjBNaWhmczVZWVRLSFVLaTNkcDg5a3E3SUlCajRsamNkQVk?oc=5",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "ts": 1797580800,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "3b8a0581a837",
       "title": "August WASDE Report Analysis: Corn Leads Market Shifting Trends as Wheat and Soybeans Face Dynamic Demand",
       "source": "Oklahoma Farm Report",
@@ -417,17 +452,6 @@
       ]
     },
     {
-      "id": "5ce7b314e952",
-      "title": "Les prix du blé et du maïs évoluent peu sur Euronext",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYUxJNUZGTzNjVE1NbGYzNHpjaFdFTGtZbUl4UmVaMVlXdFY0Q3Zob0xZNzN1RkRkODJQWEp5WHgzOXl3V3g2bGp5a1NZYVB6THNQOTlIUHR6QVc4dVNNdnFLWnFUWGxROTZnSFRJVVFLNFB6eXVZWW1QcUdLWUFCU2ZyeDMzNXBBNGlEaVlPYTU4VDhjMzE1bmVWYnlpRmM5dW45cUpRYlV0cHdVbjh4NjJudEN6NDVpU0HSAb8BQVVfeXFMTVJ1MEhnYS1HUXpwXzU3cmlVMVZob1I3ci1qSEh1LUthaVVsbHZFdDhxVmdPS1pFa2R5YnhXcXFFb1NiTWNqZEd4SkF5Yi1lbzVRS05XdmFGMjJ4c1hzUVlmTUhkVjJlNFkxZDI3VmJUdi1PX2k0Y0NKV1g5UVFKMzV0OEx4bmxuRWpUWjlFNlhsY2Q3Y0Z6ams2aVFEMEl2Q3NHdFZERFlQa194NUd5N0RtTnBsSGdjNVJJY3pybzg?oc=5",
-      "published_at": "2026-12-16T10:30:56+00:00",
-      "ts": 1797417056,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "94feafd78d80",
       "title": "OSU Crop Marketing Specialist Todd Hubbs talks December WASDE, Global Grain Supplies, and 2027 Outlook",
       "source": "Oklahoma Farm Report",
@@ -436,6 +460,17 @@
       "ts": 1797329267,
       "tags": [
         "MACRO"
+      ]
+    },
+    {
+      "id": "c4a7d76e74b9",
+      "title": "Marché des céréales de 14 décembre 2026 – Le blé résiste sur Euronext, le maïs sous pression",
+      "source": "reussir.fr",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa1RhTGU1c0xobmNaQUxOcG0yWGgtU2JyekhlUTVNWkVaaWlTTXpvOFBzTzBLNElfSXZsVUtFUkFXLS1zNVVnTWxFd1BENjZEaHJnSjBNTHlFUlliQkZfdnBhT2V5cnZBYlZaaGdWY2VJNDkxamVrQjB6YXZucE90SklVVmxmd0VpSW9oQ2h6Q29kWUJ1YmFRWVJ4OXRjNWVFM0JpT2NvVkMzYkJXQWE5LUZQc2xvazg1SEYyMDhB?oc=5",
+      "published_at": "2026-12-15T07:40:51+00:00",
+      "ts": 1797320451,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -496,17 +531,6 @@
       ]
     },
     {
-      "id": "7ada825f24f8",
-      "title": "Les cours du blé et du maïs pris dans un mouvement baissier sur Euronext",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbWh4U1dCYlFta2QxblZqU2hRdF80dEhjTXpqUjNKR1A3bWJqaFgyRVJqeHZNOG1vdGFaSzZfM0ZZVlY4WHNFTFQ3d2NxSVJKMWN1a01KZ1BnTWlJN1JZQkVnV0lVclIxem0zM1R6clVWd1hWazZPZThfNXJwSzhqQ1poTlFfOGx0NjFES2tlT3BRY0NfTFVjSVZxMmRYdlNBVHl4RlFWY2o4WUhlaTVkcmtKV3k5Y2sxOXlnakZxVzNiNlRoWWFVeFdWWXhYZFJGRVVvYtIB2gFBVV95cUxNLUY4UjgtNjdtcUVFS2dsdmNjZEJ4aHF4cWt4VDhibnJaNzdJd3lvM3lUaGdhMk1fWmhhMWJlRlRwSGZJTGYtdjc0X0VsZkNpY1VLRDZKblR5UFlCVy1lSUV4TFBSdGJLUDljS2w1ck9VdG1Mek9QbXZIWlJmV0dpY2VicHhvOXJHSkltcFJTSGhyRU1oZ3huS19xbHloUTA0aFVoVEdnOVRJQm9ISUVPSUh6N3FMWU5wdEtZU215dDhXSEpvRGg5VnJhY2RVdmVnclhxZk9pUkMtUQ?oc=5",
-      "published_at": "2026-12-09T08:00:00+00:00",
-      "ts": 1796803200,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "08e923f069e7",
       "title": "Canola Crush Growth Signals Stronger Domestic Processing Demand - RFD-TV",
       "source": "RFD-TV",
@@ -540,18 +564,6 @@
       ]
     },
     {
-      "id": "05c15f2d9bc1",
-      "title": "L'USDA ressere les stocks de maïs américain et fait monter les prix - Terre-net",
-      "source": "Terre-net",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR3Bvd3M3aTBuY09WSm9kYXhLYlhDX2JQYXV6cWp0aUg0cS1qdUl5SmVMZHFveGNleHBiRVI1My1ETVcxelNaNm1XZktXS2tyVHhPYm1IWmhrV1VhTjZTZE84OFBJYVc1cjR5Z1ZCUU5nay1PZHZvZHBlU2FGX241YkNvaHlKSm94SnBIMnBJSklpYTRiU3k0UnBCT1dBLWZVNjlKaFpGZHBodTlGWlhz0gG0AUFVX3lxTFBGSnBGdXpBaTBoLXJvLW5XNHFfbUpzclJqYnBsaTJoS0otV3A2VFRwcy1IUkhJUS11bklic0hoRWhKbW9WZmZZaWprck5EWDBMZllwQUF0UUtHUXZKeGFBSkdtbV9Cb21qYUVjVThfMW9HZTBia1FOSjhYX3JlczJZdTQyaHFfc1FJajJ2S20zNjhTcTRNbU5KaGxyNEdYN08xZ0xkVHZjMDVQRXI3dThCLURUcA?oc=5",
-      "published_at": "2026-11-11T08:00:00+00:00",
-      "ts": 1794384000,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
-      ]
-    },
-    {
       "id": "06b4f18b7cd1",
       "title": "Wheat Market: Euronext Above EUR 230/t, Black Sea Talks, WASDE Impact",
       "source": "CMB News",
@@ -561,17 +573,6 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
-      ]
-    },
-    {
-      "id": "ff9a1f7f8441",
-      "title": "Maïs, l'épi de la discorde",
-      "source": "Plein Champ",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFU1ZNQnFld1A1d3hHZHFjZTRVbnNGUlk1WHh4Q01ySU5iRER5U3VpTFotS2tESk4yVmxDVV9DNkdENHlEemp5UW5PbmV1TzJBWmoxcjdzSlVVVXpiYVVxbFpVWUxZTjljSnV4UEhNbnk?oc=5",
-      "published_at": "2026-11-06T08:00:00+00:00",
-      "ts": 1793952000,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {
@@ -587,13 +588,14 @@
       ]
     },
     {
-      "id": "da988fdc4ea0",
-      "title": "Le maïs Euronext bondit en réaction à un bilan tendu en France - Terre-net",
-      "source": "Terre-net",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUW8wTFBpbGMtVVlid2dKUm1KektsWXNwX2tmS2ZlUXR4TlgtbTYtVWVud1FtT2Nyck05VlJvZU5paU1WTjRaWWhvZTRKUkhqYmtNdXE0X0R5YnZwcVBGNnpVdXVTR2RnS1RuWlFoM0tVWHYzalYteFdpbmxmRV9iRDNvclJCV2dxR3NvblFEYThQS2JHV0RSedIBngFBVV95cUxNWnQ4b2ppQkFwUFM2Ynd1TDBRaGhCRW9Ec0pwLTdWWWx0X21rMjZGWElnX08wYmRQdUloWG5CZFJpejlaS0poenExU2thNVVGSUZmOGdRVFhxR2ZxWllncWFyV3AwazRDdVVKRFZHcXpHLVBuSGtNRmRaSFhYRGl3QkxETUNKV0ZZTDRVRnR3U3ZjbVktNEhaT3E4Q2dJQQ?oc=5",
-      "published_at": "2026-10-14T07:00:00+00:00",
-      "ts": 1791961200,
+      "id": "bd3672e18bd1",
+      "title": "Cover Crop Recipes: Post Winter Canola, Going to Corn or Soybean: Use Clovers and Winter Cereal Grains",
+      "source": "Michigan State University",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN3JlU1lnMmdGTnMwUk1xcmU0XzVHQWF3c2VVX3Z3NThFenZzeW4wN2hmY3Q2ZEUxbDRyMko1X19GTDBLRWM0ODhGZ01nRlBiR09Da1g1a3hHaE9NVlpmWTZJWmMyLTZDLW1CN2lSSEtsT0RXRllSd20wMWlrSWFWVnJpUmlOeFJxQkY2ai1Cemd6dWVwRURPaXRudGVOUEN0NWRrbnVyc2t5WXFVNXFINFE1MlR6NlBnS2ZkdGxVZXk?oc=5",
+      "published_at": "2026-09-24T07:00:00+00:00",
+      "ts": 1790233200,
       "tags": [
+        "COLZA",
         "CÉRÉALES"
       ]
     },
