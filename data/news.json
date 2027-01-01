@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T05:37:26.359263+00:00",
+  "updated_at": "2027-01-01T06:33:03.507488+00:00",
   "count": 60,
   "items": [
     {
@@ -14,23 +14,45 @@
       ]
     },
     {
+      "id": "59c3dfa52a8e",
+      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
+      "published_at": "2027-01-01T04:51:03+00:00",
+      "ts": 1798779063,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "c97a1e0d09f2",
+      "title": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
+      "published_at": "2027-01-01T04:33:48+00:00",
+      "ts": 1798778028,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "cc2b4deddfa6",
+      "title": "MERSEN Cours Action MRN, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5ek9pWV9RdTBRTjJ6UENaZFpkbFREM2l2WTBHOGFVaXpXUGZuRFJTUXFLYWZZd2ZWWUo1c2FIRHpxdl9TTXc4WVpVMUcxUXc3TkE?oc=5",
+      "published_at": "2027-01-01T02:48:46+00:00",
+      "ts": 1798771726,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "04cbde0e1503",
       "title": "SOITEC Cours Action SOI, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Bb1F0eERTU2FjdlYzeVZySm1sNkJyUW9PdzhwdThleXZXTTdLUVB6RnpTOFM4QnFfbW5VRDBFQ2NIUzIzM0QzTnExYzNETEF5ZXc?oc=5",
       "published_at": "2027-01-01T02:12:38+00:00",
       "ts": 1798769558,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "59c3dfa52a8e",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published_at": "2027-01-01T00:05:43+00:00",
-      "ts": 1798761943,
       "tags": [
         "CÉRÉALES"
       ]
@@ -73,8 +95,8 @@
       "title": "ICE Canola Midday: Crude oil underpinning increases",
       "source": "Alberta Farmer Express",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZGlrYmNsY2JkRUhLUG56MzRPNms1RUFwY0J4YThPSDQyX1Q2a2tON0tfZ1pLcS1hb3FSOThQOVhzOEVqTERBMmhlSVV6WldIY29fTDh6VW4yTGF6c0JPdmhyZXEtMjFZSzR1QWxKaDcwSGNNcms4ZE41bXItRlQ4VGk2Q1laSVE0TGllSUxINFJ0Z0hQYXcyZ1lUOGNWcGNf?oc=5",
-      "published_at": "2026-12-31T16:41:40+00:00",
-      "ts": 1798735300,
+      "published_at": "2026-12-31T16:41:41+00:00",
+      "ts": 1798735301,
       "tags": [
         "COLZA"
       ]
@@ -182,17 +204,6 @@
       ]
     },
     {
-      "id": "a0bca8efd5c8",
-      "title": "UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzYVl2bkJhY2piTnlTanhRbW1HdWRCdUlVWEx0QTlZbGdqM2M0dVVkZG5hZUVYdEhWRDRMUGJIdjk1cHdJTUdpd2VTNDBqRkNHV2c?oc=5",
-      "published_at": "2026-12-30T08:00:00+00:00",
-      "ts": 1798617600,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "1f6ca33ae1ef",
       "title": "Marché des céréales du 29 décembre 2026 : Les cours rebondissent sur Euronext et le CBOT, soutenus par les rachats spéculatifs",
       "source": "Réussir",
@@ -224,17 +235,6 @@
       "ts": 1798533335,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "1fbed069ecda",
-      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
-      "published_at": "2026-12-29T08:00:00+00:00",
-      "ts": 1798531200,
-      "tags": [
-        "CÉRÉALES"
       ]
     },
     {

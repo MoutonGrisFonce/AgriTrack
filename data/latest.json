@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at": "2027-01-01T05:37:18.939924+00:00",
-    "updated_paris": "01/01/2027 06:37 CET",
+    "updated_at": "2027-01-01T06:32:55.910871+00:00",
+    "updated_paris": "01/01/2027 07:32 CET",
     "euronext_open": false,
     "global_open": true,
     "daily_2y_date": "2027-01-01"
@@ -44765,20 +44765,6 @@
       ],
       "history_15m": [
         {
-          "time": 1798547400,
-          "open": 1.5344,
-          "high": 1.5344,
-          "low": 1.5331,
-          "close": 1.5331
-        },
-        {
-          "time": 1798548300,
-          "open": 1.5331,
-          "high": 1.5334,
-          "low": 1.5322,
-          "close": 1.5326
-        },
-        {
           "time": 1798549200,
           "open": 1.5325,
           "high": 1.5337,
@@ -46513,6 +46499,20 @@
           "high": 1.5245,
           "low": 1.5245,
           "close": 1.5245
+        },
+        {
+          "time": 1798782300,
+          "open": 1.5245,
+          "high": 1.5245,
+          "low": 1.5245,
+          "close": 1.5245
+        },
+        {
+          "time": 1798783200,
+          "open": 1.5245,
+          "high": 1.5245,
+          "low": 1.5245,
+          "close": 1.5245
         }
       ]
     }
@@ -46553,23 +46553,23 @@
       "low_threshold": 400,
       "crit_threshold": 350,
       "status": "ok",
-      "timestamp": "2027-01-01T06:30:00+01:00"
+      "timestamp": "2027-01-01T07:30:00+01:00"
     },
     {
       "station": "Kaub",
-      "value_cm": 162.0,
+      "value_cm": 163.0,
       "low_threshold": 120,
       "crit_threshold": 78,
       "status": "ok",
-      "timestamp": "2027-01-01T06:30:00+01:00"
+      "timestamp": "2027-01-01T07:30:00+01:00"
     },
     {
       "station": "Köln",
-      "value_cm": 285.0,
+      "value_cm": 286.0,
       "low_threshold": 160,
       "crit_threshold": 100,
       "status": "ok",
-      "timestamp": "2027-01-01T06:30:00+01:00"
+      "timestamp": "2027-01-01T07:30:00+01:00"
     },
     {
       "station": "Duisburg-Ruhrort",
@@ -46577,7 +46577,7 @@
       "low_threshold": 250,
       "crit_threshold": 190,
       "status": "ok",
-      "timestamp": "2027-01-01T06:30:00+01:00"
+      "timestamp": "2027-01-01T07:30:00+01:00"
     }
   ]
 }
