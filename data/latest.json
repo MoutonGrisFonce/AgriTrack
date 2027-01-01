@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at": "2027-01-01T11:51:52.496050+00:00",
-    "updated_paris": "01/01/2027 12:51 CET",
+    "updated_at": "2027-01-01T12:37:24.649272+00:00",
+    "updated_paris": "01/01/2027 13:37 CET",
     "euronext_open": true,
     "global_open": true,
     "daily_2y_date": "2027-01-01"
@@ -44765,20 +44765,6 @@
       ],
       "history_15m": [
         {
-          "time": 1798553700,
-          "open": 1.5343,
-          "high": 1.5347,
-          "low": 1.5338,
-          "close": 1.5345
-        },
-        {
-          "time": 1798554600,
-          "open": 1.5345,
-          "high": 1.5353,
-          "low": 1.5342,
-          "close": 1.5343
-        },
-        {
           "time": 1798555500,
           "open": 1.5343,
           "high": 1.535,
@@ -46513,6 +46499,20 @@
           "high": 1.5245,
           "low": 1.5245,
           "close": 1.5245
+        },
+        {
+          "time": 1798803900,
+          "open": 1.5245,
+          "high": 1.5245,
+          "low": 1.5245,
+          "close": 1.5245
+        },
+        {
+          "time": 1798804800,
+          "open": 1.5245,
+          "high": 1.5245,
+          "low": 1.5245,
+          "close": 1.5245
         }
       ]
     }
@@ -46549,27 +46549,27 @@
   "rhine": [
     {
       "station": "Maxau",
-      "value_cm": 424.0,
+      "value_cm": 425.0,
       "low_threshold": 400,
       "crit_threshold": 350,
       "status": "ok",
-      "timestamp": "2027-01-01T12:45:00+01:00"
+      "timestamp": "2027-01-01T13:30:00+01:00"
     },
     {
       "station": "Kaub",
-      "value_cm": 162.0,
+      "value_cm": 161.0,
       "low_threshold": 120,
       "crit_threshold": 78,
       "status": "ok",
-      "timestamp": "2027-01-01T12:45:00+01:00"
+      "timestamp": "2027-01-01T13:30:00+01:00"
     },
     {
       "station": "Köln",
-      "value_cm": 297.0,
+      "value_cm": 299.0,
       "low_threshold": 160,
       "crit_threshold": 100,
       "status": "ok",
-      "timestamp": "2027-01-01T12:45:00+01:00"
+      "timestamp": "2027-01-01T13:30:00+01:00"
     },
     {
       "station": "Duisburg-Ruhrort",
@@ -46577,7 +46577,7 @@
       "low_threshold": 250,
       "crit_threshold": 190,
       "status": "ok",
-      "timestamp": "2027-01-01T12:45:00+01:00"
+      "timestamp": "2027-01-01T13:30:00+01:00"
     }
   ]
 }
