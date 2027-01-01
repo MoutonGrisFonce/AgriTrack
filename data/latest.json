@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at": "2027-01-01T01:50:02.173239+00:00",
-    "updated_paris": "01/01/2027 02:50 CET",
+    "updated_at": "2027-01-01T02:42:37.750585+00:00",
+    "updated_paris": "01/01/2027 03:42 CET",
     "euronext_open": false,
     "global_open": true,
     "daily_2y_date": "2027-01-01"
@@ -44765,13 +44765,6 @@
       ],
       "history_15m": [
         {
-          "time": 1798534800,
-          "open": 1.5334,
-          "high": 1.5334,
-          "low": 1.5325,
-          "close": 1.5331
-        },
-        {
           "time": 1798535700,
           "open": 1.5332,
           "high": 1.5332,
@@ -46513,6 +46506,13 @@
           "high": 1.5245,
           "low": 1.5245,
           "close": 1.5245
+        },
+        {
+          "time": 1798768800,
+          "open": 1.5245,
+          "high": 1.5245,
+          "low": 1.5245,
+          "close": 1.5245
         }
       ]
     }
@@ -46549,11 +46549,11 @@
   "rhine": [
     {
       "station": "Maxau",
-      "value_cm": 418.0,
+      "value_cm": 419.0,
       "low_threshold": 400,
       "crit_threshold": 350,
       "status": "ok",
-      "timestamp": "2027-01-01T02:45:00+01:00"
+      "timestamp": "2027-01-01T03:30:00+01:00"
     },
     {
       "station": "Kaub",
@@ -46561,23 +46561,23 @@
       "low_threshold": 120,
       "crit_threshold": 78,
       "status": "ok",
-      "timestamp": "2027-01-01T02:45:00+01:00"
+      "timestamp": "2027-01-01T03:30:00+01:00"
     },
     {
       "station": "Köln",
-      "value_cm": 279.0,
+      "value_cm": 280.0,
       "low_threshold": 160,
       "crit_threshold": 100,
       "status": "ok",
-      "timestamp": "2027-01-01T02:45:00+01:00"
+      "timestamp": "2027-01-01T03:30:00+01:00"
     },
     {
       "station": "Duisburg-Ruhrort",
-      "value_cm": 392.0,
+      "value_cm": 393.0,
       "low_threshold": 250,
       "crit_threshold": 190,
       "status": "ok",
-      "timestamp": "2027-01-01T02:45:00+01:00"
+      "timestamp": "2027-01-01T03:30:00+01:00"
     }
   ]
 }
