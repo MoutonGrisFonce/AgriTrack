@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T03:35:46.925592+00:00",
+  "updated_at": "2027-01-01T04:39:01.750642+00:00",
   "count": 60,
   "items": [
     {
@@ -77,6 +77,18 @@
       "ts": 1798740386,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "cc8ce1d2142b",
+      "title": "Données de ventes à l’exportation de l’USDA : maïs, soja et blé - Actualités et statistiques",
+      "source": "IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPanBGUFJVbVIyQTNaZ1N2VDIwMTUzUmZ4RXN0UmtRVU81LTAtZ1FWM1BQZDNIZGg3YUF5WTVZY0R4QXVnNGNuclpLamZGMUpIUzF3V1pkd210MTlvWl9sX2pYVVh2aTV3cDVxUGJtNC0zT2xNMTJLZTVtZVV3TmxWcjhNRzVpUHRZTDhwT0ZIZGpmeF8x?oc=5",
+      "published_at": "2026-12-31T17:13:12+00:00",
+      "ts": 1798737192,
+      "tags": [
+        "CÉRÉALES",
+        "MACRO"
       ]
     },
     {
@@ -213,17 +225,6 @@
       "ts": 1798612761,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "3bc802253dc2",
-      "title": "Kim Loong poised to benefit from tighter palm oil supply in 2027",
-      "source": "NST Online",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUHAtRWxPZ1FOUU9YT1kwbjFDTE5ETzFFUnlvQ2VjZUdZaWlSNkJOaEVJeFQ1OW4tamR0UmJDSF9LMk5IR0ZldHFkSTQ0OGdnTVNvTmVrNlVIWGZOc2czNDZ6WlFjdmk3NzFyZ2I1Snp4S0FtTS16SEp0eUtzY1RZWUZrdVo4YjFkR2lWdHpBUU1QaDE2WUtoemI4TmU3N19meTRYcndhcGxNMzI2SUhYctIBtgFBVV95cUxNWlFzeEIwZDdZMVVpNXB5TW43T3JFamdsRUhXOE01RHZacFJWX3FZWHhxZzNkSW1WZDNSNzVMWlhnR3E3VmREcS0yT2Q5MHNnLUtFd2htUWplLXJDa0I0Q2cyZTdYLWJpNGpnRDBZRk9MVTh4amlQV0tyMzM5dF9HOG1TekI2NWtUOHRhQmpIRWwtOWVwc1A4Y1dtX19yVWFJdVlIeTJ6RG5zWTVCQUFObkF6OV94Zw?oc=5",
-      "published_at": "2026-12-30T04:27:46+00:00",
-      "ts": 1798604866,
-      "tags": [
-        "BIODIESEL"
       ]
     },
     {
@@ -413,17 +414,6 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaFZBUXRJRGxHMHhXRm9ZTVdxYnQ5SWFMZ2VBVE1DX3lyRkNJYzU4ZE51NDJXTmp1cDR2V19odkRVTi1VMGU4UEZlYkljTTkwZHh4Y3N6c0FIR0x4M3JkdmgyWHFGVjhleTNwaXRIeVAwMnRPLVN5bTBpdkc2YkM0M0ZLV01zcUU0Y3l2X08tbXVNdklVYnMxNW5qemNTRlVQZXZrUkdPeVozQnBPcWlPd1ZPTkh1VkxCNEHSAb8BQVVfeXFMT3ctVWJtUWRUbm1ZanNOajNpeXRlWG9Bb19xWFVndElZeEtUSURNQm1LMVRMa0ZSWUVScTRlQVZZYnpMSUpEQ1pxSTdKNEtWbWhicDFBc0R2VXgtTE94bmxyTlN6SElJSDNxcG9PYTFmMjZZYlF5LXh2MlB2OVYxaFA4OGpXVmJjSWtQaVlVQlNUMmhqclFCTlgyOXpoZEUzeV9EUG0wekpreTRSMXI4SzVkZFZEU1Z5LUZwTGpfRXc?oc=5",
       "published_at": "2026-12-18T15:24:00+00:00",
       "ts": 1797607440,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "5850d478ba96",
-      "title": "Les céréales s'offrent des gains sur Euronext - Terre-net",
-      "source": "Terre-net",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObkVoazZZRHM0bmt3a19kckpXUHhsN3p2ck91SHl4MnQ5Q210SnRxVjg2LXk2Z3dmaFdKaHBhWmNvYVo5eVBMaENxVUV1QnRhNzY3YnMyU2RMRWV3dklRWXAtWDJiaU1RLXNLQW82aEZqSEN6b1RHMzNLak1kTFI0SlhZNGZaUkEtaDhBMVY0WVhzR2lHalJ6dmJxZ1NnX2lJX2fSAacBQVVfeXFMUHdsRHpLRl9MTHQ0ZXpEZFJYMVNvSEh2azQ4TVpTU1RuOFhyRGh6X29ESUhIcEZzM1diY1RuTXZDMEkxalJpLXlmTEk0QWV4MUJqVE9fNXFXTlFrMmpLXzBJWERQM19wYjdyb3V1ZHFBeE1LYWQ2RVFYckh6ZnRLVzZoRkpUUjBNaWhmczVZWVRLSFVLaTNkcDg5a3E3SUlCajRsamNkQVk?oc=5",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "ts": 1797580800,
       "tags": [
         "CÉRÉALES"
       ]
@@ -676,6 +666,17 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
+      ]
+    },
+    {
+      "id": "56bb8cb043af",
+      "title": "Historic Drought Leaves Europe's Supply Chains High and Dry",
+      "source": "SupplyChainBrain",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNlhnbDdrOGdpMW5wNXJFRElyMTJfT0RURVNZd0VKX0ZzMDMwNE92ck5SR0hnWTZvcVZJdFVnblh3TzREallEOUhnZ0R5R3VMdHhyeFRmRU92ZTJ2akJrVFRtcWJ4ck9FOUIwckF6NnVlV1BQckJnN24xOE5zQzJCdHpsUDMzQUdWbUVERE1fVUdNMHYxeEtTbzJ5cjhmZld0Tk5TaTVqNTk1NjdvcHd3OHZHazZBbHJnVG85SzVmRHpmYVNwaUZEWXNoZDdFV00?oc=5",
+      "published_at": "2026-09-03T07:00:00+00:00",
+      "ts": 1788418800,
+      "tags": [
+        "LOGISTIQUE"
       ]
     }
   ]
