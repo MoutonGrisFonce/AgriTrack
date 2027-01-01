@@ -1,7 +1,40 @@
 {
-  "updated_at": "2027-01-01T13:40:39.859838+00:00",
+  "updated_at": "2027-01-01T14:29:45.629286+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "065f48ae1e1d",
+      "title": "ERAMET Cours Action ERA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1haVF6Z2RiVmxSd2lPVWdrVXF5bHk2WWFYakk2T183U3EyUUZiMkFuU0ZqUzRRZk45Wkg2VVFJWkx1NmtBOFhZeV9jRHJyeGEwTVE?oc=5",
+      "published_at": "2027-01-01T11:55:50+00:00",
+      "ts": 1798804550,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "1fbed069ecda",
+      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
+      "published_at": "2027-01-01T11:05:44+00:00",
+      "ts": 1798801544,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "4d4ab44df43b",
+      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
+      "published_at": "2027-01-01T10:47:41+00:00",
+      "ts": 1798800461,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
     {
       "id": "be60a0561e66",
       "title": "VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris",
@@ -14,23 +47,23 @@
       ]
     },
     {
-      "id": "173e8cf05c35",
-      "title": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris",
+      "id": "59c3dfa52a8e",
+      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
-      "published_at": "2027-01-01T10:12:46+00:00",
-      "ts": 1798798366,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
+      "published_at": "2027-01-01T10:15:31+00:00",
+      "ts": 1798798531,
       "tags": [
         "CÉRÉALES"
       ]
     },
     {
-      "id": "4d4ab44df43b",
-      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
+      "id": "8e1358f9d8a0",
+      "title": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
-      "published_at": "2027-01-01T09:25:43+00:00",
-      "ts": 1798795543,
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZGRqT0RwNDhIdzJYcEN1XzdPa3VfRzlGcmI0OGlhOHk3aVJjdUU5aDE3NUVJS0g5aUdHR3dCaTQtSW9xeVFLUFZCcHVNVkRY?oc=5",
+      "published_at": "2027-01-01T10:05:31+00:00",
+      "ts": 1798797931,
       "tags": [
         "CÉRÉALES"
       ]
@@ -47,56 +80,12 @@
       ]
     },
     {
-      "id": "04cbde0e1503",
-      "title": "SOITEC Cours Action SOI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Bb1F0eERTU2FjdlYzeVZySm1sNkJyUW9PdzhwdThleXZXTTdLUVB6RnpTOFM4QnFfbW5VRDBFQ2NIUzIzM0QzTnExYzNETEF5ZXc?oc=5",
-      "published_at": "2027-01-01T09:09:33+00:00",
-      "ts": 1798794573,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "9b418fe01ab1",
       "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
       "published_at": "2027-01-01T08:53:35+00:00",
       "ts": 1798793615,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "8e1358f9d8a0",
-      "title": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZGRqT0RwNDhIdzJYcEN1XzdPa3VfRzlGcmI0OGlhOHk3aVJjdUU5aDE3NUVJS0g5aUdHR3dCaTQtSW9xeVFLUFZCcHVNVkRY?oc=5",
-      "published_at": "2027-01-01T07:00:46+00:00",
-      "ts": 1798786846,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "1fbed069ecda",
-      "title": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
-      "published_at": "2027-01-01T06:07:26+00:00",
-      "ts": 1798783646,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "59c3dfa52a8e",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published_at": "2027-01-01T05:27:22+00:00",
-      "ts": 1798781242,
       "tags": [
         "CÉRÉALES"
       ]
@@ -121,18 +110,6 @@
       "ts": 1798746628,
       "tags": [
         "COLZA"
-      ]
-    },
-    {
-      "id": "cc8ce1d2142b",
-      "title": "Données de ventes à l’exportation de l’USDA : maïs, soja et blé - Actualités et statistiques",
-      "source": "IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPanBGUFJVbVIyQTNaZ1N2VDIwMTUzUmZ4RXN0UmtRVU81LTAtZ1FWM1BQZDNIZGg3YUF5WTVZY0R4QXVnNGNuclpLamZGMUpIUzF3V1pkd210MTlvWl9sX2pYVVh2aTV3cDVxUGJtNC0zT2xNMTJLZTVtZVV3TmxWcjhNRzVpUHRZTDhwT0ZIZGpmeF8x?oc=5",
-      "published_at": "2026-12-31T17:13:12+00:00",
-      "ts": 1798737192,
-      "tags": [
-        "CÉRÉALES",
-        "MACRO"
       ]
     },
     {
@@ -235,6 +212,17 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
+      ]
+    },
+    {
+      "id": "89314973c47f",
+      "title": "Marché des oléagineux du 29 décembre 2026 : Le soja se redresse à Chicago à la faveur de nouveaux achats chinois, tandis que le colza européen marque le pas",
+      "source": "Réussir",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ2JjVE5qcGwyOUpBLVRHQzJLeWJneFRSS3QyTnJXdTFndTRMbi1wV29xY19vVWk4QXl5LXFMR2MwRzk4cmFtQ0FHVVdMa2RKS1c0eWg2cWU5bXlVT3hYaTlaUUY3NElZZUh0Tml3X043aFpJcks2THY4cUc5d2d3X1gxMWdGTFJKcXVUeDVZdnJ0Y0dEeDdPYzFZT25UdmJicWlwTVI3b0hpMnYyUFJCaHZRdm8?oc=5",
+      "published_at": "2026-12-30T06:39:21+00:00",
+      "ts": 1798612761,
+      "tags": [
+        "COLZA"
       ]
     },
     {
@@ -391,6 +379,17 @@
       "ts": 1797607440,
       "tags": [
         "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "75ee8a195b72",
+      "title": "COMMODITIES 2027: Asian SAF, HVO face EU trade probe, margin risk amid supply surplus",
+      "source": "S&P Global",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOEtwSldiYWV5SUp5eXNSZWQ3MjFIdXB4ZDRteFNSc1Z3VS00S1RxcXE2OFhFMUZSTElKYlNlTlRqVGh4MHRqYUp2UHo2MTFYZlhXcmFTa1UzMzRYOHVPYW1XQTJ4bmtCTWk4b1pIVGZ3djUtTURFV0d3NS1tTzhUMHlhZW1CUXZyakpCdUdUeGl0N1YzemF1a1JSRHB1NVloTnYxX1NHQ2kyVEl2ZG9JSkVNMElvZVNGTzF4cDVKRC0xMEd6c2J6SnZzbHQ5bTVFdmc1dHhGTXJIT1p6UkhqRlJJazkxdEZYZHJ3cEdNd0VhRXdk?oc=5",
+      "published_at": "2026-12-18T03:00:37+00:00",
+      "ts": 1797562837,
+      "tags": [
+        "BIODIESEL"
       ]
     },
     {
@@ -599,6 +598,17 @@
       ]
     },
     {
+      "id": "da988fdc4ea0",
+      "title": "Le maïs Euronext bondit en réaction à un bilan tendu en France - Terre-net",
+      "source": "Terre-net",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUW8wTFBpbGMtVVlid2dKUm1KektsWXNwX2tmS2ZlUXR4TlgtbTYtVWVud1FtT2Nyck05VlJvZU5paU1WTjRaWWhvZTRKUkhqYmtNdXE0X0R5YnZwcVBGNnpVdXVTR2RnS1RuWlFoM0tVWHYzalYteFdpbmxmRV9iRDNvclJCV2dxR3NvblFEYThQS2JHV0RSedIBngFBVV95cUxNWnQ4b2ppQkFwUFM2Ynd1TDBRaGhCRW9Ec0pwLTdWWWx0X21rMjZGWElnX08wYmRQdUloWG5CZFJpejlaS0poenExU2thNVVGSUZmOGdRVFhxR2ZxWllncWFyV3AwazRDdVVKRFZHcXpHLVBuSGtNRmRaSFhYRGl3QkxETUNKV0ZZTDRVRnR3U3ZjbVktNEhaT3E4Q2dJQQ?oc=5",
+      "published_at": "2026-10-14T07:00:00+00:00",
+      "ts": 1791961200,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
       "id": "bd3672e18bd1",
       "title": "Cover Crop Recipes: Post Winter Canola, Going to Corn or Soybean: Use Clovers and Winter Cereal Grains",
       "source": "Michigan State University",
@@ -664,17 +674,6 @@
       "ts": 1787814000,
       "tags": [
         "BIODIESEL"
-      ]
-    },
-    {
-      "id": "b61e97db821d",
-      "title": "Europe at 'breaking point' as extreme summer dries up waterways",
-      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnU5aHNKT1ltaUl1ekxjNXdlSXN3UkVROHplelQydEhYSHdSTmpLeXpYN28tTTdOLXlWYUh6MEF3QmtJVWRPbjM5UEZsUFoxekpQVFFtbDdtVERJVGZ0MEZ3SERwWi1FZi1zcG9fOV9MMnVjNGpkLUIyS29WeTVDYWsyd0Z6bFNFUWJKaHhtRmFxQnU3bmc?oc=5",
-      "published_at": "2026-08-23T07:00:00+00:00",
-      "ts": 1787468400,
-      "tags": [
-        "LOGISTIQUE"
       ]
     }
   ]
