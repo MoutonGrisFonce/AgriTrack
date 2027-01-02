@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T12:13:07.881831+00:00",
+  "updated_at": "2027-01-02T12:57:16.458325+00:00",
   "count": 60,
   "items": [
     {
@@ -36,56 +36,34 @@
       ]
     },
     {
-      "id": "a0bca8efd5c8",
-      "title": "UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzYVl2bkJhY2piTnlTanhRbW1HdWRCdUlVWEx0QTlZbGdqM2M0dVVkZG5hZUVYdEhWRDRMUGJIdjk1cHdJTUdpd2VTNDBqRkNHV2c?oc=5",
-      "published_at": "2027-01-02T03:34:54+00:00",
-      "ts": 1798860894,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "8e1358f9d8a0",
-      "title": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZGRqT0RwNDhIdzJYcEN1XzdPa3VfRzlGcmI0OGlhOHk3aVJjdUU5aDE3NUVJS0g5aUdHR3dCaTQtSW9xeVFLUFZCcHVNVkRY?oc=5",
-      "published_at": "2027-01-02T02:51:51+00:00",
-      "ts": 1798858311,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "173e8cf05c35",
-      "title": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
-      "published_at": "2027-01-02T01:54:08+00:00",
-      "ts": 1798854848,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "7ea050409f2c",
-      "title": "ANTIN INFRASTR.PRT EO 1 (ANTIN) - Cours Action | FR0014005AL0 - Cotation EURONEXT PARIS",
-      "source": "Bourse Direct",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZERteUtGSENGLUE4ZXhHMFFOUDJibUV4dkwyb3FuUXNSUlYyMUtuR0JRNS1KZFA2Z2xJM2hFb3FzUXQ1RjdWV29fV28xa1UxQTQyS0xaNTAwWGV5NlZCdWpkX3RFeml3bjlwaGo1TnJfejgzTWotc1RtZWdnem9HN2Y5RFN2S1FGeTQ4MkI2dGlTT3EzMGc2djVENFB4R0RZQnJoTVpTekNoc1gza3dERQ?oc=5",
-      "published_at": "2027-01-01T06:34:26+00:00",
-      "ts": 1798785266,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "12c785bf07f2",
       "title": "MHM CORPORATE BSA2 (MHBS2) - Cours Bon | FR001401BX45 - Cotation EURONEXT PARIS",
       "source": "Bourse Direct",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONzBuc2VUNzU5WXVEY2JiM3J3NnlXSEVLdDR3SHJaOERfbmM3X3QwVXgtcHRzMjRUUHg4a3pGa1d4NTA5SFZoTW9ycXE1LXVSWTNhZlVwdHotRktKQTFQa2ROLS1ZODNXZjg5aXJQWmN2MklON1dUbkZwWmt2SUIxTl9adW9RYUpIa2ZKdlkzeXU4cXBIUU9TRWZJb09vb3BmX0VFazZBTUliZw?oc=5",
       "published_at": "2027-01-01T05:12:19+00:00",
       "ts": 1798780339,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "4d4ab44df43b",
+      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
+      "published_at": "2026-12-31T13:04:50+00:00",
+      "ts": 1798722290,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "64ecbc07a0b3",
+      "title": "SPIE Cours Action SPIE, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50ZFV1eTg5ZHI2TEllWU5KY3d4ZVBQUnF6aG5iaGxSQkdmUXU2azBRUVQ0MFFreVhYR1VSbkhCX3B6a2lka3NLcWlIX1E5LVRmOFlv?oc=5",
+      "published_at": "2026-12-31T13:02:26+00:00",
+      "ts": 1798722146,
       "tags": [
         "CÉRÉALES"
       ]
@@ -119,6 +97,28 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
       "published_at": "2026-12-31T13:00:22+00:00",
       "ts": 1798722022,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "8e1358f9d8a0",
+      "title": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZGRqT0RwNDhIdzJYcEN1XzdPa3VfRzlGcmI0OGlhOHk3aVJjdUU5aDE3NUVJS0g5aUdHR3dCaTQtSW9xeVFLUFZCcHVNVkRY?oc=5",
+      "published_at": "2026-12-31T13:00:17+00:00",
+      "ts": 1798722017,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "9b418fe01ab1",
+      "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
+      "published_at": "2026-12-31T08:00:00+00:00",
+      "ts": 1798704000,
       "tags": [
         "CÉRÉALES"
       ]
