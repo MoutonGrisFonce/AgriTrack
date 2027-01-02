@@ -1,16 +1,16 @@
 {
-  "updated_at": "2027-01-02T06:58:53.707176+00:00",
+  "updated_at": "2027-01-02T07:46:50.998024+00:00",
   "count": 60,
   "items": [
     {
-      "id": "59c3dfa52a8e",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published_at": "2027-01-02T05:06:40+00:00",
-      "ts": 1798866400,
+      "id": "26b7d8779bf8",
+      "title": "Canadian farmers plan more canola despite harvest falling 8.7 per cent",
+      "source": "The Scottish Farmer",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0xFc1FwRWtIOHp5WmlibWl2Zmtxa3NkS1A4TFBVcVFzcVZ5ODYwUWRMMGVBcG9uN1Z6bnNQNHlLOGpOb3dDWjBObmo3VGhjdEpibmZXbUoyRHZMZFhES2dHT2YweUx6NUNKT2lxcW9RTWJ1eHJwUmRONXdZWUdzenliQU5JbW8tVnh6SVpaOF83dTg1eWVoeDhhbWJWVE1vMmRQblRR?oc=5",
+      "published_at": "2027-01-02T07:20:46+00:00",
+      "ts": 1798874446,
       "tags": [
-        "CÉRÉALES"
+        "COLZA"
       ]
     },
     {
@@ -25,23 +25,23 @@
       ]
     },
     {
-      "id": "8e1358f9d8a0",
-      "title": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZGRqT0RwNDhIdzJYcEN1XzdPa3VfRzlGcmI0OGlhOHk3aVJjdUU5aDE3NUVJS0g5aUdHR3dCaTQtSW9xeVFLUFZCcHVNVkRY?oc=5",
-      "published_at": "2027-01-02T02:51:51+00:00",
-      "ts": 1798858311,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "173e8cf05c35",
       "title": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris",
       "source": "Boursorama",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
       "published_at": "2027-01-02T01:54:08+00:00",
       "ts": 1798854848,
+      "tags": [
+        "CÉRÉALES"
+      ]
+    },
+    {
+      "id": "8e1358f9d8a0",
+      "title": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZGRqT0RwNDhIdzJYcEN1XzdPa3VfRzlGcmI0OGlhOHk3aVJjdUU5aDE3NUVJS0g5aUdHR3dCaTQtSW9xeVFLUFZCcHVNVkRY?oc=5",
+      "published_at": "2027-01-02T01:28:07+00:00",
+      "ts": 1798853287,
       "tags": [
         "CÉRÉALES"
       ]
@@ -77,17 +77,6 @@
       "ts": 1798780339,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "ef3b1ea99507",
-      "title": "ICE Closing Review: Canola rises with veg oils, crude oil",
-      "source": "Canadian Cattlemen",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYTdvRTEtcXFKZWFxWlBKRFJ0akM0V2dLZDhkRXhRNXFZdXBxUzBBMUROeUhNT2c0eTN0dm9ZTkVLVmRmNVJhSnVvbWpjVkNJekI1MXU0dGpTNFY3M2xfWGR5Rk5RRHlxUE96REdlZmRPdDNMUzlYNzNtVXZQcEh6M1N1dEVzWWJLX0Nma3hNVFlmTmlQRGJMckFWTGV1YTNMNTFwRjNR?oc=5",
-      "published_at": "2026-12-31T19:50:28+00:00",
-      "ts": 1798746628,
-      "tags": [
-        "COLZA"
       ]
     },
     {
@@ -147,6 +136,17 @@
       ]
     },
     {
+      "id": "38103337fe69",
+      "title": "ICE Closing Review: Canola down in lighter trading",
+      "source": "Canadian Cattlemen",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNelFERG9qM0V0WGd1Y0FuZEtVN2c1dTVTUHh2NU5pNUZwcVNpMEhoek1PTEZISm9nRHNMeHpZdVpyZU5YX2FBTUlrdnpUZ2J4ZUY2a1RLUUdBRWRsbk5fbGw5WlVGLUMteVFVYVYzbHlsTlJhYVVFYlJGc014QlB3MXJ5MWxJS2tKc1lQOW5QWkllZ2dUbzlua283VFVkZw?oc=5",
+      "published_at": "2026-12-30T19:59:26+00:00",
+      "ts": 1798660766,
+      "tags": [
+        "COLZA"
+      ]
+    },
+    {
       "id": "d8432728ff35",
       "title": "Europe’s new deforestation rules will test Asia",
       "source": "The Economist",
@@ -155,6 +155,17 @@
       "ts": 1798639087,
       "tags": [
         "BIODIESEL"
+      ]
+    },
+    {
+      "id": "59c3dfa52a8e",
+      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
+      "published_at": "2026-12-30T13:21:00+00:00",
+      "ts": 1798636860,
+      "tags": [
+        "CÉRÉALES"
       ]
     },
     {
@@ -201,18 +212,6 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
-      ]
-    },
-    {
-      "id": "f57f8fbcf9dc",
-      "title": "How Is Biodiesel Produced from Rapeseed Oil?",
-      "source": "Britannica",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqeG1oMUI0NkI3a1R3dS1IUVFFcGpneGw2NmtkZnlRU014MnlndnNiNXU2ZTdUSnNtY3ZEMnduUE9VZFhSTXZ4Tk9ObWh3U2ZYOHpjeGktWXFwUkswc2c4?oc=5",
-      "published_at": "2026-12-30T08:00:00+00:00",
-      "ts": 1798617600,
-      "tags": [
-        "COLZA",
-        "BIODIESEL"
       ]
     },
     {
@@ -272,17 +271,6 @@
       ]
     },
     {
-      "id": "7e83466eb4d2",
-      "title": "Palm Oil Prices Rise on Indonesia Biodiesel Plan, 28 Dec 2026",
-      "source": "CMB News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLWNtZG95Z3lsSWY3QkNnMC15dDJkOVpTQXNMYXQ2Q3REM1lGR2JwdElmZmpYZ25CRTlHeHBZYVJ0cGJyMlNFU2wxWG5xTDA3MWNiMFYyWmNXd1didmo4c0h5cnlWYXU1ZExsNlNzbnR1X0RTeW8xZVZlQVFCNHpQSWx0QWV3TVhsdUdCVG5oQkhKLVBaYVdWRW00Yw?oc=5",
-      "published_at": "2026-12-28T08:14:21+00:00",
-      "ts": 1798445661,
-      "tags": [
-        "BIODIESEL"
-      ]
-    },
-    {
       "id": "fb24096317e5",
       "title": "December WASDE Report Highlights: Rich Nelson Breaks Down Wheat, Corn, and Soybean Outlooks & Cotton Production",
       "source": "Oklahoma Farm Report",
@@ -303,6 +291,18 @@
       "ts": 1798012800,
       "tags": [
         "COLZA"
+      ]
+    },
+    {
+      "id": "f735a43f25e7",
+      "title": "Marché des céréales du 22 décembre 2026 – Baisse générale des cours en blé et en maïs sur le CBOT comme sur Euronext",
+      "source": "reussir.fr",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa1ZYRllIcXRCUllZeTZncWJSQUNwTXNpdldyS283RE93cWI2Q0xWZ0lCUnNXLXZ6OGFZMHM2UXBraFlLUHdDVV9YQ1dRN3VDNjNPS0dMVlV5TGtKRHlOdTlKVWxMMHA1VHFMRGxvUnBtZ3hBbFoxdFlSSHVubk5kWkNUN0M2VUUzc3pBWVIyVk5lWXRTbXNFa09uZ1NSdi12NDAtUUFkeVI3WVFwdlVLel95QWNvOWxVSk1oV0prNA?oc=5",
+      "published_at": "2026-12-23T08:00:00+00:00",
+      "ts": 1798012800,
+      "tags": [
+        "CÉRÉALES",
+        "MACRO"
       ]
     },
     {
@@ -347,17 +347,6 @@
       "ts": 1797902976,
       "tags": [
         "CÉRÉALES"
-      ]
-    },
-    {
-      "id": "160f04853712",
-      "title": "Europe keeps burning more palm oil in its diesel cars and trucks",
-      "source": "www.transportenvironment.org",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV0t3a1N2Ri0zRnBCM0E0YTE5Zmdld0ZxN2JGT0xTNkpFMGtUblhxUEstOFh0d3pEM2d0eUFoWWR0Q29HY21BYmtZZ0J5UnJ5TWFneGVtRV9sdHVCNjRhUWtLM2VackhFczNfNGxDWFZpeS1RNXIwUWZCdmxoVzhEMDM4LTZSeEFnZ3p6dUtyRFdScW10UmhaRWhpZjB3b2NxWWl1QmVtcWt6Y2c?oc=5",
-      "published_at": "2026-12-21T08:00:00+00:00",
-      "ts": 1797840000,
-      "tags": [
-        "BIODIESEL"
       ]
     },
     {
@@ -530,17 +519,6 @@
       ]
     },
     {
-      "id": "3af63012c1cb",
-      "title": "Les cours du blé et du maïs perdent du terrain sur Euronext",
-      "source": "La France Agricole",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYThPWlVDTzF0bUtxNVV1S3Y1LTZiNnVRanB6c2M1SmRaS3ZqSTlCZThBZUtzcFRyMFVJOTBBb1dZc2RieE9xYUNJeXVEcWZ2RUgybDNlVUpOaWFra2hNWEdMWWpldmVrdkUwcFdLVFRCZGFucko2Q3JUODVSZEE1UUVDRlVoUS1XcE9VZFVVaWtyWmprdjZuWGU3QlNTaFM1bjExdnpQcVoteU50ZjFmTTVXOVRwSFpqZXVvbnE0RkZnc2vSAcgBQVVfeXFMTzRkcVZ4TEN0b280Nzd0elh3YmRSUHJtZ1FLZURfelp4Y045X2hOQS1UdUxHME1JcEgxYi03bEczUDREZHlHd0hLUy1kMmE5dUVSVDhxdElXaG81SEJSOFJ0aml5bDktbGZfbWxnSllKZnlUQjNKRXVpSnF0d2xfRUd1MGhDV1BVb3BZRVJCSGYySGdwek5mcHF0Z1QzdEUtOXl6QWZ6eUE3VzZHNkcyTDBuVWlXZlc2aVhjWTRhQnhqREo3SHBvRFo?oc=5",
-      "published_at": "2026-12-03T08:00:00+00:00",
-      "ts": 1796284800,
-      "tags": [
-        "CÉRÉALES"
-      ]
-    },
-    {
       "id": "d06964fe63e4",
       "title": "Thailand biodiesel demand set to surge as higher blending mandate boosts consumption",
       "source": "Biofuels International Magazine",
@@ -573,17 +551,6 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
-      ]
-    },
-    {
-      "id": "05eeda98f984",
-      "title": "Thailand’s 2026 biodiesel production and consumption forecast to increase by 22%",
-      "source": "Oils & Fats International",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVGNsdzRaMHNrT0RoN2ktQnRtNHNLeFowTFpUb3ZxRm1SX1JPZWZfd1d2OTIyRHRxb1J1VVNiVWpwTENoUVJXLXViMklfUlJ1ZGdXX3EtcjJPRk5TZ2JwdDNOUFF3eS1fWGNsUjBjRzd4czd0TzJCY2xGLVV4ZzhORXRWOHdEamRkRjFKSzBHYTE5c3BMYnVkczE5di1GMXJVbmtQbmkxbG1CZXpGWDI1OQ?oc=5",
-      "published_at": "2026-11-10T08:00:00+00:00",
-      "ts": 1794297600,
-      "tags": [
-        "BIODIESEL"
       ]
     },
     {
@@ -675,6 +642,39 @@
       "tags": [
         "CÉRÉALES",
         "MACRO"
+      ]
+    },
+    {
+      "id": "56bb8cb043af",
+      "title": "Historic Drought Leaves Europe's Supply Chains High and Dry",
+      "source": "SupplyChainBrain",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNlhnbDdrOGdpMW5wNXJFRElyMTJfT0RURVNZd0VKX0ZzMDMwNE92ck5SR0hnWTZvcVZJdFVnblh3TzREallEOUhnZ0R5R3VMdHhyeFRmRU92ZTJ2akJrVFRtcWJ4ck9FOUIwckF6NnVlV1BQckJnN24xOE5zQzJCdHpsUDMzQUdWbUVERE1fVUdNMHYxeEtTbzJ5cjhmZld0Tk5TaTVqNTk1NjdvcHd3OHZHazZBbHJnVG85SzVmRHpmYVNwaUZEWXNoZDdFV00?oc=5",
+      "published_at": "2026-09-03T07:00:00+00:00",
+      "ts": 1788418800,
+      "tags": [
+        "LOGISTIQUE"
+      ]
+    },
+    {
+      "id": "14e8a0c6c921",
+      "title": "Washington state agencies break biodiesel mandate again",
+      "source": "Capital Press",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcXY1X1duMW1BWFJFVUZOX1NJVUVnZkl6NGk2WTY0djlEelVjTDZvaGgzWDZqNXFzc2s2d2NCWlNpZXNfVnFTNE9ocVpaU2xmMV8ydnZCbFF5RXFoWkVHMjlrVTBXS3ZzTGlNX1JMdGdTc0RIa0htaUhlT1pPbHlwTFB3Q3paY3dMZktMVkdzU1lrdlJIdUNN?oc=5",
+      "published_at": "2026-08-27T07:00:00+00:00",
+      "ts": 1787814000,
+      "tags": [
+        "BIODIESEL"
+      ]
+    },
+    {
+      "id": "b61e97db821d",
+      "title": "Europe at 'breaking point' as extreme summer dries up waterways",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnU5aHNKT1ltaUl1ekxjNXdlSXN3UkVROHplelQydEhYSHdSTmpLeXpYN28tTTdOLXlWYUh6MEF3QmtJVWRPbjM5UEZsUFoxekpQVFFtbDdtVERJVGZ0MEZ3SERwWi1FZi1zcG9fOV9MMnVjNGpkLUIyS29WeTVDYWsyd0Z6bFNFUWJKaHhtRmFxQnU3bmc?oc=5",
+      "published_at": "2026-08-23T07:00:00+00:00",
+      "ts": 1787468400,
+      "tags": [
+        "LOGISTIQUE"
       ]
     }
   ]
